@@ -1,0 +1,583 @@
+[
+ {
+  "chapter": "constantine-312",
+  "where": "calendar_note:0",
+  "severity": "error",
+  "problem": "Lactantius's 'sixth day before the kalends of November' is 27 October by inclusive Roman counting, not 28 October; the conventional 28 October derives from the Calendar of 354.",
+  "fix": {
+   "text_replace": {
+    "old": "sixth day before the kalends of November (28 October)",
+    "new": "sixth day before the kalends of November (27 October by inclusive Roman counting; the conventional date of 28 October used in this chapter is usually traced to the Calendar of 354, which marks the defeat of the 'tyrant' on that day)"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "constantine-312",
+  "where": "entry:11",
+  "severity": "error",
+  "problem": "Source note says the 28 October date follows Lactantius, but his 'sixth day before the kalends of November' equals 27 October.",
+  "fix": {
+   "text_replace": {
+    "old": "The date follows Lactantius (sixth day before the kalends of November).",
+    "new": "The conventional date, 28 October, is usually traced to the Calendar of 354; Lactantius's 'sixth day before the kalends of November' works out to 27 October by inclusive Roman counting."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "constantine-312",
+  "where": "entry:9",
+  "severity": "doubt",
+  "problem": "Night of 27–28 October rests on the conventional 28 October battle date; on Lactantius's own reckoning (27 October) the eve would be a night earlier.",
+  "fix": {
+   "date_display": "Eve of the battle (night of 27–28 October 312 on the conventional dating)"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "constantine-312",
+  "where": "entry:1",
+  "severity": "error",
+  "problem": "Lactantius (44.4) says Maxentius's quinquennalia (fifth-year celebrations) were ending, not that he was completing his sixth year (Fletcher 1886: 'the fifth year of his reign was drawing to an end').",
+  "fix": {
+   "text_replace": {
+    "old": "when Maxentius was completing his sixth year of rule.",
+    "new": "when the celebrations of Maxentius's fifth year of rule (his quinquennalia) were drawing to a close."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "constantine-312",
+  "where": "entry:3",
+  "severity": "error",
+  "problem": "The panegyric says each wreath carried a portent ('omen') of thirty years; 'marked with the numeral XXX' is a modern reading presented as the text.",
+  "fix": {
+   "text_replace": {
+    "old": "each marked with the numeral XXX, a promise of thirty years of rule.",
+    "new": "each bearing, the orator says, a portent of thirty years of rule (many modern readers take this as the numeral XXX)."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "constantine-312",
+  "where": "entry:3",
+  "severity": "error",
+  "problem": "Quoted phrase 'the most beautiful in the world' comes from a modern (1994 Nixon–Rodgers) translation; quotes from modern translations are not allowed, so it must be a paraphrase.",
+  "fix": {
+   "text_replace": {
+    "old": "Constantine turned aside to a temple of Apollo, 'the most beautiful in the world'.",
+    "new": "Constantine turned aside to a temple of Apollo, which the orator calls the most beautiful in the world."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "constantine-312",
+  "where": "entry:3",
+  "severity": "style",
+  "problem": "Headline quotes wording from the 1994 translation; paraphrase instead.",
+  "fix": {
+   "headline": "Apollo appears to Constantine at a temple in Gaul"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "constantine-312",
+  "where": "claim:0",
+  "severity": "error",
+  "problem": "Ledger repeats the modern 'XXX' reading as the text's own words.",
+  "fix": {
+   "text_replace": {
+    "old": "offering laurel wreaths marked XXX at a temple in Gaul",
+    "new": "offering laurel wreaths, each a portent of thirty years, at a temple in Gaul"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "constantine-312",
+  "where": "eye:pan310",
+  "severity": "error",
+  "problem": "Bio says the wreaths were 'marked with the numeral thirty'; the text speaks of a portent of thirty years.",
+  "fix": {
+   "text_replace": {
+    "old": "offering laurel wreaths marked with the numeral thirty:",
+    "new": "offering laurel wreaths that each carried a portent of thirty years:"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "constantine-312",
+  "where": "convergence:7",
+  "severity": "error",
+  "problem": "'Wreaths marked XXX' is a modern reading, not the orator's words.",
+  "fix": {
+   "text_replace": {
+    "old": "as the wreaths marked XXX in the 310 vision had promised",
+    "new": "as the wreaths of the 310 vision, each bearing a portent of thirty years, had promised"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "constantine-312",
+  "where": "entry:33",
+  "severity": "style",
+  "problem": "'Of course' is an editorial aside and not neutral.",
+  "fix": {
+   "text_replace": {
+    "old": "Eusebius, of course, gives the credit to Christ.",
+    "new": "Eusebius gives the credit to Christ."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "constantine-312",
+  "where": "entry:22",
+  "severity": "error",
+  "problem": "Lactantius did not witness Constantine's dream; his account is a report of what Constantine was said to have experienced, so 'later firsthand' is wrong.",
+  "fix": {
+   "source_kind": "secondhand"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "constantine-312",
+  "where": "entry:13",
+  "severity": "doubt",
+  "problem": "No source cited says Constantine refused to go up to the Capitol in 312; the point is a modern inference from the silence of the 313 speech (Zosimus's Capitol story concerns 326). Hedge.",
+  "fix": {
+   "text_replace": {
+    "old": "Later writers say he did not go up to the Capitol to sacrifice to Jupiter, a point still argued.",
+    "new": "Whether he went up to the Capitol to sacrifice to Jupiter, as victors traditionally did, is not stated in the 313 speech; modern scholars argue the point from that silence."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "constantine-312",
+  "where": "entry:34",
+  "severity": "error",
+  "problem": "The Life of Constantine (IV.61–64) does not name the bishop who baptised him; Eusebius of Nicomedia is named by Jerome's Chronicle.",
+  "fix": {
+   "text_replace": {
+    "old": "where bishops (led by Eusebius of Nicomedia) baptised him.",
+    "new": "where bishops baptised him; the Life does not name the officiant, and Jerome's Chronicle names Eusebius of Nicomedia."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "constantine-312",
+  "where": "entry:34",
+  "severity": "style",
+  "problem": "Source note should add Jerome for the bishop's name.",
+  "fix": {
+   "text_replace": {
+    "old": "Eusebius, Life of Constantine IV.61–71.",
+    "new": "Eusebius, Life of Constantine IV.61–71; Jerome, Chronicle (for Eusebius of Nicomedia)."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "constantine-312",
+  "where": "entry:36",
+  "severity": "error",
+  "problem": "Headline's quoted words 'I have seen it' are not in Richardson's 1890 translation, which reads 'this representation I myself have had an opportunity of seeing'.",
+  "fix": {
+   "headline": "Eusebius says he saw the standard himself: the labarum described"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "constantine-312",
+  "where": "entry:37",
+  "severity": "style",
+  "problem": "date_iso carries a month (0339-05) while precision is 'year' and the date is only 'c. 339'.",
+  "fix": {
+   "date_iso": "0339"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "constantine-312",
+  "where": "entry:14",
+  "severity": "doubt",
+  "problem": "Lactantius 44.11 says the Senate decreed Constantine 'primi nominis titulum' (the title of first rank), which Daia claimed; identifying it as 'Maximus' is a modern interpretation, not his wording.",
+  "fix": {
+   "text_replace": {
+    "old": "granted Constantine the title of first and greatest emperor, Maximus, which Maximinus Daia in the East had claimed for himself.",
+    "new": "granted Constantine the title of first rank among the emperors, which Maximinus Daia in the East had claimed for himself; modern scholars usually connect it with the title Maximus."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "constantine-312",
+  "where": "entry:14",
+  "severity": "doubt",
+  "problem": "Headline presents 'Maximus' as Lactantius's word; it is a modern identification.",
+  "fix": {
+   "headline": "The Senate ranks him first among the emperors"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "constantine-312",
+  "where": "entry:25",
+  "severity": "style",
+  "problem": "'Before the war with Licinius' is ambiguous: the first war was in 316, before the Sun types ended; the source note itself says c. 318–325.",
+  "fix": {
+   "text_replace": {
+    "old": "The Sun types fade out around 320, before the war with Licinius.",
+    "new": "The Sun types fade out around 320, before the final war with Licinius in 324."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "entry:12",
+  "severity": "error",
+  "problem": "31 July to the attack on Paris on 8 September 1429 is under six weeks, not ten.",
+  "fix": {
+   "text_replace": {
+    "old": "Within ten weeks the attack on Paris failed.",
+    "new": "Less than six weeks later the attack on Paris failed."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "entry:35",
+  "severity": "error",
+  "problem": "22 February 1456 (Julian) was a Sunday, not a Tuesday.",
+  "fix": {
+   "date_display": "Sunday 22 February 1456"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "entry:24",
+  "severity": "style",
+  "problem": "The Melun passage is in Murray (1902) under the session of Saturday 10 March 1431 ('Thou wilt be taken before Saint John's Day'); the date is confirmed.",
+  "fix": {
+   "confidence": "verified",
+   "source_note": "Trial of Condemnation, examination in prison, Saturday 10 March 1431 (Murray 1902)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "entry:1",
+  "severity": "doubt",
+  "problem": "Departure date from Vaucouleurs is disputed: 22 February (jeanne-darc.info), 23 February in other accounts, and c. 13 February in some histories; the weekday should not imply certainty.",
+  "fix": {
+   "date_display": "22 February 1429 (other accounts give 23 February or c. 13 February)"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "entry:1",
+  "severity": "doubt",
+  "problem": "Name all proposed dates for the departure.",
+  "fix": {
+   "text_replace": {
+    "old": "Some historians place the departure about 13 February.",
+    "new": "Other accounts give 23 February, and some historians place the departure about 13 February."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "entry:10",
+  "severity": "error",
+  "problem": "Boulainvilliers's letter is dated variously as 21 June, 29 June and 21 July 1429; the entry presents one day as if settled.",
+  "fix": {
+   "date_display": "21 June 1429 (also given as 29 June or 21 July)",
+   "source_note": "Letter of Perceval de Boulainvilliers to Filippo Maria Visconti (Quicherat V). Its date is given variously as 21 June (Atten 2016, citing Bouguenot), 29 June and 21 July 1429 (joan-of-arc.org footnote 137); shown under the earliest."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "eye:boulainvilliers",
+  "severity": "error",
+  "problem": "Authenticity note names only two of the three dates in circulation.",
+  "fix": {
+   "text_replace": {
+    "old": "Dated 21 June 1429 in the standard editions; one modern summary gives 21 July.",
+    "new": "Its date is given variously as 21 June, 29 June and 21 July 1429."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "claim:3",
+  "severity": "error",
+  "problem": "Ledger date presented as certain; three dates are in circulation.",
+  "fix": {
+   "date_display": "June or July 1429 (21 June, 29 June or 21 July)"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "convergence:3",
+  "severity": "doubt",
+  "problem": "'Two weeks apart' depends on the 21 June dating of Boulainvilliers's letter, which is disputed.",
+  "fix": {
+   "text_replace": {
+    "old": "Two letters two weeks apart.",
+    "new": "Two letters written within weeks of each other."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "entry:17",
+  "severity": "error",
+  "problem": "The Bourgeois (Tuetey ed., entries for Sunday 3 September 1430) reports that Pierronne said Jeanne was good and that what she did was well done and according to God, and that God often appeared to her in human form, last in a long white robe; 'sent from God' and 'with the Maid's party' go beyond the text, and the closing sentence is an editorial judgement.",
+  "fix": {
+   "digest": "The diarist recorded that two women were preached against at the Parvis Notre-Dame. The elder, Pierronne, from Brittany, maintained that Jeanne, who had borne arms with the Armagnacs, was good, and that what she did was well done and according to God. She swore that God often appeared to her in human form and spoke to her as one friend to another, and that at the last appearance He was dressed in a long white robe. She would not retract, was judged a heretic, and was burned the same Sunday.",
+   "confidence": "verified",
+   "source_note": "Journal d'un bourgeois de Paris (ed. Tuetey 1881), entries for Sunday 3 September 1430."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "entry:16",
+  "severity": "error",
+  "problem": "The Bourgeois text (Tuetey) records the capture on 23 May by Jean de Luxembourg and his men, with about 400 of her men killed or drowned; it does not say she was taken with several captains, and the next entries do not record Paris's relief or his own feelings about the capture.",
+  "fix": {
+   "digest": "The diarist recorded that on 23 May the Pucelle of the Armagnacs had been taken before Compiègne by Jean de Luxembourg and his men, and that about four hundred of her men were killed or drowned. He set the news among the war reports of the season without further comment on her.",
+   "confidence": "verified",
+   "source_note": "Journal d'un bourgeois de Paris, 1430 (ed. Tuetey), entry for 23 May 1430."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "entry:31",
+  "severity": "error",
+  "problem": "The inquisitor, as the Bourgeois reports him, said she had worn men's clothes from about the age of fourteen, not 'from childhood'.",
+  "fix": {
+   "text_replace": {
+    "old": "He said she had worn men's clothes from childhood",
+    "new": "He said she had worn men's clothes from about the age of fourteen"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "entry:29",
+  "severity": "style",
+  "problem": "Source note contains a compiler remark ('paraphrased from memory'); the content (charges, fire drawn back to show she was a woman, many saying she died a martyr for her rightful lord) matches the Tuetey text.",
+  "fix": {
+   "confidence": "verified",
+   "source_note": "Journal d'un bourgeois de Paris, 1431 (ed. Tuetey); written up from reports, not seen."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "entry:14",
+  "severity": "doubt",
+  "problem": "In the Tuetey text the entry opens with the eve of the Nativity (7 September), when the Armagnacs came before the walls, and then speaks of the feast itself; the assault is dated 8 September in standard chronologies. The note should say so.",
+  "fix": {
+   "source_note": "Journal d'un bourgeois de Paris (ed. Tuetey 1881), entry beginning with the eve of the Nativity of Our Lady; the assault is dated 8 September in standard chronologies (jeanne-darc.info)."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "entry:38",
+  "severity": "error",
+  "problem": "Live Science reports that the sound of bells seemed sometimes to bring on (trigger) the voices, not that bells accompanied them.",
+  "fix": {
+   "text_replace": {
+    "old": "They pointed to her reports that bells sometimes accompanied the voices and that they came in sleep.",
+    "new": "They pointed to her reports that the sound of bells sometimes seemed to bring on the voices, and that a voice once woke her from sleep."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "entry:38",
+  "severity": "style",
+  "problem": "Month precision with a fabricated day.",
+  "fix": {
+   "date_iso": "2016-05"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "claim:15",
+  "severity": "style",
+  "problem": "Month precision with a fabricated day.",
+  "fix": {
+   "date_iso": "2016-05"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "entry:33",
+  "severity": "style",
+  "problem": "Month precision with a fabricated day.",
+  "fix": {
+   "date_iso": "1440-08"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "entry:32",
+  "severity": "style",
+  "problem": "Range dated only to c. 1433–1434 but date_iso carries an invented day.",
+  "fix": {
+   "date_iso": "1434"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "claim:13",
+  "severity": "style",
+  "problem": "Invented day for a c. 1433–1434 document.",
+  "fix": {
+   "date_iso": "1434"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "claim:12",
+  "severity": "doubt",
+  "problem": "The 7 June 1431 'information' is contested; the ledger line should say so, as the entry does.",
+  "fix": {
+   "text_replace": {
+    "old": "Unsigned posthumous 'information' says",
+    "new": "Unsigned posthumous 'information', of disputed value, says"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "eye:christine",
+  "severity": "doubt",
+  "problem": "'The only work about Jeanne written in her lifetime by a known author' is too strong: the treatise De mirabili victoria (May 1429) is attributed to Jean Gerson, and other 1429 treatises exist, though attributions are debated.",
+  "fix": {
+   "text_replace": {
+    "old": "It is the only work about Jeanne written in her lifetime by a known author.",
+    "new": "It is one of very few works about Jeanne written in her lifetime by a named author, and the only one by a woman."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "joan-1429",
+  "where": "tie:7",
+  "severity": "doubt",
+  "problem": "Same overstatement as in Christine's eye record.",
+  "fix": {
+   "text_replace": {
+    "old": "Christine's poem is the only work about Jeanne by a known author in her lifetime;",
+    "new": "Christine's poem is one of very few works about Jeanne by a named author in her lifetime;"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "loudun-1632",
+  "where": "threads_out:0",
+  "severity": "error",
+  "problem": "Baxter did not commend Mather's book in The Certainty of the World of Spirits as stated; the documented link is that Baxter signed the recommending preface to the London 1691 edition ('second impression') of Cotton Mather's Memorable Providences on the Goodwin children (Folger record).",
+  "fix": {
+   "note": "Lauderdale's Loudun letter reached print in Richard Baxter's The Certainty of the World of Spirits (London, 1691). In the same year Baxter signed the recommending preface to the London edition of Cotton Mather's Memorable Providences, the account of the afflicted Goodwin children of Boston, the year before the Salem trials. The question Boulliau raised in 1634, whether anyone may be condemned on the word of devils, returned at Salem in the dispute over spectral evidence."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "loudun-1632",
+  "where": "entry:41",
+  "severity": "error",
+  "problem": "Lauderdale's request not to be printed concerned his Scottish stories, not the whole letter.",
+  "fix": {
+   "text_replace": {
+    "old": "He asked that his stories not be printed; Baxter printed them in 1691.",
+    "new": "He asked that the Scottish stories in the letter not be printed; Baxter included the letter, with its Loudun passage, in his book of 1691."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "loudun-1632",
+  "where": "entry:26",
+  "severity": "doubt",
+  "problem": "The letter usually cited is Surin's of 3 May 1635 to the Jesuit Fr. Achille Doni d'Attichy; the entry can carry that date instead of 'spring 1635'.",
+  "fix": {
+   "date_iso": "1635-05-03",
+   "date_display": "3 May 1635",
+   "precision": "day",
+   "source_note": "Surin's letter of 3 May 1635 to Fr. Achille Doni d'Attichy SJ, copied and circulated; Notre Dame guide (Mersenne–Peiresc letters, July 1635); JSTOR Daily summary."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "loudun-1632",
+  "where": "entry:26",
+  "severity": "doubt",
+  "problem": "Name the recipient of the dated letter.",
+  "fix": {
+   "text_replace": {
+    "old": "Surin described his own state in letters to fellow Jesuits that were copied and circulated;",
+    "new": "Surin described his own state in letters to fellow Jesuits, notably one of 3 May 1635 to Fr. Achille Doni d'Attichy, that were copied and circulated;"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "loudun-1632",
+  "where": "entry:10",
+  "severity": "error",
+  "problem": "Arrest date is given as 6 or 7 December 1633 in different accounts; date_iso implies a single day while precision says range.",
+  "fix": {
+   "date_iso": "1633-12",
+   "precision": "month",
+   "date_display": "December 1633 (6 or 7 December by different accounts)",
+   "source_note": "Arrest dated 6 or 7 December 1633 in different accounts; treatise printed by R. Luzarche, Paris 1866 (Penn record)."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "loudun-1632",
+  "where": "entry:38",
+  "severity": "doubt",
+  "problem": "'Lactance had died within weeks of the burning' is more precise than the cited source supports; soften.",
+  "fix": {
+   "text_replace": {
+    "old": "Lactance had died within weeks of the burning, and the surgeon Mannoury soon after;",
+    "new": "Lactance died soon after the burning, and the surgeon Mannoury within a few years;"
+   }
+  },
+  "confidence": "approx"
+ }
+]
