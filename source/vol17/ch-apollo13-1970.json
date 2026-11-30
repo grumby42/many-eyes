@@ -6,7 +6,7 @@
  "span": "April–June 1970",
  "intro": [
   "Apollo 13 was meant to be the third Moon landing, at Fra Mauro. Fifty-six hours out, on the evening of Monday 13 April 1970 in Houston, an oxygen tank in the service module failed. Within an hour the command module Odyssey was dying, and the three men aboard moved into the lunar module Aquarius, a craft designed to keep two people alive on the Moon for less than two days. They used it as a lifeboat for almost four.",
-  "This chapter lays the flight's own record side by side: the NASA air-to-ground voice transcript, timed to the second in ground elapsed time (GET), and the mission and investigation reports written within months. Around that loop are the people who sent the flight, saved it, waited for it and judged it: the flight directors who swapped shifts over the problem, the CAPCOMs whose voices were the only link, the engineer who designed a carbon-dioxide filter out of a hose, card and tape, the grounded pilot in the simulator, the families at home, the President and his chief of staff, the world's newspapers, and the Soviet government, which offered help.",
+  "This chapter lays the flight's own record side by side: the NASA air-to-ground voice transcript, timed to the second in ground elapsed time (GET), and the mission and investigation reports written within months. Around that loop are the people who sent the flight, saved it, waited for it and judged it: the flight directors who swapped shifts over the problem, the CAPCOMs whose voices were the only link, the engineer who designed a carbon-dioxide filter out of a hose, card and tape, the families at home, the President and his chief of staff, the world's newspapers, and the Soviet government, which offered help.",
   "The honest record here is mostly transcripts, reports, presidential papers and press summaries, not diaries. The one true day-by-day diary is H. R. Haldeman's at the White House. The astronauts' and controllers' later memoirs (Lovell's Lost Moon, 1994; Kranz's Failure Is Not an Option, 2000; Haise's Never Panic Early, 2022) and NASA oral histories are used only as labelled later accounts. Quotations are limited to US-government records such as the transcripts, the Review Board report and the President's statements. The famous words were 'Houston, we've had a problem', not 'we have a problem'.",
   "No one died on Apollo 13, but the margins were narrow: a cabin at 38 F, water rationed to a few ounces a day, a guidance check made by sighting the Sun, and a command module brought back to life from cold with procedures written in three days. On the far side of the Moon the crew were about 400,171 km (248,655 miles) from Earth, a distance no one exceeded for 56 years.",
   "Two months later the Review Board showed that the failure was not bad luck. Heater switches rated for 28 volts had been given 65, a tank dropped at the factory had been kept, and an overnight boil-off at the Cape had cooked the wiring inside it. The routine instruction to stir the tanks was the last link in a chain that went back years."
@@ -279,45 +279,6 @@
     {
      "title": "Apollo 13 Mission Operations Report (28 April 1970)",
      "url": "https://ntrs.nasa.gov/api/citations/19710010485/downloads/19710010485.pdf"
-    }
-   ]
-  },
-  {
-   "id": "mattingly",
-   "name": "Thomas Kenneth 'Ken' Mattingly II",
-   "short": "Mattingly",
-   "life": "1936–2023",
-   "role": "Original command module pilot, aged 34; US Navy officer, grounded by exposure to rubella (German measles)",
-   "side": "NASA, Manned Spacecraft Center",
-   "where": "Kennedy Space Center before launch; Houston, in the command module simulator and Mission Control",
-   "lat": 29.5593,
-   "lon": -95.0907,
-   "waypoints": [
-    {
-     "lat": 28.5246,
-     "lon": -80.6508,
-     "label": "Kennedy Space Center crew quarters, until 10 April 1970"
-    },
-    {
-     "lat": 29.5593,
-     "lon": -95.0907,
-     "label": "Manned Spacecraft Center, Houston, 13–17 April 1970"
-    }
-   ],
-   "vantage": 2,
-   "vantage_label": "the astronaut left on the ground",
-   "form": "NASA records (crew change); later accounts by colleagues",
-   "language": "English",
-   "authenticity": "His removal is in NASA's own summary and Lovell's 1975 account. His work on the command module power-up is described in later memoirs (Lovell, Kranz) and NASA histories; it is labelled approximate here because no dated record of his own was found.",
-   "bio": "Mattingly had trained for two years with Lovell and Haise and never caught the measles he was exposed to. He stayed in Houston and became one of the astronauts testing in the simulator the procedures that would bring a frozen, nearly powerless command module back to life.",
-   "sources": [
-    {
-     "title": "NASA SP-4029, Apollo 13 summary",
-     "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_13a_Summary.htm"
-    },
-    {
-     "title": "Lovell, NASA SP-350, ch. 13.1",
-     "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-13-1.html"
     }
    ]
   },
@@ -613,25 +574,13 @@
    "date_iso": "1970-04-10",
    "date_display": "Friday 10 April 1970",
    "precision": "day",
-   "eye": "mattingly",
-   "place": "Kennedy Space Center, Florida",
-   "headline": "Grounded for measles he never caught",
-   "digest": "Eight days before launch backup crewman Charles Duke came down with rubella, and blood tests showed Mattingly had no immunity. NASA's doctors would not risk him falling ill near the Moon, and on the eve of launch he was taken off the crew. Lovell argued to keep his team together; the Administrator, Thomas Paine, declined.",
-   "quote": "",
-   "confidence": "verified",
-   "source_note": "NASA SP-4029 Apollo 13 summary (exposure; replacement on 10 April); Lovell, SP-350 ch. 13.1 (Lovell's objection)."
-  },
-  {
-   "date_iso": "1970-04-10",
-   "date_display": "Friday 10 April 1970",
-   "precision": "day",
    "eye": "swigert",
    "place": "Kennedy Space Center, Florida",
-   "headline": "The backup moves into the prime seat",
-   "digest": "Swigert, the backup command module pilot, was put into the prime crew the day before launch. He knew the command module well but had about a day to settle in with a crew he had not trained beside day after day.",
+   "headline": "Mattingly grounded; the backup moves in",
+   "digest": "Eight days before launch backup crewman Charles Duke came down with rubella, and Ken Mattingly, the prime command module pilot, proved to have no immunity. On the eve of launch Mattingly was taken off the flight, over Lovell's objection, and Swigert, the backup, moved into the prime crew with about a day to settle in.",
    "quote": "",
-   "confidence": "approx",
-   "source_note": "NASA SP-4029 Apollo 13 summary (Swigert replaced Mattingly on 10 April). The simulator session is from later accounts."
+   "confidence": "verified",
+   "source_note": "NASA SP-4029 Apollo 13 summary (exposure; Swigert replaced Mattingly on 10 April); Lovell, SP-350 ch. 13.1 (Lovell argued to keep Mattingly; Paine declined)."
   },
   {
    "date_iso": "1970-04-11",
@@ -689,7 +638,7 @@
    "place": "CAPCOM console, Mission Control, Houston",
    "headline": "A routine request: stir the tanks",
    "digest": "At the end of a long, quiet shift Lousma passed up a housekeeping item: run the fans in the cryogenic tanks so the readings would settle. Tank 2's fans came on at 55:53:20. Its pressure began to rise within seconds.",
-   "quote": "13, we've got one more item for you, when you get a chance.",
+   "quote": "13, we've got one more item for you",
    "confidence": "verified",
    "source_note": "Apollo Flight Journal Day 3 transcript (055:52:58); NSSDC detailed chronology (fan on 55:53:20; pressure rise 55:53:26)."
   },
@@ -808,10 +757,10 @@
    "eye": "kranz",
    "place": "Back rooms, Mission Control, Houston",
    "headline": "Kranz takes his team off the console",
-   "digest": "Rather than go home, Kranz pulled his White Team off line to form a planning team. He split the work three ways: a master checklist for the return, keeping Aquarius alive far beyond its design life, and the power-up of the command module, under John Aaron. The work ran for days.",
+   "digest": "Rather than go home, Kranz pulled his White Team off line to form a planning team. He split the work three ways: a master checklist for the return, keeping Aquarius alive far beyond its design life, and the power-up of the command module, under John Aaron. The power-up sequence, written in three days instead of months, was run through the simulator by astronauts including the grounded Ken Mattingly before it was read up.",
    "quote": "",
    "confidence": "approx",
-   "source_note": "IEEE Spectrum, 'Apollo 13, We Have a Solution', part 2 (2015); Kranz memoir (2000), later."
+   "source_note": "IEEE Spectrum, 'Apollo 13, We Have a Solution', part 2 (2015); Lovell, SP-350 ch. 13.5 (three days); Mattingly's simulator role from later accounts (Lovell, Lost Moon, 1994; Kranz, 2000)."
   },
   {
    "date_iso": "1970-04-14",
@@ -980,18 +929,6 @@
    "quote": "",
    "confidence": "approx",
    "source_note": "Apollo 13 Mission Operations Report (CO2 scrubbed down by 94:00; a further canister taped on at 113:15–113:56); Lovell, SP-350 ch. 13.4."
-  },
-  {
-   "date_iso": "1970-04-15",
-   "date_display": "15–16 April 1970",
-   "precision": "range",
-   "eye": "mattingly",
-   "place": "Command module simulator, Manned Spacecraft Center",
-   "headline": "Testing the power-up in the simulator",
-   "digest": "The command module had to be revived from cold with only its re-entry batteries, using a procedure written in three days instead of the usual months. Mattingly was among those who ran it repeatedly in the simulator, trimming every amp, before it was read up to Swigert.",
-   "quote": "",
-   "confidence": "approx",
-   "source_note": "Lovell, SP-350 ch. 13.5 (procedures written in three days); Mattingly's simulator role from later accounts (Lovell, Lost Moon, 1994; Kranz, 2000)."
   },
   {
    "date_iso": "1970-04-15",
@@ -1286,10 +1223,9 @@
    "eyes": [
     "soviet",
     "nixon",
-    "mattingly",
     "lovell"
    ],
-   "note": "Soviet vessels steam toward Samoa and Nixon thanks Kosygin; in Houston the grounded pilot works through the power-up in a simulator; in the spacecraft the cabin is at 38 F."
+   "note": "Soviet vessels steam toward Samoa and Nixon thanks Kosygin; in Houston Kranz's planners and the grounded Ken Mattingly work the command module power-up through the simulator; in the spacecraft the cabin is at 38 F."
   },
   {
    "date": "1970-04-17",
@@ -1327,12 +1263,6 @@
   }
  ],
  "ties": [
-  {
-   "a": "swigert",
-   "b": "mattingly",
-   "kind": "opposite sides",
-   "note": "Swigert took Mattingly's seat after Mattingly's rubella exposure; Mattingly then worked from the ground on the procedures Swigert used to revive Odyssey."
-  },
   {
    "a": "lovell",
    "b": "haise",
