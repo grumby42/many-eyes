@@ -1,0 +1,1636 @@
+{
+ "id": "apollo13-1970",
+ "title": "Apollo 13: The Long Way Home",
+ "short_title": "Apollo 13",
+ "subtitle": "The oxygen tank failure, the lunar-module lifeboat and the return, Earth–Moon space, Houston and Washington, April–June 1970",
+ "span": "April–June 1970",
+ "intro": [
+  "Apollo 13 was meant to be the third Moon landing, at Fra Mauro. Fifty-six hours out, on the evening of Monday 13 April 1970 in Houston, an oxygen tank in the service module failed. Within an hour the command module Odyssey was dying, and the three men aboard moved into the lunar module Aquarius, a craft designed to keep two people alive on the Moon for less than two days. They used it as a lifeboat for almost four.",
+  "This chapter lays the flight's own record side by side: the NASA air-to-ground voice transcript, timed to the second in ground elapsed time (GET), and the mission and investigation reports written within months. Around that loop are the people who sent the flight, saved it, waited for it and judged it: the flight directors who swapped shifts over the problem, the CAPCOMs whose voices were the only link, the engineer who designed a carbon-dioxide filter out of a hose, card and tape, the grounded pilot in the simulator, the families at home, the President and his chief of staff, the world's newspapers, and the Soviet government, which offered help.",
+  "The honest record here is mostly transcripts, reports, presidential papers and press summaries, not diaries. The one true day-by-day diary is H. R. Haldeman's at the White House. The astronauts' and controllers' later memoirs (Lovell's Lost Moon, 1994; Kranz's Failure Is Not an Option, 2000; Haise's Never Panic Early, 2022) and NASA oral histories are used only as labelled later accounts. Quotations are limited to US-government records such as the transcripts, the Review Board report and the President's statements. The famous words were 'Houston, we've had a problem', not 'we have a problem'.",
+  "No one died on Apollo 13, but the margins were narrow: a cabin at 38 F, water rationed to a few ounces a day, a guidance check made by sighting the Sun, and a command module brought back to life from cold with procedures written in three days. On the far side of the Moon the crew were about 400,171 km (248,655 miles) from Earth, a distance no one exceeded for 56 years.",
+  "Two months later the Review Board showed that the failure was not bad luck. Heater switches rated for 28 volts had been given 65, a tank dropped at the factory had been kept, and an overnight boil-off at the Cape had cooked the wiring inside it. The routine instruction to stir the tanks was the last link in a chain that went back years."
+ ],
+ "calendar_note": "Times in flight are given in ground elapsed time (GET) from liftoff at 19:13:00 UTC on 11 April 1970, with Houston time (Central Standard Time, UTC-6; daylight saving did not begin until 26 April) and UTC. The Cape and Washington were on Eastern Standard Time (UTC-5). date_iso follows the Houston (CST) calendar date, so the explosion is dated 13 April although it was 14 April in UTC, and the far-side pass and record distance, logged by Guinness as 15 April (UTC), are dated here 14 April. Distances are given in the units of the record with conversions.",
+ "eyes": [
+  {
+   "id": "lovell",
+   "name": "James Arthur 'Jim' Lovell Jr.",
+   "short": "Lovell",
+   "life": "1928–2025",
+   "role": "Commander of Apollo 13, aged 42; US Navy captain on his fourth spaceflight (Gemini 7, Gemini 12, Apollo 8)",
+   "side": "Apollo 13 crew, NASA",
+   "where": "Command module Odyssey, then the lunar module Aquarius; recovered to USS Iwo Jima in the South Pacific",
+   "lat": 28.6084,
+   "lon": -80.6043,
+   "waypoints": [
+    {
+     "lat": 28.6084,
+     "lon": -80.6043,
+     "label": "Launch Complex 39A, Kennedy Space Center, 11 April 1970"
+    },
+    {
+     "lat": -21.63,
+     "lon": -165.37,
+     "label": "Splashdown, South Pacific, 17 April 1970"
+    },
+    {
+     "lat": 21.3245,
+     "lon": -157.925,
+     "label": "Honolulu, Medal of Freedom and family reunion, 18 April 1970"
+    },
+    {
+     "lat": 29.5593,
+     "lon": -95.0907,
+     "label": "Houston, crew home on 20 April 1970"
+    }
+   ],
+   "vantage": 0,
+   "vantage_label": "commander inside the crippled spacecraft",
+   "form": "radio transcript (air-to-ground and onboard voice, NASA); crew debriefing; memoir (written later: NASA SP-350, 1975; Lost Moon, 1994)",
+   "language": "English",
+   "authenticity": "His words during the flight survive in the NASA air-to-ground and onboard voice transcripts, a US-government record that may be quoted. His 1975 chapter 'Houston, We've Had a Problem' in NASA's Apollo Expeditions to the Moon (SP-350) is also a government publication, but it is a retrospective account. Lost Moon (1994, with Jeffrey Kluger) is a later commercial memoir and is digested only.",
+   "bio": "Lovell had flown round the Moon on Apollo 8 and was backup commander for Apollo 11; Apollo 13 was to be his landing. He was the voice that confirmed the problem and the eye at the window that saw the oxygen streaming away. His later writing is generous to the ground teams and frank about the tank history he had accepted.",
+   "sources": [
+    {
+     "title": "Apollo Flight Journal, Apollo 13 Day 3: 'Houston, we've had a problem' (annotated transcript)",
+     "url": "https://www.nasa.gov/history/afj/ap13fj/08day3-problem.html"
+    },
+    {
+     "title": "J. A. Lovell, 'Houston, We've Had a Problem', in Apollo Expeditions to the Moon (NASA SP-350, 1975)",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-13-1.html"
+    },
+    {
+     "title": "Apollo 13 Mission Report (MSC-02680, September 1970)",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a13/A13_MissionReport.pdf"
+    }
+   ]
+  },
+  {
+   "id": "swigert",
+   "name": "John Leonard 'Jack' Swigert Jr.",
+   "short": "Swigert",
+   "life": "1931–1982",
+   "role": "Command module pilot, aged 38; backup CMP who replaced Ken Mattingly the day before launch",
+   "side": "Apollo 13 crew, NASA",
+   "where": "Command module Odyssey; Aquarius during the coast home",
+   "lat": 28.6084,
+   "lon": -80.6043,
+   "waypoints": [
+    {
+     "lat": 28.6084,
+     "lon": -80.6043,
+     "label": "Launch Complex 39A, 11 April 1970"
+    },
+    {
+     "lat": -21.63,
+     "lon": -165.37,
+     "label": "Splashdown, 17 April 1970"
+    },
+    {
+     "lat": 21.3245,
+     "lon": -157.925,
+     "label": "Honolulu, 18 April 1970"
+    }
+   ],
+   "vantage": 0,
+   "vantage_label": "command module pilot, first to report the problem",
+   "form": "radio transcript (NASA air-to-ground and onboard voice)",
+   "language": "English",
+   "authenticity": "Known almost entirely through the NASA voice transcripts and the crew's technical debriefing; he left no published diary. He died in December 1982, shortly before taking a seat in Congress.",
+   "bio": "A late substitute who had trained as backup, Swigert flew the command module he had to shut down within hours of the accident and later brought back to life for re-entry. He made the first call to Houston and, with Joe Kerwin talking him through it, built the carbon-dioxide adapter.",
+   "sources": [
+    {
+     "title": "Apollo Flight Journal, Apollo 13 Day 3 transcript",
+     "url": "https://www.nasa.gov/history/afj/ap13fj/08day3-problem.html"
+    },
+    {
+     "title": "Apollo 13 Spacelog: LM jettison transcript, 17 April 1970",
+     "url": "https://apollo13.spacelog.org/05:21:18:38/05:22:20:37"
+    },
+    {
+     "title": "NASA SP-4029, Apollo 13 summary (crew change)",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_13a_Summary.htm"
+    }
+   ]
+  },
+  {
+   "id": "haise",
+   "name": "Fred Wallace Haise Jr.",
+   "short": "Haise",
+   "life": "born 1933",
+   "role": "Lunar module pilot, aged 36; civilian test pilot who had spent 14 months at Grumman on the LM",
+   "side": "Apollo 13 crew, NASA",
+   "where": "Command module Odyssey, then the lunar module Aquarius as its systems expert",
+   "lat": 28.6084,
+   "lon": -80.6043,
+   "waypoints": [
+    {
+     "lat": 28.6084,
+     "lon": -80.6043,
+     "label": "Launch Complex 39A, 11 April 1970"
+    },
+    {
+     "lat": -21.63,
+     "lon": -165.37,
+     "label": "Splashdown, 17 April 1970"
+    },
+    {
+     "lat": 21.3245,
+     "lon": -157.925,
+     "label": "Honolulu, 18 April 1970"
+    }
+   ],
+   "vantage": 0,
+   "vantage_label": "lunar module expert running the lifeboat",
+   "form": "radio transcript (NASA); memoir (written later: Never Panic Early, 2022)",
+   "language": "English",
+   "authenticity": "His words in flight are in the NASA transcripts. His 2022 autobiography (with Bill Moore) is a later copyright work, cited here only by digest and labelled as later. Lovell's 1975 NASA account also reports his remarks and his illness.",
+   "bio": "Haise knew Aquarius better than anyone aboard and became the keeper of its consumables, working out how long the water would last. He fell ill on the way home and was out of action for weeks afterwards, a cost of the cold, the dehydration and the strain.",
+   "sources": [
+    {
+     "title": "Apollo Flight Journal, Apollo 13 Day 3 transcript",
+     "url": "https://www.nasa.gov/history/afj/ap13fj/08day3-problem.html"
+    },
+    {
+     "title": "Lovell, NASA SP-350, ch. 13.3 (consumables)",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-13-3.html"
+    },
+    {
+     "title": "Lovell, NASA SP-350, ch. 13.5 (recovery and illness)",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-13-5.html"
+    }
+   ]
+  },
+  {
+   "id": "lousma",
+   "name": "Jack Robert Lousma",
+   "short": "Lousma",
+   "life": "born 1936",
+   "role": "Spacecraft communicator (CAPCOM) on the White Team, aged 34; Marine Corps officer and astronaut, member of the Apollo 13 support crew",
+   "side": "Mission Control, Manned Spacecraft Center, Houston",
+   "where": "CAPCOM console, Mission Operations Control Room, Building 30, Houston",
+   "lat": 29.5593,
+   "lon": -95.0907,
+   "vantage": 1,
+   "vantage_label": "the single voice between Houston and the crew",
+   "form": "radio transcript (NASA air-to-ground)",
+   "language": "English",
+   "authenticity": "His side of the exchange is in the NASA air-to-ground transcript and the Apollo Flight Journal's annotated version. He later gave a NASA oral history, not used here.",
+   "bio": "Lousma made the routine request to stir the cryogenic tanks minutes before the bang and was the one who said 'Say again, please'. Through the first hour he relayed the ground's attempts to save the fuel cells and then the decision to consider the lunar module as a lifeboat.",
+   "sources": [
+    {
+     "title": "Apollo Flight Journal, Apollo 13 Day 3 transcript",
+     "url": "https://www.nasa.gov/history/afj/ap13fj/08day3-problem.html"
+    },
+    {
+     "title": "Lovell, NASA SP-350, ch. 13.2",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-13-2.html"
+    }
+   ]
+  },
+  {
+   "id": "kerwin",
+   "name": "Joseph Peter 'Joe' Kerwin",
+   "short": "Kerwin",
+   "life": "born 1932",
+   "role": "CAPCOM, aged 38; US Navy physician and astronaut",
+   "side": "Mission Control, Houston",
+   "where": "CAPCOM console, Mission Control, Houston",
+   "lat": 29.5593,
+   "lon": -95.0907,
+   "vantage": 1,
+   "vantage_label": "voice on the loop for the carbon-dioxide fix and re-entry",
+   "form": "radio transcript (NASA air-to-ground)",
+   "language": "English",
+   "authenticity": "His lines are in the NASA air-to-ground transcript (here via Spacelog's presentation of the NASA text) and are described in Lovell's 1975 NASA account.",
+   "bio": "A doctor among the CAPCOMs, Kerwin talked Swigert through about an hour of construction of the improvised lithium hydroxide adapter. He was also on the loop on the last morning, as the crew let go of Aquarius and rode Odyssey into the atmosphere.",
+   "sources": [
+    {
+     "title": "Apollo 13 Spacelog: LM jettison transcript",
+     "url": "https://apollo13.spacelog.org/05:21:18:38/05:22:20:37"
+    },
+    {
+     "title": "Apollo 13 Spacelog: entry transcript",
+     "url": "https://apollo13.spacelog.org/05:22:00:45/05:22:09:03"
+    },
+    {
+     "title": "Lovell, NASA SP-350, ch. 13.4 (the adapter)",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-13-4.html"
+    }
+   ]
+  },
+  {
+   "id": "kranz",
+   "name": "Eugene Francis 'Gene' Kranz",
+   "short": "Kranz",
+   "life": "born 1933",
+   "role": "Flight Director, White Team, aged 36",
+   "side": "Mission Control, Houston",
+   "where": "Flight director's console, Mission Control; then the back rooms with his 'Tiger Team'",
+   "lat": 29.5593,
+   "lon": -95.0907,
+   "vantage": 1,
+   "vantage_label": "flight director on duty at the moment of the failure",
+   "form": "flight control loop recordings (NASA); memoir (written later: Failure Is Not an Option, 2000)",
+   "language": "English",
+   "authenticity": "His instructions at the time appear in the Mission Control loops reproduced in the Apollo Flight Journal. His memoir (2000) is a later copyright work, digested only and labelled as later. The film catchphrase often attached to him was written for the 1995 film and is not used here.",
+   "bio": "Kranz had the console when tank 2 failed. His White Team was near the end of its shift; once Glynn Lunney's Black Team took over the flying, Kranz pulled his own team off line to plan the whole return, from stretching the lunar module's supplies to powering the command module up again for re-entry.",
+   "sources": [
+    {
+     "title": "Apollo Flight Journal, Apollo 13 Day 3 (includes Flight Director loop)",
+     "url": "https://www.nasa.gov/history/afj/ap13fj/08day3-problem.html"
+    },
+    {
+     "title": "IEEE Spectrum, 'Apollo 13, We Have a Solution', part 2 (2015)",
+     "url": "https://spectrum.ieee.org/amp/apollo-13-we-have-a-solution-part-2-2650248199"
+    },
+    {
+     "title": "NASA SP-4029, Apollo 13 summary (flight directors)",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_13a_Summary.htm"
+    }
+   ]
+  },
+  {
+   "id": "lunney",
+   "name": "Glynn Stephen Lunney",
+   "short": "Lunney",
+   "life": "1936–2021",
+   "role": "Flight Director, Black Team, aged 33",
+   "side": "Mission Control, Houston",
+   "where": "Flight director's console, Mission Control, Houston",
+   "lat": 29.5593,
+   "lon": -95.0907,
+   "vantage": 1,
+   "vantage_label": "flight director who ran the first night of the rescue",
+   "form": "flight control records (NASA); oral history (later, NASA JSC Oral History Project)",
+   "language": "English",
+   "authenticity": "His decisions are recorded in the air-to-ground transcript (relayed by the CAPCOM) and in the Mission Operations Report of 28 April 1970. His recollections come from a later NASA oral history and secondary accounts drawing on it; times from those are marked approximate.",
+   "bio": "Lunney had arrived for the shift change when the accident happened and took over the room within the hour. Through his roughly ten-hour shift the crew moved into Aquarius, the guidance platform was transferred, and the descent engine put the spacecraft back on a free-return path.",
+   "sources": [
+    {
+     "title": "NASA JSC Oral History Project, Glynn S. Lunney, Apollo 13 excerpt",
+     "url": "https://historycollection.jsc.nasa.gov/JSCHistoryPortal/history/oral_histories/LunneyGS/Apollo13.htm"
+    },
+    {
+     "title": "Universe Today, '13 MORE Things That Saved Apollo 13', part 2",
+     "url": "https://www.universetoday.com/119778/13-more-things-that-saved-apollo-13-part-2-simultaneous-presence-of-kranz-and-lunney-at-the-onset-of-the-rescue/"
+    },
+    {
+     "title": "Apollo 13 Mission Operations Report (28 April 1970)",
+     "url": "https://ntrs.nasa.gov/api/citations/19710010485/downloads/19710010485.pdf"
+    }
+   ]
+  },
+  {
+   "id": "mattingly",
+   "name": "Thomas Kenneth 'Ken' Mattingly II",
+   "short": "Mattingly",
+   "life": "1936–2023",
+   "role": "Original command module pilot, aged 34; US Navy officer, grounded by exposure to rubella (German measles)",
+   "side": "NASA, Manned Spacecraft Center",
+   "where": "Kennedy Space Center before launch; Houston, in the command module simulator and Mission Control",
+   "lat": 29.5593,
+   "lon": -95.0907,
+   "waypoints": [
+    {
+     "lat": 28.5246,
+     "lon": -80.6508,
+     "label": "Kennedy Space Center crew quarters, until 10 April 1970"
+    },
+    {
+     "lat": 29.5593,
+     "lon": -95.0907,
+     "label": "Manned Spacecraft Center, Houston, 13–17 April 1970"
+    }
+   ],
+   "vantage": 2,
+   "vantage_label": "the astronaut left on the ground",
+   "form": "NASA records (crew change); later accounts by colleagues",
+   "language": "English",
+   "authenticity": "His removal is in NASA's own summary and Lovell's 1975 account. His work on the command module power-up is described in later memoirs (Lovell, Kranz) and NASA histories; it is labelled approximate here because no dated record of his own was found.",
+   "bio": "Mattingly had trained for two years with Lovell and Haise and never caught the measles he was exposed to. He stayed in Houston and became one of the astronauts testing in the simulator the procedures that would bring a frozen, nearly powerless command module back to life.",
+   "sources": [
+    {
+     "title": "NASA SP-4029, Apollo 13 summary",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_13a_Summary.htm"
+    },
+    {
+     "title": "Lovell, NASA SP-350, ch. 13.1",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-13-1.html"
+    }
+   ]
+  },
+  {
+   "id": "smylie",
+   "name": "Robert Edwin 'Ed' Smylie",
+   "short": "Smylie",
+   "life": "1929–2025",
+   "role": "Chief of the Crew Systems Division, Manned Spacecraft Center, aged 40",
+   "side": "NASA engineering, Houston",
+   "where": "Crew Systems Division, Manned Spacecraft Center, Houston",
+   "lat": 29.5593,
+   "lon": -95.0907,
+   "vantage": 2,
+   "vantage_label": "engineer in the back rooms",
+   "form": "oral history (later, NASA JSC, 17 April 1999); obituaries",
+   "language": "English",
+   "authenticity": "His part is documented through NASA records of the adapter and his own NASA oral history of 17 April 1999, a later recollection, digested here. Timings from it are approximate.",
+   "bio": "A Mississippi-born engineer who had been at the Manned Spacecraft Center since 1962, Smylie saw that the lunar module's round lithium hydroxide canisters could not keep three men alive for four days, and that the command module's square ones would not fit. His division worked out the hose, bag, card and tape adapter the crew built.",
+   "sources": [
+    {
+     "title": "NASA JSC Oral History Project, R. E. Smylie, 17 April 1999",
+     "url": "https://historycollection.jsc.nasa.gov/JSCHistoryPortal/history/oral_histories/SmylieRE/SmylieRE_4-17-99.htm"
+    },
+    {
+     "title": "Space.com obituary (2025)",
+     "url": "https://www.space.com/space-exploration/apollo/nasa-engineer-ed-smylie-who-led-carbon-dioxide-fix-on-apollo-13-dies-at-95"
+    },
+    {
+     "title": "Mississippi State University, 'MSU remembers legacy of Apollo 13 legend' (2025)",
+     "url": "https://www.msstate.edu/newsroom/article/2025/04/msu-remembers-legacy-apollo-13-legend-alumnus-ed-smylie"
+    }
+   ]
+  },
+  {
+   "id": "cortright",
+   "name": "Edgar Maurice Cortright",
+   "short": "Cortright",
+   "life": "1923–2014",
+   "role": "Director of NASA Langley Research Center, aged 46; chairman of the Apollo 13 Review Board",
+   "side": "NASA, Apollo 13 Review Board",
+   "where": "Board sessions at the Manned Spacecraft Center, Houston; NASA Headquarters and Congress, Washington",
+   "lat": 29.5593,
+   "lon": -95.0907,
+   "waypoints": [
+    {
+     "lat": 29.5593,
+     "lon": -95.0907,
+     "label": "Review Board at MSC Houston, April–June 1970"
+    },
+    {
+     "lat": 38.883,
+     "lon": -77.0163,
+     "label": "NASA Headquarters, report released 15 June 1970"
+    },
+    {
+     "lat": 38.8899,
+     "lon": -77.0091,
+     "label": "Capitol Hill hearings, 16 and 30 June 1970"
+    }
+   ],
+   "vantage": 3,
+   "vantage_label": "the investigator afterwards",
+   "form": "report (Report of Apollo 13 Review Board, 15 June 1970); congressional testimony",
+   "language": "English",
+   "authenticity": "The Review Board report and the House and Senate hearing records are US-government documents and quotable.",
+   "bio": "Cortright, an aeronautical engineer who had run NASA's unmanned lunar and planetary programmes, led a board that included Neil Armstrong. Its work traced the failure back years, to a voltage change and a tank dropped in a factory, and its verdict is one of the clearest accident findings in spaceflight.",
+   "sources": [
+    {
+     "title": "Report of Apollo 13 Review Board (15 June 1970)",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/afj/ap13fj/pdf/report-of-a13-review-board-19700615-19700076776.pdf"
+    },
+    {
+     "title": "NASA, '50 Years Ago: Apollo 13 Review Board Report'",
+     "url": "https://www.nasa.gov/history/50-years-ago-apollo-13-review-board-report"
+    },
+    {
+     "title": "Senate hearing, Apollo 13 Mission Review (30 June 1970)",
+     "url": "https://www.govinfo.gov/content/pkg/GPO-CHRG-91shrg4746/pdf/GPO-CHRG-91shrg4746.pdf"
+    }
+   ]
+  },
+  {
+   "id": "nixon",
+   "name": "Richard Milhous Nixon",
+   "short": "Nixon",
+   "life": "1913–1994",
+   "role": "37th President of the United States, aged 57",
+   "side": "United States government",
+   "where": "The White House; Goddard Space Flight Center; Houston; Honolulu",
+   "lat": 38.8977,
+   "lon": -77.0365,
+   "waypoints": [
+    {
+     "lat": 38.9955,
+     "lon": -76.8521,
+     "label": "Goddard Space Flight Center, Greenbelt, 14 April 1970"
+    },
+    {
+     "lat": 38.8977,
+     "lon": -77.0365,
+     "label": "The White House, splashdown, 17 April 1970"
+    },
+    {
+     "lat": 29.6073,
+     "lon": -95.1588,
+     "label": "Houston (Ellington AFB / MSC), 18 April 1970"
+    },
+    {
+     "lat": 21.3245,
+     "lon": -157.925,
+     "label": "Honolulu, 18 April 1970"
+    }
+   ],
+   "vantage": 3,
+   "vantage_label": "head of state, at a distance",
+   "form": "public statements and proclamations (Public Papers of the Presidents); White House daily diary",
+   "language": "English",
+   "authenticity": "His statements, proclamation and remarks are in the Public Papers of the Presidents and the Weekly Compilation of Presidential Documents, US-government records. His movements are logged in the President's Daily Diary held by the Nixon Library.",
+   "bio": "Nixon took a briefing rather than flying to Houston, exchanged messages with the Soviet premier, declared a day of prayer and then flew west to decorate both the crew and the ground team. His words show how fast the near-loss became a story of national rescue.",
+   "sources": [
+    {
+     "title": "Statement following the safe return of the Apollo 13 astronauts, 17 April 1970 (American Presidency Project)",
+     "url": "https://www.presidency.ucsb.edu/documents/statement-following-the-safe-return-the-apollo-13-astronauts"
+    },
+    {
+     "title": "Nixon Library almanac, 18 April 1970",
+     "url": "https://www.nixonlibrary.gov/research/almanac/april-18-1970"
+    },
+    {
+     "title": "Nixon Library almanac, 14 April 1970",
+     "url": "https://www.nixonlibrary.gov/research/almanac/april-14-1970"
+    }
+   ]
+  },
+  {
+   "id": "haldeman",
+   "name": "Harry Robbins 'Bob' Haldeman",
+   "short": "Haldeman",
+   "life": "1926–1993",
+   "role": "White House Chief of Staff, aged 43",
+   "side": "United States government (White House staff)",
+   "where": "The White House; with the President at Goddard and in Honolulu",
+   "lat": 38.8977,
+   "lon": -77.0365,
+   "waypoints": [
+    {
+     "lat": 38.9955,
+     "lon": -76.8521,
+     "label": "Goddard Space Flight Center, 14 April 1970"
+    },
+    {
+     "lat": 38.8977,
+     "lon": -77.0365,
+     "label": "The White House, 17 April 1970"
+    },
+    {
+     "lat": 21.2711,
+     "lon": -157.7745,
+     "label": "Kahala Hilton, Honolulu, 18 April 1970"
+    }
+   ],
+   "vantage": 3,
+   "vantage_label": "diarist at the President's elbow",
+   "form": "diary",
+   "language": "English",
+   "authenticity": "Haldeman kept a daily diary, handwritten and later dictated, now held by the National Archives and the Nixon Library, which publishes transcripts of each day. A version was published as The Haldeman Diaries (1994). Digested here, not quoted.",
+   "bio": "Haldeman's diary is the inside view of the White House during the four days: what the President should do, what would look like grandstanding, and how splashdown was watched in a West Wing office. It is the only true day-by-day diary in this chapter.",
+   "sources": [
+    {
+     "title": "Haldeman diary transcript, 14 April 1970 (Nixon Library)",
+     "url": "https://nixonlibrary.gov/sites/default/files/virtuallibrary/documents/haldeman-diaries/37-hrhd-journal-vol04-19700414.pdf"
+    },
+    {
+     "title": "Haldeman diary transcript, 17 April 1970 (Nixon Library)",
+     "url": "https://www.nixonlibrary.gov/sites/default/files/virtuallibrary/documents/haldeman-diaries/37-hrhd-journal-vol05-19700417.pdf"
+    },
+    {
+     "title": "Haldeman handwritten diary entry, 14 April 1970 (National Archives catalog)",
+     "url": "https://catalog.archives.gov/id/415935707"
+    }
+   ]
+  },
+  {
+   "id": "families",
+   "name": "The crew families: Marilyn Lovell, Mary Haise and the Swigert family",
+   "short": "Families",
+   "life": "Marilyn Lovell born 1930",
+   "role": "Wives, children and parents of the crew",
+   "side": "Families, Houston area and Denver",
+   "where": "At home near the Manned Spacecraft Center (Lovell and Haise families); Denver (Swigert's parents); later Honolulu",
+   "lat": 29.565,
+   "lon": -95.05,
+   "waypoints": [
+    {
+     "lat": 29.565,
+     "lon": -95.05,
+     "label": "Family homes near the Manned Spacecraft Center, 13–17 April 1970"
+    },
+    {
+     "lat": 21.3245,
+     "lon": -157.925,
+     "label": "Honolulu reunion, 18 April 1970"
+    }
+   ],
+   "vantage": 2,
+   "vantage_label": "waiting at home, listening on the squawk box",
+   "form": "as recorded by NASA and the press (no diaries of their own used)",
+   "language": "English",
+   "authenticity": "No private writings of the families are used. What is given comes from NASA's 1970 chronology (drawing on press reports) and Lovell's 1975 NASA account; family members' later recollections in Lost Moon are not used for dated entries.",
+   "bio": "The families followed the flight on speaker boxes NASA installed in astronaut homes, with reporters outside. Mary Haise was pregnant with their fourth child. They are the ones for whom the record is thinnest, and the most honest course is to say only what was reported at the time.",
+   "sources": [
+    {
+     "title": "NASA, Astronautics and Aeronautics 1970 (chronology), April 1970 entries",
+     "url": "https://www.nasa.gov/wp-content/uploads/2023/04/1970.pdf"
+    },
+    {
+     "title": "Lovell, NASA SP-350, ch. 13.5",
+     "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-13-5.html"
+    }
+   ]
+  },
+  {
+   "id": "press",
+   "name": "The press: The New York Times, The Washington Post, The Times (London) and the world audience",
+   "short": "The press",
+   "life": "",
+   "role": "Newspapers and broadcasters reporting and commenting day by day",
+   "side": "US and international press",
+   "where": "New York, Washington, London, and the Houston press room",
+   "lat": 40.7557,
+   "lon": -73.987,
+   "waypoints": [
+    {
+     "lat": 40.7557,
+     "lon": -73.987,
+     "label": "The New York Times, West 43rd Street, New York"
+    },
+    {
+     "lat": 38.9036,
+     "lon": -77.0326,
+     "label": "The Washington Post, Washington"
+    },
+    {
+     "lat": 51.5115,
+     "lon": -0.1036,
+     "label": "The Times, London"
+    }
+   ],
+   "vantage": 4,
+   "vantage_label": "news readers and viewers worldwide",
+   "form": "newspaper (editorials and reports, as digested in NASA's 1970 chronology)",
+   "language": "English",
+   "authenticity": "The editorials are 1970 copyright works and are digested only, mainly through NASA's contemporary chronology Astronautics and Aeronautics, 1970, which summarises them with dates.",
+   "bio": "Apollo 13 began as a flight the public half ignored and ended watched by what European broadcasters thought might be the largest television audience yet. The editorials trace that swing from boredom to dread to relief, and the first doubts about the cost of the programme.",
+   "sources": [
+    {
+     "title": "NASA, Astronautics and Aeronautics 1970 (chronology)",
+     "url": "https://www.nasa.gov/wp-content/uploads/2023/04/1970.pdf"
+    },
+    {
+     "title": "UPI, 'Astronauts land safely in crippled Apollo 13', 17 April 1970",
+     "url": "https://www.upi.com/amp/Archives/1970/04/17/Astronauts-land-safely-in-crippled-Apollo-13/8031385249172/"
+    }
+   ]
+  },
+  {
+   "id": "soviet",
+   "name": "The Soviet government and press: Premier Alexei Kosygin, TASS, Pravda and cosmonaut Vladimir Shatalov",
+   "short": "Soviet Union",
+   "life": "Kosygin 1904–1980; Shatalov 1927–2021",
+   "role": "Chairman of the Council of Ministers; state news agency and party newspaper; senior cosmonaut",
+   "side": "Soviet Union",
+   "where": "Moscow; Soviet ships in the Pacific",
+   "lat": 55.752,
+   "lon": 37.617,
+   "vantage": 4,
+   "vantage_label": "the rival power, offering help",
+   "form": "government messages and press reports (as recorded by NASA and the White House)",
+   "language": "Russian (recorded in English by US sources)",
+   "authenticity": "Known here through US-government records: NASA's 1970 chronology and the presidential exchange of messages. No Soviet diary entry on Apollo 13 was confirmed, so none is used.",
+   "bio": "Eight months after Apollo 11, the Soviet press first gave the launch a single line. Within three days the Premier had ordered help and Soviet ships were heading for the splashdown zone. It is the rival's view, and a rare moment of cooperation in the space race.",
+   "sources": [
+    {
+     "title": "NASA, Astronautics and Aeronautics 1970 (chronology), 12–16 April 1970",
+     "url": "https://www.nasa.gov/wp-content/uploads/2023/04/1970.pdf"
+    }
+   ]
+  }
+ ],
+ "entries": [
+  {
+   "date_iso": "1970-04-10",
+   "date_display": "Friday 10 April 1970",
+   "precision": "day",
+   "eye": "mattingly",
+   "place": "Kennedy Space Center, Florida",
+   "headline": "Grounded for measles he never caught",
+   "digest": "Eight days before launch backup crewman Charles Duke came down with rubella, and blood tests showed Mattingly had no immunity. NASA's doctors would not risk him falling ill near the Moon, and on the eve of launch he was taken off the crew. Lovell argued to keep his team together; the Administrator, Thomas Paine, declined.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "NASA SP-4029 Apollo 13 summary (exposure; replacement on 10 April); Lovell, SP-350 ch. 13.1 (Lovell's objection)."
+  },
+  {
+   "date_iso": "1970-04-10",
+   "date_display": "Friday 10 April 1970",
+   "precision": "day",
+   "eye": "swigert",
+   "place": "Kennedy Space Center, Florida",
+   "headline": "The backup moves into the prime seat",
+   "digest": "Swigert, the backup command module pilot, was put into the prime crew the day before launch. He knew the command module well but had about a day to settle in with a crew he had not trained beside day after day.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "NASA SP-4029 Apollo 13 summary (Swigert replaced Mattingly on 10 April). The simulator session is from later accounts."
+  },
+  {
+   "date_iso": "1970-04-11",
+   "date_display": "Saturday 11 April 1970, 13:13 CST (19:13 UTC; 14:13 EST at the Cape)",
+   "precision": "day",
+   "eye": "lovell",
+   "place": "Launch Complex 39A, Kennedy Space Center",
+   "headline": "Liftoff, and an engine quits early",
+   "digest": "The Saturn V lifted off at 13:13 Houston time. During the second-stage burn the centre engine shut down early, so the remaining engines and then the third stage burned longer to reach orbit; it seemed then the flight's main problem. Translunar injection followed at 2:41:47 GET (15:54 CST).",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "SP-4029 timeline (launch 19:13:00 GMT; TLI 002:41:47); NSSDC Apollo 13 page; Lovell, SP-350 ch. 13.1 (early S-II shutdown)."
+  },
+  {
+   "date_iso": "1970-04-11",
+   "date_display": "Saturday 11 April 1970",
+   "precision": "day",
+   "eye": "press",
+   "place": "New York",
+   "headline": "A substitute pilot adds a new strain",
+   "digest": "A New York Times editorial on launch day argued that the last-minute replacement of Mattingly by Swigert added a fresh source of strain to a mission that had otherwise seemed routine.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "NASA, Astronautics and Aeronautics 1970, 11 April entry (p. 125)."
+  },
+  {
+   "date_iso": "1970-04-12",
+   "date_display": "Sunday 12 April 1970",
+   "precision": "day",
+   "eye": "soviet",
+   "place": "Moscow",
+   "headline": "Pravda gives the launch one line",
+   "digest": "Pravda noted only briefly that Apollo 13 had set off for the Moon; the rest of the Soviet press largely ignored the flight. In Moscow the coming days were given over to the Lenin centenary.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "NASA, Astronautics and Aeronautics 1970, 12 April entry (p. 125)."
+  },
+  {
+   "date_iso": "1970-04-13",
+   "date_display": "Monday 13 April 1970, about 20:59 CST (55:46 GET)",
+   "precision": "day",
+   "eye": "haise",
+   "place": "Lunar module Aquarius, about 200,000 miles (320,000 km) from Earth",
+   "headline": "A television tour nobody broadcast live",
+   "digest": "Haise and Lovell had just finished a television show from inside Aquarius, ending around 55:46 GET. It showed the crew floating between the two spacecraft and their gear for the landing at Fra Mauro. Nine minutes later everything changed.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Lovell, SP-350 ch. 13.1 (broadcast ended at 55:46; bang nine minutes later). That US networks did not carry it live is widely reported but not confirmed here."
+  },
+  {
+   "date_iso": "1970-04-13",
+   "date_display": "Monday 13 April 1970, 21:05:58 CST (55:52:58 GET; 03:05 UTC 14 April)",
+   "precision": "day",
+   "eye": "lousma",
+   "place": "CAPCOM console, Mission Control, Houston",
+   "headline": "A routine request: stir the tanks",
+   "digest": "At the end of a long, quiet shift Lousma passed up a housekeeping item: run the fans in the cryogenic tanks so the readings would settle. Tank 2's fans came on at 55:53:20. Its pressure began to rise within seconds.",
+   "quote": "13, we've got one more item for you, when you get a chance.",
+   "confidence": "verified",
+   "source_note": "Apollo Flight Journal Day 3 transcript (055:52:58); NSSDC detailed chronology (fan on 55:53:20; pressure rise 55:53:26)."
+  },
+  {
+   "date_iso": "1970-04-13",
+   "date_display": "Monday 13 April 1970, 21:08:20 CST (55:55:20 GET; 03:08:20 UTC 14 April)",
+   "precision": "day",
+   "eye": "swigert",
+   "place": "Command module Odyssey",
+   "headline": "Swigert makes the first call",
+   "digest": "A bang and a shudder ran through the stack at 55:54:53 and a master alarm lit. Swigert, in the left seat, called Houston about 27 seconds later. The words have been misquoted ever since as 'we have a problem'.",
+   "quote": "Okay, Houston, we've had a problem here.",
+   "confidence": "verified",
+   "source_note": "Apollo Flight Journal Day 3 transcript (055:55:19–055:55:20); SP-4029 timeline (055:54:53.542)."
+  },
+  {
+   "date_iso": "1970-04-13",
+   "date_display": "Monday 13 April 1970, 21:08:35 CST (55:55:35 GET)",
+   "precision": "day",
+   "eye": "lovell",
+   "place": "Command module Odyssey",
+   "headline": "Lovell repeats it, with a fault name",
+   "digest": "After Houston asked for a repeat, Lovell gave it again and named the warning on his panel: a main bus B undervolt. Two of the three fuel cells were failing. He wondered at first whether the gauges, not the spacecraft, were at fault.",
+   "quote": "Houston, we've had a problem. We've had a Main B Bus Undervolt.",
+   "confidence": "verified",
+   "source_note": "Apollo Flight Journal Day 3 transcript (055:55:35); Lovell, SP-350 ch. 13.1."
+  },
+  {
+   "date_iso": "1970-04-13",
+   "date_display": "Monday 13 April 1970, 21:08:28 CST (55:55:28 GET)",
+   "precision": "day",
+   "eye": "lousma",
+   "place": "Mission Control, Houston",
+   "headline": "Houston hears it and asks again",
+   "digest": "On the ground the data had dropped out for a moment, and the first reports looked as if they might be an instrumentation glitch. Lousma asked the crew to repeat, then read the undervolt back.",
+   "quote": "This is Houston. Say again, please.",
+   "confidence": "verified",
+   "source_note": "Apollo Flight Journal Day 3 transcript (055:55:28, 055:55:42)."
+  },
+  {
+   "date_iso": "1970-04-13",
+   "date_display": "Monday 13 April 1970, 21:09:10 CST (55:56:10 GET)",
+   "precision": "day",
+   "eye": "haise",
+   "place": "Command module Odyssey",
+   "headline": "Haise recalls an earlier spike",
+   "digest": "Haise, reading his gauges, remarked that main bus B had shown a current spike once before in the flight. It was the instinct of a test pilot looking for a pattern; the cause turned out to be far larger.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Apollo Flight Journal Day 3 transcript (055:56:10)."
+  },
+  {
+   "date_iso": "1970-04-13",
+   "date_display": "Monday 13 April 1970, about 21:07–21:20 CST",
+   "precision": "day",
+   "eye": "kranz",
+   "place": "Flight director's console, Mission Control",
+   "headline": "The White Team works the wrong problem first",
+   "digest": "With the readings falling all at once, Kranz's controllers first suspected instruments rather than hardware and tried to reconfigure the fuel cells. Over the next quarter-hour it became plain that the spacecraft was losing oxygen and power together.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Apollo Flight Journal Day 3 (Flight loop with Kranz, Liebergot); Lovell, SP-350 ch. 13.1. Kranz's own retelling (memoir, 2000) is later."
+  },
+  {
+   "date_iso": "1970-04-13",
+   "date_display": "Monday 13 April 1970, 21:22 CST (56:09:07 GET)",
+   "precision": "day",
+   "eye": "lovell",
+   "place": "Command module Odyssey, at the window",
+   "headline": "Something is venting out into space",
+   "digest": "Lovell looked out and saw a cloud of gas streaming from the service module. His first thought was that the crew might be losing everything. Oxygen tank 2 read zero; tank 1 was falling. Observers on the ground later reported seeing the expanding cloud.",
+   "quote": "We are venting something out into the - into space.",
+   "confidence": "verified",
+   "source_note": "Apollo Flight Journal Day 3 transcript (056:08:57–056:09:29); Lovell, SP-350 ch. 13.1."
+  },
+  {
+   "date_iso": "1970-04-13",
+   "date_display": "Monday 13 April 1970, about 22:00 CST (about 56:47 GET)",
+   "precision": "day",
+   "eye": "lunney",
+   "place": "Mission Control, Houston",
+   "headline": "The Black Team takes the room",
+   "digest": "Lunney had come in for the scheduled shift change and took over about 50 minutes after the bang, with both teams on the floor. His team's job was to keep the crew alive overnight: move them into the lunar module before the command module's oxygen ran out.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Universe Today (2015) drawing on Lunney's NASA oral history (handover about 10 p.m.); IEEE Spectrum (2015)."
+  },
+  {
+   "date_iso": "1970-04-13",
+   "date_display": "Monday 13 April 1970, about 22:08 CST (about 56:55 GET)",
+   "precision": "day",
+   "eye": "lousma",
+   "place": "Mission Control, Houston",
+   "headline": "The lifeboat is named",
+   "digest": "About an hour after the explosion, with tank 1 pressure falling toward the point at which the last fuel cell would die, Lousma relayed the flight director's instruction that the lunar module be considered as a lifeboat. Swigert replied that the crew had been thinking the same.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Lovell, SP-350 ch. 13.2 (about one hour after the explosion; Lunney's instruction relayed by Lousma)."
+  },
+  {
+   "date_iso": "1970-04-13",
+   "date_display": "Monday 13 April 1970, about 22:48 CST (about 57:35 GET)",
+   "precision": "day",
+   "eye": "haise",
+   "place": "Lunar module Aquarius",
+   "headline": "Back in Aquarius sooner than planned",
+   "digest": "Haise and Lovell went through the tunnel to bring the lunar module up while Swigert shut the command module down. The CSM was completely powered down by 58:40 GET (23:53 CST). Lovell later recalled Haise's dry remark on returning.",
+   "quote": "Didn't think I'd be back so soon.",
+   "confidence": "verified",
+   "source_note": "Apollo 13 Mission Operations Report (crew in LM about 57:35; first LM data 57:57; CSM down 58:40); Lovell, SP-350 ch. 13.3 (quote as Lovell recalls it)."
+  },
+  {
+   "date_iso": "1970-04-13",
+   "date_display": "Monday night 13 April 1970, after the handover",
+   "precision": "day",
+   "eye": "kranz",
+   "place": "Back rooms, Mission Control, Houston",
+   "headline": "Kranz takes his team off the console",
+   "digest": "Rather than go home, Kranz pulled his White Team off line to form a planning team. He split the work three ways: a master checklist for the return, keeping Aquarius alive far beyond its design life, and the power-up of the command module, under John Aaron. The work ran for days.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "IEEE Spectrum, 'Apollo 13, We Have a Solution', part 2 (2015); Kranz memoir (2000), later."
+  },
+  {
+   "date_iso": "1970-04-14",
+   "date_display": "Tuesday 14 April 1970, about 01:00 CST",
+   "precision": "day",
+   "eye": "smylie",
+   "place": "Crew Systems Division, Manned Spacecraft Center",
+   "headline": "Smylie sees the carbon-dioxide trap",
+   "digest": "About four hours after the explosion Smylie realised that the lunar module's lithium hydroxide canisters were sized for two men for two days, not three for four. The command module's spare canisters were square and the LM's sockets round. His division began work on an adapter; canisters were flown in and the rig was tested that afternoon.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Space.com obituary (2025), drawing on his 17 April 1999 NASA oral history; Lovell, SP-350 ch. 13.3 (canister sizing)."
+  },
+  {
+   "date_iso": "1970-04-14",
+   "date_display": "Tuesday 14 April 1970, 02:42 CST (61:29:43 GET; 08:42 UTC)",
+   "precision": "day",
+   "eye": "lunney",
+   "place": "Mission Control, Houston",
+   "headline": "Back on a free return",
+   "digest": "The trajectory people found the crew were on a path that would miss Earth. Software for a docked descent-engine burn had to be worked out overnight. On Lunney's shift the descent engine fired for about half a minute, putting the stack back on a free-return course round the Moon.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "SP-4029 timeline (DPS ignition 061:29:43.49); Lovell, SP-350 ch. 13.4 (35-second burn about 5 hours after the explosion); IEEE Spectrum (2015)."
+  },
+  {
+   "date_iso": "1970-04-14",
+   "date_display": "Tuesday 14 April 1970",
+   "precision": "day",
+   "eye": "haldeman",
+   "place": "The White House and Goddard Space Flight Center",
+   "headline": "A crisis day at the White House",
+   "digest": "Haldeman recorded a day split between a visit by the Danish Prime Minister and the spacecraft. The President was steered away from a dramatic flight to Houston, which Frank Borman advised against, and went instead to Goddard for a briefing, cancelling the evening's entertainment. Haldeman thought Nixon had shown concern without grandstanding, and concluded the staff needed more routine for such crises.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Haldeman diary transcript, 14 April 1970 (Nixon Library), as summarised in the Nixon Library almanac for 14 April 1970."
+  },
+  {
+   "date_iso": "1970-04-14",
+   "date_display": "Tuesday 14 April 1970",
+   "precision": "day",
+   "eye": "nixon",
+   "place": "Goddard Space Flight Center, Greenbelt, Maryland",
+   "headline": "Briefed at Goddard, then dinner with Vikings",
+   "digest": "Nixon received a 45-minute briefing at Goddard with the former astronaut Michael Collins. At the state dinner for the Danish Prime Minister that night he praised the crew and likened them to the Vikings. He postponed a Vietnam speech because of the abort.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "NASA, Astronautics and Aeronautics 1970, 14 April (p. 127); Nixon Library almanac, 14 April 1970; NASA Goddard feature (2020)."
+  },
+  {
+   "date_iso": "1970-04-14",
+   "date_display": "Tuesday 14 April 1970",
+   "precision": "day",
+   "eye": "families",
+   "place": "Family homes near the Manned Spacecraft Center; Denver",
+   "headline": "Children kept home from school",
+   "digest": "The Lovell and Haise children stayed home from school as the families followed the flight on the communications loop at home. Swigert's parents stayed in Denver. The press reported on the houses from outside.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "NASA, Astronautics and Aeronautics 1970, 14 April (p. 128)."
+  },
+  {
+   "date_iso": "1970-04-14",
+   "date_display": "Tuesday 14 April 1970",
+   "precision": "day",
+   "eye": "press",
+   "place": "Washington and Rome",
+   "headline": "Prayers, a Senate resolution, and shaken confidence",
+   "digest": "The Senate passed a resolution commending the crew and asking Americans to pause for prayer at 9 p.m. In Rome Pope Paul VI told an audience he hoped at least the astronauts' lives could be saved. In the Washington Post, Howard Simons wrote that the failure had broken the country's easy assumption that manned flight was safe.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "NASA, Astronautics and Aeronautics 1970, 14 April (pp. 127–128)."
+  },
+  {
+   "date_iso": "1970-04-14",
+   "date_display": "Tuesday 14 April 1970, about 14:59 CST (about 73:46 GET)",
+   "precision": "day",
+   "eye": "lovell",
+   "place": "Lunar module Aquarius",
+   "headline": "Steering by the Sun",
+   "digest": "Debris glittering round the spacecraft hid the stars needed to check the guidance platform. Houston proposed using the Sun instead; Lovell centred it in the alignment telescope and the check showed the platform less than half a degree out, good enough for the burn to come.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Lovell, SP-350 ch. 13.4 (Sun centred at 73:46; under half a degree)."
+  },
+  {
+   "date_iso": "1970-04-14",
+   "date_display": "Tuesday 14 April 1970, about 18:21 CST (about 77:08 GET; 00:21 UTC 15 April)",
+   "precision": "day",
+   "eye": "lovell",
+   "place": "Over the far side of the Moon, 254 km (158 mi) above the surface",
+   "headline": "Farther from Earth than anyone before",
+   "digest": "Swinging round the far side, the crew passed about 254 km (158 miles) above the surface and 400,171 km (248,655 miles) from Earth, the farthest humans had travelled. Lovell, who had seen it all on Apollo 8, told the others to take a good look; Swigert and Haise photographed the surface. The record stood until Artemis II on 6 April 2026.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Guinness World Records (400,171 km, 254 km above the Moon, 15 April 1970 UTC); SP-4029 summary; Lovell, SP-350 ch. 13.4; Al Jazeera, 6 April 2026 (Artemis II)."
+  },
+  {
+   "date_iso": "1970-04-14",
+   "date_display": "Tuesday 14 April 1970, 20:40:39 CST (79:27:39 GET; 02:40 UTC 15 April)",
+   "precision": "day",
+   "eye": "haise",
+   "place": "Lunar module Aquarius",
+   "headline": "PC+2: the burn that shortens the way home",
+   "digest": "Two hours after closest approach the LM descent engine fired for about five minutes, almost exactly a day after the explosion. It speeded the return and moved splashdown to the Pacific, cutting the voyage to about 142 hours. Haise and Lovell flew it from the lifeboat.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "SP-4029 timeline (transearth injection ignition, LM DPS, 079:27:38.95); IEEE Spectrum (about 24 h after the explosion); Lovell, SP-350 ch. 13.4 (about 5 minutes; 142 hours)."
+  },
+  {
+   "date_iso": "1970-04-14",
+   "date_display": "Tuesday 14 April 1970, afternoon",
+   "precision": "day",
+   "eye": "smylie",
+   "place": "Crew Systems Division, Manned Spacecraft Center",
+   "headline": "Hose, bag, card and tape: the rig is tested",
+   "digest": "Command module canisters were flown in and Smylie's team tested a rig built only from items the crew had aboard: a suit hose, a plastic bag, cue cards and tape. Looking back in 1999, he called the fix straightforward engineering, and thought the public seized on it because anyone could picture a filter.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Space.com obituary (2025), drawing on his 17 April 1999 NASA oral history (later recollection)."
+  },
+  {
+   "date_iso": "1970-04-15",
+   "date_display": "Wednesday 15 April 1970",
+   "precision": "day",
+   "eye": "soviet",
+   "place": "Moscow",
+   "headline": "Kosygin orders all help possible",
+   "digest": "Premier Kosygin informed President Nixon that the Soviet government had ordered its citizens and armed forces to do everything possible to help rescue the astronauts. Britain, France and Italy also offered ships and forces for the recovery.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "NASA, Astronautics and Aeronautics 1970, 15 April (p. 129)."
+  },
+  {
+   "date_iso": "1970-04-15",
+   "date_display": "Wednesday 15 April 1970",
+   "precision": "day",
+   "eye": "press",
+   "place": "London and New York",
+   "headline": "A scar on the programme",
+   "digest": "The Times of London predicted that Apollo 13 would leave a lasting scar on the American space programme. The New York Times argued that such dangers were inherent in exploration; the Baltimore Sun wrote that the rest of the world could only wait and hope.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "NASA, Astronautics and Aeronautics 1970, 15 April (pp. 129–131)."
+  },
+  {
+   "date_iso": "1970-04-15",
+   "date_display": "Wednesday 15 April 1970, about 10:40 CST (about 93 GET)",
+   "precision": "day",
+   "eye": "kerwin",
+   "place": "CAPCOM console, Mission Control",
+   "headline": "Talking the crew through the mailbox",
+   "digest": "With carbon dioxide in the lunar module climbing toward the danger mark, Kerwin read up the instructions step by step for about an hour: a suit hose, a command module canister wrapped in plastic, cardboard and tape. The suit fan drew cabin air through the canister and back into the LM.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Lovell, SP-350 ch. 13.4 (Kerwin guided Swigert for about an hour); Apollo 13 Mission Operations Report (CO2 about 7.6 mm Hg at 93:28 GET, reduced by 94:00; OCR garbled). Exact readup time not confirmed."
+  },
+  {
+   "date_iso": "1970-04-15",
+   "date_display": "Wednesday 15 April 1970, about 11:00 CST (about 94 GET)",
+   "precision": "day",
+   "eye": "swigert",
+   "place": "Lunar module Aquarius",
+   "headline": "The CO2 falls",
+   "digest": "Swigert and Haise built the device Houston had designed, from things never meant to go together. Once connected, the carbon-dioxide reading began to fall within the hour, and a further canister was taped on later in the flight.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Apollo 13 Mission Operations Report (CO2 scrubbed down by 94:00; a further canister taped on at 113:15–113:56); Lovell, SP-350 ch. 13.4."
+  },
+  {
+   "date_iso": "1970-04-15",
+   "date_display": "15–16 April 1970",
+   "precision": "range",
+   "eye": "mattingly",
+   "place": "Command module simulator, Manned Spacecraft Center",
+   "headline": "Testing the power-up in the simulator",
+   "digest": "The command module had to be revived from cold with only its re-entry batteries, using a procedure written in three days instead of the usual months. Mattingly was among those who ran it repeatedly in the simulator, trimming every amp, before it was read up to Swigert.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Lovell, SP-350 ch. 13.5 (procedures written in three days); Mattingly's simulator role from later accounts (Lovell, Lost Moon, 1994; Kranz, 2000)."
+  },
+  {
+   "date_iso": "1970-04-15",
+   "date_display": "From 14–15 April 1970 onward",
+   "precision": "range",
+   "eye": "haise",
+   "place": "Lunar module Aquarius",
+   "headline": "Rationing water",
+   "digest": "Haise calculated that, at the normal rate, water would run out about five hours before splashdown. The crew cut themselves to about six ounces (180 ml) each a day. They finished with 28.2 lb (12.8 kg) of water, about 9 percent of the supply, and had lost 31.5 lb (14.3 kg) between them.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Lovell, SP-350 ch. 13.3 (water figures)."
+  },
+  {
+   "date_iso": "1970-04-16",
+   "date_display": "Thursday 16 April 1970",
+   "precision": "day",
+   "eye": "soviet",
+   "place": "Moscow and the Pacific",
+   "headline": "Soviet ships head for the splashdown zone",
+   "digest": "TASS announced that Soviet ships, among them the Chumikan, were on their way to the recovery area and that whaling vessels were being diverted toward Samoa. The cosmonaut Vladimir Shatalov sent the crew a message wishing them a safe return to Earth.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "NASA, Astronautics and Aeronautics 1970, 16 April (p. 131)."
+  },
+  {
+   "date_iso": "1970-04-16",
+   "date_display": "Thursday 16 April 1970",
+   "precision": "day",
+   "eye": "nixon",
+   "place": "The White House",
+   "headline": "Thanks to Kosygin",
+   "digest": "Nixon replied to Kosygin expressing deep gratitude for the Soviet offer and undertaking to ask for help if it were needed.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "NASA, Astronautics and Aeronautics 1970, 16 April (p. 131)."
+  },
+  {
+   "date_iso": "1970-04-16",
+   "date_display": "Wednesday night 15 – Thursday 16 April 1970",
+   "precision": "range",
+   "eye": "lovell",
+   "place": "Lunar module Aquarius and command module Odyssey",
+   "headline": "Cold, wet and sleepless",
+   "digest": "With the command module dead and the LM throttled to a fifth of its normal power, the cabin fell to about 38 F (3 C). Lovell and Haise pulled on their lunar boots and Swigert an extra layer; windows frosted and water beaded on the walls. A midcourse correction at 105:18 GET (22:31 CST on the 15th) kept the entry corridor.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Lovell, SP-350 ch. 13.3–13.4 (38 F, power use); SP-4029 timeline (midcourse correction 105:18:28)."
+  },
+  {
+   "date_iso": "1970-04-17",
+   "date_display": "Friday 17 April 1970, about 07:15 CST (138:01:48 GET; 13:14 UTC)",
+   "precision": "day",
+   "eye": "lovell",
+   "place": "Lunar module Aquarius, looking back",
+   "headline": "One whole side missing",
+   "digest": "About five hours before splashdown the crew let the service module go and photographed it as it drifted away. A whole panel had been blown off bay 4, exposing the wreckage. It was the first sight of the damage, and a reminder of how near the heat shield had been to it.",
+   "quote": "There's one whole side of that spacecraft missing.",
+   "confidence": "verified",
+   "source_note": "SP-4029 timeline (SM separation 138:01:48); Lovell, SP-350 ch. 13.2."
+  },
+  {
+   "date_iso": "1970-04-17",
+   "date_display": "Friday 17 April 1970, 10:43 CST (141:30:00 GET; 16:43 UTC)",
+   "precision": "day",
+   "eye": "kerwin",
+   "place": "CAPCOM console, Mission Control",
+   "headline": "Farewell, Aquarius",
+   "digest": "With the command module powered up again, the crew sealed the hatch and released the lunar module that had kept them alive for almost four days. Kerwin said goodbye for the ground; a little later LM telemetry dropped out, then flickered back.",
+   "quote": "Farewell, Aquarius, and we thank you.",
+   "confidence": "verified",
+   "source_note": "Apollo 13 Spacelog (NASA air-to-ground), LM jettison; SP-4029 timeline (141:30:00.2)."
+  },
+  {
+   "date_iso": "1970-04-17",
+   "date_display": "Friday 17 April 1970, about 10:45 CST",
+   "precision": "day",
+   "eye": "swigert",
+   "place": "Command module Odyssey",
+   "headline": "She sure was a good ship",
+   "digest": "Asked where Aquarius had gone, Kerwin answered she was up there somewhere. Swigert gave the lifeboat its epitaph. Grumman later sent North American Rockwell a joke bill of more than $400,000 for towing.",
+   "quote": "She sure was a good ship.",
+   "confidence": "verified",
+   "source_note": "Apollo 13 Spacelog, LM jettison transcript; Lovell, SP-350 ch. 13.3 (Grumman's joke invoice)."
+  },
+  {
+   "date_iso": "1970-04-17",
+   "date_display": "Friday 17 April 1970, 12:07:41 CST (142:54:41 GET; 18:07:41 UTC)",
+   "precision": "day",
+   "eye": "kerwin",
+   "place": "Mission Control, Houston",
+   "headline": "Out of blackout, under three parachutes",
+   "digest": "Entry began at 142:40:46 GET, with Kerwin on the loop reading the last updates. After the radio blackout contact returned and the main parachutes opened. Odyssey came down at 21.63 S, 165.37 W, about 1 n mi (1.9 km) from the target and 3.5 n mi (6.5 km) from USS Iwo Jima.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "SP-4029 timeline (entry 142:40:45.7; splashdown 142:54:41); SP-4029 summary (position, distances); Apollo 13 Spacelog, entry transcript."
+  },
+  {
+   "date_iso": "1970-04-17",
+   "date_display": "Friday 17 April 1970, about 12:53 CST (143:40 GET)",
+   "precision": "day",
+   "eye": "haise",
+   "place": "USS Iwo Jima, South Pacific",
+   "headline": "Aboard the carrier, sick and spent",
+   "digest": "The crew was lifted by helicopter to Iwo Jima about 45 minutes after splashdown. Haise was dehydrated and exhausted, with an infection that kept him out of action for about three weeks.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "SP-4029 timeline (crew aboard 143:40); SP-4029 summary; Lovell, SP-350 ch. 13.5."
+  },
+  {
+   "date_iso": "1970-04-17",
+   "date_display": "Friday 17 April 1970",
+   "precision": "day",
+   "eye": "haldeman",
+   "place": "Alexander Butterfield's office, the White House",
+   "headline": "Cigars in the West Wing",
+   "digest": "Haldeman watched splashdown with the President, Kissinger, Butterfield and the former astronauts Anders and Collins. Nixon was elated, sent for cigars in the NASA tradition, had calls put through to the astronauts' wives and told congressional leaders and the labour leader George Meany what a great day it was.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Haldeman diary transcript, 17 April 1970 (Nixon Library)."
+  },
+  {
+   "date_iso": "1970-04-17",
+   "date_display": "Friday 17 April 1970",
+   "precision": "day",
+   "eye": "nixon",
+   "place": "The White House",
+   "headline": "Welcome home, and a day of prayer",
+   "digest": "Nixon issued a statement crediting the crew's courage and the ground's ingenuity, and proclaimed Sunday 19 April a National Day of Prayer and Thanksgiving. The White House also released briefings by Collins and Anders.",
+   "quote": "heart stopping rescue",
+   "confidence": "verified",
+   "source_note": "Statement following the safe return of the Apollo 13 astronauts, 17 April 1970 (American Presidency Project); Proclamation 3979."
+  },
+  {
+   "date_iso": "1970-04-17",
+   "date_display": "Friday 17 April 1970",
+   "precision": "day",
+   "eye": "cortright",
+   "place": "NASA, Washington and Hampton, Virginia",
+   "headline": "An inquiry begins on splashdown day",
+   "digest": "NASA Administrator Paine set up the Apollo 13 Review Board and named Cortright, director of Langley, to chair it. Its members, announced on 21 April, included Neil Armstrong.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "SP-4029 summary; NASA, Astronautics and Aeronautics 1970, 17 and 21 April."
+  },
+  {
+   "date_iso": "1970-04-17",
+   "date_display": "Friday 17 April 1970",
+   "precision": "day",
+   "eye": "press",
+   "place": "Worldwide",
+   "headline": "Perhaps the largest audience yet",
+   "digest": "The European Broadcasting Union said the splashdown audience might have been the largest in television history. Queen Elizabeth II sent congratulations, and newspapers from New York to London turned dread into relief.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "NASA, Astronautics and Aeronautics 1970, 17 April (p. 135); UPI report, 17 April 1970."
+  },
+  {
+   "date_iso": "1970-04-18",
+   "date_display": "Saturday 18 April 1970",
+   "precision": "day",
+   "eye": "kranz",
+   "place": "Houston",
+   "headline": "The Medal of Freedom for the ground",
+   "digest": "Nixon came to Houston and presented the Presidential Medal of Freedom to the Apollo 13 Mission Operations Team. Sigurd Sjoberg, director of flight operations, accepted it; the four flight directors, Kranz, Griffin, Windler and Lunney, stood for the teams behind them.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Nixon Library almanac, 18 April 1970; Lovell, SP-350 ch. 13.5."
+  },
+  {
+   "date_iso": "1970-04-18",
+   "date_display": "Saturday 18 April 1970",
+   "precision": "day",
+   "eye": "families",
+   "place": "Honolulu",
+   "headline": "Reunion in Honolulu",
+   "digest": "Marilyn Lovell and Mary Haise were in Honolulu to meet their husbands, and the wives were included in the President's ceremony. Mary Haise, pregnant, had a doctor with her; their son Thomas was born about ten weeks later. Swigert's parents were there too.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Lovell, SP-350 ch. 13.5; Nixon Library almanac, 18 April 1970 (wives included, per Haldeman)."
+  },
+  {
+   "date_iso": "1970-04-18",
+   "date_display": "Saturday 18 April 1970",
+   "precision": "day",
+   "eye": "nixon",
+   "place": "Honolulu",
+   "headline": "Medals for the crew",
+   "digest": "In Honolulu Nixon gave Lovell, Swigert and Haise the Presidential Medal of Freedom, with Administrator Paine present. That evening he dined with Haldeman at the Kahala Hilton.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Nixon Library almanac, 18 April 1970; Lovell, SP-350 ch. 13.5."
+  },
+  {
+   "date_iso": "1970-04-19",
+   "date_display": "Sunday 19 April 1970",
+   "precision": "day",
+   "eye": "nixon",
+   "place": "United States",
+   "headline": "A national day of prayer",
+   "digest": "Services were held across the country. Nixon noted that offers of help had come from Communist and non-Communist countries alike.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "NASA, Astronautics and Aeronautics 1970, 19 April (p. 139)."
+  },
+  {
+   "date_iso": "1970-06-15",
+   "date_display": "Monday 15 June 1970",
+   "precision": "day",
+   "eye": "cortright",
+   "place": "NASA Headquarters, Washington",
+   "headline": "Not chance, but a chain of mistakes",
+   "digest": "Cortright released the board's report. Tank 2's heater switches were rated for 28 volts but had been fed 65 volts during a long boil-off at the Cape in March, after the tank would not empty; they welded shut and the heater tube reached about 1,000 F (540 C), damaging Teflon wiring. In flight, the fan switched on, a short sparked a fire inside the tank, and the tank failed.",
+   "quote": "a somewhat deficient and unforgiving design.",
+   "confidence": "verified",
+   "source_note": "Report of Apollo 13 Review Board (15 June 1970); NASA, '50 Years Ago: Apollo 13 Review Board Report'; SP-4029 summary."
+  },
+  {
+   "date_iso": "1970-06-16",
+   "date_display": "Tuesday 16 June 1970",
+   "precision": "day",
+   "eye": "cortright",
+   "place": "House Committee on Science and Astronautics, Washington",
+   "headline": "The findings go to Congress",
+   "digest": "Cortright summarised the board's findings for the House committee chaired by George P. Miller. On 30 June he and Paine appeared before the Senate space committee, where Paine put the cost of the fixes at about $10–15 million and announced that Apollo 14 would slip to 31 January 1971.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "NASA, '50 Years Ago: Apollo 13 Review Board Report' (16 June); NASA, Astronautics and Aeronautics 1970, 30 June (pp. 217–218); Senate hearing record, Apollo 13 Mission Review."
+  }
+ ],
+ "convergences": [
+  {
+   "date": "1970-04-13",
+   "label": "The bang at 55:54:53 GET (21:07:53 CST; 03:07:53 UTC 14 April)",
+   "eyes": [
+    "lousma",
+    "swigert",
+    "lovell",
+    "haise",
+    "kranz"
+   ],
+   "note": "Within a minute four voices meet on one loop: Lousma's routine request, Swigert's call, Lovell's undervolt, Haise's memory of an earlier spike. On the ground Kranz's team suspects instruments; in the spacecraft Lovell wonders the same, until he looks out of the window."
+  },
+  {
+   "date": "1970-04-13",
+   "label": "The lifeboat night",
+   "eyes": [
+    "lunney",
+    "lousma",
+    "haise",
+    "kranz"
+   ],
+   "note": "One flight director takes the console while the other takes his team away to plan; the CAPCOM names the lifeboat; the LM expert goes back through the tunnel. The record shows the handover as an overlap rather than a break."
+  },
+  {
+   "date": "1970-04-14",
+   "label": "The world learns the Moon landing is off",
+   "eyes": [
+    "nixon",
+    "haldeman",
+    "families",
+    "press",
+    "smylie"
+   ],
+   "note": "At the White House the question is how to look concerned without grandstanding; in houses near Houston the children stay home; in Rome and the Senate there are prayers. In a Houston office, unseen by any of them, Smylie is already working on the canisters."
+  },
+  {
+   "date": "1970-04-14",
+   "label": "Round the far side (evening CST; 15 April UTC)",
+   "eyes": [
+    "lovell",
+    "haise",
+    "kranz"
+   ],
+   "note": "The farthest humans had been from Earth and the PC+2 burn fall about two hours apart. For the crew it is a last look at the Moon they will not land on and a burn flown from the lifeboat; for the ground, a trajectory and a guidance check made by sighting the Sun."
+  },
+  {
+   "date": "1970-04-15",
+   "label": "Help offered, and a filter built of tape",
+   "eyes": [
+    "soviet",
+    "press",
+    "kerwin",
+    "swigert",
+    "haise"
+   ],
+   "note": "Kosygin offers all Soviet help and the London Times foresees a scar, while in the spacecraft Swigert follows Kerwin's readout and the CO2 starts to fall, and Haise counts the water. The rescue that mattered that day was built out of cardboard and plastic bags."
+  },
+  {
+   "date": "1970-04-16",
+   "label": "Ships, messages and the simulator",
+   "eyes": [
+    "soviet",
+    "nixon",
+    "mattingly",
+    "lovell"
+   ],
+   "note": "Soviet vessels steam toward Samoa and Nixon thanks Kosygin; in Houston the grounded pilot works through the power-up in a simulator; in the spacecraft the cabin is at 38 F."
+  },
+  {
+   "date": "1970-04-17",
+   "label": "Jettison, entry and splashdown",
+   "eyes": [
+    "lovell",
+    "kerwin",
+    "swigert",
+    "haise",
+    "haldeman",
+    "nixon",
+    "press",
+    "cortright"
+   ],
+   "note": "The crew see the wreckage, say goodbye to Aquarius and ride Odyssey down; Haldeman notes cigars in the West Wing; broadcasters count a record audience; and on the same day the board that will explain it all is created."
+  },
+  {
+   "date": "1970-04-18",
+   "label": "Two medals in one day",
+   "eyes": [
+    "kranz",
+    "nixon",
+    "families",
+    "haldeman"
+   ],
+   "note": "In Houston the ground team receives the Medal of Freedom; in Honolulu the crew do, with their wives present. The same day splits the credit between those who flew and those who solved."
+  },
+  {
+   "date": "1970-06-15",
+   "label": "The verdict",
+   "eyes": [
+    "cortright"
+   ],
+   "note": "The board's finding of mistakes and an unforgiving design, delivered in June, sits against everything said in April: the 'routine' stir of the tanks was the last link in a chain that began in 1965."
+  }
+ ],
+ "ties": [
+  {
+   "a": "swigert",
+   "b": "mattingly",
+   "kind": "opposite sides",
+   "note": "Swigert took Mattingly's seat after Mattingly's rubella exposure; Mattingly then worked from the ground on the procedures Swigert used to revive Odyssey."
+  },
+  {
+   "a": "lovell",
+   "b": "haise",
+   "kind": "met",
+   "note": "Commander and lunar module pilot of the same crew; Haise had also been Lovell's backup partner for Apollo 11."
+  },
+  {
+   "a": "lousma",
+   "b": "swigert",
+   "kind": "met",
+   "note": "Lousma asked for the cryo stir that preceded the failure and took Swigert's first call."
+  },
+  {
+   "a": "kranz",
+   "b": "lunney",
+   "kind": "met",
+   "note": "Successive flight directors: Kranz handed the console to Lunney within the hour and took his own team off line to plan the return."
+  },
+  {
+   "a": "lunney",
+   "b": "lousma",
+   "kind": "met",
+   "note": "Lousma relayed Lunney's instruction to consider the lunar module as a lifeboat."
+  },
+  {
+   "a": "kerwin",
+   "b": "swigert",
+   "kind": "met",
+   "note": "Kerwin talked Swigert through building the carbon-dioxide adapter and was on the loop at entry."
+  },
+  {
+   "a": "smylie",
+   "b": "kerwin",
+   "kind": "influenced",
+   "note": "Smylie's Crew Systems Division designed the adapter whose procedure Kerwin read up to the crew."
+  },
+  {
+   "a": "nixon",
+   "b": "haldeman",
+   "kind": "met",
+   "note": "Haldeman, Nixon's chief of staff, recorded the President's reactions in his diary on 14 and 17 April."
+  },
+  {
+   "a": "nixon",
+   "b": "soviet",
+   "kind": "opposite sides",
+   "note": "Cold War rivals exchanged messages: Kosygin offered all Soviet help and Nixon replied with thanks."
+  },
+  {
+   "a": "nixon",
+   "b": "kranz",
+   "kind": "met",
+   "note": "Nixon presented the Medal of Freedom to the Mission Operations Team in Houston on 18 April."
+  },
+  {
+   "a": "nixon",
+   "b": "lovell",
+   "kind": "met",
+   "note": "Nixon decorated the crew in Honolulu on 18 April."
+  },
+  {
+   "a": "lovell",
+   "b": "families",
+   "kind": "relative",
+   "note": "Marilyn Lovell, his wife, was reunited with him in Honolulu."
+  },
+  {
+   "a": "cortright",
+   "b": "lousma",
+   "kind": "mentioned",
+   "note": "The board traced the failure to the moment the tank fans were switched on at the ground's routine request."
+  },
+  {
+   "a": "press",
+   "b": "families",
+   "kind": "mentioned",
+   "note": "The families' days at home were known to the public largely through press reports."
+  }
+ ],
+ "threads_out": [
+  {
+   "to": "v2:apollo-11",
+   "note": "Lovell and Haise were the backup commander and lunar module pilot for Apollo 11, and Kranz was a flight director for that landing too; Apollo 13 was meant to be the third landing, nine months later. Armstrong himself sat on the Apollo 13 Review Board."
+  },
+  {
+   "to": "v7:rockets",
+   "note": "Apollo 13 rode a Saturn V, the descendant of the liquid-fuel rockets in that chapter, built under von Braun's Marshall Space Flight Center. Its second stage lost an engine early on the way up, and its spent third stage was deliberately crashed into the Moon as a seismic experiment."
+  },
+  {
+   "to": "vostok-1961",
+   "note": "Nine years after Gagarin, Soviet Premier Kosygin offered all possible help and sent ships toward the splashdown zone, and the cosmonaut Shatalov sent the crew a message. In June NASA sent the Review Board report to Mstislav Keldysh, president of the Soviet Academy of Sciences, who had been a scientific leader of the programme that flew Vostok."
+  }
+ ],
+ "images": [
+  {
+   "url": "https://www.nasa.gov/image-article/apollo-13-crew-installing-mail-box-purging-carbon-dioxide-from-lunar-module-april-14-1970",
+   "title": "Crew installing the 'mail box' in the lunar module",
+   "caption": "Onboard photograph of the improvised lithium hydroxide adapter being fitted inside Aquarius. NASA's caption dates it 14 April 1970; the mission operations log places the build around 93 hours GET, on 15 April Houston time.",
+   "date": "April 1970",
+   "credit": "NASA"
+  },
+  {
+   "url": "https://nasa.gov/image-article/apollo-13-lunar-module-mail-box",
+   "title": "The 'mail box' adapter in place",
+   "caption": "The finished rig: a command module canister in a box of card, plastic and tape, fed by a suit hose. It kept the carbon dioxide down for the rest of the flight.",
+   "date": "April 1970",
+   "credit": "NASA"
+  },
+  {
+   "url": "https://artsandculture.google.com/asset/president-richard-nixon-visits-msc-to-award-apollo-13-mission-operations-team/WQG9zUOJJ_ZV7g",
+   "title": "Nixon presents the Medal of Freedom to the Mission Operations Team",
+   "caption": "The President in Houston on 18 April 1970, decorating the ground team, a rare award to an organisation rather than a person.",
+   "date": "18 April 1970",
+   "credit": "NASA, via Google Arts & Culture"
+  },
+  {
+   "url": "https://artsandculture.google.com/asset/president-nixon-at-hickam-afb-congratulates-astronaut-james-lovell/7QFu8Z92NxDN7Q",
+   "title": "Nixon congratulates Lovell at Hickam AFB",
+   "caption": "The commander meets the President in Hawaii the day after splashdown, before the Medal of Freedom ceremony in Honolulu.",
+   "date": "18 April 1970",
+   "credit": "NASA, via Google Arts & Culture"
+  },
+  {
+   "url": "https://www.nixonlibrary.gov/sites/default/files/forresearchers/find/av/whpo_cs/37-whpo-3336-cs.jpg",
+   "title": "Nixon at Goddard Space Flight Center (contact sheet WHPO-3336)",
+   "caption": "White House Photo Office contact sheet of the President's briefing at Goddard on 14 April 1970, with Haldeman, Ehrlichman and Michael Collins.",
+   "date": "14 April 1970",
+   "credit": "White House Photo Office, Richard Nixon Presidential Library"
+  },
+  {
+   "url": "https://catalog.archives.gov/id/415935707",
+   "title": "Haldeman's handwritten diary entry, 14 April 1970",
+   "caption": "The original page of the chief of staff's diary for the Apollo 13 'crisis day', held by the National Archives.",
+   "date": "14 April 1970",
+   "credit": "H. R. Haldeman Diaries, National Archives"
+  }
+ ],
+ "claims": [
+  {
+   "date_iso": "1970-04-11",
+   "date_display": "11 April 1970, 13:13 CST (19:13 UTC)",
+   "eye": "lovell",
+   "claim": "Launch from LC-39A; second-stage centre engine shut down early, other stages burned longer to compensate; translunar injection at 2:41:47 GET",
+   "form": "report",
+   "evidence": "NASA SP-4029 timeline; Lovell, SP-350 ch. 13.1",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1970-04-13",
+   "date_display": "13 April 1970, 21:07:45 CST (55:54:45 GET)",
+   "eye": "lousma",
+   "claim": "Oxygen tank 2 pressure peaked at 1,008.3 psia (6.95 MPa) seconds after its fans were switched on, then the tank failed",
+   "form": "report",
+   "evidence": "NSSDC detailed chronology of the Apollo 13 accident",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1970-04-13",
+   "date_display": "13 April 1970, 21:07:53 CST (55:54:53 GET; 03:07:53 UTC 14 April)",
+   "eye": "swigert",
+   "claim": "Bang and telemetry loss about 200,000 miles (about 320,000 km) from Earth; two of three fuel cells and both oxygen tanks lost",
+   "form": "radio transcript",
+   "evidence": "SP-4029 timeline; Apollo Flight Journal Day 3; Lovell, SP-350 ch. 13.1",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1970-04-13",
+   "date_display": "13 April 1970, 23:53 CST (58:40 GET)",
+   "eye": "haise",
+   "claim": "Command and service module fully powered down; crew living in a lunar module built for two men for 45 hours, now needed for three men for about 90 hours",
+   "form": "report",
+   "evidence": "Apollo 13 Mission Operations Report (28 April 1970); Lovell, SP-350 ch. 13.3",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1970-04-14",
+   "date_display": "14 April 1970, 02:42 CST (61:29:43 GET)",
+   "eye": "lunney",
+   "claim": "LM descent engine burn of about 35 seconds restores a free-return trajectory",
+   "form": "report",
+   "evidence": "SP-4029 timeline; Lovell, SP-350 ch. 13.4",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1970-04-14",
+   "date_display": "14 April 1970, about 18:21 CST (00:21 UTC 15 April; about 77:08 GET)",
+   "eye": "lovell",
+   "claim": "Farthest humans from Earth: 400,171 km (248,655 mi), 254 km (158 mi) above the lunar far side; record stood until Artemis II, 6 April 2026",
+   "form": "other",
+   "evidence": "Guinness World Records; NASA SP-4029 summary (1992 Guinness citation); Al Jazeera, 6 April 2026",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1970-04-14",
+   "date_display": "14 April 1970, 20:40:39 CST (79:27:39 GET)",
+   "eye": "haise",
+   "claim": "PC+2 descent-engine burn of about 5 minutes speeds the return; total mission time about 142 hours",
+   "form": "report",
+   "evidence": "SP-4029 timeline; Lovell, SP-350 ch. 13.4",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1970-04-15",
+   "date_display": "15 April 1970, about 10:41 CST (about 93:28 GET)",
+   "eye": "kerwin",
+   "claim": "Cabin CO2 partial pressure about 7.6 mm Hg (about 1.0 kPa) before the improvised adapter brought it down; flight surgeon's limit raised toward 15 mm Hg (2.0 kPa)",
+   "form": "report",
+   "evidence": "Apollo 13 Mission Operations Report (OCR text partly garbled)",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1970-04-16",
+   "date_display": "15–16 April 1970",
+   "eye": "lovell",
+   "claim": "Cabin temperature fell to about 38 F (3 C); LM running at about a fifth of normal power (2,181 amp-hours available at start)",
+   "form": "memoir",
+   "evidence": "Lovell, SP-350 ch. 13.3–13.4 (1975)",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1970-04-17",
+   "date_display": "11–17 April 1970",
+   "eye": "haise",
+   "claim": "Water ration about 6 oz (180 ml) per man per day; crew lost 31.5 lb (14.3 kg) in all, Lovell 14 lb (6.4 kg); 28.2 lb (12.8 kg) of water left",
+   "form": "memoir",
+   "evidence": "Lovell, SP-350 ch. 13.3 and 13.5 (1975)",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1970-04-17",
+   "date_display": "17 April 1970, 07:14 CST (138:01:48 GET)",
+   "eye": "lovell",
+   "claim": "Service module jettisoned; crew see a whole panel (bay 4) missing",
+   "form": "radio transcript",
+   "evidence": "SP-4029 timeline; Lovell, SP-350 ch. 13.2; Review Board report",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1970-04-17",
+   "date_display": "17 April 1970, 12:07:41 CST (142:54:41 GET; 18:07:41 UTC)",
+   "eye": "kerwin",
+   "claim": "Splashdown at 21.63 S, 165.37 W, about 1 n mi (1.9 km) from target and 3.5 n mi (6.5 km) from USS Iwo Jima; mission 142 h 54 min 41 s",
+   "form": "report",
+   "evidence": "NASA SP-4029 timeline and summary",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1970-06-15",
+   "date_display": "15 June 1970",
+   "eye": "cortright",
+   "claim": "Cause: heater thermostatic switches rated 28 V fed 65 V DC during about 8 hours of boil-off at KSC welded shut; heater tube reached about 1,000 F (540 C), damaging Teflon wiring later ignited in flight",
+   "form": "inquiry",
+   "evidence": "Report of Apollo 13 Review Board; NASA SP-4029 summary",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1970-06-30",
+   "date_display": "30 June 1970",
+   "eye": "cortright",
+   "claim": "Paine tells the Senate the fixes will add about $10–15 million; Apollo 14 slips to 31 January 1971",
+   "form": "inquiry",
+   "evidence": "Senate hearing, Apollo 13 Mission Review; NASA, Astronautics and Aeronautics 1970",
+   "confidence": "verified"
+  }
+ ],
+ "further": [
+  {
+   "title": "Report of Apollo 13 Review Board (Cortright report), 15 June 1970",
+   "url": "https://www.nasa.gov/wp-content/uploads/static/history/afj/ap13fj/pdf/report-of-a13-review-board-19700615-19700076776.pdf"
+  },
+  {
+   "title": "Apollo 13 Mission Report, MSC-02680 (September 1970)",
+   "url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a13/A13_MissionReport.pdf"
+  },
+  {
+   "title": "Apollo Flight Journal: Apollo 13, 'Houston, we've had a problem'",
+   "url": "https://www.nasa.gov/history/afj/ap13fj/08day3-problem.html"
+  },
+  {
+   "title": "J. A. Lovell, 'Houston, We've Had a Problem', Apollo Expeditions to the Moon (NASA SP-350, 1975)",
+   "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-13-1.html"
+  },
+  {
+   "title": "NASA SP-4029, Apollo by the Numbers: Apollo 13 summary and timeline",
+   "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_13h_Timeline.htm"
+  },
+  {
+   "title": "Detailed chronology of events surrounding the Apollo 13 accident (NSSDC)",
+   "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/ap13chrono.html"
+  },
+  {
+   "title": "Apollo 13 Spacelog (NASA transcripts, searchable)",
+   "url": "https://apollo13.spacelog.org/05:21:18:38/05:22:20:37"
+  },
+  {
+   "title": "NASA, Astronautics and Aeronautics, 1970: a chronology",
+   "url": "https://www.nasa.gov/wp-content/uploads/2023/04/1970.pdf"
+  }
+ ],
+ "vantage_key": "0 = aboard the spacecraft; 1 = on the Mission Control loop in Houston; 2 = elsewhere in Houston (engineers, the grounded pilot, the families); 3 = Washington and the US government; 4 = abroad or the news audience."
+}
