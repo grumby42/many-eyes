@@ -1,0 +1,451 @@
+[
+ {
+  "chapter": "turtle-1776",
+  "where": "eye:bushnell",
+  "severity": "doubt",
+  "problem": "Death year is disputed: Encyclopedia.com and most older accounts give 1824, the New Georgia Encyclopedia gives 1826.",
+  "fix": {
+   "life": "1740 (some sources 1742)–1824 (some sources 1826)"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "turtle-1776",
+  "where": "eye:bushnell",
+  "severity": "error",
+  "problem": "Born 1740 (or 1742) and entering Yale in 1771, Bushnell was about 29–31, not 'in his late twenties' on the usual 1740 birth date.",
+  "fix": {
+   "text_replace": {
+    "old": "entered Yale in his late twenties",
+    "new": "entered Yale at about thirty"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "turtle-1776",
+  "where": "eye:symons",
+  "severity": "error",
+  "problem": "HMS Cerberus was a 28-gun frigate (All Things Liberty, citing NDAR), not 32 guns.",
+  "fix": {
+   "text_replace": {
+    "old": "32-gun frigate HMS Cerberus",
+    "new": "28-gun frigate HMS Cerberus"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "turtle-1776",
+  "where": "entry:1",
+  "severity": "error",
+  "problem": "Gale's letter says the craft 'doth not Exceed 7 feet in Length' — i.e. up to seven feet, not under seven.",
+  "fix": {
+   "text_replace": {
+    "old": "a craft under seven feet long",
+    "new": "a craft no more than seven feet long"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "turtle-1776",
+  "where": "claim:0",
+  "severity": "error",
+  "problem": "Gale wrote 'doth not Exceed 7 feet', i.e. at most 7 ft, not under 7 ft.",
+  "fix": {
+   "text_replace": {
+    "old": "Craft under 7 ft (about 2.1 m) long",
+    "new": "Craft no more than 7 ft (about 2.1 m) long"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "turtle-1776",
+  "where": "entry:11",
+  "severity": "style",
+  "problem": "Stray comma and capital letter mid-sentence.",
+  "fix": {
+   "text_replace": {
+    "old": "under the stern of the man of war, He went beneath",
+    "new": "under the stern of the man of war. He went beneath"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "turtle-1776",
+  "where": "entry:11",
+  "severity": "doubt",
+  "problem": "Quote is from the Yale manuscript as transcribed by NHHC; NHHC notes the 1893 printing (the pre-1929 publication) is 'slightly modified', so exact wording in print is unconfirmed. Same applies to 'very crooked & zig zag' (entry 12). Kept, but flag for a check against Magazine of American History 29 (1893).",
+  "fix": {
+   "confidence": "approx"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "turtle-1776",
+  "where": "entry:28",
+  "severity": "doubt",
+  "problem": "Jefferson to Williamson, 6 Feb 1785: Founders Online text is a modern edition; no pre-1929 printing of this wording was confirmed. Per the quote rule, blank unless verified.",
+  "fix": {
+   "quote": ""
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "turtle-1776",
+  "where": "entry:30",
+  "severity": "doubt",
+  "problem": "Jefferson to Stiles, 17 July 1785: the wording is confirmed on Founders Online (RC at MHi, PrC at DLC) but no pre-1929 printing was confirmed; the Founders note cites no earlier edition.",
+  "fix": {
+   "quote": ""
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "turtle-1776",
+  "where": "entry:38",
+  "severity": "doubt",
+  "problem": "Jefferson to Fulton, 21 July 1813: wording confirmed on Founders Online (Retirement Series, modern) but no pre-1929 printing was confirmed; the source note cites no earlier edition.",
+  "fix": {
+   "quote": ""
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "turtle-1776",
+  "where": "claim:10",
+  "severity": "doubt",
+  "problem": "'at any depth he chose' is quoted from the recipient's copy as published in the modern Jefferson Papers; the 19th-c. printings used the letterbook copy, which differs in wording. Paraphrase instead.",
+  "fix": {
+   "text_replace": {
+    "old": "Recalls a machine able to carry a man under water 'at any depth he chose' — but never successful",
+    "new": "Recalls a machine able to carry a man under water at whatever depth he chose — but never successful"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "turtle-1776",
+  "where": "entry:32",
+  "severity": "error",
+  "problem": "Founders Online: Stiles's endorsement gives receipt as 7 Oct 1785; his diary entry of 18 Oct says only that he had 'lately' received Jefferson's letter. The digest says the diary records the arrival on this day.",
+  "fix": {
+   "digest": "Stiles's diary for this day notes, among sundry letters, that he had lately received one from Jefferson in Paris; his endorsement on the letter dates its receipt to 7 October. The letter asked him to obtain Bushnell's account, and Stiles passed the request on, together with Jefferson's promise of confidentiality, which he copied out for the inventor.",
+   "confidence": "verified"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "turtle-1776",
+  "where": "intro:2",
+  "severity": "style",
+  "problem": "Absence claim worded as a universal; it should say none was found in the sources consulted.",
+  "fix": {
+   "text_replace": {
+    "old": "No British log or letter recording an attack in September 1776 has been found, and",
+    "new": "None of the sources consulted cites a British log or letter recording an attack in September 1776, and"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "turtle-1776",
+  "where": "calendar_note:0",
+  "severity": "style",
+  "problem": "Absence claim should be worded as 'none found' in the sources consulted.",
+  "fix": {
+   "text_replace": {
+    "old": "but no British log entry for this attack has been found.",
+    "new": "but none of the sources consulted cites a British log entry for this attack."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "turtle-1776",
+  "where": "convergence:2",
+  "severity": "style",
+  "problem": "Absence claim should be worded as 'none found' in the sources consulted.",
+  "fix": {
+   "text_replace": {
+    "old": "No British log or letter recording the attack has been found.",
+    "new": "None of the sources consulted cites a British log or letter recording the attack."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "turtle-1776",
+  "where": "claim:5",
+  "severity": "style",
+  "problem": "Absence claim should be worded as 'none found' in the sources consulted.",
+  "fix": {
+   "text_replace": {
+    "old": "no British record of the attack has been found",
+    "new": "no British record of the attack found in the sources consulted"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "turtle-1776",
+  "where": "threads_out:2",
+  "severity": "error",
+  "problem": "No documented link between the Turtle and the Hunley; the note rests on a thematic comparison only (Mount Vernon page comparison). Spec requires a real, specific link.",
+  "fix": {
+   "to": ""
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "turtle-1776",
+  "where": "image:1",
+  "severity": "style",
+  "problem": "Ambiguous sentence: it reads as if the attempt drove the Americans from New York; it was the Kip's Bay landing.",
+  "fix": {
+   "text_replace": {
+    "old": "It shows the landing a week after the attempt that drove the Americans from New York.",
+    "new": "It shows the landing, about a week after Lee's attempt, that drove the Americans from New York."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "mammoth-cave-1838",
+  "where": "eye:wilson",
+  "severity": "error",
+  "problem": "The Gutenberg text of the 1849 Edinburgh pamphlet shows the letter (dated 'Mammoth Cave, Kentucky, May 20, 1849') ends without a signature; 'W. J.' signs only the appended poem ('Gourdon Schoolhouse'). showcaves.com also gives first printing in the Caledonian Mercury, 20 Aug 1849.",
+  "fix": {
+   "text_replace": {
+    "old": "a letter signed 'W. J.' and dated Mammoth Cave, 20 May 1849, printed in Edinburgh in 1849.",
+    "new": "a letter dated Mammoth Cave, Kentucky, 20 May 1849, printed in Edinburgh in 1849 (reportedly first in the Caledonian Mercury, 20 August 1849); the letter itself is unsigned."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "mammoth-cave-1838",
+  "where": "entry:30",
+  "severity": "error",
+  "problem": "Willis's wording could not be confirmed in the 1853 book (only via secondary citations); per the brief, quote only if confirmed.",
+  "fix": {
+   "quote": ""
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "mammoth-cave-1838",
+  "where": "intro:3",
+  "severity": "style",
+  "problem": "'proved more accurate than many of those figures' is an unsourced compiler verdict; sources say only that its accuracy surprised later surveyors.",
+  "fix": {
+   "text_replace": {
+    "old": "Bishop's ten-mile map, drawn without instruments, proved more accurate than many of those figures.",
+    "new": "Bishop's ten-mile map, drawn from memory, later surprised surveyors with its accuracy."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "mammoth-cave-1838",
+  "where": "claim:13",
+  "severity": "doubt",
+  "problem": "Acreage conflicts: Smithsonian (2019) gives 112 acres sold in 1857, while the NPS Stephen Bishop page says the family moved in 1856 to a 75-acre tract near the cave.",
+  "fix": {
+   "text_replace": {
+    "old": "The Bishops sell 112 acres (45 ha) near the cave",
+    "new": "The Bishops sell their land near the cave: 112 acres (45 ha) per Smithsonian; the Park Service describes a 75-acre (30 ha) tract"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "mammoth-cave-1838",
+  "where": "claim:6",
+  "severity": "style",
+  "problem": "Bullitt's Rambles is a travel book published the next year, not a memoir.",
+  "fix": {
+   "form": "other"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "mammoth-cave-1838",
+  "where": "claim:8",
+  "severity": "style",
+  "problem": "Emerson's figures come from his 1850 letters and the 1857 essay; 'memoir' is the wrong tag.",
+  "fix": {
+   "form": "letter"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "mammoth-cave-1838",
+  "where": "image:3",
+  "severity": "doubt",
+  "problem": "Photographer and date of the LOC 'Consumptive's Room' print could not be confirmed (LOC page not reachable); the Atlas Obscura credit gives LC-USZ62-64952 without a date. Hedge the dating.",
+  "fix": {
+   "text_replace": {
+    "old": "taken about seventy years later.",
+    "new": "taken decades later (date as catalogued by the Library of Congress)."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "hunley-1864",
+  "where": "intro:0",
+  "severity": "error",
+  "problem": "The crew was eight, but one (the commander) steered; seven turned the crank (Alexander 1902; Friends of the Hunley).",
+  "fix": {
+   "text_replace": {
+    "old": "turned by eight men at a hand crank",
+    "new": "crewed by eight men, seven of them at a hand crank"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "hunley-1864",
+  "where": "intro:1",
+  "severity": "style",
+  "problem": "'three men' does not match the list, which ends with plural Royal Navy officers.",
+  "fix": {
+   "text_replace": {
+    "old": "and three men who wrote later, the designer McClintock, the engineer Alexander and the Royal Navy officers McClintock tried to sell his idea to.",
+    "new": "and later accounts: the designer McClintock, the engineer Alexander, and the Royal Navy officers who recorded what McClintock told them when he tried to sell his idea."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "hunley-1864",
+  "where": "entry:1",
+  "severity": "doubt",
+  "problem": "NHHC 'Historical Context' reports Buchanan's four-knot remark (Ragan 1995) without tying it to the 31 July test; the Encyclopedia of Alabama confirms 31 July and the coal barge arranged for Buchanan.",
+  "fix": {
+   "text_replace": {
+    "old": "Admiral Franklin Buchanan watched and noted that the boat could make about four knots.",
+    "new": "The test was arranged for Admiral Franklin Buchanan, who is reported to have noted that the boat could make about four knots."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "hunley-1864",
+  "where": "entry:2",
+  "severity": "style",
+  "problem": "Source note has a dangling 'p.' with no page number.",
+  "fix": {
+   "text_replace": {
+    "old": "(1890), p. via pddoc.com",
+    "new": "(1890), via pddoc.com"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "hunley-1864",
+  "where": "entry:40",
+  "severity": "error",
+  "problem": "The c. 39 ft 5 in figure is from the 1996 survey of the wreck in place, before it was raised in 2000 (NHHC 'Historical Context').",
+  "fix": {
+   "text_replace": {
+    "old": "Measurement of the raised hull later showed it was nearer 40 feet long.",
+    "new": "A survey of the wreck in 1996 showed it was nearer 40 feet long."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "hunley-1864",
+  "where": "entry:41",
+  "severity": "style",
+  "problem": "Evenhandedness: the Encyclopedia of Alabama states that Spence located the site in 1970; others dispute it. Present as positions.",
+  "fix": {
+   "text_replace": {
+    "old": "E. Lee Spence had earlier claimed to have found it in 1970; the claim is disputed.",
+    "new": "E. Lee Spence has said he located the site in 1970, an account the Encyclopedia of Alabama accepts and others dispute."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "hunley-1864",
+  "where": "entry:44",
+  "severity": "error",
+  "problem": "The PLOS ONE abstract puts the charge 'less than 5 m (16 ft) off its bow', not 'about 16 feet'.",
+  "fix": {
+   "text_replace": {
+    "old": "set about 16 feet away on its spar",
+    "new": "set off less than 16 feet (5 m) from its bow on a spar"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "hunley-1864",
+  "where": "claim:15",
+  "severity": "error",
+  "problem": "The PLOS ONE abstract gives survival chances of 'less than 16%' for each crewman (i.e. over 84% fatal), and the charge 'less than 5 m (16 ft)' off the bow; '85 percent' and 'about 16 ft' misstate it.",
+  "fix": {
+   "claim": "Blast study: survival chance for each crewman estimated at less than 16 percent; 135 lb (61.2 kg) black-powder charge less than 16 ft (5 m) off the bow"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "hunley-1864",
+  "where": "threads_out:1",
+  "severity": "error",
+  "problem": "The note itself concedes no source shows the Hunley's builders drew on Fulton; no specific link.",
+  "fix": {
+   "to": ""
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "hunley-1864",
+  "where": "threads_out:2",
+  "severity": "error",
+  "problem": "Loose thematic link (Dahlgren's 1864 fear vs German 1917 policy); no documented connection.",
+  "fix": {
+   "to": ""
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "hunley-1864",
+  "where": "eye:project",
+  "severity": "error",
+  "problem": "Malformed source URL ends with stray '}}'.",
+  "fix": {
+   "sources": [
+    {
+     "title": "Friends of the Hunley: the Hunley's sinkings",
+     "url": "https://www.hunley.org/the-hunleys-sinkings/"
+    },
+    {
+     "title": "Duke Today, 23 Aug 2017",
+     "url": "https://today.duke.edu/2017/08/confederate-submarine-crew-killed-their-own-weapon"
+    }
+   ]
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "hunley-1864",
+  "where": "image:1",
+  "severity": "doubt",
+  "problem": "The image is titled 'after W. A. Alexander's sketches', i.e. drawings made by others from his sketches; the caption calls them Alexander's drawings.",
+  "fix": {
+   "text_replace": {
+    "old": "Alexander's drawings of the crank shaft",
+    "new": "Drawings, made from Alexander's sketches, of the crank shaft"
+   }
+  },
+  "confidence": "approx"
+ }
+]

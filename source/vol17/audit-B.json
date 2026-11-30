@@ -1,0 +1,308 @@
+[
+ {
+  "chapter": "challenger-1872",
+  "where": "entry:24",
+  "severity": "error",
+  "problem": "The quote 'little more than sulphate of lime' is Huxley's own paraphrase in his framing note in Nature (it begins 'the thing to which I gave that name'), not Thomson's words; Thomson's quoted letter does not use the phrase.",
+  "fix": {
+   "quote": ""
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "challenger-1872",
+  "where": "entry:6",
+  "severity": "error",
+  "problem": "Campbell writes that the boy was buried in the evening 'who was killed on the previous day', so the burial was the day after the accident, not the same evening.",
+  "fix": {
+   "text_replace": {
+    "old": "and was buried at sea that evening.",
+    "new": "and was buried at sea the following evening."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "challenger-1872",
+  "where": "entry:1",
+  "severity": "doubt",
+  "problem": "ANU Press quotes Spry only as 'retorts, stills, tubes of all sizes'; the opening words 'Here were ranged' could not be confirmed.",
+  "fix": {
+   "quote": "retorts, stills, tubes of all sizes"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "challenger-1872",
+  "where": "entry:8",
+  "severity": "doubt",
+  "problem": "The words quoted by ANU Press (Spry 1877, p. 123) are 'many of the great albatrosses and the large dark petrels'; the opening 'We were daily accompanied by' could not be confirmed.",
+  "fix": {
+   "quote": "many of the great albatrosses and the large dark petrels"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "challenger-1872",
+  "where": "eye:spry",
+  "severity": "error",
+  "problem": "Spry's book was first published by Sampson Low in 1876 (first edition as described by booksellers' records), not 1877; the 1877 edition is the one ANU Press cites for page numbers.",
+  "fix": {
+   "text_replace": {
+    "old": "'The Cruise of Her Majesty's Ship Challenger' (1877; later editions 1878) was the first popular book of the voyage.",
+    "new": "'The Cruise of Her Majesty's Ship Challenger' (first edition Sampson Low, 1876; further editions 1877 and 1878, and the page numbers below follow the 1877 edition as quoted by ANU Press) was the first popular book of the voyage."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "challenger-1872",
+  "where": "entry:19",
+  "severity": "doubt",
+  "problem": "In the Log-Letters text Nares's quoted report says only that icebergs east of 92° E were very numerous. The count of forty bergs (26 Feb) and the three-mile size are Campbell's own statements.",
+  "fix": {
+   "text_replace": {
+    "old": "Nares reported that east of about 92° E icebergs were very numerous, and the ship's counts reached forty in a day, with the largest bergs about three miles long.",
+    "new": "Nares reported that east of about 92° E icebergs were very numerous. Campbell's own letters add a count of forty bergs in sight on 26 February and put the largest at about three miles long."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "challenger-1872",
+  "where": "claim:15",
+  "severity": "error",
+  "problem": "The '75 km west of Station 225' figure is not in Loranger et al. (the paper gives no coordinates for the deepest point) and the 2,800 m shortfall is compiler arithmetic. The implosion date is 17 Dec 2014 and online publication 19 April 2021. The paper gives the 1875 sounding as 8,140 m, not 8,184 m.",
+  "fix": {
+   "date_iso": "2014-12-17",
+   "date_display": "17 December 2014 (published online 19 April 2021)",
+   "claim": "Implosion shock-wave echo gives 10,983 ± 6 m (36,033 ft); the paper cites 10,925 ± 4 m (35,843 ft) for the Limiting Factor dive of 28 April 2019 and gives the 1875 sounding as 8,140 m. By the compiler's own arithmetic, the accepted 1875 figure of 4,475 fathoms (8,184 m) is about 2,800 m (9,200 ft) less than the 2014 depth."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "challenger-1872",
+  "where": "entry:42",
+  "severity": "error",
+  "problem": "Per the paper, the Deep Sound instrument imploded during its descent at about 8,600–9,000 m (the paper gives both), not near the bottom. The paper has no table of earlier estimates: it plots them in a figure and cites several in its text. The implosion date is 17 Dec 2014 and online publication 19 April 2021.",
+  "fix": {
+   "date_iso": "2014-12-17",
+   "date_display": "17 December 2014 (published online 19 April 2021)",
+   "precision": "day",
+   "digest": "A Deep Sound instrument lowered from R/V Falkor imploded on its way down, at roughly 8,600–9,000 m (the paper gives both figures). A second instrument recorded the shock wave and its echo from the floor, which gave a depth of 10,983 ± 6 metres. The paper plots some twenty earlier estimates in a figure and cites several in its text, from the 1875 sounding (given there as 8,140 m) to the 2019 Limiting Factor dives, showing how the figures moved with each new method."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "challenger-1872",
+  "where": "eye:loranger",
+  "severity": "error",
+  "problem": "The paper plots the earlier estimates in a figure and does not tabulate them. Its instrument positions are about 11°21′N 142°27′E, not 11.37, 142.59.",
+  "fix": {
+   "authenticity": "'Implosion in the Challenger Deep: Echo Sounding with the Shock Wave', Oceanography 34 (2), 2021, pp. 156–165 (online 19 April 2021), which also plots the earlier depth estimates from 1875 to 2019 in a figure and cites several in its text. Modern paper: digest only.",
+   "lat": 11.354,
+   "lon": 142.454
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "challenger-1872",
+  "where": "claim:13",
+  "severity": "style",
+  "problem": "Loranger et al. cite the 1951 figure in their text and have no table.",
+  "fix": {
+   "text_replace": {
+    "old": "As tabulated in Loranger et al., Oceanography 2021; History.com",
+    "new": "As cited in Loranger et al., Oceanography 2021; History.com"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "challenger-1872",
+  "where": "claim:14",
+  "severity": "style",
+  "problem": "Loranger et al. cite the Trieste figures in their text and have no table.",
+  "fix": {
+   "evidence": "As cited in Loranger et al., Oceanography 2021"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "challenger-1872",
+  "where": "convergence:4",
+  "severity": "doubt",
+  "problem": "The idea that the 1875 sounding lay on the trench's flank is an interpretation not found in the cited paper. Restate it as the depth difference only.",
+  "fix": {
+   "text_replace": {
+    "old": "and the 1875 figure is seen to be a sounding on its flank.",
+    "new": "some 2,800 metres deeper than the accepted 1875 figure."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "challenger-1872",
+  "where": "entry:29",
+  "severity": "doubt",
+  "problem": "The length of the Falklands stay differs between sources: Falklands Biographies gives arrival 23 Jan and departure about a week later, while the 1881 Log-Letters appendix gives arrival 18 January and departure 6 February 1876.",
+  "fix": {
+   "date_display": "Late January – early February 1876",
+   "source_note": "Falklands Biographies, 'The Challenger Expedition', drawing on Moseley's Notes and the Narrative. Dates of the stay differ: Falklands Biographies gives arrival on 23 Jan 1876 and departure about a week later, the 1881 edition of Campbell's Log-Letters 18 January and 6 February."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "challenger-1872",
+  "where": "entry:20",
+  "severity": "doubt",
+  "problem": "The content comes from Mystic Seaport's secondary summary, which elsewhere misplaces letters (for example, Tahiti in 'July 1875'). The finding aid confirms only the folder, date and place (spelled 'Longatabu').",
+  "fix": {
+   "confidence": "approx"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "challenger-1872",
+  "where": "entry:4",
+  "severity": "style",
+  "problem": "The trawl figures in Huxley's essay are quoted from Thomson's letter in Nature of 20 March 1873, which fixes the essay as later than that date.",
+  "fix": {
+   "text_replace": {
+    "old": "month not confirmed.",
+    "new": "month not confirmed; the trawl depths are quoted from Thomson's letter in Nature, 20 March 1873."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "courrieres-1906",
+  "where": "eye:delafond",
+  "severity": "error",
+  "problem": "Delafond (1844–1933) was director of the École des Mines from 1909 to 1914. 'Soon afterwards' is vague, and the life dates were blank.",
+  "fix": {
+   "text_replace": {
+    "old": "Soon afterwards he was appointed director of the École des Mines in Paris.",
+    "new": "In 1909 he became director of the École des Mines in Paris, serving until 1914."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "courrieres-1906",
+  "where": "eye:delafond",
+  "severity": "style",
+  "problem": "Life dates were left blank; Wikipedia gives 1844–1933.",
+  "fix": {
+   "life": "1844–1933"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "courrieres-1906",
+  "where": "entry:16",
+  "severity": "style",
+  "problem": "In Hansard, Brace asked about the connecting roads between the Courrières pits, and Gladstone's Foreign Office answer was to him. Richards, Hugh Lea and Munro-Ferguson asked about the German apparatus. The quote 'taking steps to obtain a Report' is verified.",
+  "fix": {
+   "text_replace": {
+    "old": "Asked by the Welsh miners' MPs William Brace and Thomas Richards whether Britain would study Courrières and the German rescue apparatus, Gladstone said he was in touch with the Foreign Office.",
+    "new": "Asked by the Welsh miners' MP William Brace whether a British expert should study the connecting roads between the Courrières pits, Gladstone said he was in touch with the Foreign Office. Thomas Richards and other members asked about the German rescue apparatus."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "courrieres-1906",
+  "where": "claim:6",
+  "severity": "doubt",
+  "problem": "Wikipedia, the cited source, gives 46,000 strikers for 'the day after' the companies' offer was rejected, without naming 19 March. The date is the compiler's inference.",
+  "fix": {
+   "date_display": "About 19–20 March 1906"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "bathysphere-1934",
+  "where": "entry:26",
+  "severity": "error",
+  "problem": "Half a mile is 2,640 ft, so 2,510 ft is 130 ft short, not 140.",
+  "fix": {
+   "text_replace": {
+    "old": "some 140 feet short of the half mile",
+    "new": "some 130 feet short of the half mile"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "bathysphere-1934",
+  "where": "entry:0",
+  "severity": "doubt",
+  "problem": "Wikipedia describes the 27 May 1930 trial to 45 ft as a manned check, while APS News speaks of unmanned tests. 'Empty' is not established.",
+  "fix": {
+   "text_replace": {
+    "old": "The empty sphere went down only about 45 feet (14 m) on its first trial.",
+    "new": "On its first trial the sphere went down only about 45 feet (14 m); sources differ on whether Beebe and Barton were inside for this check."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "bathysphere-1934",
+  "where": "entry:0",
+  "severity": "doubt",
+  "problem": "The headline repeats the unestablished 'empty'.",
+  "fix": {
+   "headline": "First test: the hose wraps round the cable"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "bathysphere-1934",
+  "where": "entry:44",
+  "severity": "doubt",
+  "problem": "'It remains the deepest descent in a cable-hung sphere' is not supported by the cited sources (TIME 1949, Calisphere, Papers Past). A New Zealand paper of 18 Aug 1949 prints the cable under a New York, 17 August dateline.",
+  "fix": {
+   "text_replace": {
+    "old": " It remains the deepest descent in a cable-hung sphere.",
+    "new": ""
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "bathysphere-1934",
+  "where": "entry:41",
+  "severity": "doubt",
+  "problem": "Hubbs's argument is known here only from Wikipedia's summary, and the review itself was not read. The digest should be hedged and the confidence lowered.",
+  "fix": {
+   "confidence": "approx",
+   "digest": "Reviewing Half Mile Down in Copeia, Hubbs doubted Beebe's new 'fish'. As his review is summarised secondhand (the text was not consulted here), he suggested that the five-lined constellation fish was more likely a comb jelly, its shape narrowed and its glowing lines intensified by the small, thick window, and that without a specimen an observer's few seconds could not establish a species."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "bathysphere-1934",
+  "where": "claim:12",
+  "severity": "doubt",
+  "problem": "This rests on Wikipedia's summary of the Copeia review, not the review itself.",
+  "fix": {
+   "confidence": "approx",
+   "evidence": "Hubbs, review in Copeia 1935 (2): 105, known here only as summarised in Wikipedia 'Bathysidus'"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "bathysphere-1934",
+  "where": "entry:19",
+  "severity": "style",
+  "problem": "The oxygen figure at 1,800 ft comes from Barton's own later account (per LOC Now See Hear!), not a report made during the dive.",
+  "fix": {
+   "text_replace": {
+    "old": "and reported that half of it was gone by about 1,800 feet",
+    "new": "and, by his own later account, half of it was gone by about 1,800 feet"
+   }
+  },
+  "confidence": "verified"
+ }
+]
