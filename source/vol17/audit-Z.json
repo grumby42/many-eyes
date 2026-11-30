@@ -1,0 +1,25 @@
+[
+ {
+  "chapter": "lascaux-1940",
+  "where": "vantage_key",
+  "severity": "error",
+  "problem": "Riddell wrote that he lived abroad (audit C); 'in Britain' is wrong.",
+  "fix": {
+   "text_replace": {
+    "old": "Riddell in Britain",
+    "new": "Riddell, writing from abroad"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "turtle-1776",
+  "where": "threads_out:3",
+  "severity": "doubt",
+  "problem": "Turtle\u2192Nautilus link rests only on a modern museum display; removed for consistency with audit C.",
+  "fix": {
+   "to": ""
+  },
+  "confidence": "verified"
+ }
+]

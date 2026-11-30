@@ -1,0 +1,608 @@
+[
+ {
+  "chapter": "lascaux-1940",
+  "where": "intro:2",
+  "severity": "error",
+  "problem": "Ravidat's August 1983 radio interview (Périgord Occitan with French translation, printed in the 1990 SHAP jubilee volume) does not reject the dog outright: in it, on Sunday 8 September his dog chased a rabbit into a hole and he climbed down after it. He says only that 'the legend' was supplied by someone who was not there when the cave was found.",
+  "fix": {
+   "text_replace": {
+    "old": "The 1940 sequence was different. Ravidat's later accounts place a first visit to the hole on Sunday 8 September with other friends, when the dog scratched at the ground, and the descent on 12 September without the dog. In a 1983 radio interview he rejected the dog-in-the-hole story outright. Both dates appear below, and the dog story is labelled as legend.",
+    "new": "Ravidat's own later accounts tell it differently. They place a first visit to the hole on Sunday 8 September with other friends, when his dog went into a hollow (scratching at it in one history, chasing a rabbit into it in his own 1983 telling), and the descent into the cave on 12 September, without the dog according to the same history. In a 1983 radio interview he kept the dog in his story of the 8th but said the legend had been supplied by someone who was not there when the cave was found. Both dates appear below, and the popular version, in which the dog fell into the cave and the boys found the paintings while rescuing it, is labelled as legend."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "lascaux-1940",
+  "where": "entry:2",
+  "severity": "doubt",
+  "problem": "The digest follows Hominidés (three named friends; the dog scratching). In Ravidat's own 1983 interview he was with 'seven or eight' friends, the dog chased a rabbit into a hole, and he went down into it after the dog. Both versions should be shown.",
+  "fix": {
+   "text_replace": {
+    "old": "with three other friends (Jean Clauzel, Louis Périer and Maurice Queyroi) when his dog scratched at a hollow where a tree had fallen.",
+    "new": "with other friends (one history names three: Jean Clauzel, Louis Périer and Maurice Queyroi; in 1983 he spoke of seven or eight) when his dog went into a hollow where a tree had fallen. That history has the dog scratching at it; in his own 1983 telling the dog chased a rabbit into the hole and would not come back, and he climbed down after it."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "lascaux-1940",
+  "where": "entry:47",
+  "severity": "error",
+  "problem": "The digest says Ravidat rejected the dog story; the 1983 transcript in the jubilee volume has the dog chasing a rabbit into a hole on 8 September and Ravidat going down after it. What he rejects is an unnamed 'legend' supplied by 'the one who was not there when we discovered the cave'.",
+  "fix": {
+   "headline": "On the radio, Ravidat retells the dog's part and disowns the legend",
+   "digest": "In an interview for Radio France Périgord, given largely in Périgord Occitan and printed with a French translation in the 1990 jubilee volume, Ravidat told the story again. On Sunday 8 September, out in the woods with seven or eight friends because they had no money for the cinema, his dog chased a rabbit into a hole and would not come back, and he climbed down after it. The descent into the cave followed on Thursday the 12th. Of the talk that the dog story was a legend, he said the legend had been supplied by someone who was not there when the cave was discovered; he did not name him."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "lascaux-1940",
+  "where": "eye:ravidat",
+  "severity": "error",
+  "problem": "Calling him 'the most consistent critic of the dog legend' overstates the record: his 1983 account keeps the dog in the first visit of 8 September.",
+  "fix": {
+   "text_replace": {
+    "old": "He was the most consistent critic of the dog legend.",
+    "new": "He disputed the popular dog legend, though his own 1983 account keeps the dog in the first visit of 8 September."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "lascaux-1940",
+  "where": "tie:12",
+  "severity": "doubt",
+  "problem": "Ravidat did not reject the dog altogether in 1983 (see entry 47); the tie should say the popular version differs from his account.",
+  "fix": {
+   "text_replace": {
+    "old": "repeated the dog-in-the-hole version that Ravidat rejected in 1983.",
+    "new": "repeated the popular dog story, which differs from Ravidat's own 1983 account."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "lascaux-1940",
+  "where": "entry:38",
+  "severity": "doubt",
+  "problem": "The 1990 jubilee volume (fig. 4 caption) says Ravidat first reported algal attacks to Glory in 1957–58 and to Sarradet in October 1962; the ministry's 'four discoverers' page says 1958 and 1959. Both should be shown.",
+  "fix": {
+   "text_replace": {
+    "old": "the discoverer-guides are said to have pointed out algae even earlier, in 1958–59.",
+    "new": "the discoverer-guides had pointed out algae earlier: in 1958 and 1959 according to the ministry, while the 1990 jubilee volume says Ravidat first reported algal attacks to André Glory in 1957–58 and to Sarradet in October 1962."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "lascaux-1940",
+  "where": "entry:41",
+  "severity": "error",
+  "problem": "The 1990 jubilee volume does not split decision (17th) and closure (20th): it says the cave closed its doors on 17 April 1963 by Malraux's decision. The ministry's chronology gives 20 April.",
+  "fix": {
+   "text_replace": {
+    "old": "One account dates his decision to 17 April and the closure to the 20th.",
+    "new": "The 1990 jubilee volume dates the closure, by the minister's decision, to 17 April; the ministry's chronology gives 20 April."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "lascaux-1940",
+  "where": "entry:26",
+  "severity": "style",
+  "problem": "The day (27 December 1940) is also given by Encyclopædia Universalis, not only Hérodote; the Mérimée record itself was not seen, so 'approx' is right.",
+  "fix": {
+   "source_note": "Ministry of Culture press kit (2016), chronology (December 1940); Encyclopædia Universalis, 'Lascaux' (27 December 1940); Hérodote.net (27 December). The listing order itself was not seen."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "lascaux-1940",
+  "where": "claim:5",
+  "severity": "doubt",
+  "problem": "The claim carries the day-precise date_iso 1940-12-27 with confidence 'verified', but the ministry's chronology gives only the month; the day rests on secondary sources (Universalis, Hérodote). Entry 26 already marks it approx.",
+  "fix": {
+   "date_display": "December 1940 (commonly given as 27 December)",
+   "evidence": "Ministry of Culture chronology (month); Encyclopædia Universalis and Hérodote.net (27 December)",
+   "confidence": "approx"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "lascaux-1940",
+  "where": "entry:36",
+  "severity": "style",
+  "problem": "The primary publication of sample 406 (Arnold and Libby's 'Radiocarbon Dates', Science 113, early February 1951) is not named; the ministry gives the year and value, Gross the sample number.",
+  "fix": {
+   "source_note": "Ministère de la Culture, 'Dating the figures' (1951, 15,516 ± 900 BP); H. Gross, Eiszeit und Gegenwart 2 (1952), listing sample 406 as 13,566 ± 900 BC. Primary list: J. R. Arnold and W. F. Libby, 'Radiocarbon Dates', Science 113 (February 1951), pp. 111–120 (not seen). The month is approximate."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "lascaux-1940",
+  "where": "entry:49",
+  "severity": "doubt",
+  "problem": "The AFP interview as reported by El Espectador has Coencas saying the boys hoped to find treasure and found one they had not expected, and that they panicked; it does not mention the manor's tunnel.",
+  "fix": {
+   "text_replace": {
+    "old": "He told an AFP reporter about the boys' search for the manor's tunnel and their panic at what they found.",
+    "new": "He told an AFP reporter that the boys had hoped to find treasure, found one they had not expected, and panicked."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "lascaux-1940",
+  "where": "entry:21",
+  "severity": "style",
+  "problem": "Hominidés, the source cited, describes the item as a short interzone card in which Agniel asked Laval to safeguard his interests in the cave's exploitation; the digest can say that much, still labelled as not seen.",
+  "fix": {
+   "digest": "Back at school in Paris, across the demarcation line, Agniel sent Laval a short interzone card. Hominidés, which cites it, says he wrote to ask Laval to safeguard his interests in the exploitation of the cave. It is the only dated 1940 text by one of the boys other than Ravidat's report.",
+   "source_note": "Hominidés, 'Les inventeurs', describing and briefly quoting the card. The card itself was not seen."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "lascaux-1940",
+  "where": "eye:riddell",
+  "severity": "error",
+  "problem": "The note itself says 'because I live abroad' he heard of the find late; 'Britain' as his place and the London coordinates are not honest placeholders. Exact place still unknown.",
+  "fix": {
+   "role": "Contributor to the British archaeological journal Antiquity, writing from abroad",
+   "where": "Abroad, outside Britain (he wrote that he lived abroad; place not stated)",
+   "bio": "Riddell's two-page note is one of the first English-language scholarly notices of the cave, written while France was occupied and relying on Breuil's report. He wrote that the fog of war, and living abroad, meant he heard of the find only after his article on Magdalenian paintings was in type. The note spells the name 'Lescaux' and repeats Breuil's dating of the paintings to the late Aurignacian."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "lascaux-1940",
+  "where": "entry:29",
+  "severity": "doubt",
+  "problem": "Place given as 'Britain', but Riddell says he was living abroad; only the journal was British.",
+  "fix": {
+   "place": "Abroad (place not stated); published in Britain"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "lascaux-1940",
+  "where": "entry:13",
+  "severity": "doubt",
+  "problem": "Ministry pages disagree slightly: 'Initial studies' gives 21 September, but 'The discovery' puts Breuil there two days after Laval's visit of the 18th, which would be the 20th. 21 September is the better-supported date; the variance can be noted.",
+  "fix": {
+   "text_replace": {
+    "old": "He stayed in the district, working at the cave on and off, until mid-December.",
+    "new": "He stayed in the district, working at the cave on and off, until mid-December. (The ministry's 'Initial studies' page gives 21 September; its 'Discovery' page, placing him there two days after Laval's visit of the 18th, implies the 20th.)"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "nautilus-1958",
+  "where": "eye:crew",
+  "severity": "error",
+  "problem": "Per The Day (2023), Degnan was sent home from Seattle to escort the body of a shipmate who had died aboard, was then assigned to Skate, and was flown back to rejoin Nautilus in Hawaii, where he warned Anderson; he sailed on the polar voyage. 'Later moved to Skate' gets the order wrong.",
+  "fix": {
+   "role": "Enlisted men: Degnan an electrician, sent home from Seattle in 1958 with a dead shipmate's body, briefly assigned to Skate, then flown back to rejoin Nautilus in Hawaii; Yuill a teenage crewman in 1958",
+   "where": "Aboard Nautilus (both; Degnan briefly in Skate in June–July 1958)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nautilus-1958",
+  "where": "eye:crew",
+  "severity": "error",
+  "problem": "The bio repeats the wrong sequence (detached 'during the spring' and sent to Skate).",
+  "fix": {
+   "text_replace": {
+    "old": "Degnan, detached from Nautilus during the spring of 1958 and sent to Skate, says he learned of Skate's plans and warned Anderson.",
+    "new": "Degnan, sent home from Seattle with the body of a shipmate who had died aboard and then assigned to Skate, says he learned of Skate's plans there and warned Anderson when he rejoined Nautilus in Hawaii."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nautilus-1958",
+  "where": "entry:18",
+  "severity": "error",
+  "problem": "Same error: Degnan left Nautilus at Seattle (June 1958) on funeral duty, served briefly in Skate, and rejoined Nautilus in Hawaii, where he spoke to Anderson.",
+  "fix": {
+   "place": "Pearl Harbor, Hawaii",
+   "digest": "Joe Degnan, an electrician sent home from Seattle with the body of a shipmate and then assigned for a time to Skate, remembered learning aboard her that Calvert meant to try for the Pole by the shorter Atlantic route. Flown back to rejoin Nautilus in Hawaii, he said he warned Anderson, who years later told him that this was why Nautilus left a week early."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nautilus-1958",
+  "where": "tie:5",
+  "severity": "error",
+  "problem": "Degnan did not move permanently to Skate; he served in her briefly and rejoined Nautilus.",
+  "fix": {
+   "text_replace": {
+    "old": "Joe Degnan moved from Nautilus to Calvert's Skate in 1958 and, by his own account, warned Anderson of Skate's plans.",
+    "new": "Joe Degnan served briefly in Calvert's Skate in 1958 before rejoining Nautilus and, by his own account, warned Anderson of Skate's plans."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nautilus-1958",
+  "where": "entry:17",
+  "severity": "doubt",
+  "problem": "Only the Eisenhower Library index title of the Hagerty notes is known; the claim that the White House was already planning the announcement is inferred content.",
+  "fix": {
+   "digest": "James Hagerty's papers hold notes headed as a talk with the skipper of Nautilus (the file names him 'Robert'), dated while the second attempt was still secret. Only the library's index title has been seen; what the notes say is not known here."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nautilus-1958",
+  "where": "entry:35",
+  "severity": "style",
+  "problem": "'very pleased' is Hagerty's remark as reported by AP (Michigan Daily); the AP report is not itself a US-government record, so under the volume's rule it should be digested.",
+  "fix": {
+   "quote": ""
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nautilus-1958",
+  "where": "entry:36",
+  "severity": "style",
+  "problem": "The AP report places Bush's 'one-two punch' remark in a night session of the Senate; the wording matches the AP text. Source note can say so.",
+  "fix": {
+   "source_note": "AP in Michigan Daily, 13 August 1958 (Bush speaking 'during a night session of the Senate', day not stated, most likely 12 August); Congressional Record, August 1958 (page not checked)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nautilus-1958",
+  "where": "calendar_note:0",
+  "severity": "doubt",
+  "problem": "Neither DANFS nor the UPI text gives a unit for '1,830 miles'; reading it as statute miles (as Wikipedia does) is an interpretation, not the record.",
+  "fix": {
+   "text_replace": {
+    "old": "'1,830 miles' under the ice is statute miles (about 1,590 nautical miles or 2,945 km).",
+    "new": "'1,830 miles' under the ice carries no unit in DANFS or the UPI release and is usually read as statute miles (about 1,590 nautical miles or 2,945 km)."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nautilus-1958",
+  "where": "claim:10",
+  "severity": "doubt",
+  "problem": "Unit of '1,830 miles' is not stated in the sources cited.",
+  "fix": {
+   "text_replace": {
+    "old": "1,830 statute miles (about 1,590 nautical miles, 2,945 km)",
+    "new": "1,830 miles (unit not stated; read as statute miles, about 1,590 nautical miles or 2,945 km)"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nautilus-1958",
+  "where": "claim:13",
+  "severity": "style",
+  "problem": "DANFS gives 'over 2,400 miles' with no unit; the km conversion assumes statute miles.",
+  "fix": {
+   "text_replace": {
+    "old": "more than 2,400 miles (3,860 km)",
+    "new": "more than 2,400 miles (about 3,860 km if statute miles; DANFS gives no unit)"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nautilus-1958",
+  "where": "claim:14",
+  "severity": "style",
+  "problem": "DANFS gives '3,900 miles' with no unit; the km conversion assumes statute miles.",
+  "fix": {
+   "text_replace": {
+    "old": "3,900 miles (6,280 km)",
+    "new": "3,900 miles (about 6,280 km if statute miles; DANFS gives no unit)"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nautilus-1958",
+  "where": "threads_out:1",
+  "severity": "style",
+  "problem": "The Volume VII rockets chapter runs to 1969–70 in its later entries; its core ends at Sputnik, but it does not end there.",
+  "fix": {
+   "text_replace": {
+    "old": "The rockets chapter ends with Sputnik 1 on 4 October 1957,",
+    "new": "The rockets chapter's core runs to Sputnik 1 on 4 October 1957,"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nautilus-1958",
+  "where": "threads_out:2",
+  "severity": "style",
+  "problem": "Link verified and can be made firmer: Trieste was assigned to the Navy Electronics Laboratory (NHHC H-Gram 041-6), and the Arctic Submarine Laboratory's own page says NEL's Battery Whistler test pool, also equipped to grow sea ice, was built to test equipment for deep-submergence vehicles like Trieste.",
+  "fix": {
+   "note": "Waldo Lyon's Navy Electronics Laboratory in San Diego, which read the ice for Nautilus, also operated Trieste from 1958, and its test pool at Battery Whistler, also equipped to grow sea ice, was built to test equipment for deep-submergence vehicles like Trieste. Walsh, Rechnitzer and Shumaker were NEL men: the same laboratory served both voyages, under the Arctic ice and to the floor of the Pacific."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nautilus-1958",
+  "where": "threads_out:3",
+  "severity": "doubt",
+  "problem": "The link to the Turtle rests only on a modern museum display, not on any historical connection between the two vessels or their people; too loose under the volume's rule. (The Turtle chapter's own thread to this chapter should be reviewed for consistency.)",
+  "fix": {
+   "to": ""
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "nautilus-1958",
+  "where": "entry:3",
+  "severity": "style",
+  "problem": "Truman laid the keel on 14 June 1952; the launch of 21 January 1954 was about nineteen months later, not eighteen.",
+  "fix": {
+   "text_replace": {
+    "old": "eighteen months after President Truman laid the keel",
+    "new": "nineteen months after President Truman laid the keel"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nautilus-1958",
+  "where": "entry:41",
+  "severity": "style",
+  "problem": "The boarding date is supported by a dated report: the Boston Globe of 25 August 1958 (pp. 1, 17) covers Nautilus's arrival in New York and Rickover being piped aboard; JTA (26 August) says he boarded 'today'.",
+  "fix": {
+   "confidence": "verified",
+   "source_note": "JTA, 26 August 1958; Boston Globe, 25 August 1958, pp. 1 and 17 (as listed by the Naval Reactors History Association: arrival in New York and Rickover piped aboard)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nautilus-1958",
+  "where": "entry:42",
+  "severity": "style",
+  "problem": "JTA says New York 'will present medallions ... tomorrow', not 'the following day'; the parade date remains unconfirmed.",
+  "fix": {
+   "text_replace": {
+    "old": "JTA, 26 August 1958 (medallions 'the following day')",
+    "new": "JTA, 26 August 1958 (medallions to be presented 'tomorrow')"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nautilus-1958",
+  "where": "entry:27",
+  "severity": "style",
+  "problem": "UPI (8 August) says Anderson was taken off by helicopter 14 hours before the 2 p.m. EDT award, i.e. about midnight EDT on 7–8 August; this supports 'c. 7 August' and could be noted.",
+  "fix": {
+   "text_replace": {
+    "old": "UPI (Adams in command).",
+    "new": "UPI (Adams in command; taken off by helicopter 14 hours before the 2 p.m. EDT award, about midnight EDT on 7–8 August)."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nautilus-1958",
+  "where": "entry:45",
+  "severity": "style",
+  "problem": "Death date and place verified (Australian Dictionary of Biography: 30 November 1958, hotel room in Framingham, Massachusetts).",
+  "fix": {
+   "confidence": "verified",
+   "source_note": "Australian Dictionary of Biography, 'Wilkins, Sir George Hubert' (died 30 November 1958, Framingham, Massachusetts); visit to Skate per Evening Star caption, 3 April 1959, on NavSource."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "trieste-1960",
+  "where": "intro:0",
+  "severity": "style",
+  "problem": "DANFS gives Trieste's length as 59 ft 6 in; 'fifty-foot float' understates the 1959–60 craft.",
+  "fix": {
+   "text_replace": {
+    "old": "a fifty-foot float of gasoline",
+    "new": "a gasoline float nearly sixty feet long"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "trieste-1960",
+  "where": "calendar_note:0",
+  "severity": "doubt",
+  "problem": "No source is given for US news being dated 22 January, and US reports generally used 23 January. What can be said from the arithmetic: 08:23 Guam time (UTC+10) on 23 January was 22:23 UTC, 17:23 EST, on 22 January.",
+  "fix": {
+   "text_replace": {
+    "old": "Because Guam lies west of the date line, news of the dive was dated 22 January in the continental United States.",
+    "new": "Guam lies west of the date line: the dive began at 22:23 UTC, which was still the afternoon of 22 January on the US East Coast (17:23 EST)."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "trieste-1960",
+  "where": "intro:3",
+  "severity": "doubt",
+  "problem": "NHHC H-Gram 041-6 says the flatfish report 'is generally considered to be erroneous', not that the Navy calls it erroneous outright.",
+  "fix": {
+   "text_replace": {
+    "old": "the Navy's own history calls the sighting erroneous",
+    "new": "the Navy's own history says it is generally considered erroneous"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "trieste-1960",
+  "where": "intro:3",
+  "severity": "doubt",
+  "problem": "Loranger et al. (2021) give 'revised downward to 10,916 m' without saying who revised it or when; the Navy's 2020 H-Gram gives 35,797 ft. 'Usually given now' should be anchored to the source.",
+  "fix": {
+   "text_replace": {
+    "old": "and 10,916 m (35,814 ft) is the figure usually given now.",
+    "new": "and a 2021 review of Challenger Deep soundings gives the revised figure as 10,916 m (35,814 ft), without dating the revision; the Navy's 2020 history gives 35,797 ft."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "trieste-1960",
+  "where": "entry:44",
+  "severity": "doubt",
+  "problem": "Same overstatement of the H-Gram wording.",
+  "fix": {
+   "text_replace": {
+    "old": "The Navy's own later history calls the sighting erroneous,",
+    "new": "The Navy's own later history says the report is generally considered erroneous,"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "trieste-1960",
+  "where": "eye:eisenhower",
+  "severity": "error",
+  "problem": "23 January to 4 February 1960 is twelve days, not eleven.",
+  "fix": {
+   "text_replace": {
+    "old": "Eleven days after the dive",
+    "new": "Twelve days after the dive"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "trieste-1960",
+  "where": "eye:loranger",
+  "severity": "error",
+  "problem": "The Oceanography paper has no table; earlier measurements are set out in its text and Figure 1.",
+  "fix": {
+   "text_replace": {
+    "old": "Its table gathers earlier measurements,",
+    "new": "Its text and Figure 1 gather earlier measurements,"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "trieste-1960",
+  "where": "eye:loranger",
+  "severity": "error",
+  "problem": "Same: no table; and the paper does not cover every depth ever claimed.",
+  "fix": {
+   "text_replace": {
+    "old": "sets every depth ever claimed for the Challenger Deep in one table, with methods and errors,",
+    "new": "sets the main depths claimed for the Challenger Deep side by side, with methods and uncertainties,"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "trieste-1960",
+  "where": "tie:10",
+  "severity": "style",
+  "problem": "The paper has no table.",
+  "fix": {
+   "text_replace": {
+    "old": "The 2021 table gives",
+    "new": "The 2021 paper gives"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "trieste-1960",
+  "where": "convergence:6",
+  "severity": "style",
+  "problem": "The paper has no table and does not list every sounding.",
+  "fix": {
+   "text_replace": {
+    "old": "a single table sets that figure among every sounding before and since",
+    "new": "a single paper sets that figure among the main soundings before and since"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "trieste-1960",
+  "where": "eye:cameron",
+  "severity": "doubt",
+  "problem": "Loranger et al. cite Cameron's 10,908 m to the expedition's own website, not to dive records they tabulated.",
+  "fix": {
+   "text_replace": {
+    "old": "is tabulated from the dive records in the 2021 Oceanography paper",
+    "new": "is given in the 2021 Oceanography paper, which cites the expedition's own website"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "trieste-1960",
+  "where": "threads_out:2",
+  "severity": "doubt",
+  "problem": "No specific link: the Everest chapter (Volume III) does not mention Trieste or the Piccards, 'Navy and encyclopedia retrospectives' are not cited, and 'the summer after' is wrong (Everest, May 1953; Trieste launched August 1953). A juxtaposition of highest and deepest is not a real link.",
+  "fix": {
+   "to": ""
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "trieste-1960",
+  "where": "entry:46",
+  "severity": "doubt",
+  "problem": "The ONR 60th-anniversary release could not be found to check the wording of 'was a lucky day'; an unchecked quote should not stand.",
+  "fix": {
+   "quote": ""
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "trieste-1960",
+  "where": "entry:19",
+  "severity": "style",
+  "problem": "In Piccard's text Buono's direct question is whether they will be able to make the dive at all; the danger is Piccard's narration of his concern.",
+  "fix": {
+   "text_replace": {
+    "old": "asked whether this one was too dangerous.",
+    "new": "asked Piccard whether they would be able to make the dive at all; Piccard describes his worry that it was too dangerous."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "trieste-1960",
+  "where": "claim:7",
+  "severity": "doubt",
+  "problem": "103 MPa (IEEE Spectrum) is low for about 10,900 m of seawater; commonly cited values are about 108 MPa (about 15,750–16,000 psi). A safe bound avoids replacing one estimate with another.",
+  "fix": {
+   "text_replace": {
+    "old": "outside pressure about 103 MPa (about 15,000 psi)",
+    "new": "outside pressure over 100 MPa (more than 15,000 psi)"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "trieste-1960",
+  "where": "intro:2",
+  "severity": "style",
+  "problem": "'left no records found here' reads as a compiler's note.",
+  "fix": {
+   "text_replace": {
+    "old": "left no records found here;",
+    "new": "left no known records;"
+   }
+  },
+  "confidence": "verified"
+ }
+]
