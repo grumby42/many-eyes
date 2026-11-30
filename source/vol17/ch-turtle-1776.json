@@ -1,0 +1,1266 @@
+{
+ "id": "turtle-1776",
+ "title": "The Turtle in New York Harbor",
+ "short_title": "The Turtle, 1776",
+ "subtitle": "Bushnell's submarine from the Connecticut trials to the attempt on the British fleet and its loss in the Hudson, 1775–1776, and the letters that recovered the story",
+ "span": "1775–1815",
+ "intro": [
+  "In the summer of 1776 the largest fleet Britain had ever sent across the Atlantic lay in New York's upper bay. Against it the Americans had almost nothing afloat, except a secret: a one-man wooden vessel, built in Connecticut by a Yale graduate named David Bushnell, that could sink, move under water by a hand-turned screw, and carry a powder charge to a ship's bottom. On the night usually given as 6–7 September 1776 a sergeant, Ezra Lee, took it out against a British warship. The charge never touched the hull. It went off harmlessly in the harbour, and within weeks the vessel itself went to the bottom of the Hudson.",
+  "This chapter is built mostly from letters, council minutes and later recollections, not diaries. The two men who knew most wrote long after the fact: Bushnell in 1787, at Jefferson's request, and Lee in 1815, thirty-nine years on. The only near-contemporary witness to the trials is Benjamin Gale, a Killingworth physician whose letters to Franklin and Silas Deane in 1775–76 describe the hull, the pumps and the glowing fox-fire that lit the gauges. Around them stand a camp officer who heard the rumour, the council that paid, an army surgeon who wrote the story into his journal, and the general who handed over money without believing in it.",
+  "The accounts do not agree. Thacher's journal names the target as Lord Howe's flagship, the Eagle; Bushnell names no ship, only a fifty-gun vessel near Governor's Island; Lee's letter names the Asia. Bushnell blames an unskilled operator and an iron bar; Lee remembers a screw that would not enter, and the much-repeated copper-sheathing explanation rests only on the footnote Humphreys added to Lee's letter. No British log or letter recording an attack in September 1776 has been found, and Ambrose Serle, Howe's secretary aboard the Eagle, appears to have written nothing about it. Some naval historians have doubted that the vessel got near any ship at all.",
+  "The British side therefore speaks here in two ways: through Serle's journal of the same weeks, and through the one Bushnell device the Royal Navy did record, the mine that destroyed a schooner beside HMS Cerberus off the Connecticut coast in August 1777. The story ends where its record begins: in Paris, where Jefferson, watching a screw-driven boat on the Seine, asked Washington and Yale's president what had become of 'the Connecticut turtle', and finally drew out Bushnell's own account."
+ ],
+ "calendar_note": "All dates are Gregorian (New Style); Britain and its colonies had changed calendar in 1752. The attack is dated here to the night of 6–7 September 1776, the date used by the US Navy's histories, but neither Bushnell's 1787 account nor Lee's 1815 letter gives the day, the Franklin Papers editors placed the attempt in August, and a start late on the 6th with the retreat at dawn on the 7th explains why both days appear in print. Royal Navy logs ran from noon to noon, so a night incident could fall under either date in a ship's journal — but no British log entry for this attack has been found. Entries that come from later recollections are dated by the event they describe, with the year of writing shown in the date line.",
+ "eyes": [
+  {
+   "id": "bushnell",
+   "short": "Bushnell",
+   "name": "David Bushnell",
+   "life": "1740 (some sources 1742)–1824",
+   "role": "Connecticut farmer's son who entered Yale in his late twenties and graduated in 1775; inventor and builder of the submersible later called the Turtle; afterwards an officer of sappers and miners",
+   "side": "American (Connecticut)",
+   "where": "Saybrook, Connecticut; New York harbour and the Hudson in 1776; Long Island Sound and the Delaware in 1777–78; Stamford when he wrote in 1787",
+   "lat": 41.29,
+   "lon": -72.38,
+   "waypoints": [
+    {
+     "lat": 41.29,
+     "lon": -72.38,
+     "label": "Saybrook, building and trials 1775"
+    },
+    {
+     "lat": 40.7,
+     "lon": -74.02,
+     "label": "New York harbour, Sept 1776"
+    },
+    {
+     "lat": 40.85,
+     "lon": -73.97,
+     "label": "Hudson near Fort Lee, Oct 1776"
+    },
+    {
+     "lat": 41.3,
+     "lon": -72.21,
+     "label": "Black Point Bay, Aug 1777"
+    },
+    {
+     "lat": 40.15,
+     "lon": -74.71,
+     "label": "Bordentown, kegs launched, Jan 1778"
+    },
+    {
+     "lat": 41.05,
+     "lon": -73.54,
+     "label": "Stamford, letter to Jefferson, Oct 1787"
+    }
+   ],
+   "vantage": 0,
+   "vantage_label": "the inventor, writing eleven years later",
+   "form": "dated letters and a technical account written later (1787, printed 1799)",
+   "language": "English",
+   "authenticity": "His letter to Jefferson of [13] October 1787 survives at the Library of Congress; the day is supplied by the editors of the Jefferson Papers because the manuscript date is blank. Its enclosures on the vessel's construction and on his experiments were read at the American Philosophical Society on 8 June 1798 and printed in its Transactions, vol. 4 (1799), pp. 303–12. It is a recollection written for a patron, not a log kept at the time. Only two items in his hand survive in the Bushnell papers at Yale.",
+   "bio": "Bushnell had shown as a student that gunpowder would fire under water, then spent his own money on a one-man wooden vessel that could carry a charge under an anchored warship. He was a secretive, often ill man who blamed the failure on an unskilled operator and the tides, never on the idea. After the war he left New England and lived in Georgia under the name 'Dr. David Bush'; his account to Jefferson is the main source for what the machine was.",
+   "sources": [
+    {
+     "title": "David Bushnell to Thomas Jefferson, [13] October 1787 (Founders Online)",
+     "url": "https://founders.archives.gov/documents/Jefferson/01-12-02-0292"
+    },
+    {
+     "title": "'General Principles and Construction of a Sub-Marine Vessel', Transactions of the American Philosophical Society 4 (1799)",
+     "url": "https://biostor.org/reference/315088"
+    },
+    {
+     "title": "Submarine Turtle: Naval Documents (NHHC), with the 1787 enclosures",
+     "url": "https://history.navy.mil/research/library/online-reading-room/title-list-alphabetically/s/submarine-turtle-naval-documents.html"
+    },
+    {
+     "title": "David Bushnell papers, MS 1107, Yale Manuscripts and Archives (finding aid)",
+     "url": "https://ead-pdfs.library.yale.edu/3994.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lee",
+   "short": "Ezra Lee",
+   "name": "Ezra Lee",
+   "life": "1749–1821",
+   "role": "Sergeant in a Connecticut regiment, aged about 27; one of three men recruited by General Samuel Holden Parsons to learn the machine after the first operator fell ill",
+   "side": "American (Connecticut Continental line)",
+   "where": "In the Turtle in New York harbour, night of 6–7 September 1776; later off Bloomingdale on the Hudson; writing at Lyme, Connecticut, in 1815",
+   "lat": 40.7,
+   "lon": -74.02,
+   "waypoints": [
+    {
+     "lat": 41.29,
+     "lon": -72.38,
+     "label": "Saybrook, alterations and practice, Aug 1776"
+    },
+    {
+     "lat": 40.7,
+     "lon": -74.02,
+     "label": "New York harbour, 6–7 Sept 1776"
+    },
+    {
+     "lat": 40.8,
+     "lon": -73.97,
+     "label": "Off Bloomingdale, Hudson, late Sept 1776"
+    },
+    {
+     "lat": 41.32,
+     "lon": -72.33,
+     "label": "Lyme, letter of 1815"
+    }
+   ],
+   "vantage": 0,
+   "vantage_label": "the man inside the machine",
+   "form": "letter written 39 years later (memoir)",
+   "language": "English",
+   "authenticity": "Letter to General David Humphreys dated Lyme, 20 February 1815, now in the Bushnell papers at Yale, with Humphreys's explanatory footnotes; first printed in the Magazine of American History, vol. 29 (1893). It is the only account by the operator and the source of several famous details, but it was written almost four decades after the event and names the target as the Asia, not the Eagle.",
+   "bio": "Lee practised with the vessel in harbours along Long Island Sound before it was carted to New York. His letter gives the inside view no one else could: the tide, the ships' bells, the moon, the screw that would not bite, the zig-zag retreat with a useless compass. Because it is late and unsupported by any British record, it is read here as a veteran's memory, vivid and not checkable in its details.",
+   "sources": [
+    {
+     "title": "Ezra Lee to David Humphreys, 20 February 1815, as reproduced by NHHC",
+     "url": "https://history.navy.mil/research/library/online-reading-room/title-list-alphabetically/s/submarine-turtle-naval-documents.html"
+    },
+    {
+     "title": "David Bushnell papers, Yale (holds the Lee letter)",
+     "url": "https://ead-pdfs.library.yale.edu/3994.pdf"
+    }
+   ]
+  },
+  {
+   "id": "gale",
+   "short": "Benjamin Gale",
+   "name": "Benjamin Gale",
+   "life": "1715–1790",
+   "role": "Physician and writer of Killingworth, Connecticut, aged about 60; Bushnell's neighbour and confidant, who reported the trials to Silas Deane in Congress and to Benjamin Franklin",
+   "side": "American (Connecticut)",
+   "where": "Killingworth, Connecticut, a few miles from Saybrook",
+   "lat": 41.36,
+   "lon": -72.56,
+   "vantage": 1,
+   "vantage_label": "the neighbour at the trials",
+   "form": "dated letters",
+   "language": "English",
+   "authenticity": "Letter to Franklin of 7 August 1775 in the Franklin Papers (Founders Online). Letters to Silas Deane of 9 November, 22 November and 7 December 1775 and 1 February 1776 are reproduced (some as extracts) in the NHHC compilation from the published Deane papers. These are the only near-contemporary descriptions of the trials.",
+   "bio": "Gale wrote the earliest descriptions of the machine while it was being tested: its size, ballast, pumps and the glowing 'fox-fire' that lit its gauges. He was an enthusiast for the inventor and an anxious asker of favours, seeking a better light from Franklin's chemistry. His letters show the problems that delayed the machine through the winter of 1775–76.",
+   "sources": [
+    {
+     "title": "Benjamin Gale to Benjamin Franklin, 7 August 1775 (Founders Online)",
+     "url": "https://founders.archives.gov/documents/Franklin/01-22-02-0087"
+    },
+    {
+     "title": "Gale to Deane letters, Nov 1775 – Feb 1776, in NHHC Naval Documents",
+     "url": "https://history.navy.mil/research/library/online-reading-room/title-list-alphabetically/s/submarine-turtle-naval-documents.html"
+    }
+   ]
+  },
+  {
+   "id": "osgood",
+   "short": "Osgood",
+   "name": "Samuel Osgood",
+   "life": "1748–1813",
+   "role": "Aide-de-camp to General Artemas Ward at the siege of Boston, aged 27; later the first Postmaster General",
+   "side": "American (Massachusetts)",
+   "where": "Camp at Roxbury, besieging Boston",
+   "lat": 42.33,
+   "lon": -71.09,
+   "vantage": 3,
+   "vantage_label": "waiting in camp for a rumoured weapon",
+   "form": "dated letter",
+   "language": "English",
+   "authenticity": "Letter to John Adams, editorially dated [23 October 1775], Adams Papers, Massachusetts Historical Society; printed in Papers of John Adams, vol. 3. The editors identify the 'Waters Machine' as Bushnell's vessel.",
+   "bio": "Osgood's letter shows that the secret had already reached the army outside Boston, where the machine was expected to attack the British fleet. He guessed it would be clumsy and hoped it would work. His is the camp's-eye view of a weapon that never arrived.",
+   "sources": [
+    {
+     "title": "Samuel Osgood to John Adams, [23 October 1775] (Founders Online)",
+     "url": "https://founders.archives.gov/documents/Adams/06-03-02-0119"
+    }
+   ]
+  },
+  {
+   "id": "ct-council",
+   "short": "CT Council",
+   "name": "Connecticut Council of Safety (minutes)",
+   "life": "1775–1783 (sat at Lebanon)",
+   "role": "Governor Jonathan Trumbull's wartime executive council, which funded and kept secret Bushnell's work",
+   "side": "American (Connecticut government)",
+   "where": "Lebanon, Connecticut",
+   "lat": 41.636,
+   "lon": -72.212,
+   "vantage": 2,
+   "vantage_label": "the paymasters, sworn to secrecy",
+   "form": "council minutes",
+   "language": "English",
+   "authenticity": "Minutes printed in the Public Records of the Colony (later State) of Connecticut; the 2 February 1776 minute is reproduced by NHHC and the 22 April 1777 minute is cited from the same series by All Things Liberty.",
+   "bio": "The council heard Bushnell in person, bound its members to secrecy and paid his costs. Its minutes are the official trace of a project otherwise known through private letters and memories.",
+   "sources": [
+    {
+     "title": "Council of Safety minute, 2 February 1776, in NHHC Naval Documents",
+     "url": "https://history.navy.mil/research/library/online-reading-room/title-list-alphabetically/s/submarine-turtle-naval-documents.html"
+    },
+    {
+     "title": "Bushnell's Mine Nearly Sinks a Ship (All Things Liberty), citing the April 1777 minute",
+     "url": "https://allthingsliberty.com/2014/02/bushnells-mine-nearly-sinks-ship/"
+    }
+   ]
+  },
+  {
+   "id": "serle",
+   "short": "Serle",
+   "name": "Ambrose Serle",
+   "life": "1742–1812",
+   "role": "Private secretary to Vice Admiral Lord Howe, aged 34, living aboard Howe's flagship HMS Eagle",
+   "side": "British",
+   "where": "Aboard HMS Eagle in New York harbour; ashore in the occupied city from mid-September 1776",
+   "lat": 40.69,
+   "lon": -74.045,
+   "vantage": 1,
+   "vantage_label": "aboard the flagship the Americans aimed at",
+   "form": "diary",
+   "language": "English",
+   "authenticity": "Manuscript journal, 2 May 1776 – 22 July 1778, Huntington Library (mssHM 583); published as The American Journal of Ambrose Serle (Huntington, 1940). Post-1928 publication, so digests only. In the published excerpts consulted for this chapter there is no mention of a submarine or of an explosion near the fleet; whether the full journal mentions it was not established.",
+   "bio": "Serle kept a daily journal from inside the British command at New York. He is set here as the other side of the water: the flagship's man, writing about rebels, fires and prisoners while a machine meant for his ship was being carried past the fleet. The British record, so far as it has been found, says nothing of the attack.",
+   "sources": [
+    {
+     "title": "Excerpt, 19–24 September 1776 (American Battlefield Trust)",
+     "url": "https://www.battlefields.org/learn/primary-sources/1776-appearance-fire-town"
+    },
+    {
+     "title": "Military Journal of Ambrose Serle, Huntington Library mssHM 583",
+     "url": "https://www.huntington.org/collections/lib-msshm-583"
+    }
+   ]
+  },
+  {
+   "id": "thacher",
+   "short": "Thacher",
+   "name": "James Thacher",
+   "life": "1754–1844",
+   "role": "Surgeon's mate in the Continental hospital, aged 22, serving at Ticonderoga in autumn 1776",
+   "side": "American (Continental Army medical department)",
+   "where": "Ticonderoga, far from New York, writing down what he heard",
+   "lat": 43.84,
+   "lon": -73.39,
+   "vantage": 3,
+   "vantage_label": "army journal, hearsay from the south",
+   "form": "journal (published 1823, revised for print)",
+   "language": "English",
+   "authenticity": "A Military Journal during the American Revolutionary War, first published 1823; the entries were shaped for publication and include material Thacher could only have learned later. NHHC reproduces the October 1776 and 10 February 1778 passages from the 1862 edition, pp. 62–63 and 122–26.",
+   "bio": "Thacher was not in New York, but his journal is the earliest printed narrative to name the target as Lord Howe's flagship, the Eagle, and to place General Putnam on the shore. It shows how the story travelled through the army and settled into its familiar form.",
+   "sources": [
+    {
+     "title": "Thacher's Military Journal, October 1776 and 10 February 1778, in NHHC Naval Documents",
+     "url": "https://history.navy.mil/research/library/online-reading-room/title-list-alphabetically/s/submarine-turtle-naval-documents.html"
+    }
+   ]
+  },
+  {
+   "id": "symons",
+   "short": "Symons",
+   "name": "Captain John Symons and the log of HMS Cerberus",
+   "life": "fl. 1770s–1780s",
+   "role": "Captain of the 32-gun frigate HMS Cerberus, blockading the Connecticut shore in 1777",
+   "side": "British (Royal Navy)",
+   "where": "Black Point Bay, west of New London, Connecticut",
+   "lat": 41.3,
+   "lon": -72.21,
+   "vantage": 1,
+   "vantage_label": "the target of Bushnell's 1777 attempt",
+   "form": "ship's log and dated letter",
+   "language": "English",
+   "authenticity": "The Cerberus log entry for 13 August 1777 and Symons's letter to Commodore Sir Peter Parker of 15 August 1777 are printed in Naval Documents of the American Revolution, vol. 9, and cited by All Things Liberty. A copy of the letter was taken from the wrecked HMS Syren in November 1777 and printed in the Connecticut Gazette on 5 December 1777.",
+   "bio": "Symons's report is the one British record in this chapter of a Bushnell device actually striking. It is set here because the British record of the 1776 harbour attack is silent, and because the 1777 explosion shows the same weapon from the receiving end.",
+   "sources": [
+    {
+     "title": "Bushnell's Mine Nearly Sinks a Ship (All Things Liberty)",
+     "url": "https://allthingsliberty.com/2014/02/bushnells-mine-nearly-sinks-ship/"
+    }
+   ]
+  },
+  {
+   "id": "putnam",
+   "short": "Putnam",
+   "name": "Israel Putnam",
+   "life": "1718–1790",
+   "role": "Major General, Continental Army; in 1776 commanding at New York, in 1779 commanding in Connecticut",
+   "side": "American",
+   "where": "New York in 1776 (reported watching from shore); Camp Reading, Connecticut, in 1779",
+   "lat": 41.3,
+   "lon": -73.38,
+   "waypoints": [
+    {
+     "lat": 40.7,
+     "lon": -74.01,
+     "label": "New York shore, Sept 1776 (as others report)"
+    },
+    {
+     "lat": 41.3,
+     "lon": -73.38,
+     "label": "Camp Reading, May 1779"
+    }
+   ],
+   "vantage": 2,
+   "vantage_label": "the general on the shore",
+   "form": "dated letter; words reported by others",
+   "language": "English",
+   "authenticity": "Letter to Washington of 7 May 1779 in the Washington Papers (Founders Online). His presence at the 1776 attempt and his exclamation at the explosion come only from Thacher's journal and Humphreys's footnote to Lee's 1815 letter.",
+   "bio": "Putnam backed the machine at New York and, by others' accounts, watched for the explosion. His own surviving word on Bushnell comes three years later, when Loyalist raiders carried the inventor off from near Norwalk.",
+   "sources": [
+    {
+     "title": "Israel Putnam to George Washington, 7 May 1779 (Founders Online)",
+     "url": "https://founders.archives.gov/documents/Washington/03-20-02-0330"
+    }
+   ]
+  },
+  {
+   "id": "washington",
+   "short": "Washington",
+   "name": "George Washington",
+   "life": "1732–1799",
+   "role": "Commander in Chief in 1776; retired at Mount Vernon in 1785",
+   "side": "American",
+   "where": "New York in 1776; Mount Vernon, Virginia, when he wrote",
+   "lat": 38.71,
+   "lon": -77.09,
+   "waypoints": [
+    {
+     "lat": 40.71,
+     "lon": -74.01,
+     "label": "New York, 1776"
+    },
+    {
+     "lat": 38.71,
+     "lon": -77.09,
+     "label": "Mount Vernon, Sept 1785"
+    }
+   ],
+   "vantage": 2,
+   "vantage_label": "the commander who paid but did not believe",
+   "form": "dated letter (recollection)",
+   "language": "English",
+   "authenticity": "Recipient's copy of 26 September 1785 in the Jefferson Papers, Library of Congress; the letterbook copy in the Washington Papers differs considerably in wording. Washington himself warns that his memory may be treacherous.",
+   "bio": "Washington gave Bushnell money in 1776 'although' he lacked faith in the scheme. Nine years later, asked by Jefferson, he praised the inventor and explained why such a weapon was unlikely to work: novelty, steering blind under water, and the need to surface near the enemy to find the target.",
+   "sources": [
+    {
+     "title": "George Washington to Thomas Jefferson, 26 September 1785 (Founders Online)",
+     "url": "https://founders.archives.gov/documents/Jefferson/01-08-02-0436"
+    }
+   ]
+  },
+  {
+   "id": "jefferson",
+   "short": "Jefferson",
+   "name": "Thomas Jefferson",
+   "life": "1743–1826",
+   "role": "American Minister in Paris (1785–89); later President of the American Philosophical Society and of the United States",
+   "side": "American",
+   "where": "Paris, 1785–87; Monticello, 1813",
+   "lat": 48.87,
+   "lon": 2.3,
+   "waypoints": [
+    {
+     "lat": 48.87,
+     "lon": 2.3,
+     "label": "Paris, 1785–87"
+    },
+    {
+     "lat": 38.01,
+     "lon": -78.45,
+     "label": "Monticello, July 1813"
+    }
+   ],
+   "vantage": 4,
+   "vantage_label": "abroad, collecting the story",
+   "form": "dated letters",
+   "language": "English",
+   "authenticity": "Letters of 6 February 1785 (to Hugh Williamson) and 17 July 1785 (to Washington and to Ezra Stiles), and of 21 July 1813 (to Robert Fulton), all in Founders Online; the 17 July 1785 letter to Washington survives at Mount Vernon.",
+   "bio": "Seeing a screw-driven boat on the Seine, Jefferson wondered whether 'the Connecticut turtle' had been driven the same way, and began the inquiry that drew out Washington's and Bushnell's accounts. Without him the main record of the machine would probably not exist.",
+   "sources": [
+    {
+     "title": "Jefferson to Hugh Williamson, 6 February 1785",
+     "url": "https://founders.archives.gov/documents/Jefferson/01-07-02-0468"
+    },
+    {
+     "title": "Jefferson to Washington, 17 July 1785",
+     "url": "https://founders.archives.gov/documents/Washington/04-03-02-0124"
+    },
+    {
+     "title": "Jefferson to Ezra Stiles, 17 July 1785",
+     "url": "https://founders.archives.gov/documents/Jefferson/01-08-02-0236"
+    },
+    {
+     "title": "Jefferson to Robert Fulton, 21 July 1813",
+     "url": "https://founders.archives.gov/documents/Jefferson/03-06-02-0258"
+    }
+   ]
+  },
+  {
+   "id": "stiles",
+   "short": "Ezra Stiles",
+   "name": "Ezra Stiles",
+   "life": "1727–1795",
+   "role": "President of Yale College, Bushnell's former college, aged 58; diarist",
+   "side": "American (Connecticut)",
+   "where": "New Haven, Connecticut",
+   "lat": 41.31,
+   "lon": -72.92,
+   "vantage": 3,
+   "vantage_label": "the go-between at Yale",
+   "form": "diary and letters",
+   "language": "English",
+   "authenticity": "Stiles's diary (published as The Literary Diary of Ezra Stiles, 1901) records Jefferson's letter of 17 July 1785, as noted by the editors of the Jefferson Papers; his endorsement on that letter records answers sent, the second on 8 May 1786. Bushnell's covering letter to him of 16 October 1787 is in the Stiles papers, New Haven Museum (formerly New Haven Colony Historical Society).",
+   "bio": "Stiles carried Jefferson's request and his promise of confidentiality to Bushnell, and received a copy of Bushnell's reply. He stands for the small Connecticut circle that kept the secret long after the war.",
+   "sources": [
+    {
+     "title": "Jefferson to Stiles, 17 July 1785, with editorial notes (Founders Online)",
+     "url": "https://founders.archives.gov/documents/Jefferson/01-08-02-0236"
+    },
+    {
+     "title": "Bushnell to Stiles, 16 October 1787, in NHHC Naval Documents",
+     "url": "https://history.navy.mil/research/library/online-reading-room/title-list-alphabetically/s/submarine-turtle-naval-documents.html"
+    }
+   ]
+  }
+ ],
+ "entries": [
+  {
+   "date_iso": "1771",
+   "date_display": "1771 (as the 1799 printing states)",
+   "precision": "year",
+   "eye": "bushnell",
+   "place": "Saybrook and New Haven, Connecticut",
+   "headline": "A vessel and a magazine planned years before the war",
+   "digest": "The printed version of Bushnell's account carries a note that the vessel and its magazine were planned in 1771 and finished in 1775. In the account itself he describes his first proof that powder would burn under water: about two ounces fired four feet below the surface. The date rests on his own later statement.",
+   "quote": "exploded four feet under water",
+   "confidence": "approx",
+   "source_note": "APS Transactions 4 (1799), pp. 303–12, record at the Society of the Cincinnati library (collections.americanrevolutioninstitute.org/record/27597); enclosure as reproduced by NHHC."
+  },
+  {
+   "date_iso": "1775-08-07",
+   "date_display": "Monday 7 August 1775",
+   "precision": "day",
+   "eye": "gale",
+   "place": "Killingworth, Connecticut",
+   "headline": "A Yale student's secret machine, reported to Franklin",
+   "digest": "Gale wrote to Franklin about a recent Yale graduate, unnamed, who had built a craft under seven feet long to carry powder to a ship's bottom and fire it by a timed lock. In trials it had stayed under water about forty-five minutes, moved below the surface, and used an anchor and ballast. The inventor was paying for it himself; Gale asked Franklin to say nothing until a full trial.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Founders Online, Franklin Papers vol. 22; editorial note identifies the inventor as Bushnell."
+  },
+  {
+   "date_iso": "1775-10-23",
+   "date_display": "[23] October 1775",
+   "precision": "day",
+   "eye": "osgood",
+   "place": "Camp at Roxbury, Massachusetts",
+   "headline": "The 'Waters Machine' expected daily in camp",
+   "digest": "Osgood told John Adams that the famous machine from Connecticut was expected in camp any day. He thought it must be a clumsy business, since it weighed about a ton, but hoped it would send the British ships to the bottom. The editors think Franklin, who had just passed through Connecticut, spread the news.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Founders Online, Adams Papers vol. 3, with note 3 (date editorially supplied)."
+  },
+  {
+   "date_iso": "1775-11-09",
+   "date_display": "Thursday 9 November 1775",
+   "precision": "day",
+   "eye": "gale",
+   "place": "Killingworth, Connecticut",
+   "headline": "Fox-fire, foot-worked oars and three clockwork magazines",
+   "digest": "Gale gave Silas Deane the fullest early description: a hull about seven and a half feet long, some 900 pounds of ballast, a compass and depth gauge lit by glowing rotten wood, and oars turned by the operator's feet. Three powder magazines had been made, set to fire after twelve, eight and six hours. He praised the inventor in near-religious terms.",
+   "quote": "the inspiration of the Almighty has given him understanding",
+   "confidence": "verified",
+   "source_note": "Gale to Deane, Killingworth, 9 Nov. 1775, as reproduced by NHHC from the Deane papers."
+  },
+  {
+   "date_iso": "1775-11-22",
+   "date_display": "Wednesday 22 November 1775",
+   "precision": "day",
+   "eye": "gale",
+   "place": "Killingworth, Connecticut",
+   "headline": "A bad pump, a good explosion, and waiting for ice",
+   "digest": "Gale reported that the delay came from a faulty forcing pump made by the New Haven clockmaker Isaac Doolittle. A test explosion had gone beyond expectations. Bushnell meant to prove the vessel's navigation in the Connecticut River, if the ice allowed.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Gale to Deane, extract, 22 Nov. 1775, NHHC."
+  },
+  {
+   "date_iso": "1775-12-07",
+   "date_display": "Thursday 7 December 1775",
+   "precision": "day",
+   "eye": "gale",
+   "place": "Killingworth, Connecticut",
+   "headline": "Frost kills the fox-fire; night trials stop",
+   "digest": "The vessel had navigated well, Gale wrote, but the night trial failed: cold had put out the glow of the fox-wood on the compass and gauge, and the operator could not see. Bushnell had to lay the work by. Gale asked Deane to find out whether Franklin knew a phosphorus that gave light without using up air, and to keep the matter secret.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Gale to Deane, extract, 7 Dec. 1775, NHHC."
+  },
+  {
+   "date_iso": "1776-02-01",
+   "date_display": "Thursday 1 February 1776",
+   "precision": "day",
+   "eye": "gale",
+   "place": "Killingworth, Connecticut",
+   "headline": "Still waiting for a light to steer by",
+   "digest": "Gale explained that without light the operator could neither get clear of the target nor steer home. He insisted the inventor was a sober man of science, not a dreamer, and was confident of success; the rest of the letter turned to powder, arms and hopes of foreign help.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Gale to Deane, Killingworth, 1 Feb. 1776, NHHC."
+  },
+  {
+   "date_iso": "1776-02-02",
+   "date_display": "Friday 2 February 1776",
+   "precision": "day",
+   "eye": "ct-council",
+   "place": "Lebanon, Connecticut",
+   "headline": "The council swears itself to secrecy",
+   "digest": "Bushnell laid his machine for destroying ships before Governor Trumbull and the Council, who questioned him closely. They voted to keep the matter secret, approved the plan, and asked the Deputy Governor to pay his costs and encourage further trials with the promise of a public reward.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Council of Safety minutes, Public Records of Connecticut vol. 15, reproduced by NHHC."
+  },
+  {
+   "date_iso": "1776-07-12",
+   "date_display": "Friday 12 July 1776",
+   "precision": "day",
+   "eye": "serle",
+   "place": "HMS Eagle, off Staten Island",
+   "headline": "Howe's flagship reaches New York",
+   "digest": "Serle's journal records the arrival of Lord Howe's flagship off New York, where his brother's army was already encamped on Staten Island. For the next two months the Eagle lay among the fleet in the upper bay, the most obvious target in the harbour.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Serle, American Journal (1940); arrival date of the Eagle as commonly given; entry not seen directly."
+  },
+  {
+   "date_iso": "1776-08",
+   "date_display": "August 1776",
+   "precision": "month",
+   "eye": "bushnell",
+   "place": "Saybrook, Connecticut",
+   "headline": "The trained operator falls ill",
+   "digest": "In 1787 Bushnell recalled that the first man he employed, skilled in managing the vessel, fell ill in 1776 just as he was needed. He tried several others and sent to New York the one who seemed more expert than the rest. Thacher's journal says the sick man was Bushnell's brother; Bushnell does not name him.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Bushnell's 1787 enclosure on experiments, NHHC; month from secondary accounts (American Heritage, 1980)."
+  },
+  {
+   "date_iso": "1776-08",
+   "date_display": "August 1776 (recalled in 1815)",
+   "precision": "month",
+   "eye": "lee",
+   "place": "Long Island Sound and Saybrook",
+   "headline": "Learning the machine on the way down the Sound",
+   "digest": "Lee recalled that General Parsons of Lyme chose him and two other men. They practised with the machine in harbours along the Sound, went back to Saybrook for eight or ten days of alterations, and then, after the British had taken Long Island, the machine was carried overland to the North River.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Lee to Humphreys, 20 Feb. 1815, NHHC; month inferred from the Long Island battle (27 Aug. 1776)."
+  },
+  {
+   "date_iso": "1776-09-06",
+   "date_display": "Night of 6–7 September 1776 (recalled in 1815)",
+   "precision": "day",
+   "eye": "lee",
+   "place": "New York upper bay",
+   "headline": "Into the bay at slack water, under the man of war",
+   "digest": "Lee set off from the city at slack water, but the tide had turned too early and carried him down past the fleet; he rowed against it, counting five glasses by the ships' bells, until it slackened. Then he came under the stern of the man of war, close enough to see men on deck. He went beneath and tried to drive the screw into the bottom, but it would not enter.",
+   "quote": "The Moon was about 2 hours high, and the daylight about one",
+   "confidence": "approx",
+   "source_note": "Lee to Humphreys, 20 Feb. 1815 (NHHC). The day is that given by modern naval histories (NHHC DANFS); Lee's letter as reproduced does not fix it."
+  },
+  {
+   "date_iso": "1776-09-07",
+   "date_display": "Saturday 7 September 1776, dawn (recalled in 1815)",
+   "precision": "day",
+   "eye": "lee",
+   "place": "Between the fleet and Governor's Island",
+   "headline": "A zig-zag retreat, a barge, and the magazine let go",
+   "digest": "With his compass useless, Lee had to rise again and again to check his course, so his track was crooked. Soldiers on Governor's Island spotted him and launched a barge; he cast off the magazine, hoping they would take it in, but they turned back and a whaleboat from his own side towed him in. The magazine then blew up. Humphreys's footnote adds that Putnam, watching, was delighted.",
+   "quote": "very crooked & zig zag",
+   "confidence": "approx",
+   "source_note": "Lee to Humphreys, 20 Feb. 1815, with Humphreys's note 7 (NHHC)."
+  },
+  {
+   "date_iso": "1776-09-07",
+   "date_display": "Saturday 7 September 1776 (recalled in 1787)",
+   "precision": "day",
+   "eye": "bushnell",
+   "place": "New York harbour",
+   "headline": "Bushnell's version: a fifty-gun ship and a bar of iron",
+   "digest": "Bushnell wrote that the operator went under a fifty-gun ship lying not far from Governor's Island, but the screw struck what he took to be an iron bar near the rudder. Moving to another spot, he lost the ship, and with daylight coming he dared not try again. The magazine he released went off about an hour later with great violence. Bushnell blamed the operator's lack of skill.",
+   "quote": "struck as he supposes, a bar of iron",
+   "confidence": "approx",
+   "source_note": "Bushnell's 1787 enclosure, printed 1799 (NHHC; Founders Online for the covering letter). Bushnell gives neither the ship's name nor the date."
+  },
+  {
+   "date_iso": "1776-09-21",
+   "date_display": "Saturday 21 September 1776",
+   "precision": "day",
+   "eye": "serle",
+   "place": "Occupied New York City",
+   "headline": "Fire in the town",
+   "digest": "Serle, now walking through the captured city and its abandoned rebel works, described the fire that burned a large part of New York and blamed rebel incendiaries. His journal for these days is full of prisoners, plans for Paulus Hook and a skirmish on Montresor's Island; nothing in the excerpt touches a submarine.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Serle, American Journal (1940), pp. 109–113, excerpt at American Battlefield Trust (digest only)."
+  },
+  {
+   "date_iso": "1776-09-25",
+   "date_display": "Late September – early October 1776 (recalled in 1815)",
+   "precision": "range",
+   "eye": "lee",
+   "place": "Hudson River off Bloomingdale",
+   "headline": "A second try under a frigate's stern",
+   "digest": "After the army left New York for Fort Lee, a frigate anchored off Bloomingdale. Lee planned to fix the magazine under her stern, but the watch saw him and he gave up. Diving again, his depth cork misled him and he went too deep, lost the ship and left her.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Lee to Humphreys, 1815 (NHHC); Mount Vernon's account dates a second attempt to late September 1776."
+  },
+  {
+   "date_iso": "1776-09-25",
+   "date_display": "Late September – early October 1776 (recalled in 1787)",
+   "precision": "range",
+   "eye": "bushnell",
+   "place": "Hudson River",
+   "headline": "The tide sweeps the operator away",
+   "digest": "Bushnell recorded that further attempts were made up the river, but that the strong tide swept the operator away as he went down toward the ship, and nothing came of them.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Bushnell's 1787 enclosure (NHHC)."
+  },
+  {
+   "date_iso": "1776-10",
+   "date_display": "October 1776",
+   "precision": "month",
+   "eye": "thacher",
+   "place": "Ticonderoga, New York",
+   "headline": "The story reaches the northern army",
+   "digest": "Thacher's journal tells of an attempt on the Eagle, sixty-four guns, Lord Howe's flagship, watched by General Putnam. Bushnell's brother being ill, a sergeant with little practice took his place; the screw struck an iron plate near the rudder and the current hampered him, and at dawn he gave up. The magazine he left blew up soon after.",
+   "quote": "threw into the air a prodigious column of water",
+   "confidence": "approx",
+   "source_note": "Thacher, Military Journal (1862 ed.), pp. 62–63, reproduced by NHHC; written up for publication in 1823."
+  },
+  {
+   "date_iso": "1776-10-09",
+   "date_display": "Wednesday 9 October 1776 (recalled in 1787)",
+   "precision": "day",
+   "eye": "bushnell",
+   "place": "Hudson River near Fort Lee",
+   "headline": "The tender sunk; the vessel raised",
+   "digest": "When British warships came up the river, they chased the sloop that carried the vessel and sank her with their shot. Bushnell said he recovered the machine afterwards, but found it impossible to go on: he had been in bad health from the start and could not get the support he needed.",
+   "quote": "in a bad state of health from the beginning of my undertaking",
+   "confidence": "approx",
+   "source_note": "Bushnell's 1787 enclosure (NHHC). The day is that of the British passage of the Hudson (NHHC DANFS; Royal Museums Greenwich BHC0420); Bushnell gives no date."
+  },
+  {
+   "date_iso": "1776-10-09",
+   "date_display": "Wednesday 9 October 1776 (recalled in 1815)",
+   "precision": "day",
+   "eye": "lee",
+   "place": "Hudson River",
+   "headline": "The frigates come up; a galley ashore, a sloop sunk",
+   "digest": "Lee recorded that the frigate later came up the river, drove the Crane galley ashore and sank a sloop, while he and the others escaped to the shore. He does not say in so many words that the sunk sloop carried the machine.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Lee to Humphreys, 1815 (NHHC); date of the river action from NHHC DANFS."
+  },
+  {
+   "date_iso": "1777-04-22",
+   "date_display": "Tuesday 22 April 1777",
+   "precision": "day",
+   "eye": "ct-council",
+   "place": "Lebanon, Connecticut",
+   "headline": "Support renewed for an 'invention for annoying ships'",
+   "digest": "The Council of Safety again backed Bushnell, now working on drifting and towed mines rather than the one-man vessel.",
+   "quote": "invention for annoying ships",
+   "confidence": "verified",
+   "source_note": "Council minute cited by All Things Liberty (2014) from the Public Records of the State of Connecticut."
+  },
+  {
+   "date_iso": "1777-08-13",
+   "date_display": "Wednesday 13 August 1777",
+   "precision": "day",
+   "eye": "symons",
+   "place": "HMS Cerberus, Black Point Bay",
+   "headline": "A line hauled in; a schooner blown apart",
+   "digest": "The Cerberus log records that at night the crew of a captured schooner near the frigate hauled in a line and the object on its end exploded, setting her on fire and bursting her sides so that she sank at once. Three men were killed and a fourth was picked up from the water.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Cerberus log, 13 Aug. 1777, NDAR vol. 9, as cited by All Things Liberty."
+  },
+  {
+   "date_iso": "1777-08-13",
+   "date_display": "13 August 1777 (recalled in 1787)",
+   "precision": "day",
+   "eye": "bushnell",
+   "place": "Off New London, Connecticut",
+   "headline": "Bushnell's account of the Cerberus attempt",
+   "digest": "Bushnell recalled that he tried to blow up the frigate with a machine drawn from a whaleboat by a long line. It missed the frigate and fell to a schooner at anchor astern, which it destroyed with three men in her.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Bushnell's 1787 enclosure (NHHC); date from the Cerberus log."
+  },
+  {
+   "date_iso": "1777-08-15",
+   "date_display": "Friday 15 August 1777",
+   "precision": "day",
+   "eye": "symons",
+   "place": "Off the Connecticut coast",
+   "headline": "Symons warns his commodore",
+   "digest": "Symons reported the explosion to Commodore Sir Peter Parker and warned other officers. He wrote that there was no knowing what damage the device might have done had it reached his ship, and he grudgingly admired the Americans' inventiveness.",
+   "quote": "singular in their secret modes of mischief",
+   "confidence": "verified",
+   "source_note": "Symons to Parker, 15 Aug. 1777, NDAR vol. 9, as quoted by All Things Liberty; a captured copy was printed in the Connecticut Gazette, 5 Dec. 1777."
+  },
+  {
+   "date_iso": "1777-12-05",
+   "date_display": "Friday 5 December 1777",
+   "precision": "day",
+   "eye": "symons",
+   "place": "New London, Connecticut (newspaper)",
+   "headline": "The British report appears in an American newspaper",
+   "digest": "After HMS Syren ran ashore near Point Judith on 6 November, a copy of Symons's report was found and printed in the Connecticut Gazette. The British account of the explosion thus reached American readers in the enemy's own words.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "All Things Liberty (2014), citing the Connecticut Gazette of 5 Dec. 1777."
+  },
+  {
+   "date_iso": "1778-01",
+   "date_display": "Early January 1778 (recalled in 1787)",
+   "precision": "month",
+   "eye": "bushnell",
+   "place": "Delaware River above Philadelphia",
+   "headline": "Kegs set adrift too far away",
+   "digest": "Bushnell described sending powder kegs fitted to explode on contact down the Delaware toward the British ships at Philadelphia. They were released much too far off, in the dark, and were scattered by ice; one blew up a boat. The episode was mocked in Francis Hopkinson's ballad 'The Battle of the Kegs'.",
+   "quote": "much too far distant",
+   "confidence": "approx",
+   "source_note": "Bushnell's 1787 enclosure (NHHC); timing from American Heritage (1980)."
+  },
+  {
+   "date_iso": "1778-02-10",
+   "date_display": "10 February 1778",
+   "precision": "day",
+   "eye": "thacher",
+   "place": "Albany, New York (approx.)",
+   "headline": "A full description, and the story of the kegs",
+   "digest": "Thacher wrote a long description of the vessel and retold the attempt on the Eagle, now with the operator striking an iron bar from the rudder hinge and the magazine exploding an hour later. He added two failed tries on the Hudson, the 1777 attack in which a towed machine destroyed a schooner instead of the Cerberus, and the kegs on the Delaware.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Thacher, Military Journal (1862 ed.), pp. 122–26, reproduced by NHHC; place approximate."
+  },
+  {
+   "date_iso": "1779-05-07",
+   "date_display": "Friday 7 May 1779",
+   "precision": "day",
+   "eye": "putnam",
+   "place": "Camp Reading, Connecticut",
+   "headline": "The 'ingenious Doctor Bushnell' carried off by raiders",
+   "digest": "Putnam told Washington of a Loyalist raid at Middlesex near Norwalk the day before, in which Bushnell had fallen into enemy hands. The editors note that the British did not know whom they had taken and that he was exchanged within days.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Founders Online, Washington Papers, Revolutionary War Series vol. 20, with editorial note."
+  },
+  {
+   "date_iso": "1785-02-06",
+   "date_display": "Sunday 6 February 1785",
+   "precision": "day",
+   "eye": "jefferson",
+   "place": "Paris",
+   "headline": "'The Connecticut turtle' and the screw",
+   "digest": "Writing to Hugh Williamson about a screw used to drive boats, Jefferson noted that it was thought applicable to submarine navigation, in any direction. He guessed the Connecticut turtle had been driven the same way and wished he knew its exact construction and actual performance.",
+   "quote": "the Connecticut turtle must have been navigated in this way",
+   "confidence": "verified",
+   "source_note": "Founders Online, Jefferson Papers vol. 7."
+  },
+  {
+   "date_iso": "1785-07-17",
+   "date_display": "Sunday 17 July 1785",
+   "precision": "day",
+   "eye": "jefferson",
+   "place": "Paris",
+   "headline": "Asking Washington what he remembers",
+   "digest": "Jefferson asked Washington for his recollections of Bushnell's experiments in submarine navigation and whether the method could destroy warships. He observed that the Americans, who badly needed such a weapon, never used it, which suggested it did not promise success.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Founders Online (Washington Papers copy); the manuscript is at Mount Vernon."
+  },
+  {
+   "date_iso": "1785-07-17",
+   "date_display": "Sunday 17 July 1785",
+   "precision": "day",
+   "eye": "jefferson",
+   "place": "Paris",
+   "headline": "A screw boat on the Seine, and Bushnell's prior claim",
+   "digest": "The same day Jefferson told Ezra Stiles of a boat in Paris moved by a broad screw worked from inside. He thought Bushnell had a prior claim to the idea and that a screw would work better under water, and he asked Stiles to obtain Bushnell's account, promising to keep any principle secret.",
+   "quote": "entitled to the merit of a prior discovery",
+   "confidence": "verified",
+   "source_note": "Founders Online, Jefferson Papers vol. 8."
+  },
+  {
+   "date_iso": "1785-09-26",
+   "date_display": "Monday 26 September 1785",
+   "precision": "day",
+   "eye": "washington",
+   "place": "Mount Vernon, Virginia",
+   "headline": "'I wanted faith myself'",
+   "digest": "Washington replied that his memory was treacherous but that Bushnell, a man of great mechanical powers, had come to him in 1776 on Governor Trumbull's recommendation. Though doubtful, he gave him money and other help; Bushnell laboured without success. Washington thought too many things had to go right at once: a new kind of danger, steering under water, and surfacing near the enemy to find the target.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Founders Online, Jefferson Papers vol. 8 (recipient's copy; letterbook copy differs)."
+  },
+  {
+   "date_iso": "1785-10-18",
+   "date_display": "Tuesday 18 October 1785",
+   "precision": "day",
+   "eye": "stiles",
+   "place": "New Haven, Connecticut",
+   "headline": "Jefferson's letter reaches Yale",
+   "digest": "Stiles's diary records the arrival of Jefferson's July letter with its books and almanacs and its request about Bushnell. Stiles passed the request on, together with Jefferson's promise of confidentiality, which he copied out for the inventor.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Jefferson Papers editorial note to Jefferson to Stiles, 17 July 1785 (Founders Online); Bushnell's 1787 letter mentions the transcript. The endorsement on the letter gives 7 October."
+  },
+  {
+   "date_iso": "1787-10-13",
+   "date_display": "[13] October 1787",
+   "precision": "day",
+   "eye": "bushnell",
+   "place": "Stamford, Connecticut",
+   "headline": "At last, an answer to Paris",
+   "digest": "Bushnell apologised that letters from Humphreys and Stiles in late 1785 had reached him during a severe illness that kept him from writing. He had hidden his principles from all but chosen friends, had never expected profit, and found the loss of time and money very damaging. He left it to Jefferson whether to make anything public.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Founders Online, Jefferson Papers vol. 12; day supplied by editors."
+  },
+  {
+   "date_iso": "1787-10-13",
+   "date_display": "[13] October 1787 (enclosure)",
+   "precision": "day",
+   "eye": "bushnell",
+   "place": "Stamford, Connecticut",
+   "headline": "How the vessel was made",
+   "digest": "The enclosure describes an upright wooden hull entered from the top, pumps to admit and expel water, air pipes, a glowing gauge, a screw to drive it and a rudder to steer, and a magazine carried outside that could hold about 150 pounds of powder, fixed to the enemy's hull by a screw and fired by clockwork set for up to twelve hours.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Enclosure, printed in APS Transactions 4 (1799), pp. 303–12; NHHC reproduction."
+  },
+  {
+   "date_iso": "1787-10-16",
+   "date_display": "Tuesday 16 October 1787",
+   "precision": "day",
+   "eye": "bushnell",
+   "place": "Stamford, Connecticut",
+   "headline": "A copy for Stiles, and a plea for privacy",
+   "digest": "Bushnell sent Stiles a copy of his letter to Jefferson, which was going by way of Colonel Humphreys, asked that it be kept private, and offered more information if wanted.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Bushnell to Stiles, 16 Oct. 1787, Stiles papers, reproduced by NHHC."
+  },
+  {
+   "date_iso": "1787-12-14",
+   "date_display": "Friday 14 December 1787",
+   "precision": "day",
+   "eye": "bushnell",
+   "place": "Connecticut",
+   "headline": "A claim for land owed for war service",
+   "digest": "Bushnell wrote to Captain Thomas Machin about land due to him for his army service. It is one of only two documents in his hand at Yale; soon afterwards he left Connecticut for Georgia, where he lived as 'Dr. David Bush'.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Yale MS 1107 finding aid; move to Georgia from American Heritage (1980) and Yale estate papers (approximate timing)."
+  },
+  {
+   "date_iso": "1798-06-08",
+   "date_display": "Friday 8 June 1798",
+   "precision": "day",
+   "eye": "bushnell",
+   "place": "American Philosophical Society, Philadelphia",
+   "headline": "The account read in public",
+   "digest": "Bushnell's description of his 'sub-marine vessel', written for Jefferson, was read before the American Philosophical Society, of which Jefferson was then president. It was printed in the Society's Transactions in 1799, the first public technical account of the machine.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Record of the 1799 offprint at the Society of the Cincinnati library; APS Transactions 4 (1799), pp. 303–12."
+  },
+  {
+   "date_iso": "1813-07-21",
+   "date_display": "Wednesday 21 July 1813",
+   "precision": "day",
+   "eye": "jefferson",
+   "place": "Monticello, Virginia",
+   "headline": "A new war, and hopes for 'diving boats'",
+   "digest": "With British ships blockading the coast again, Jefferson told Robert Fulton he hoped the enemy could be beaten off by underwater guns, torpedoes or diving boats, and that he trusted the submarine boat most. The editors note that a New York paper had just hailed a Connecticut inventor as 'Bushnell the Second'.",
+   "quote": "subaqueous guns, torpedoes, or diving boats",
+   "confidence": "verified",
+   "source_note": "Founders Online, Jefferson Papers Retirement Series vol. 6, with editorial note on the New-York Evening Post of 9 July 1813."
+  },
+  {
+   "date_iso": "1815-02-20",
+   "date_display": "Monday 20 February 1815",
+   "precision": "day",
+   "eye": "lee",
+   "place": "Lyme, Connecticut",
+   "headline": "The operator writes it down, thirty-nine years on",
+   "digest": "At General Humphreys's request, Lee wrote his account of the machine. He named his target as the Asia man of war, not the Eagle, and described the tide, the bells, the screw that would not bite and the barge from Governor's Island. Humphreys added notes, including the claim that the ship's bottom was coppered and Putnam's exclamation at the explosion.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Lee to Humphreys, 20 Feb. 1815, Yale (MS 1107); printed in Magazine of American History 29 (1893); NHHC reproduction."
+  }
+ ],
+ "claims": [
+  {
+   "date_iso": "1775-08-07",
+   "date_display": "7 August 1775",
+   "eye": "gale",
+   "claim": "Craft under 7 ft (about 2.1 m) long stays under water about 45 minutes in trials",
+   "form": "letter",
+   "evidence": "Gale to Franklin, Franklin Papers vol. 22 (Founders Online)",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1775-10-23",
+   "date_display": "[23] October 1775",
+   "eye": "osgood",
+   "claim": "Machine reported to weigh 'about a Tun' (roughly 0.9–1 tonne)",
+   "form": "letter",
+   "evidence": "Osgood to John Adams, Papers of John Adams vol. 3",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1775-11-09",
+   "date_display": "9 November 1775",
+   "eye": "gale",
+   "claim": "Hull about 7½ ft (2.3 m) long with some 900 lb (410 kg) of ballast; three magazines timed to fire after 12, 8 and 6 hours",
+   "form": "letter",
+   "evidence": "Gale to Deane, NHHC Naval Documents",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1775-12-07",
+   "date_display": "7 December 1775",
+   "eye": "gale",
+   "claim": "Frost puts out the fox-fire that lit the compass and depth gauge; night trials stopped",
+   "form": "letter",
+   "evidence": "Gale to Deane, NHHC Naval Documents",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1776-09-06",
+   "date_display": "Night of 6–7 September 1776",
+   "eye": "lee",
+   "claim": "Operator rows against the tide for 'five glasses' (about 2½ hours by ships' half-hour glasses) before reaching the man of war; the screw will not enter the hull",
+   "form": "memoir",
+   "evidence": "Lee to Humphreys, 20 Feb. 1815 (written 39 years later)",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1776-09-07",
+   "date_display": "7 September 1776",
+   "eye": "bushnell",
+   "claim": "Screw strikes 'a bar of iron' under a fifty-gun ship near Governor's Island; released magazine explodes about one hour later",
+   "form": "letter",
+   "evidence": "Bushnell's 1787 enclosure, printed APS Transactions 4 (1799); no British record of the attack has been found",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1776-09-07",
+   "date_display": "7 September 1776",
+   "eye": "lee",
+   "claim": "Humphreys's footnote says the target's bottom was coppered — a detail resting only on the 1815 letter and its notes",
+   "form": "memoir",
+   "evidence": "Humphreys's note to Lee's 1815 letter (NHHC)",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1776-09-25",
+   "date_display": "late Sept – early Oct 1776",
+   "eye": "lee",
+   "claim": "Under a frigate off Bloomingdale the depth cork misleads him and he sinks too deep, losing the target",
+   "form": "memoir",
+   "evidence": "Lee to Humphreys, 1815",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1776-10-09",
+   "date_display": "9 October 1776",
+   "eye": "bushnell",
+   "claim": "Sloop carrying the vessel sunk by British shot in the Hudson; the vessel later raised but not used again",
+   "form": "letter",
+   "evidence": "Bushnell's 1787 enclosure; date of the river action from NHHC DANFS",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1777-08-13",
+   "date_display": "13 August 1777",
+   "eye": "symons",
+   "claim": "Towed mine on a line of about 600 yards (550 m) destroys a schooner beside HMS Cerberus; 3 killed, 1 survivor",
+   "form": "log",
+   "evidence": "Cerberus log and Symons to Parker, 15 Aug. 1777, NDAR vol. 9 (via All Things Liberty)",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1785-09-26",
+   "date_display": "26 September 1785",
+   "eye": "washington",
+   "claim": "Recalls a machine able to carry a man under water 'at any depth he chose' — but never successful",
+   "form": "letter",
+   "evidence": "Washington to Jefferson, Founders Online",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1787-10-13",
+   "date_display": "[13] October 1787",
+   "eye": "bushnell",
+   "claim": "Magazine to hold about 150 lb (68 kg) of powder, fired by clockwork set for up to 12 hours; first proof fired about 2 oz (57 g) of powder 4 ft (1.2 m) under water",
+   "form": "letter",
+   "evidence": "Bushnell's enclosures, APS Transactions 4 (1799), pp. 303–12",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1815-02-20",
+   "date_display": "20 February 1815",
+   "eye": "lee",
+   "claim": "The operator's only account written 39 years after the attack, naming the target as the Asia, not the Eagle",
+   "form": "memoir",
+   "evidence": "Lee to Humphreys, Yale MS 1107; printed 1893",
+   "confidence": "verified"
+  }
+ ],
+ "convergences": [
+  {
+   "date": "1775-11",
+   "label": "Autumn 1775: the secret leaks while the trials stall",
+   "eyes": [
+    "gale",
+    "osgood"
+   ],
+   "note": "In Killingworth Gale writes of pumps, fox-fire and frost; in the camp before Boston Osgood already expects the 'Waters Machine' any day. The neighbour knows why it is late; the army only knows it is coming."
+  },
+  {
+   "date": "1776-02-01",
+   "label": "1–2 February 1776: the doctor's letter and the council's vote",
+   "eyes": [
+    "gale",
+    "ct-council"
+   ],
+   "note": "On consecutive days Gale tells Deane the operator still has no light to steer by, and the council at Lebanon swears itself to secrecy and agrees to pay. Faith and funding arrive before the problem is solved."
+  },
+  {
+   "date": "1776-09-07",
+   "label": "The night of 6–7 September 1776 in three versions",
+   "eyes": [
+    "lee",
+    "bushnell",
+    "thacher",
+    "serle"
+   ],
+   "note": "Lee (1815) names the Asia and blames a screw that would not enter; Bushnell (1787) names no ship, says a fifty-gun vessel and an iron bar, and blames the operator; Thacher's journal names the Eagle and puts Putnam on the shore. Serle, aboard the Eagle, appears to record nothing, and no British log of an attack has been found."
+  },
+  {
+   "date": "1776-10-09",
+   "label": "9 October 1776: the frigates force the Hudson",
+   "eyes": [
+    "bushnell",
+    "lee"
+   ],
+   "note": "Both men record the sloop sunk by British shot as the warships came upriver, but only Bushnell says it carried the machine and that he raised it; Lee remembers the Crane galley driven ashore and his own escape to land."
+  },
+  {
+   "date": "1777-08-13",
+   "label": "13 August 1777: the one strike the British wrote down",
+   "eyes": [
+    "symons",
+    "bushnell",
+    "thacher"
+   ],
+   "note": "The Cerberus log and Symons's letter record a schooner destroyed and three men killed; Bushnell's account says the same in a sentence; Thacher folds it into his journal. It is the only Bushnell device recorded from the receiving end."
+  },
+  {
+   "date": "1785-07-17",
+   "label": "17 July 1785: Jefferson writes two letters from Paris",
+   "eyes": [
+    "jefferson",
+    "washington",
+    "stiles"
+   ],
+   "note": "One letter goes to Mount Vernon, one to Yale; together they draw out Washington's sceptical memory and, two years later, Bushnell's own account."
+  },
+  {
+   "date": "1787-10-13",
+   "label": "October 1787: Bushnell finally answers",
+   "eyes": [
+    "bushnell",
+    "stiles",
+    "jefferson"
+   ],
+   "note": "Bushnell sends his account toward Paris and a copy to Stiles within three days, pleading for privacy; the account would not be public until it was read at Philadelphia in 1798."
+  }
+ ],
+ "ties": [
+  {
+   "a": "gale",
+   "b": "bushnell",
+   "kind": "met",
+   "note": "Gale was Bushnell's neighbour and confidant, watched the work and reported it to Franklin and Deane."
+  },
+  {
+   "a": "ct-council",
+   "b": "bushnell",
+   "kind": "met",
+   "note": "Bushnell appeared before the council at Lebanon on 2 February 1776; it voted secrecy and paid his costs."
+  },
+  {
+   "a": "bushnell",
+   "b": "lee",
+   "kind": "met",
+   "note": "Lee was the operator Bushnell sent against the fleet; their accounts, written 28 years apart, disagree on the ship and on who was at fault."
+  },
+  {
+   "a": "putnam",
+   "b": "lee",
+   "kind": "met",
+   "note": "According to Humphreys's note and Thacher, Putnam watched Lee's attempt from shore."
+  },
+  {
+   "a": "putnam",
+   "b": "bushnell",
+   "kind": "mentioned",
+   "note": "Putnam reported Bushnell's capture near Norwalk to Washington in May 1779."
+  },
+  {
+   "a": "washington",
+   "b": "bushnell",
+   "kind": "met",
+   "note": "Washington recalled that Bushnell came to him in 1776, recommended by Governor Trumbull, and received money and other aid."
+  },
+  {
+   "a": "jefferson",
+   "b": "washington",
+   "kind": "read each other",
+   "note": "Jefferson's letter of 17 July 1785 drew Washington's recollection of 26 September 1785."
+  },
+  {
+   "a": "jefferson",
+   "b": "stiles",
+   "kind": "read each other",
+   "note": "Jefferson asked Stiles to obtain Bushnell's account; Stiles relayed the request and Jefferson's promise of secrecy."
+  },
+  {
+   "a": "bushnell",
+   "b": "jefferson",
+   "kind": "read each other",
+   "note": "Bushnell's 1787 letter and enclosures were written for Jefferson and later read at the Society he presided over."
+  },
+  {
+   "a": "stiles",
+   "b": "bushnell",
+   "kind": "read each other",
+   "note": "Bushnell, a Yale graduate of 1775, sent Stiles a copy of his letter to Jefferson on 16 October 1787."
+  },
+  {
+   "a": "serle",
+   "b": "lee",
+   "kind": "opposite sides",
+   "note": "Serle lived aboard Howe's flagship, the ship most accounts name as Lee's target; his journal, as far as it has been checked, does not mention the attempt."
+  },
+  {
+   "a": "symons",
+   "b": "bushnell",
+   "kind": "opposite sides",
+   "note": "Symons commanded the frigate Bushnell tried to destroy in August 1777, and his report is the British record of that attempt."
+  },
+  {
+   "a": "thacher",
+   "b": "putnam",
+   "kind": "mentioned",
+   "note": "Thacher's journal is the earliest printed source to place Putnam on shore watching the attempt on the Eagle."
+  },
+  {
+   "a": "osgood",
+   "b": "bushnell",
+   "kind": "mentioned",
+   "note": "Osgood's 'Waters Machine' is identified by the Adams Papers editors as Bushnell's vessel."
+  }
+ ],
+ "threads_out": [
+  {
+   "to": "v7:steam-water",
+   "note": "Jefferson's interest in the Turtle began with a screw-driven boat on the Seine in 1785. Robert Fulton, central to the steamboat chapter, had built his own submarine in France in 1800, and in July 1813 Jefferson wrote to him hoping for 'diving boats' against the British blockade, the same month a New York paper hailed a Connecticut inventor as 'Bushnell the Second'."
+  },
+  {
+   "to": "v7:balloons-1783",
+   "note": "Benjamin Franklin, who received Gale's first report in August 1775 and, according to the Franklin Papers editors, stopped at Killingworth in October 1775 presumably to see the machine, watched the first balloon ascents in Paris eight years later: the same witness at the start of both the underwater and the aerial vehicle."
+  },
+  {
+   "to": "hunley-1864",
+   "note": "Both attacks set a one-crew-compartment, hand-propelled craft against an anchored blockading warship at night, with a charge meant to be fixed to the hull. Mount Vernon's account of the Turtle draws the comparison directly: the Hunley, 88 years later, was the first submarine to sink an enemy warship."
+  },
+  {
+   "to": "nautilus-1958",
+   "note": "The Submarine Force Library and Museum at Groton, Connecticut, home of the preserved USS Nautilus, tells the Turtle's story from Thacher's journal as the first chapter of American submarine history; both vessels have their roots on the Connecticut shore."
+  }
+ ],
+ "images": [
+  {
+   "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-11912",
+   "title": "Forcing a passage up the Hudson River, 9 October 1776",
+   "caption": "HMS Phoenix, Roebuck and Tartar breaking through the river obstructions between Forts Washington and Lee, the action in which the sloop carrying Bushnell's vessel was sunk. Royal Museums Greenwich catalogues it as an 18th-century copy by Thomas Mitchell after Dominic Serres.",
+   "date": "18th century (event 9 October 1776)",
+   "credit": "Thomas Mitchell after Dominic Serres; National Maritime Museum, Greenwich, BHC0420"
+  },
+  {
+   "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-149438",
+   "title": "The British landing at Kip's Bay, New York Island, 15 September 1776",
+   "caption": "A drawing signed and dated 1777 by Robert Cleveley, then a clerk aboard HMS Asia, the ship Ezra Lee named as his target. It shows the landing a week after the attempt that drove the Americans from New York.",
+   "date": "1777",
+   "credit": "Robert Cleveley; National Maritime Museum, Greenwich, PAH9491"
+  },
+  {
+   "url": "https://edit.mountvernon.org/library/research-library/special-collections-and-archives/jefferson-washington-and-a-submarine",
+   "title": "Jefferson to Washington, 17 July 1785, and related images",
+   "caption": "Mount Vernon's page on its manuscript of Jefferson's letter asking for Washington's memories of Bushnell's experiments, shown with Henry L. Abbot's 1881 rendering of the vessel (a reconstruction, not a period image).",
+   "date": "1785 (letter); 1881 (rendering)",
+   "credit": "Mount Vernon Ladies' Association; Library of Congress"
+  },
+  {
+   "url": "https://biostor.org/reference/315088",
+   "title": "'General Principles and Construction of a Sub-Marine Vessel' (1799)",
+   "caption": "Page images of Bushnell's account as printed in the Transactions of the American Philosophical Society, vol. 4, pp. 303–12 — the first public description of the machine, from his letter to Jefferson.",
+   "date": "1799",
+   "credit": "American Philosophical Society; BioStor"
+  }
+ ],
+ "further": [
+  {
+   "title": "Submarine Turtle: Naval Documents of the Revolutionary War (Naval History and Heritage Command)",
+   "url": "https://history.navy.mil/research/library/online-reading-room/title-list-alphabetically/s/submarine-turtle-naval-documents.html"
+  },
+  {
+   "title": "David Bushnell to Thomas Jefferson, [13] October 1787 (Founders Online)",
+   "url": "https://founders.archives.gov/documents/Jefferson/01-12-02-0292"
+  },
+  {
+   "title": "George Washington to Thomas Jefferson, 26 September 1785 (Founders Online)",
+   "url": "https://founders.archives.gov/documents/Jefferson/01-08-02-0436"
+  },
+  {
+   "title": "Turtle I (Submarine), Dictionary of American Naval Fighting Ships",
+   "url": "https://history.navy.mil/research/histories/ship-histories/danfs/t/turtle-i.html"
+  },
+  {
+   "title": "'The Connecticut Water Machine Versus the Royal Navy', American Heritage (December 1980)",
+   "url": "https://americanheritage.com/1-connecticut-water-machine-versus-royal-navy"
+  },
+  {
+   "title": "Bushnell's Mine Nearly Sinks a Ship (Journal of the American Revolution, 2014)",
+   "url": "https://allthingsliberty.com/2014/02/bushnells-mine-nearly-sinks-ship/"
+  },
+  {
+   "title": "David Bushnell papers, Yale Manuscripts and Archives (finding aid)",
+   "url": "https://ead-pdfs.library.yale.edu/3994.pdf"
+  },
+  {
+   "title": "Jefferson, Washington and a Submarine (George Washington's Mount Vernon)",
+   "url": "https://edit.mountvernon.org/library/research-library/special-collections-and-archives/jefferson-washington-and-a-submarine"
+  }
+ ],
+ "vantage_key": "0 = inside the machine or its inventor; 1 = at the trials or aboard the target ships; 2 = commanders and paymasters nearby; 3 = elsewhere in the colonies, hearing reports; 4 = abroad, gathering the story afterwards."
+}
