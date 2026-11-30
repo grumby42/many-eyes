@@ -1,0 +1,546 @@
+[
+ {
+  "chapter": "smith-1820",
+  "where": "entry:5",
+  "severity": "error",
+  "problem": "Neely's bill of costs does not total $2.68: the bill (c. 9 Nov. 1826) covers several cases and totals $16.37; $2.68 is his fee for the 20 March 1826 examination of Smith. The quote also comes from a manuscript first published in the 1970s, not before 1929, so it is not quotable under the volume rules.",
+  "fix": {
+   "digest": "Smith, then twenty and working for the farmer Josiah Stowell, was brought before Justice Albert Neely, apparently under New York's disorderly-persons statute, which covered those who pretended to find lost goods. Stowell testified to occasions when Smith seemed to see hidden things with his stone. Neely's surviving bill of costs, drawn up about 9 November 1826 for several cases, lists a fee of $2.68 for examining Smith, whom it calls 'the Glass looker'; it lists no charge for recording a conviction, and printed versions of the docket and later recollections disagree over whether he was convicted or discharged.",
+   "quote": ""
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "smith-1820",
+  "where": "entry:5",
+  "severity": "style",
+  "problem": "Source note should give the bill's date and the Smith item amount, and say the bill is a manuscript first published long after 1928.",
+  "fix": {
+   "text_replace": {
+    "old": "Joseph Smith Papers, Introduction to State of New York v. JS–A: Neely and De Zeng bills survive;",
+    "new": "Joseph Smith Papers, Introduction to State of New York v. JS–A, and Fee Bill, circa 9 November 1826 (Neely's bill, total $16.37; Smith item 20 March 1826, $2.68; manuscript, not printed before the twentieth century): Neely and De Zeng bills survive;"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "smith-1820",
+  "where": "entry:26",
+  "severity": "error",
+  "problem": "The quote is the modern Pearl of Great Price punctuation, not the wording of the 1842 printing. FAIR's transcription of the first instalment (Times and Seasons 3, no. 10, 15 Mar. 1842: 726–28) reads \"This is my beloved son, hear him.\"",
+  "fix": {
+   "quote": "This is my beloved son, hear him.",
+   "source_note": "JS History, 1838–1856, vol. A-1, pp. 2–3; History, c. June 1839–c. 1841 [Draft 2] (Joseph Smith Papers). Written 18–19 years after the event; start date of 27 April 1838 from his journal (approx). Quotation as printed in Times and Seasons 3, no. 10 (15 Mar. 1842): 726–28, following FAIR's transcription; capitalisation not checked against the page image."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "smith-1820",
+  "where": "entry:30",
+  "severity": "error",
+  "problem": "The first instalment's date is confirmed: 'History of Joseph Smith', Times and Seasons 3, no. 10 (15 Mar. 1842): 726–28, continued in no. 11 (1 Apr. 1842): 748–49. The entry can be marked verified.",
+  "fix": {
+   "confidence": "verified",
+   "date_iso": "1842-03-15",
+   "date_display": "Tuesday 15 March 1842",
+   "precision": "day",
+   "source_note": "Times and Seasons 3, no. 10 (15 Mar. 1842): 726–28, continued in no. 11 (1 Apr. 1842): 748–49 (citation as given by FAIR and the Joseph Smith Papers issue pages); the 1832 account was first published in the 1960s."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "smith-1820",
+  "where": "entry:22",
+  "severity": "doubt",
+  "problem": "The month is known: the Painesville Telegraph of 28 November 1834 advertised the book as 'Just published in this Town'.",
+  "fix": {
+   "date_display": "Late November 1834 (advertised as just published, 28 November)",
+   "confidence": "verified",
+   "source_note": "Mormonism Unvailed (Painesville, 1834); Painesville Telegraph, 28 Nov. 1834, notice 'Just published in this Town' (bookofmormon.online transcription)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "smith-1820",
+  "where": "eye:lucy",
+  "severity": "error",
+  "problem": "Lucy Mack Smith was widowed in 1840 (Joseph Smith Sr. died in September 1840), not newly in 1844–45. 'Four sons' does not match the record: besides Alvin (1823) and Don Carlos (1841), she lost Joseph and Hyrum in June 1844 and Samuel on 30 July 1844, as well as an infant son. The fix names the 1844 losses rather than giving a count.",
+  "fix": {
+   "text_replace": {
+    "old": "in 1844–45, newly widowed and having lost four sons, she dictated a family history in Nauvoo",
+    "new": "in 1844–45, widowed since 1840 and newly bereaved of Joseph and Hyrum (killed June 1844) and Samuel (died July 1844), she dictated a family history in Nauvoo"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "smith-1820",
+  "where": "entry:37",
+  "severity": "doubt",
+  "problem": "The quotation was confirmed only in the 1946 Lakeside reprint (2:213) of Ford's 1854 text, not checked against the 1854 Chicago edition itself. The wording is very probably identical, but the source note should say how it was checked.",
+  "fix": {
+   "source_note": "Ford, A History of Illinois (Chicago: S. C. Griggs, 1854); quotation checked only as reprinted in the 1946 Lakeside edition, vol. 2, p. 213 (cited by Daniel Peterson, Patheos), not against a page image of the 1854 edition."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "smith-1820",
+  "where": "threads_out:0",
+  "severity": "style",
+  "problem": "Verified: Smith's Journal, 1832–1834 (in his own hand) records being called up before dawn on 13 Nov. 1833 to see the stars fall 'like hail stones', calling it a sure sign that Christ's coming was close at hand (Joseph Smith Papers, Journal 1832–1834, p. 19). The thread may stay; no change needed beyond noting the source.",
+  "fix": {
+   "text_replace": {
+    "old": "Smith's journal records being woken before dawn on 13 November 1833",
+    "new": "Smith's journal (Journal, 1832–1834, in his own hand) records being woken before dawn on 13 November 1833"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "smith-1820",
+  "where": "threads_out:1",
+  "severity": "error",
+  "problem": "The Seneca Falls link is only geographic proximity in the same region eighteen years apart; no person, idea or consequence connects the two. Not a specific link.",
+  "fix": {
+   "to": ""
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "smith-1820",
+  "where": "threads_out:3",
+  "severity": "error",
+  "problem": "The Choctaw treaty of Dancing Rabbit Creek and the 1830–31 Lamanite mission share only a year; the mission went to the Delaware and Shawnee, not the Choctaw. Not a specific link.",
+  "fix": {
+   "to": ""
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "smith-1820",
+  "where": "convergence:6",
+  "severity": "error",
+  "problem": "Only the Wentworth letter borrowed language from Pratt's 1840 pamphlet; the 1838–39 history (written before Pratt's pamphlet) did not. The note implies both did.",
+  "fix": {
+   "text_replace": {
+    "old": "The Wentworth letter and the first printing of the 1838–39 history appeared within weeks of each other in Nauvoo, borrowing words from Pratt's Edinburgh pamphlet of 1840.",
+    "new": "The Wentworth letter, which borrowed words from Pratt's Edinburgh pamphlet of 1840, and the first printing of the 1838–39 history (15 March 1842) appeared within two weeks of each other in Nauvoo."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "smith-1820",
+  "where": "entry:31",
+  "severity": "style",
+  "problem": "The note's wording is confirmed as printed (heading 'Carthage Jail, 8:05 o'clock, P.M., June 27th, 1844', signed by Richards and John Taylor), so the quote can be marked verified; the note was co-signed by Taylor.",
+  "fix": {
+   "confidence": "verified",
+   "source_note": "Willard Richards journal, 23–27 June 1844 (Joseph Smith Papers appendix); note headed Carthage Jail, 8:05 p.m., 27 June 1844, signed by Richards and John Taylor, as printed in History of the Church 6:621–22; 'Martyrdom at Carthage', Ensign June 1994. Time of about 5:16 p.m. inferred from Taylor's stopped watch."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "smith-1820",
+  "where": "entry:12",
+  "severity": "doubt",
+  "problem": "The Testimony of Three Witnesses is the signers' own statement, made at the time (1829) and printed in 1830; it is not a church, court or state record. 'firsthand' fits the volume's definitions better.",
+  "fix": {
+   "source_kind": "firsthand"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "smith-1820",
+  "where": "entry:13",
+  "severity": "doubt",
+  "problem": "As with the Three, the Eight Witnesses' statement is the signers' own contemporaneous testimony, not an official record.",
+  "fix": {
+   "source_kind": "firsthand"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "smith-1820",
+  "where": "entry:14",
+  "severity": "doubt",
+  "problem": "A newspaper's sale notice is a contemporaneous record by the printer, not a church, court or state record; 'firsthand' fits better.",
+  "fix": {
+   "source_kind": "firsthand"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "smith-1820",
+  "where": "entry:10",
+  "severity": "doubt",
+  "problem": "Emma Smith's 1879 interview is her own account, written down by the interviewer fifty years later; under the volume's definitions that is 'later firsthand' (gap stated), not 'secondhand'.",
+  "fix": {
+   "source_kind": "later firsthand"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "smith-1820",
+  "where": "entry:39",
+  "severity": "doubt",
+  "problem": "Same as entry 10: the witness's own account recorded later, so 'later firsthand'.",
+  "fix": {
+   "source_kind": "later firsthand"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "smith-1820",
+  "where": "claim:2",
+  "severity": "style",
+  "problem": "Hale's 1834 statement is a sworn affidavit made before a justice of the peace for publication, not a court record of a proceeding.",
+  "fix": {
+   "form": "other"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "hong-1837",
+  "where": "entry:36",
+  "severity": "error",
+  "problem": "Hong Tianguifu was born on 23 November 1849, so he was fourteen in June 1864 (sixteen only by Chinese sui reckoning). He succeeded on 2 June and was crowned on 6 June.",
+  "fix": {
+   "text_replace": {
+    "old": "His sixteen-year-old son was enthroned on 6 June.",
+    "new": "His son Hong Tianguifu, fourteen years old (sixteen by Chinese reckoning), succeeded him and was enthroned on 6 June."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "hong-1837",
+  "where": "entry:30",
+  "severity": "error",
+  "problem": "Yung Wing's memoir says he reached Nanjing on 18 November and called on the Kan Wong (Hong Rengan) the next day, 19 November.",
+  "fix": {
+   "date_iso": "1859-11-19",
+   "date_display": "19 November (1859 by the memoir's opening date); arrived at Nanjing the day before"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "hong-1837",
+  "where": "claim:11",
+  "severity": "error",
+  "problem": "The meeting with Hong Rengan was on 19 November by the memoir's dating (arrival 18 November).",
+  "fix": {
+   "date_iso": "1859-11-19",
+   "date_display": "19 November 1859 (year disputed)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "hong-1837",
+  "where": "entry:29",
+  "severity": "style",
+  "problem": "The quote is not exact: the memoir reads 'Accordingly, on the 6th of November, 1859, we left Shanghai in a Woo-Sik-Kwei boat'; the capital O and the final full stop are added.",
+  "fix": {
+   "quote": "on the 6th of November, 1859, we left Shanghai"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "hong-1837",
+  "where": "entry:6",
+  "severity": "error",
+  "problem": "Lin Zexu died on 22 November 1850 in Puning county, Guangdong (then in Chaozhou prefecture). 'Died at Chaozhou' is imprecise, and the death date can now be given exactly. The source note also uses a compiler's 'in this pass'.",
+  "fix": {
+   "digest": "Faced with spreading disorder in Guangxi, the new Xianfeng emperor recalled Lin Zexu, the commissioner who had confronted the British over opium in 1839, and appointed him imperial commissioner to suppress it. Lin, aged 65 and ill, set out from Fujian but died in Puning county, in the Chaozhou region of Guangdong, on 22 November 1850, before reaching the province.",
+   "source_note": "Lin Zexu's death on 22 November 1850 in Puning county, Guangdong (Wikipedia infobox); the month of the appointment is approximate. Volume II, Opium War chapter, records his death in 1850 on his way to fight the Taiping."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "hong-1837",
+  "where": "entry:39",
+  "severity": "style",
+  "problem": "Typo: comma splice with a capital letter ('night of the fall, Separated').",
+  "fix": {
+   "text_replace": {
+    "old": "on the night of the fall, Separated in the confusion,",
+    "new": "on the night of the fall. Separated in the confusion,"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "hong-1837",
+  "where": "entry:46",
+  "severity": "doubt",
+  "problem": "The phrase 'the first Christian movement in modern Asia' could not be found in Lindley's text or quoted anywhere online; it may be a paraphrase. Unconfirmed wording should not be quoted.",
+  "fix": {
+   "quote": "",
+   "digest": "Two years after the fall of Nanjing, Lindley published his two-volume history, denouncing Britain for having helped the Qing crush a people who had abandoned idols for the Bible. He presented the Taiping as a Christian movement betrayed by British policy; British officials and many missionaries, by then, called it a blasphemous rebellion. Neither verdict is adopted here; both are positions of 1866."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "hong-1837",
+  "where": "claim:6",
+  "severity": "style",
+  "problem": "Meadows was an interpreter, not an envoy, and the phrase comes from a written statement the Northern King gave him ('he is the second Son of God, and all the people in the whole world must obey and follow him'), confirmed in Callery and Yvan (1853).",
+  "fix": {
+   "claim": "A written statement from the Northern King tells a British interpreter that the Taiping lord is 'the second Son of God' and ruler of the world"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "hong-1837",
+  "where": "entry:11",
+  "severity": "style",
+  "problem": "Verified: the paper given on 27 April 1853 says 'he is the second Son of God, and all the people in the whole world must obey and follow him'. The digest should tie the quote to that written statement.",
+  "fix": {
+   "text_replace": {
+    "old": "A paper they gave him declared the Taiping sovereign the true lord of the whole world",
+    "new": "A written statement they gave him declared the Taiping sovereign the second Son of God and the true lord of the whole world"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "hong-1837",
+  "where": "entry:7",
+  "severity": "style",
+  "problem": "The day is confirmed (Hong declared the Heavenly Kingdom on 11 January 1851, per standard accounts), and the source note uses a compiler's 'in this pass'.",
+  "fix": {
+   "source_note": "BDCC, Hong Xiuquan: in January 1851 the followers set up the Taiping Tianguo and Hong was declared Heavenly King; 11 January 1851 (his birthday by the Chinese calendar) is the date in standard accounts (e.g. Wikipedia, Hong Xiuquan)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "hong-1837",
+  "where": "entry:41",
+  "severity": "doubt",
+  "problem": "Standard accounts date the exhumation and cremation to 30 July 1864; the source note's 'not verified in this pass' is compiler voice. The poison report remains a summary of Zeng's memorial and should stay a position.",
+  "fix": {
+   "source_note": "Zeng Guofan's memorial of July–August 1864 as summarised in the secondary literature; the exhumation and burning of the body are dated 30 July 1864 in standard accounts (e.g. Wikipedia, Hong Xiuquan). Zeng's report that Hong took poison is his position; Li Xiucheng describes an illness."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "hong-1837",
+  "where": "entry:18",
+  "severity": "style",
+  "problem": "Compiler voice ('not re-verified in this pass'). Standard accounts give 2 September 1856, with some giving 2/3 September.",
+  "fix": {
+   "source_note": "BDCC, Hong Xiuquan (1856 attempt on the throne and deaths of four leaders); the day, 2 September 1856, follows the standard chronology (some accounts give 2/3 September)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "hong-1837",
+  "where": "entry:5",
+  "severity": "style",
+  "problem": "Compiler's working note ('in this pass') in reader-facing text; neutral wording needed.",
+  "fix": {
+   "text_replace": {
+    "old": "the date of the first descent was not verified in this pass.",
+    "new": "the traditional date of the first descent is approximate."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "hong-1837",
+  "where": "entry:8",
+  "severity": "style",
+  "problem": "Compiler's working note ('in this pass') in reader-facing text; neutral wording needed.",
+  "fix": {
+   "text_replace": {
+    "old": "the exact date of the Zhou Xineng episode was not verified in this pass.",
+    "new": "the exact date of the Zhou Xineng episode is approximate."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "hong-1837",
+  "where": "entry:15",
+  "severity": "style",
+  "problem": "Compiler's working note ('in this pass') in reader-facing text; neutral wording needed.",
+  "fix": {
+   "text_replace": {
+    "old": "the exact month was not verified in this pass.",
+    "new": "the exact month is approximate."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "hong-1837",
+  "where": "entry:17",
+  "severity": "style",
+  "problem": "Compiler's working note ('in this pass') in reader-facing text; neutral wording needed.",
+  "fix": {
+   "text_replace": {
+    "old": "text not checked in this pass.",
+    "new": "the 1856 text itself was not consulted."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "hong-1837",
+  "where": "entry:32",
+  "severity": "style",
+  "problem": "Compiler's working note ('in this pass') in reader-facing text; neutral wording needed.",
+  "fix": {
+   "text_replace": {
+    "old": "the month of arrival was not verified in this pass.",
+    "new": "the month of arrival is approximate."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "hong-1837",
+  "where": "entry:42",
+  "severity": "style",
+  "problem": "Compiler's working note ('in this pass') in reader-facing text; neutral wording needed.",
+  "fix": {
+   "text_replace": {
+    "old": "(not verified in this pass)",
+    "new": "(approximate)"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "hong-1837",
+  "where": "threads_out:3",
+  "severity": "style",
+  "problem": "Verified: Luo Sen's account of the Qing and the Taiping (Nanjing jishi) reached Japan with Perry's squadron in 1854; Yoshida Shōin obtained a copy in prison and translated it with annotations as Shinkoku Kanpō ranki (1855). The thread rests on a real link; keep.",
+  "fix": {
+   "text_replace": {
+    "old": "which Yoshida Shōin annotated in prison in 1854–55",
+    "new": "which Yoshida Shōin obtained in prison and translated with annotations as Shinkoku Kanpō ranki in 1855"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "bab-1844",
+  "where": "threads_out:2",
+  "severity": "error",
+  "problem": "Seneca Falls and Badasht share only the month; the note itself says there was no contact. Not a specific link.",
+  "fix": {
+   "to": ""
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "bab-1844",
+  "where": "threads_out:1",
+  "severity": "doubt",
+  "problem": "The 1260/1300 AH idea link is real, and at least one comparative study sets the two Mahdist movements side by side (Jason Illari, 'Nineteenth Century Islamic Mahdism in Iran and the Sudan', 2001, Bahaʾi Library Online), though that essay does not itself use the 1260/1300 dates. Keep the thread, but cite a source and hedge the dating as a scholarly observation.",
+  "fix": {
+   "text_replace": {
+    "old": "The Báb's claim to be the Qaʾim and the Sudanese Mahdi's claim show two very different answers to the same promise.",
+    "new": "Comparative studies (e.g. Jason Illari, 'Nineteenth Century Islamic Mahdism in Iran and the Sudan', 2001) set the Báb's claim to be the Qaʾim beside the Sudanese Mahdi's as two very different answers to the same promise."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "bab-1844",
+  "where": "convergence:4",
+  "severity": "doubt",
+  "problem": "Za'im al-Dawla is usually described as the son of a Shiʿi cleric who attended the execution; his anti-Bahaʾi Miftah Bab al-Abwab is dated to about 1310 AH (1892–93), with the date given variously. 'Son of one of the clerics who signed the sentence' and 'about 1896' go beyond what was confirmed.",
+  "fix": {
+   "text_replace": {
+    "old": "Za'im al-Dawla, son of one of the clerics who signed the sentence, wrote about 1896",
+    "new": "Za'im al-Dawla, son of a Tabriz cleric who attended the execution, wrote in the 1890s (in a polemical history hostile to the Bábís and Bahaʾis)"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "bab-1844",
+  "where": "entry:7",
+  "severity": "doubt",
+  "problem": "The Bushire correspondent saw neither the Shiraz punishments nor the claimant; a newspaper letter reporting events from report is secondhand. ('Unpardonable blasphemy' is confirmed in the Times text: the four men were 'found guilty of unpardonable blasphemy'.)",
+  "fix": {
+   "source_kind": "secondhand"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "bab-1844",
+  "where": "entry:30",
+  "severity": "doubt",
+  "problem": "The Morning Post item reports news from Persia at second hand; 'secondhand' fits better than 'firsthand'. Its wording (new sect, 'Bab', book to replace the Koran, eighteen beheaded) is confirmed.",
+  "fix": {
+   "source_kind": "secondhand"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "bab-1844",
+  "where": "entry:24",
+  "severity": "doubt",
+  "problem": "Lady Sheil was not a witness to the February 1850 executions; she reported them from what she heard in Tehran, so 'secondhand' fits better than 'later firsthand'.",
+  "fix": {
+   "source_kind": "secondhand"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "bab-1844",
+  "where": "entry:25",
+  "severity": "doubt",
+  "problem": "Lady Sheil described Zanjan from report in Tehran (the entry says so), so 'secondhand' is the honest kind.",
+  "fix": {
+   "source_kind": "secondhand"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "bab-1844",
+  "where": "entry:34",
+  "severity": "doubt",
+  "problem": "Lady Sheil was not present at the attack on the Shah; her account is a report written later, so 'secondhand'.",
+  "fix": {
+   "source_kind": "secondhand"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "bab-1844",
+  "where": "entry:14",
+  "severity": "style",
+  "problem": "Browne wrote that the recantation document is 'apparently in the Báb's handwriting', which is weaker than 'thought it in the Báb's hand'. The quote 'I ask forgiveness of God my Lord' is confirmed in Browne's 1918 translation.",
+  "fix": {
+   "text_replace": {
+    "old": "Browne thought it in the Báb's hand.",
+    "new": "Browne described it as apparently in the Báb's handwriting."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "bab-1844",
+  "where": "entry:23",
+  "severity": "style",
+  "problem": "The Hijri date 16 Jumada al-Akhira 1265 corresponds to about 9 May 1849 (the end at the shrine), not to the whole 9–16 May range, so the display reads as if Quddus's execution fell on that date.",
+  "fix": {
+   "date_display": "9–16 May 1849 (the shrine abandoned c. 16 Jumada al-Akhira 1265, 9 or 10 May; Quddus executed 16 May)"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "bab-1844",
+  "where": "entry:39",
+  "severity": "style",
+  "problem": "Browne's description of the meeting was published in 1891, a year after the visit; 'later firsthand' (gap about one year) is more exact. Dates (Tuesday 15 to Sunday 20 April 1890, admitted four times) and quote confirmed.",
+  "fix": {
+   "source_kind": "later firsthand"
+  },
+  "confidence": "approx"
+ }
+]
