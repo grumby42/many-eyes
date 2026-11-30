@@ -1,0 +1,362 @@
+[
+ {
+  "chapter": "djinn-1640",
+  "where": "entry:15",
+  "severity": "error",
+  "problem": "Von Hammer's text does not credit a Bektashi convent's prayers with restoring Evliya's health: at the tomb of the Bektashi saint Koyun Baba his sight, damaged after the shipwreck, was restored when the saint's 'Crown of felicity' was put on his head.",
+  "fix": {
+   "text_replace": {
+    "old": "Elsewhere on these journeys he credits a Bektashi convent's prayers with restoring his own health.",
+    "new": "Elsewhere on these journeys he writes that his sight, weakened after a shipwreck, was restored when the headdress of the Bektashi saint Koyun Baba was placed on his head at the saint's tomb."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "djinn-1640",
+  "where": "eye:thevenot",
+  "severity": "error",
+  "problem": "Thévenot landed at Alexandria on New Year's Day 1657 and spent the following year in Egypt, not at the end of 1657.",
+  "fix": {
+   "waypoints": [
+    {
+     "lat": 35.9,
+     "lon": 14.5,
+     "label": "Malta, 1655"
+    },
+    {
+     "lat": 41.03,
+     "lon": 28.98,
+     "label": "Constantinople, 1655–56"
+    },
+    {
+     "lat": 38.42,
+     "lon": 27.14,
+     "label": "Smyrna and the islands, 1656"
+    },
+    {
+     "lat": 31.2,
+     "lon": 29.92,
+     "label": "Alexandria, 1 January 1657"
+    },
+    {
+     "lat": 30.04,
+     "lon": 31.24,
+     "label": "Cairo, 1657"
+    }
+   ]
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "djinn-1640",
+  "where": "claim:11",
+  "severity": "error",
+  "problem": "The evidence is a court chronicle and the TDV article, not a court record; the form tag overstates it.",
+  "fix": {
+   "form": "report"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "djinn-1640",
+  "where": "entry:31",
+  "severity": "doubt",
+  "problem": "Dating of the first edition: the Tufts exhibit says it appeared in 1666 and most copies burned in the Fire, but Pepys's own copy (bought with a receipt of 8 April 1667) carries an imprint dated 1667. Both should be shown as positions.",
+  "fix": {
+   "date_display": "1666 by most accounts (Pepys's own copy bears the imprint date 1667); on sale in London before the Great Fire (September)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "djinn-1640",
+  "where": "threads_out:3",
+  "severity": "style",
+  "problem": "Pepys's remark about prices 'before the late fire' is a note written in his own copy of the book, not a diary entry; the thread should say so.",
+  "fix": {
+   "text_replace": {
+    "old": "Samuel Pepys noted the price of plain copies 'before the late fire' and bought a coloured copy in April 1667.",
+    "new": "Samuel Pepys wrote in his own copy that plain copies had sold for 8s. 'before the late fire'; his receipt for that coloured copy is dated 8 April 1667."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "djinn-1640",
+  "where": "eye:rycaut",
+  "severity": "style",
+  "problem": "Clarify that Pepys's note is in his copy (imprint 1667), not in the diary.",
+  "fix": {
+   "text_replace": {
+    "old": "Samuel Pepys noted that plain copies were sold before the Great Fire, and his coloured copy carries a receipt dated 8 April 1667.",
+    "new": "Samuel Pepys noted in his own copy, whose imprint is dated 1667, that plain copies were sold before the Great Fire; the copy carries a receipt dated 8 April 1667."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "djinn-1640",
+  "where": "intro:2",
+  "severity": "doubt",
+  "problem": "The ban on sema and devran is dated differently (TDV: AH 1077, i.e. July 1666–June 1667; one thesis: 1665); the intro states 1666 flatly while entry 32 gives the range.",
+  "fix": {
+   "text_replace": {
+    "old": "and in 1666 the lodges' rites of sema and devran were banned under Vani's influence.",
+    "new": "and in AH 1077 (1666–67; one study says 1665) the lodges' rites of sema and devran were banned under Vani's influence."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "djinn-1640",
+  "where": "image:0",
+  "severity": "style",
+  "problem": "Caption says Vani himself banned the rites; the chapter's own entries say the ban came under his influence.",
+  "fix": {
+   "text_replace": {
+    "old": "Mehmed IV was the sultan whose preacher, Vani Mehmed, banned the lodges' rites.",
+    "new": "Mehmed IV was the sultan under whose preacher, Vani Mehmed, the lodges' rites were banned."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "djinn-1640",
+  "where": "convergence:1",
+  "severity": "style",
+  "problem": "Overstatement: Evliya's book does not 'rest on' two Ashura dreams; his travels begin with them.",
+  "fix": {
+   "text_replace": {
+    "old": "Evliya's book rests on two Ashura dreams.",
+    "new": "Evliya's travels began with two Ashura dreams, his own and his father's."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "sabbatai-1665",
+  "where": "entry:0",
+  "severity": "error",
+  "problem": "9 Av 5386 converts to Saturday 1 August 1626 (Gregorian), the date most modern references give; the Jewish Encyclopedia's 23 July is not the Gregorian equivalent. date_iso must be Gregorian.",
+  "fix": {
+   "date_iso": "1626-08-01",
+   "date_display": "9 Av 5386 (1 August 1626); the Jewish Encyclopedia gives 23 July",
+   "source_note": "9 Av 5386 converted as 1 August 1626 (Gregorian), the date in most modern references; Jewish Encyclopedia (1906) gives 23 July 1626; Baruch of Arezzo in Halperin (2011). The date came to carry religious weight, so the record cannot be checked independently."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "sabbatai-1665",
+  "where": "calendar_note:0",
+  "severity": "style",
+  "problem": "The calendar note lists the other Hebrew conversions but not the birth date.",
+  "fix": {
+   "text_replace": {
+    "old": "17 Sivan 5425 = 31 May 1665;",
+    "new": "9 Av 5386 = 1 August 1626 (the Jewish Encyclopedia's 23 July does not match); 17 Sivan 5425 = 31 May 1665;"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "sabbatai-1665",
+  "where": "entry:30",
+  "severity": "error",
+  "problem": "The digest says more than the source: Loker states that the letter of 10 November 1666 is not quoted and gives no contents, so 'by now the subject was the apostasy' is invented.",
+  "fix": {
+   "text_replace": {
+    "old": "Oldenburg was still relaying reports about Sabbatai to Joseph Williamson, the under-secretary who ran the government's news network. By now the subject was the apostasy and its aftermath rather than a return to Zion. The letter's text is not quoted in the source used here.",
+    "new": "Oldenburg was still relaying reports about Sabbatai to Joseph Williamson, the under-secretary who ran the government's news network. Loker cites the letter, signed only with initials, but does not quote or summarise its contents, so what it said about the movement two months after the conversion is not known from the source used here."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "sabbatai-1665",
+  "where": "entry:14",
+  "severity": "style",
+  "problem": "The quoted words are confirmed in Loker (JHSE), citing Birch's Life of Boyle (1744) and Oldenburg's Correspondence III no. 493; confidence can be raised.",
+  "fix": {
+   "confidence": "verified"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "sabbatai-1665",
+  "where": "entry:2",
+  "severity": "style",
+  "problem": "The Shavuot vigil is held on the night that opens 6 Sivan, i.e. the evening of 19 May 1665 into 20 May (6 Sivan 5425 = Wednesday 20 May); 'Shavuot eve, 6 Sivan' is ambiguous.",
+  "fix": {
+   "date_display": "Night of Shavuot, 6 Sivan 5425 (night of 19–20 May 1665)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "sabbatai-1665",
+  "where": "entry:17",
+  "severity": "doubt",
+  "problem": "Sources name the prison differently: Scholem's 'fortress of Gallipoli', Wikipedia's 'castle prison at Abydos'. The digest names only Gallipoli.",
+  "fix": {
+   "text_replace": {
+    "old": "Sabbatai was moved to the fortress at Gallipoli on the Dardanelles,",
+    "new": "Sabbatai was moved to the fortress on the Dardanelles (called Gallipoli in some accounts, Abydos in others),"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "sabbatai-1665",
+  "where": "tie:6",
+  "severity": "doubt",
+  "problem": "Muddiman wrote the first numbers of the Oxford Gazette for Williamson in late 1665 but broke with him early in 1666 and wrote his newsletters thereafter from Secretary Sir William Morice's office; in 1666 Oldenburg and Muddiman were not in the same news office.",
+  "fix": {
+   "note": "Oldenburg sent news to Joseph Williamson's office, for which Muddiman had written the first numbers of the Oxford Gazette in late 1665; after their break early in 1666 Muddiman wrote his newsletters from Secretary Morice's office. Both were feeding the same London news network about Sabbatai."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "sabbatai-1665",
+  "where": "threads_out:3",
+  "severity": "doubt",
+  "problem": "The Sudan of 1881 was ruled by Khedival Egypt under nominal Ottoman sovereignty, not directly 'Ottoman-ruled'; the link is a thematic comparison and should say so accurately.",
+  "fix": {
+   "text_replace": {
+    "old": "were proclaimed the long-awaited redeemer of their tradition within Ottoman-ruled lands,",
+    "new": "were proclaimed the long-awaited redeemer of their tradition in lands under Ottoman sovereignty (the Sudan through Khedival Egypt),"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "sabbatai-1665",
+  "where": "threads_out:1",
+  "severity": "style",
+  "problem": "Vienna alone did not end Mehmed IV's reign; he was deposed in 1687 after further defeats in the war that followed.",
+  "fix": {
+   "text_replace": {
+    "old": "The defeat ended his reign in 1687.",
+    "new": "The war that followed the defeat ended his reign in 1687."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "handsome-lake-1799",
+  "where": "intro:2",
+  "severity": "error",
+  "problem": "The printed Code does not contradict Simmons on the number of messengers: in Parker's 1913 text three men appear and say 'there are four of us but the fourth is not here present', though the section calls them the four beings. The chapter's contrast (three in Simmons, four in the Code) misstates the Code.",
+  "fix": {
+   "text_replace": {
+    "old": "and the Code speaks of four beings and opens its story in May 1800 rather than June 1799.",
+    "new": "and the Code, which calls them the four beings, has three of them appear with the fourth absent, and opens its story in May 1800 rather than June 1799."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "handsome-lake-1799",
+  "where": "entry:4",
+  "severity": "error",
+  "problem": "In the Code three men appear, alike and middle-aged, carrying bows and huckleberry bushes, and say there are four but the fourth is absent. The digest says four beings bring the message and that 'the Code keeps four'. The claim that the strawberry juice is called a medicine was not seen in the text checked.",
+  "fix": {
+   "headline": "The Code's version: three of the four beings, and a strawberry thanksgiving",
+   "digest": "The recitation written down by Edward Cornplanter in 1903 tells the same awakening in its own sacred order. Three men appear, alike and middle-aged, carrying bows and bushes of huckleberries of every colour, and say there are four of them but the fourth is not present; the Code calls them the four beings. They tie the sick man's recovery to a thanksgiving offered whenever the strawberries ripen, and call on the people to repent of what they believe evil, strong drink among it. Simmons's 1799 journal also has three messengers, with the absent fourth mentioned on a later page, and in 1802 Handsome Lake told Washington of four angels."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "handsome-lake-1799",
+  "where": "claim:2",
+  "severity": "error",
+  "problem": "Same misstatement: in the Code three of the four beings appear, the fourth absent.",
+  "fix": {
+   "claim": "Three of the four beings appear, the fourth absent, bring the Creator's message and call for a strawberry thanksgiving; recited for a century, written 1903"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "handsome-lake-1799",
+  "where": "convergence:0",
+  "severity": "error",
+  "problem": "The convergence contrasts Simmons's three messengers with 'four beings' in the 1903 recitation; the Code also has three present and the fourth absent.",
+  "fix": {
+   "text_replace": {
+    "old": "the recitation written down in 1903 gives four beings and a strawberry thanksgiving.",
+    "new": "the recitation written down in 1903 likewise has three of the four beings appear, the fourth absent, and adds a strawberry thanksgiving."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "handsome-lake-1799",
+  "where": "entry:31",
+  "severity": "doubt",
+  "problem": "That 'Connudia' is Handsome Lake is an inference from Quaker usage, stated here as fact.",
+  "fix": {
+   "text_replace": {
+    "old": "Connudia, the Friends' spelling of Handsome Lake's name, came to arrange a council",
+    "new": "Connudia, a name taken here to be the Friends' spelling of Handsome Lake's, came to arrange a council"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "handsome-lake-1799",
+  "where": "eye:handsome-lake",
+  "severity": "doubt",
+  "problem": "The 'Connudia' identification is an inference and should be marked as such in the name field.",
+  "fix": {
+   "text_replace": {
+    "old": "'Connudia' in Quaker journals)",
+    "new": "probably the 'Connudia' of Halliday Jackson's 1806 journal)"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "handsome-lake-1799",
+  "where": "entry:40",
+  "severity": "doubt",
+  "problem": "The Newberry record gives the note 'Tonawanda August 18th 1852' and the name of Stephen Silver Smith, chief of the Seneca Nation, but does not say the papers 'first passed into his hands'.",
+  "fix": {
+   "text_replace": {
+    "old": "A later note on the manuscript, 'Tonawanda August 18th 1852', records that the papers first passed into the hands of the Seneca chief Stephen Silver Smith.",
+    "new": "The manuscript also bears the name of the Seneca chief Stephen Silver Smith and a later note, 'Tonawanda August 18th 1852'."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "handsome-lake-1799",
+  "where": "eye:jimmy-johnson",
+  "severity": "doubt",
+  "problem": "The Newberry dates (1774–1854) do not fit the 1845 manuscript's '69th year', which implies birth c. 1776–77; the two should be shown side by side.",
+  "fix": {
+   "life": "1774–1854 (Newberry Library dates; the 1845 manuscript's '69th year' implies c. 1777)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "handsome-lake-1799",
+  "where": "threads_out:2",
+  "severity": "style",
+  "problem": "The Jefferson Papers editorial note only cross-refers the 'Conference with Little Turtle, 4 Jan. 1802' (noting Jefferson wrote an address for that delegation but not for Handsome Lake's); 'set the two side by side, both pressing against the liquor trade' says more than the note.",
+  "fix": {
+   "text_replace": {
+    "old": "the Jefferson Papers editors set the two side by side, both pressing against the liquor trade.",
+    "new": "the Jefferson Papers editors cross-refer the two conferences. Both delegations raised the liquor trade with the government."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "handsome-lake-1799",
+  "where": "threads_out:0",
+  "severity": "style",
+  "problem": "Checked: Parley P. Pratt's autobiography records that the 1830 missionaries 'called on an Indian nation at or near Buffalo', identified by the Church History Department as Seneca. Link holds; no change.",
+  "fix": {
+   "note": "In autumn 1830 Oliver Cowdery, Parley P. Pratt and their companions, sent to carry the Book of Mormon to Native nations, called on 'an Indian nation at or near Buffalo', identified as Seneca: the Onöndowa'ga:' communities where the Gaiwiio was then being preached."
+  },
+  "confidence": "verified"
+ }
+]
