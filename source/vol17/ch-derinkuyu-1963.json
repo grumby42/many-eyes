@@ -1,0 +1,1385 @@
+{
+ "id": "derinkuyu-1963",
+ "title": "The Cities Below Cappadocia",
+ "short_title": "The Cities Below Cappadocia",
+ "subtitle": "Derinkuyu (Malakopi) and the underground cities of Cappadocia, from Xenophon's Armenian villages to the 1963 rediscovery and the Nevşehir find of 2014–15",
+ "span": "c. 400 BC – 2020",
+ "intro": [
+  "Beneath the towns of the Cappadocian plateau in central Anatolia lie rooms, stables, wine presses, chapels and wells, cut level below level into soft volcanic tuff and joined by narrow passages that could be sealed with rolling stone doors. The largest one open to visitors is under Derinkuyu, the Turkish town the Greek-speaking Orthodox inhabitants called Malakopi. It was rediscovered in 1963 when a resident altering his house broke through a wall and found a room behind it.",
+  "The cities are old, and the dated record about them is thin. That thinness is part of this chapter's subject. No text found for this chapter names Derinkuyu's underground city before the twentieth century. For the centuries when the refuges are thought to have grown, during the Arab–Byzantine wars of the seventh to tenth centuries, no surviving firsthand account was found of anyone hiding in them. What exists is a scattered set of outside glances: Xenophon's description of underground villages in Armenia (a comparison, not Cappadocia), a Byzantine historian's aside about Cappadocian 'troglodytes', and European travellers from 1712 onward who described the rock cones above and apparently never went below.",
+  "Most of the eyes in this chapter therefore are not diarists. They are chroniclers, travellers who wrote books after their journeys, a linguist, a treaty, an oral-history archive, state heritage records, a scholarly article and newspaper reports. Each is tagged by form. The nearest thing to a firsthand record of the cities in use comes from R. M. Dawkins, who went to Cappadocia in 1909–11 to record the villagers' Greek. He wrote down their name for the tunnels, katafygia ('refuges'), their tradition of hiding from Timur's raiders, and a recent case: in 1909 much of the village of Axo went underground on news of massacres at Adana.",
+  "In 1923 the Lausanne convention made the exchange of populations between Greece and Turkey compulsory and defined it by religion. The Orthodox of Malakopi and the neighbouring towns, Greek-speaking and Turkish-speaking alike, left for Greece, and their refuges fell silent. Muslim families from Greece were settled in many emptied towns of Anatolia. Both communities lost homes. This chapter does not take sides, and records what each source says.",
+  "After 1963 the story becomes administrative and dated: Kaymaklı opened in 1964, Derinkuyu in the mid-to-late 1960s (published sources disagree on the year), protection decrees followed, and in December 1985 UNESCO inscribed Göreme National Park and the Rock Sites of Cappadocia. In 2013–14 bulldozers clearing old houses in Nevşehir exposed another underground settlement, and the press filled with figures. The depth ledger below separates what was measured from what was estimated or repeated. Many figures for depth, levels and capacity at Derinkuyu are estimates, and some are not sourced at all."
+ ],
+ "calendar_note": "Dates before Christ use astronomical year numbering in the sortable field (401 BC = -0400), with the conventional form shown. Byzantine dates are Julian as historians cite them. Greece used the Julian calendar until February 1923 and Turkey the Rumi calendar until 1926, but the Lausanne instruments were dated in the Gregorian calendar, which is used here. Where only a year or a span of years is known, precision is given as 'year' or 'range'. Several 'summer' dates for Dawkins's journeys are set to July as a placeholder and marked approximate.",
+ "eyes": [
+  {
+   "id": "xenophon",
+   "name": "Xenophon of Athens",
+   "short": "Xenophon",
+   "life": "c. 430 – c. 354 BC",
+   "role": "Athenian soldier, about thirty, one of the elected commanders of the Ten Thousand on their retreat north from Mesopotamia",
+   "side": "Greek mercenary army (comparison only: Armenia, not Cappadocia)",
+   "where": "Mountain villages of Armenia, winter 401–400 BC; later wrote the account in exile at Scillus in the Peloponnese",
+   "lat": 39.6,
+   "lon": 42.0,
+   "waypoints": [
+    {
+     "lat": 33.1,
+     "lon": 44.1,
+     "label": "Cunaxa, Babylonia, 401 BC"
+    },
+    {
+     "lat": 39.6,
+     "lon": 42.0,
+     "label": "Snowbound Armenian villages, winter 401–400 BC (approximate position)"
+    },
+    {
+     "lat": 41.0,
+     "lon": 39.7,
+     "label": "Trapezus on the Black Sea, early 400 BC"
+    },
+    {
+     "lat": 37.62,
+     "lon": 21.65,
+     "label": "Scillus, where he later wrote"
+    }
+   ],
+   "vantage": 4,
+   "vantage_label": "far away in place and time: an outside comparison",
+   "form": "memoir (written later)",
+   "language": "Ancient Greek",
+   "authenticity": "The Anabasis survives in medieval manuscripts and is securely Xenophon's. It was written decades after the march, probably in the 370s BC. The English used here is H. G. Dakyns's translation (1890s), now on Project Gutenberg.",
+   "bio": "Xenophon helped lead about ten thousand Greek mercenaries home after their employer, the Persian prince Cyrus, was killed. His book is the oldest dated eyewitness description of people living in dug-out underground houses on the Anatolian plateau. The villages he saw were in Armenia, far east of Cappadocia. He is included as a labelled comparison, not as a witness to Derinkuyu.",
+   "sources": [
+    {
+     "title": "Anabasis, trans. H. G. Dakyns (Project Gutenberg #1170)",
+     "url": "https://gutenberg.org/cache/epub/1170/pg1170-images.html"
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "name": "Leo the Deacon",
+   "short": "Leo the Deacon",
+   "life": "c. 950 – after 992",
+   "role": "Byzantine palace cleric and historian, born at Kaloe in western Asia Minor; wrote after 992 about events of 959–976",
+   "side": "Byzantine Empire",
+   "where": "Constantinople (writing); his narrative follows the general Nikephoros Phokas into Cappadocia",
+   "lat": 41.008,
+   "lon": 28.98,
+   "waypoints": [
+    {
+     "lat": 41.008,
+     "lon": 28.98,
+     "label": "Constantinople"
+    },
+    {
+     "lat": 38.72,
+     "lon": 35.48,
+     "label": "Caesarea in Cappadocia, where Phokas mustered his army, 963"
+    }
+   ],
+   "vantage": 3,
+   "vantage_label": "Byzantine historian writing at a distance",
+   "form": "chronicle",
+   "language": "Medieval Greek",
+   "authenticity": "The History survives in a single main manuscript (Paris), edited in the Bonn corpus (1828). English translation by Alice-Mary Talbot and Denis F. Sullivan, Dumbarton Oaks, 2005; their notes are used here. Leo was not an eyewitness to the Cappadocian muster he describes.",
+   "bio": "Leo wrote a classicising history of the soldier-emperors Nikephoros II Phokas and John Tzimiskes, the men who pushed the Arab frontier back from Cappadocia. In passing he gives the only Byzantine description found for this chapter of Cappadocians as cave-dwellers. He names no underground city, and no Byzantine text found here mentions Malakopi's refuges.",
+   "sources": [
+    {
+     "title": "The History of Leo the Deacon, trans. Talbot and Sullivan (2005), PDF",
+     "url": "https://terpconnect.umd.edu/~sullivan/LeoTheDeacon.pdf"
+    },
+    {
+     "title": "Dumbarton Oaks publication page",
+     "url": "https://www.doaks.org/research/publications/books/the-history-of-leo-the-deacon-byzantine-military"
+    }
+   ]
+  },
+  {
+   "id": "lucas",
+   "name": "Paul Lucas",
+   "short": "Paul Lucas",
+   "life": "1664–1737",
+   "role": "French merchant-traveller and antiquities collector sent east by Louis XIV's government",
+   "side": "France",
+   "where": "Central Anatolia near the Kızılırmak (Halys) on his voyage of 1704–08; Paris (publishing)",
+   "lat": 38.715,
+   "lon": 34.847,
+   "waypoints": [
+    {
+     "lat": 38.715,
+     "lon": 34.847,
+     "label": "Near the Kızılırmak, Cappadocia, c. 1705"
+    },
+    {
+     "lat": 48.857,
+     "lon": 2.352,
+     "label": "Paris, published 1712"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "early European traveller on the surface",
+   "form": "memoir (written later)",
+   "language": "French",
+   "authenticity": "His travel book appeared in Paris in 1712. Sources differ on the year he passed through Cappadocia (1704 or 1705). The account is known for tall tales and is digested here, not quoted.",
+   "bio": "Lucas gave Western Europe its first printed picture of the Cappadocian rock cones, describing them as pyramid-shaped houses. He saw the rock-cut dwellings above ground. Nothing found here shows that he knew of the underground cities. His habit of seeing hooded monks in the rocks helped start a long European 'monastic' reading of the region.",
+   "sources": [
+    {
+     "title": "R. Ousterhout, 'The Cave Dwellers', Archaeology Odyssey (1998)",
+     "url": "https://library.biblicalarchaeology.org/article/the-cave-dwellers/"
+    },
+    {
+     "title": "Cornucopia, 'The Wild Wild East' (travellers to Cappadocia)",
+     "url": "https://cornucopia.net/magazine/articles/the-wild-wild-east"
+    }
+   ]
+  },
+  {
+   "id": "texier",
+   "name": "Charles Texier",
+   "short": "Texier",
+   "life": "1802–1871",
+   "role": "French architect and archaeologist on official missions to Asia Minor, 1833–37",
+   "side": "France",
+   "where": "Inland Anatolia including Ürgüp; Paris",
+   "lat": 38.632,
+   "lon": 34.912,
+   "waypoints": [
+    {
+     "lat": 38.632,
+     "lon": 34.912,
+     "label": "Ürgüp, 1830s"
+    },
+    {
+     "lat": 48.857,
+     "lon": 2.352,
+     "label": "Paris, published 1839 onward"
+    },
+    {
+     "lat": 51.507,
+     "lon": -0.128,
+     "label": "London, Byzantine Architecture, 1864"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "traveller-surveyor on the surface",
+   "form": "memoir (written later)",
+   "language": "French (and English, 1864)",
+   "authenticity": "Published survey volumes (Description de l'Asie Mineure, from 1839) and, with R. P. Pullan, Byzantine Architecture (London, 1864). The engraved views are known to be idealised.",
+   "bio": "Texier crossed inland Anatolia in the 1830s and produced some of the first measured drawings of Cappadocian rock-cut façades. His work belongs to the surface world of churches and cones. Like his predecessors, he records no underground city.",
+   "sources": [
+    {
+     "title": "Cornucopia, 'The Wild Wild East'",
+     "url": "https://cornucopia.net/magazine/articles/the-wild-wild-east"
+    },
+    {
+     "title": "First travellers to Cappadocia (summary)",
+     "url": "https://cappadociahotels.blogspot.com/2007/07/first-travelers.html"
+    }
+   ]
+  },
+  {
+   "id": "hamilton",
+   "name": "William John Hamilton",
+   "short": "Hamilton",
+   "life": "1805–1867",
+   "role": "English geologist, later president of the Geological Society, travelling in Asia Minor in the mid-1830s",
+   "side": "Britain",
+   "where": "Central Anatolia; London (publishing)",
+   "lat": 38.632,
+   "lon": 34.912,
+   "waypoints": [
+    {
+     "lat": 38.632,
+     "lon": 34.912,
+     "label": "Ürgüp district, mid-1830s"
+    },
+    {
+     "lat": 51.507,
+     "lon": -0.128,
+     "label": "London, John Murray, 1842"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "geologist-traveller on the surface",
+   "form": "memoir (written later)",
+   "language": "English",
+   "authenticity": "Researches in Asia Minor, Pontus and Armenia (London: John Murray, 1842, 2 vols). The full text could not be checked for this chapter, so no quotation is given.",
+   "bio": "Hamilton came to read the rocks: the volcanic tuff, the cones and the extinct volcanoes behind them. With W. F. Ainsworth, whose Travels and Researches also appeared in 1842, he gave English readers their first detailed, illustrated accounts of the region's rock-cut settlements. Neither book, as far as could be checked, describes the underground cities.",
+   "sources": [
+    {
+     "title": "Researches in Asia Minor (1842), catalogue record",
+     "url": "https://turkisharchaeonews.net/node/267"
+    },
+    {
+     "title": "W. F. Ainsworth, Travels and Researches in Asia Minor (1842), CUP reissue",
+     "url": "https://www.cambridge.org/core/books/travels-and-researches-in-asia-minor-mesopotamia-chaldea-and-armenia/FA73E0D94589FB787AA052FAA2E7A3E2"
+    }
+   ]
+  },
+  {
+   "id": "ramsay",
+   "name": "William Mitchell Ramsay",
+   "short": "Ramsay",
+   "life": "1851–1939",
+   "role": "Scottish classical scholar and epigrapher, professor at Aberdeen, travelling in Anatolia from 1880",
+   "side": "Britain",
+   "where": "Across Anatolia; Binbirkilise (with Gertrude Bell), 1907–09",
+   "lat": 37.39,
+   "lon": 33.38,
+   "waypoints": [
+    {
+     "lat": 57.15,
+     "lon": -2.1,
+     "label": "Aberdeen"
+    },
+    {
+     "lat": 37.39,
+     "lon": 33.38,
+     "label": "Binbirkilise, 1907–09"
+    }
+   ],
+   "vantage": 2,
+   "vantage_label": "scholar of the plateau, mapping roads and frontiers",
+   "form": "memoir (written later)",
+   "language": "English",
+   "authenticity": "The Historical Geography of Asia Minor (London, 1890) and, with Gertrude Bell, The Thousand and One Churches (1909). Both are scholarly books, not diaries.",
+   "bio": "Ramsay reconstructed the Roman and Byzantine road network of Asia Minor, including the frontier through which Arab armies raided Cappadocia. His interest was the surface: inscriptions, roads and churches. He gives the military context in which refuges made sense, not a description of any refuge.",
+   "sources": [
+    {
+     "title": "Cornucopia, 'The Wild Wild East'",
+     "url": "https://cornucopia.net/magazine/articles/the-wild-wild-east"
+    }
+   ]
+  },
+  {
+   "id": "jerphanion",
+   "name": "Guillaume de Jerphanion",
+   "short": "Jerphanion",
+   "life": "1877–1948",
+   "role": "French Jesuit priest, teacher at the mission school in Tokat, scholar of Byzantine art",
+   "side": "France / Jesuit mission in Anatolia",
+   "where": "Rock-cut churches of Göreme and the surrounding valleys, 1907–12",
+   "lat": 38.643,
+   "lon": 34.83,
+   "waypoints": [
+    {
+     "lat": 40.31,
+     "lon": 36.55,
+     "label": "Tokat mission"
+    },
+    {
+     "lat": 38.643,
+     "lon": 34.83,
+     "label": "Göreme valleys, expeditions from 1907"
+    },
+    {
+     "lat": 48.857,
+     "lon": 2.352,
+     "label": "Paris, publication 1925–42"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "field scholar among the painted churches",
+   "form": "notebook",
+   "language": "French",
+   "authenticity": "His field campaigns of 1907–12 fed the multi-volume corpus Une nouvelle province de l'art byzantin: les églises rupestres de Cappadoce (Paris, 1925–42), republished in 2007. Digested only.",
+   "bio": "Jerphanion made the first systematic record of Cappadocia's painted rock-cut churches. His corpus still underpins the UNESCO description of the region. He worked while Greek Orthodox and Turkish-speaking Orthodox villagers still lived among the monuments, before the 1923–24 exchange emptied those villages.",
+   "sources": [
+    {
+     "title": "Cornucopia, 'The Wild Wild East'",
+     "url": "https://cornucopia.net/magazine/articles/the-wild-wild-east"
+    },
+    {
+     "title": "UNEP-WCMC datasheet, Göreme (bibliography)",
+     "url": "https://www.thesalmons.org/lynn/wh-wcmc/Turkey%20-%20Goreme.pdf"
+    }
+   ]
+  },
+  {
+   "id": "dawkins",
+   "name": "Richard MacGillivray Dawkins",
+   "short": "Dawkins",
+   "life": "1871–1955",
+   "role": "Director of the British School at Athens (1906–14); dialect-collector among the Greek-speaking villages of Cappadocia",
+   "side": "Britain / British School at Athens",
+   "where": "Greek-speaking villages of Cappadocia, including Malakopi (Derinkuyu), Axo (Hasaköy) and Sinasos (Mustafapaşa), summers 1909–11",
+   "lat": 38.3736,
+   "lon": 34.7346,
+   "waypoints": [
+    {
+     "lat": 37.98,
+     "lon": 23.74,
+     "label": "British School at Athens"
+    },
+    {
+     "lat": 38.3736,
+     "lon": 34.7346,
+     "label": "Malakopi (Derinkuyu)"
+    },
+    {
+     "lat": 38.45,
+     "lon": 34.95,
+     "label": "Axo (Hasaköy), approximate"
+    },
+    {
+     "lat": 38.56,
+     "lon": 34.99,
+     "label": "Sinasos (Mustafapaşa)"
+    },
+    {
+     "lat": 52.205,
+     "lon": 0.119,
+     "label": "Cambridge, book published 1916"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "outside scholar living among the Greek-speaking villagers",
+   "form": "memoir (written later)",
+   "language": "English",
+   "authenticity": "Modern Greek in Asia Minor (Cambridge University Press, 1916), with a chapter by W. R. Halliday, built on three summer journeys of 1909, 1910 and 1911. Photographs from the journeys are in the British School at Athens archive. Pre-1929 English, so short quotation is allowed.",
+   "bio": "Dawkins went to record a dying form of Greek, not to explore tunnels. In doing so he wrote down what the villagers themselves said about the refuges under their houses: their name for them, their stories of hiding, and a recent case of a village going underground. His book is the nearest thing found to a firsthand record of the underground cities in use.",
+   "sources": [
+    {
+     "title": "BSA, 'Documenting Modern Greek Dialects: Dawkins and Halliday in Central Anatolia 1909–1911'",
+     "url": "https://www.bsa.ac.uk/?p=12561"
+    },
+    {
+     "title": "Classical Review notice of Modern Greek in Asia Minor (1916)",
+     "url": "https://www.cambridge.org/core/journals/classical-review/article/modern-greek-in-asia-minor-modern-greek-in-asia-minor-a-study-of-the-dialects-of-silli-cappadocia-and-pharasa-with-grammar-texts-translation-and-glossary-by-r-m-dawkins-ma-late-director-of-the-british-school-at-athens-with-a-chapter-on-the-subjectmatter-of-the-folktales-by-w-r-halliday-ba-blitt-cambridge-university-press/16AF59ADA90ABCA8B5D9745C4C802C9D"
+    },
+    {
+     "title": "Derinkuyu underground city (encyclopedia summary citing Dawkins 1916, pp. 16–17)",
+     "url": "https://www.wikiwand.com/en/Derinkuyu_underground_city"
+    }
+   ]
+  },
+  {
+   "id": "lausanne",
+   "name": "Eleftherios Venizelos and İsmet Pasha (İnönü), signatories at Lausanne",
+   "short": "Lausanne 1923",
+   "life": "Venizelos 1864–1936; İsmet 1884–1973",
+   "role": "Heads of the Greek and Turkish delegations at the Lausanne conference; with D. Caclamanos and Dr Rıza Nur they signed the exchange convention",
+   "side": "Greece and the Ankara government of Turkey",
+   "where": "Lausanne, Switzerland",
+   "lat": 46.52,
+   "lon": 6.63,
+   "vantage": 4,
+   "vantage_label": "diplomats deciding the fate of villages they never saw",
+   "form": "official record",
+   "language": "French (official), English translation",
+   "authenticity": "The Convention Concerning the Exchange of Greek and Turkish Populations, signed 30 January 1923, is an official treaty text; the English version is published by the Turkish Ministry of Foreign Affairs and on Wikisource.",
+   "bio": "The convention made the exchange compulsory and defined it by religion, not language. It therefore swept up the Cappadocian Orthodox, whether they spoke Greek like the people of Malakopi or Turkish like the Karamanlides. Muslims of Greece were exchanged in the other direction under the same text.",
+   "sources": [
+    {
+     "title": "Convention text (Turkish MFA)",
+     "url": "https://www.mfa.gov.tr/lausanne-peace-treaty-vi_-convention-concerning-the-exchange-of-greek-and-turkish-populations-signed-at-lausanne_.en.mfa"
+    },
+    {
+     "title": "Convention text (Wikisource)",
+     "url": "https://en.wikisource.org/wiki/Convention_Concerning_the_Exchange_of_Greek_and_Turkish_Populations"
+    }
+   ]
+  },
+  {
+   "id": "cams",
+   "name": "Centre for Asia Minor Studies (founded by Melpo Merlier)",
+   "short": "Asia Minor Ctr",
+   "life": "founded 1930",
+   "role": "Athens research centre that recorded the testimony of refugees from Asia Minor, including Cappadocia",
+   "side": "Greek refugees from Anatolia",
+   "where": "Athens; interviews with refugees across Greece",
+   "lat": 37.975,
+   "lon": 23.735,
+   "vantage": 3,
+   "vantage_label": "refugees remembering, decades later",
+   "form": "oral history (recorded later)",
+   "language": "Greek",
+   "authenticity": "The Centre's Oral Tradition Archive holds refugee testimonies; a selection on the exodus from central and southern Asia Minor was published as Η Έξοδος, vol. B (1982). The testimonies were recorded years after the events and are digested in general terms only; individual informants are not named here.",
+   "bio": "The refugees' own words about leaving Cappadocia survive mainly as interviews recorded long afterwards. They are memory, not diary. Even so, they are the main record of how the Orthodox of the Cappadocian towns experienced their departure.",
+   "sources": [
+    {
+     "title": "G. Giannakopoulos, bibliographic essay on Asia Minor refugees, Bulletin of the Centre for Asia Minor Studies 9 (1992)",
+     "url": "https://ejournals.epublishing.ekt.gr/index.php/deltiokms/article/download/2521/2286"
+    }
+   ]
+  },
+  {
+   "id": "householder",
+   "name": "A Derinkuyu householder (name not recorded in the sources consulted)",
+   "short": "The householder",
+   "life": "unknown",
+   "role": "Resident of Derinkuyu who, while altering his house in 1963, broke through a wall into a hidden room",
+   "side": "Turkish townspeople of Derinkuyu",
+   "where": "His house in Derinkuyu, above the underground city",
+   "lat": 38.3736,
+   "lon": 34.7346,
+   "vantage": 0,
+   "vantage_label": "the man whose wall opened onto the city",
+   "form": "later accounts (no firsthand record found)",
+   "language": "Turkish",
+   "authenticity": "Every account consulted (Turkish encyclopedia, scholarly article, popular press) gives the year 1963 and the broken wall. None names him or gives a month. No firsthand statement by him was found.",
+   "bio": "The modern history of the underground city begins with an ordinary renovation. The householder stands for the Muslim Turkish families who had lived in Derinkuyu since the exchange, and in some cases long before. Their cellars and stables already reached into the old rock-cut spaces.",
+   "sources": [
+    {
+     "title": "Küre Ansiklopedi, 'Derinkuyu Yeraltı Şehri'",
+     "url": "https://kureansiklopedi.com/tr/detay/derinkuyu-yeralti-sehri-e7e55"
+    },
+    {
+     "title": "History.com, Derinkuyu (2026)",
+     "url": "https://www.history.com/articles/derinkuyu-turkey-underground-city"
+    }
+   ]
+  },
+  {
+   "id": "ministry",
+   "name": "Turkish heritage authorities (Ministry of Culture and Tourism; General Directorate of Antiquities and Museums)",
+   "short": "Ministry",
+   "life": "",
+   "role": "State bodies that opened the underground cities to visitors, protected the area and prepared the World Heritage nomination",
+   "side": "Republic of Turkey",
+   "where": "Ankara; Nevşehir province",
+   "lat": 39.93,
+   "lon": 32.86,
+   "waypoints": [
+    {
+     "lat": 38.46,
+     "lon": 34.7514,
+     "label": "Kaymaklı, opened 1964"
+    },
+    {
+     "lat": 38.3736,
+     "lon": 34.7346,
+     "label": "Derinkuyu, opened mid-to-late 1960s"
+    },
+    {
+     "lat": 48.85,
+     "lon": 2.306,
+     "label": "UNESCO, Paris, December 1985"
+    }
+   ],
+   "vantage": 2,
+   "vantage_label": "the state that opened, protected and nominated the sites",
+   "form": "official record",
+   "language": "Turkish",
+   "authenticity": "Ministry museum pages, the UNEP-WCMC datasheet (which cites the 1985 nomination by the General Directorate of Antiquities and Museums) and the UNESCO decision record. The Ministry's own founding-date records for Derinkuyu could not be located; published opening years disagree.",
+   "bio": "Turkish authorities turned a chance find into a visitor site within a few years, then folded the underground cities into the protected landscape of Göreme. This administrative record is dated and specific where the ancient record is not.",
+   "sources": [
+    {
+     "title": "Turkish Museums: Nevşehir Kaymaklı Underground City",
+     "url": "https://turkishmuseums.kprod.kultur.gov.tr/museum/detail/2207-nevsehir-kaymakli-underground-city/2207/4"
+    },
+    {
+     "title": "UNESCO decision 9 COM X.A (1985)",
+     "url": "https://whc.unesco.org/en/decisions/3865"
+    },
+    {
+     "title": "UNEP-WCMC datasheet: Göreme National Park",
+     "url": "https://www.thesalmons.org/lynn/wh-wcmc/Turkey%20-%20Goreme.pdf"
+    }
+   ]
+  },
+  {
+   "id": "kocalar",
+   "name": "Aziz Cumhur Kocalar",
+   "short": "Kocalar",
+   "life": "living",
+   "role": "Lecturer at Niğde Ömer Halisdemir University; author of a 2018 study of conservation problems at Derinkuyu and Kaymaklı",
+   "side": "Turkish academic heritage research",
+   "where": "Niğde, near the underground cities",
+   "lat": 37.97,
+   "lon": 34.68,
+   "vantage": 2,
+   "vantage_label": "regional scholar weighing the figures",
+   "form": "report",
+   "language": "Turkish",
+   "authenticity": "Journal of Awareness 3/3 (July 2018), pp. 25–46, DOI 10.26809/joa.2018342290. A published article, digested only.",
+   "bio": "Kocalar's article brings the published numbers for Derinkuyu and Kaymaklı together and notes where they come from. It also shows how often capacity claims rest on web sources rather than evidence. It is included as a check on the measurements every visitor hears.",
+   "sources": [
+    {
+     "title": "Kocalar 2018 (DergiPark PDF)",
+     "url": "https://dergipark.org.tr/en/download/article-file/656823"
+    }
+   ]
+  },
+  {
+   "id": "unver",
+   "name": "Hasan Ünver",
+   "short": "Hasan Ünver",
+   "life": "living",
+   "role": "Mayor of Nevşehir during the discovery and excavation of the underground settlement beneath the town's castle",
+   "side": "Nevşehir municipality",
+   "where": "Nevşehir castle district",
+   "lat": 38.6247,
+   "lon": 34.7128,
+   "vantage": 0,
+   "vantage_label": "mayor at the new find",
+   "form": "press statements",
+   "language": "Turkish (reported in English)",
+   "authenticity": "Statements reported by Hürriyet Daily News (2014, 2018) and National Geographic (2015). Press reports, not firsthand writing; the figures are the speakers' estimates.",
+   "bio": "Ünver took charge of a find made during a state housing project that had demolished about 1,500 buildings. He promoted the site as one of the largest of its kind. His statements show a 21st-century underground city emerging through press releases, surveys and archive searches.",
+   "sources": [
+    {
+     "title": "Hürriyet Daily News, 28 Dec 2014",
+     "url": "https://www.hurriyetdailynews.com/massive-ancient-underground-city-discovered-in-turkeys-nevsehir--76196"
+    },
+    {
+     "title": "National Geographic, 26 Mar 2015",
+     "url": "https://www.nationalgeographic.com/news/2015/03/150325-underground-city-cappadocia-turkey-archaeology/"
+    },
+    {
+     "title": "Hürriyet Daily News, 17 Mar 2018",
+     "url": "https://hurriyetdailynews.com/underground-city-in-nevsehir-to-partially-open-to-tourism-in-july-128866"
+    }
+   ]
+  }
+ ],
+ "entries": [
+  {
+   "date_iso": "-0400",
+   "date_display": "Winter 401–400 BC",
+   "precision": "year",
+   "eye": "xenophon",
+   "place": "Villages in the Armenian highlands",
+   "headline": "A comparison from Armenia: villages dug into the ground",
+   "digest": "Snowbound and starving, the Greek army reaches villages where the houses are dug into the earth. People climb down ladders through a narrow mouth, and animals go in by a sloping passage of their own. Below are goats, sheep, cattle and poultry, stores of wheat, barley and pulses, and barley-beer drunk through reeds. This is Armenia, far east of Cappadocia, and is given only as the oldest dated eyewitness picture of underground living on the plateau.",
+   "quote": "underground structures with an aperture like the mouth of a well",
+   "confidence": "verified",
+   "source_note": "Anabasis IV.5.25–27, trans. H. G. Dakyns (Project Gutenberg #1170). Year of the march: 401–400 BC."
+  },
+  {
+   "date_iso": "-0369",
+   "date_display": "c. 370 BC",
+   "precision": "year",
+   "eye": "xenophon",
+   "place": "Scillus, near Olympia",
+   "headline": "Writing the retreat down, a generation later",
+   "digest": "In exile on his estate near Olympia, Xenophon writes his account of the march. The underground villages appear as a practical detail: where the army found food and shelter. Nothing in the Anabasis describes Cappadocia's refuges, and the work cannot be used to date Derinkuyu. Later popular accounts sometimes claim otherwise.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Composition date is a scholarly estimate (370s BC). Wikiwand 'Malakopea' cites Xenophon for c. 370 BCE as general background only."
+  },
+  {
+   "date_iso": "0963",
+   "date_display": "Spring 963 (narrated after 992)",
+   "precision": "year",
+   "eye": "leo",
+   "place": "Cappadocia; written in Constantinople",
+   "headline": "'Troglodytes': the Byzantine historian's aside on Cappadocia",
+   "digest": "Leo describes the general Nikephoros Phokas crossing into Asia, making his headquarters in Cappadocia and drilling his troops while the rest of the army gathered. He explains that the Cappadocians were once called troglodytes because they went into holes, clefts and burrows to live. His translators note that the tenth-century Arab geographer Ibn Hawqal describes the region's cave-dwellers in the same way. Neither source names an underground city.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Leo the Deacon, History III.1, trans. Talbot and Sullivan (2005), with notes 2–3 (citing Ibn Hawqal, Configuration de la terre, trans. Kramers and Wiet, 1:194–95). The Ibn Hawqal passage itself was not checked."
+  },
+  {
+   "date_iso": "0964",
+   "date_display": "Winter 964–965",
+   "precision": "year",
+   "eye": "leo",
+   "place": "Cappadocia",
+   "headline": "The army winters in Cappadocia between frontier campaigns",
+   "digest": "Leo has Nikephoros, now emperor, wintering his forces in Cappadocia before campaigning against the Arab cities of Cilicia. For three centuries Cappadocia had been the raiding ground of the Arab–Byzantine frontier, the period to which the expansion of the refuges is usually dated. No surviving firsthand account found describes villagers taking shelter at Derinkuyu or Kaymaklı in these wars.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Leo the Deacon, History IV.1 (Talbot and Sullivan 2005, introduction). The dating of the refuges to the Arab wars rests on archaeology and later scholarship, not on any text found here."
+  },
+  {
+   "date_iso": "1712",
+   "date_display": "1712 (journey c. 1705)",
+   "precision": "year",
+   "eye": "lucas",
+   "place": "Paris; earlier near the Kızılırmak",
+   "headline": "Pyramid houses and stone monks by the Red River",
+   "digest": "Lucas's travel book reports cone-shaped 'pyramid' dwellings carved into the rock near the Kızılırmak, and figures in the rocks that he took for hooded monks and the Virgin and Child. He adds local tales of a monster whose laugh lured travellers away. Europe's first printed view of Cappadocia was a picture of the surface. The underground cities do not appear.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Ousterhout, Archaeology Odyssey (1998); Cornucopia, 'The Wild Wild East'. Visit year given as 1704 or 1705 in different summaries; book published 1712."
+  },
+  {
+   "date_iso": "1833",
+   "date_display": "1833–1837",
+   "precision": "range",
+   "eye": "texier",
+   "place": "Inland Anatolia, including Ürgüp",
+   "headline": "A French survey mission crosses the plateau",
+   "digest": "Texier spends four years crossing inland Anatolia on an official French mission, drawing and measuring monuments. At Ürgüp he records rock-cut façades. His wonder at the landscape becomes a stock phrase in later guidebooks. Everything he drew was cut into the cliffs and cones above ground.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Cornucopia (travels 1833–37); cappadociahotels summary of travellers."
+  },
+  {
+   "date_iso": "1839",
+   "date_display": "1839",
+   "precision": "year",
+   "eye": "texier",
+   "place": "Paris",
+   "headline": "The first illustrated survey of the region appears",
+   "digest": "The first volume of Texier's illustrated survey of Asia Minor is published. Its plates fix the European image of Cappadocia as a land of carved façades and cones. Later scholars note that his views are idealised, tidied into classical order.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Cornucopia, 'The Wild Wild East' (first illustrated account 1839; Byzantine Architecture with Pullan, 1864)."
+  },
+  {
+   "date_iso": "1842",
+   "date_display": "1842",
+   "precision": "year",
+   "eye": "hamilton",
+   "place": "London (John Murray)",
+   "headline": "Two English books in one year read Cappadocia's rocks",
+   "digest": "Hamilton publishes his Researches, the geologist's account of travels in the mid-1830s, with descriptions of the volcanic tuff and the settlements cut into it. The same year W. F. Ainsworth publishes his own Travels and Researches, including an illustration of a Cappadocian balancing rock. Summaries record Ainsworth losing himself among cones shaped like animals, and Hamilton saying no words could do the scenery justice. Neither, as far as could be checked, describes the underground refuges.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Researches in Asia Minor, Pontus and Armenia (Murray, 1842) catalogue record; Ainsworth (1842, journey 1838–40); Cornucopia; cappadociahotels summary. Full texts not checked."
+  },
+  {
+   "date_iso": "1864",
+   "date_display": "1864",
+   "precision": "year",
+   "eye": "texier",
+   "place": "London",
+   "headline": "Byzantine Architecture: an idealised Ürgüp façade",
+   "digest": "With the architect R. P. Pullan, Texier publishes Byzantine Architecture in London. It includes a view of a rock-carved façade at Ürgüp that later scholars judge idealised. English readers meet Cappadocia as a gallery of carved fronts. What lay underneath was still unknown to them.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Cornucopia, 'The Wild Wild East'."
+  },
+  {
+   "date_iso": "1890",
+   "date_display": "1890",
+   "precision": "year",
+   "eye": "ramsay",
+   "place": "Aberdeen / London",
+   "headline": "Mapping the roads the raiders took",
+   "digest": "Ramsay's Historical Geography of Asia Minor reconstructs the cities, bishoprics and roads of Roman and Byzantine Anatolia from inscriptions and texts. It gives the frontier and road setting for the Arab invasions that later scholars link to the refuges. Its subject is the map, not the ground beneath the villages.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Cornucopia (publication 1890). Characterisation of contents from the book's subject; no passage on underground refuges was checked."
+  },
+  {
+   "date_iso": "1907",
+   "date_display": "1907",
+   "precision": "year",
+   "eye": "jerphanion",
+   "place": "Göreme valleys",
+   "headline": "A Jesuit from Tokat begins recording the painted churches",
+   "digest": "Jerphanion makes his first expedition to the rock-cut churches of Cappadocia, beginning a survey that runs to 1912. He measures, photographs and transcribes inscriptions in chapels still known to local Orthodox and Muslim villagers. His work concerns the painted churches above ground.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Cornucopia, 'The Wild Wild East' (first expedition 1907); cappadociahotels summary (research 1907–12)."
+  },
+  {
+   "date_iso": "1909",
+   "date_display": "1909",
+   "precision": "year",
+   "eye": "ramsay",
+   "place": "Binbirkilise, Lycaonia (south-west of Cappadocia); London",
+   "headline": "The Thousand and One Churches, with Gertrude Bell",
+   "digest": "Ramsay and Gertrude Bell publish their study of the ruined Byzantine settlement of Binbirkilise, based on their work there from 1907 and Bell's photographs. It lies outside Cappadocia and records stone churches above ground. It is included because it was published in the year Dawkins began listening to Cappadocian villagers, and it shows where British scholarly attention lay.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Cornucopia, 'The Wild Wild East' (Ramsay–Bell, Binbirkilise 1907–09; book 1909)."
+  },
+  {
+   "date_iso": "1909-04",
+   "date_display": "April 1909",
+   "precision": "month",
+   "eye": "dawkins",
+   "place": "Axo (Hasaköy)",
+   "headline": "News of the Adana massacres sends Axo underground",
+   "digest": "In April 1909 news reached Cappadocia of the killings of Armenians at Adana. Dawkins later recorded that much of Axo's Christian population went down into the old chambers beneath the village for safety. This is the clearest dated report found of a Cappadocian community using its underground refuges. It reached Dawkins as the villagers' own account, not as his eyewitness observation.",
+   "quote": "took refuge in these underground chambers",
+   "confidence": "approx",
+   "source_note": "Dawkins, Modern Greek in Asia Minor (1916), as quoted in the Derinkuyu and Malakopea encyclopedia summaries. Month from the date of the Adana massacres; Dawkins's exact wording on timing not checked."
+  },
+  {
+   "date_iso": "1909-07",
+   "date_display": "Summer 1909",
+   "precision": "month",
+   "eye": "dawkins",
+   "place": "Greek-speaking villages of Cappadocia",
+   "headline": "First summer among the Greek-speaking villages",
+   "digest": "Dawkins makes the first of three summer journeys to record the Greek spoken in the Cappadocian villages. The places on his list include Malakopi, today's Derinkuyu, beside Axo, Sinasos, Fertek, Andaval and others. He is collecting grammar and folk tales from people whose language had grown apart from that of Greece over centuries.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Dawkins 1916 introduction (summers of 1909, 1910, 1911), via Greek translation on eclass.uoa.gr; BSA archive story (village list). Month approximate."
+  },
+  {
+   "date_iso": "1910-07",
+   "date_display": "Summer 1910",
+   "precision": "month",
+   "eye": "dawkins",
+   "place": "Cappadocia",
+   "headline": "Second season: the dialects village by village",
+   "digest": "A second summer of collecting. Dawkins's method is to sit with villagers and write down stories and word-forms. Which villages he visited in which summer could not be established here. The record from these seasons became the main description of Cappadocian Greek before its speakers left in 1924.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Dawkins 1916 introduction (three summer journeys); Malakopea summary gives 1910–11 for his stay in the towns."
+  },
+  {
+   "date_iso": "1911-07",
+   "date_display": "Summer 1911",
+   "precision": "month",
+   "eye": "dawkins",
+   "place": "Axo and other villages",
+   "headline": "With Halliday: a wedding at Axo, and the rock houses of Matchan",
+   "digest": "The classicist W. R. Halliday joins Dawkins after a season's digging on Melos. At Axo the two watch a village wedding, which Halliday later wrote up for the journal Folklore. Their photographs show Axo's houses and church and the rock-cut dwellings of Matchan, today's Göreme, a record of these villages a decade before their Orthodox inhabitants left.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "BSA archive story 'Documenting Modern Greek Dialects' (Halliday joined in 1911; SPHS photographs of Axo, Matchan)."
+  },
+  {
+   "date_iso": "1916",
+   "date_display": "1916",
+   "precision": "year",
+   "eye": "dawkins",
+   "place": "Cambridge (Cambridge University Press)",
+   "headline": "The villagers' word for the tunnels: katafygia, 'refuges'",
+   "digest": "Modern Greek in Asia Minor is published. In the introduction Dawkins notes that the Greek villagers called the underground chambers καταφύγια, refuges. He records a tradition from Timur's invasion around 1400 of a raider's captain killed by an arrow shot through a doorway. He treats the tunnels as part of village memory and practice, not as ruins.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Dawkins 1916, pp. 16–17, as cited in the Derinkuyu encyclopedia summary; Cambridge review notice confirms publication. Pages not seen directly."
+  },
+  {
+   "date_iso": "1923-01-30",
+   "date_display": "Tuesday 30 January 1923",
+   "precision": "day",
+   "eye": "lausanne",
+   "place": "Lausanne",
+   "headline": "A compulsory exchange defined by religion",
+   "digest": "Greek and Turkish delegates sign the convention for a compulsory exchange of Orthodox Christians in Turkey and Muslims in Greece. Only the Greeks of Constantinople and the Muslims of Western Thrace are exempted. Language does not count, so the Greek-speaking people of Malakopi and the Turkish-speaking Orthodox of Cappadocia are both included. A Mixed Commission with neutral members is to oversee the transfer.",
+   "quote": "there shall take place a compulsory exchange of Turkish nationals",
+   "confidence": "verified",
+   "source_note": "Convention Concerning the Exchange of Greek and Turkish Populations, Arts. 1, 2, 11 (Turkish MFA English text); Koç University exchange project page."
+  },
+  {
+   "date_iso": "1923-05-01",
+   "date_display": "1 May 1923",
+   "precision": "day",
+   "eye": "lausanne",
+   "place": "Greece and Turkey",
+   "headline": "The date fixed for the exchange to begin",
+   "digest": "Article 1 makes 1 May 1923 the start of the exchange. Inland communities far from the coast, such as those of Cappadocia, did not leave at once. The commission's procedures for valuing and recording property took time.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Convention, Art. 1 (Turkish MFA text). Pace of departures inland: general; see the 1924 entry."
+  },
+  {
+   "date_iso": "1923-07-24",
+   "date_display": "24 July 1923",
+   "precision": "day",
+   "eye": "lausanne",
+   "place": "Lausanne",
+   "headline": "The peace treaty seals the settlement",
+   "digest": "The Treaty of Lausanne between Turkey and the Allied powers, including Greece, is signed, and the exchange convention takes its place in the wider peace. Around two million people were moved in all under the exchange, most of them refugees since 1912.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Koç University population-exchange page (treaty July 1923; about two million people)."
+  },
+  {
+   "date_iso": "1924",
+   "date_display": "1924",
+   "precision": "year",
+   "eye": "cams",
+   "place": "Cappadocian towns to the ports and on to Greece",
+   "headline": "The Orthodox of the Cappadocian towns depart",
+   "digest": "The Orthodox of Malakopi, Axo, Sinasos and the other towns leave for Greece, and the refuges beneath their houses are abandoned. No surviving firsthand account found in this research records the day Malakopi's people left. Their departure is known from later refugee testimony and general histories. Muslim exchangees from Greece were settled in many of the emptied Anatolian towns.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Malakopea and Derinkuyu encyclopedia summaries (exchange 1923, tunnels then abandoned); year of departure from the interior is the standard dating, not checked against a primary record."
+  },
+  {
+   "date_iso": "1925",
+   "date_display": "1925",
+   "precision": "year",
+   "eye": "jerphanion",
+   "place": "Paris",
+   "headline": "The corpus of the rock churches begins to appear",
+   "digest": "The first part of Jerphanion's Une nouvelle province de l'art byzantin is published. By then the Orthodox villagers who had guided and watched him had left in the exchange. The painted churches of Göreme enter scholarship as monuments of an emptied landscape.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "UNEP-WCMC datasheet bibliography (Jerphanion 1925–1942)."
+  },
+  {
+   "date_iso": "1930",
+   "date_display": "1930",
+   "precision": "year",
+   "eye": "cams",
+   "place": "Athens",
+   "headline": "Melpo Merlier begins recording the refugees",
+   "digest": "In Athens, the musicologist Melpo Merlier starts the archive that becomes the Centre for Asia Minor Studies. Its researchers interview refugees about the places they left: houses, churches, festivals, and in Cappadocia the underground refuges. The interviews make a deliberate record of memory, not a diary.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Founding year from the Centre's standard history; not re-checked in a source fetched for this chapter."
+  },
+  {
+   "date_iso": "1942",
+   "date_display": "1942",
+   "precision": "year",
+   "eye": "jerphanion",
+   "place": "Paris",
+   "headline": "The last volume of the Cappadocian corpus",
+   "digest": "Jerphanion completes the publication of his Cappadocian survey, thirty-five years after his first expedition. It remains the base reference for the churches. In 2007 it was republished, and it is cited in the World Heritage documentation.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "UNEP-WCMC datasheet bibliography (1925–1942; republished 2007)."
+  },
+  {
+   "date_iso": "1963",
+   "date_display": "1963",
+   "precision": "year",
+   "eye": "householder",
+   "place": "Derinkuyu",
+   "headline": "A wall comes down, and a room opens behind it",
+   "digest": "Altering his house, a Derinkuyu resident breaks through a wall and finds a space behind it. More rooms follow, then passages leading down. Every source consulted agrees on the year. None found gives his name, the month or his own words, and no firsthand account of the moment has been found.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Küre Ansiklopedi ('1963 yılında… tesadüfen'); Kocalar 2018; showcaves.com; History.com (2026)."
+  },
+  {
+   "date_iso": "1964",
+   "date_display": "1964",
+   "precision": "year",
+   "eye": "ministry",
+   "place": "Kaymaklı",
+   "headline": "Kaymaklı, the neighbouring underground city, opens to visitors",
+   "digest": "Ten kilometres north of Derinkuyu, the Kaymaklı underground city opens to the public. Four of its eight levels are lit for visitors. Kaymaklı's opening, a year after the Derinkuyu find, shows the region's cities entering tourism together.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Turkish Museums (Ministry) page: 'opened to the public in 1964'; showcaves.com Kaymaklı."
+  },
+  {
+   "date_iso": "1965",
+   "date_display": "1965–1969 (sources disagree)",
+   "precision": "range",
+   "eye": "ministry",
+   "place": "Derinkuyu",
+   "headline": "Derinkuyu opens to visitors, in a year the sources dispute",
+   "digest": "Cleared and lit, part of the Derinkuyu underground city opens to visitors. Many popular accounts give 1965. A Turkish encyclopedia and a 2018 scholarly article give 1967, and other summaries give 1969. No Ministry record settling the year was found. The opened part is variously put at about a tenth to about half of the whole.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "1965: popular accounts (task brief); 1967: Küre Ansiklopedi and Kocalar 2018; 1969: showcaves.com and Wikipedia summary."
+  },
+  {
+   "date_iso": "1976",
+   "date_display": "1976",
+   "precision": "year",
+   "eye": "ministry",
+   "place": "Göreme area",
+   "headline": "First legal protection for the rock landscape",
+   "digest": "A decree (A-69) gives the Göreme area its first protection, followed in 1983 by the national antiquities law, Act 2863. The underground cities come under a growing body of heritage law.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "UNEP-WCMC datasheet, Göreme National Park."
+  },
+  {
+   "date_iso": "1982",
+   "date_display": "1982",
+   "precision": "year",
+   "eye": "cams",
+   "place": "Athens",
+   "headline": "The refugees' 'Exodus' testimonies are published",
+   "digest": "The Centre publishes the second volume of Η Έξοδος (The Exodus), testimonies of refugees from central and southern Asia Minor, the region that includes Cappadocia. These are the closest thing to the departing villagers' own voices. They were recorded decades after 1924 and must be read as memory.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Giannakopoulos, Bulletin of the Centre for Asia Minor Studies 9 (1992): Exodus vol. A 1980, vol. B 1982."
+  },
+  {
+   "date_iso": "1985",
+   "date_display": "1985",
+   "precision": "year",
+   "eye": "ministry",
+   "place": "Ankara",
+   "headline": "The nomination dossier names the underground cities",
+   "digest": "The General Directorate of Antiquities and Museums submits the Göreme Historic National Park nomination. The site description includes Derinkuyu and Kaymaklı as networks of tunnels and chambers dug as refuges and enlarged into multi-storey underground settlements from the seventh century onward.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "UNEP-WCMC datasheet (bibliography: General Directorate of Antiquities and Museums, 1985, nomination; description of the underground cities)."
+  },
+  {
+   "date_iso": "1985-12",
+   "date_display": "December 1985",
+   "precision": "month",
+   "eye": "ministry",
+   "place": "World Heritage Committee, 9th session",
+   "headline": "Inscribed on the World Heritage List",
+   "digest": "The World Heritage Committee inscribes 'Göreme National Park and the Rock Sites of Cappadocia' under three cultural criteria and one natural one. It encourages Turkey to complete the legal steps for the national park. Derinkuyu and Kaymaklı are among the component rock sites.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "UNESCO decision 9 COM X.A (1985); UNEP-WCMC datasheet (criteria i, ii, v, vii). Session month from the Committee's calendar."
+  },
+  {
+   "date_iso": "1986",
+   "date_display": "1986",
+   "precision": "year",
+   "eye": "ministry",
+   "place": "Göreme",
+   "headline": "The historical national park is created",
+   "digest": "As UNESCO had asked, Göreme becomes a Historical National Park under National Parks Law 2873. The legal framework now covers both the painted churches Jerphanion recorded and the underground cities found since 1963.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "UNEP-WCMC datasheet."
+  },
+  {
+   "date_iso": "2013",
+   "date_display": "2013",
+   "precision": "year",
+   "eye": "unver",
+   "place": "Nevşehir castle district",
+   "headline": "Bulldozers in Nevşehir uncover galleries",
+   "digest": "A state housing-renewal project around Nevşehir's castle, begun in 2012, demolishes about 1,500 buildings. In 2013, earthmoving for the new construction exposes the first galleries. The area is registered with the regional heritage board and construction is halted. Residents had long used parts of the caves as cellars.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Hürriyet Daily News, 28 Dec 2014 (project from 2012; galleries 2013); National Geographic 2015; showcaves.com Nevşehir (cellars)."
+  },
+  {
+   "date_iso": "2014-12-28",
+   "date_display": "28 December 2014",
+   "precision": "day",
+   "eye": "unver",
+   "place": "Ankara and Nevşehir",
+   "headline": "'Not a known underground city': the find is announced",
+   "digest": "TOKİ's head, Mehmet Ergün Turan, tells the press that the city is a new discovery. Mayor Ünver says it lies under 45 of the project's 75 hectares, with escape galleries and hidden churches. Tunnel passages of about seven kilometres are mentioned, and the city is described as perhaps 5,000 years old. These are claims at announcement, not findings.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Hürriyet Daily News, Erdinç Çelikkan, 28 Dec 2014."
+  },
+  {
+   "date_iso": "2015-03-26",
+   "date_display": "26 March 2015",
+   "precision": "day",
+   "eye": "unver",
+   "place": "Nevşehir",
+   "headline": "Surveys suggest a city larger than Derinkuyu",
+   "digest": "Ünver and Murat Gülyaz, director of the Nevşehir Museum, describe what the geophysicists measured. Thirty-three resistivity and seismic readings suggest the complex may cover about 460,000 m² (about 5 million sq ft), with corridors perhaps 113 m (371 ft) deep. Finds of grindstones, crosses and pottery point to use from Byzantine times to the Ottoman period. Gülyaz says the full extent is not yet known.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "National Geographic, Jennifer Pinkowski, 26 Mar 2015 (figures are survey estimates)."
+  },
+  {
+   "date_iso": "2018-03-17",
+   "date_display": "17 March 2018",
+   "precision": "day",
+   "eye": "unver",
+   "place": "Nevşehir",
+   "headline": "80,000 Ottoman documents and a date for opening",
+   "digest": "Ünver says 100,000 m² of the 396,000 m² settlement will open that summer. The team has used about 80,000 documents from the Ottoman state archives, from the early eighteenth century to the early Republic, to trace the tunnels. He lists seven kilometres of galleries, a twelfth-century rock church, a sixth-century monastery, Seljuk-era religious spaces and oil presses.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Hürriyet Daily News, 17 Mar 2018 (the planned opening slipped)."
+  },
+  {
+   "date_iso": "2018-07",
+   "date_display": "July 2018",
+   "precision": "month",
+   "eye": "kocalar",
+   "place": "Niğde",
+   "headline": "A scholar sets out what is measured and what is guessed",
+   "digest": "Kocalar's article on conservation problems gives Derinkuyu eight levels open to visitors, reaching about 50 m (164 ft). He puts the whole at about 85 m (279 ft) and 12–13 levels, with 52 wells, and notes that only part of the site has been cleared. He reports capacity figures as high as 50,000 people but says they come from web sources. His concern is damage from visitors, damp and building above.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Kocalar, Journal of Awareness 3/3 (2018), pp. 25–46."
+  },
+  {
+   "date_iso": "2020-08",
+   "date_display": "August 2020",
+   "precision": "month",
+   "eye": "unver",
+   "place": "Nevşehir castle district",
+   "headline": "The new underground city partly opens",
+   "digest": "After excavation from 2014, the Nevşehir site opens in part to visitors, two years later than announced. A cave-specialist website argues it is better called a 'rock city' (Kayaşehir), since many rooms have their own surface entrances rather than linking tunnels. The name used for the site remained in dispute.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "showcaves.com, Nevşehir (opened August 2020; 'Kayaşehir')."
+  }
+ ],
+ "convergences": [
+  {
+   "date": "-0400",
+   "label": "Underground houses, 2,300 years apart",
+   "eyes": [
+    "xenophon",
+    "dawkins"
+   ],
+   "note": "Xenophon describes living households, animals and stores below ground in Armenia. Dawkins records Cappadocian villagers who still knew their underground chambers as refuges. Between them lies no Cappadocian text that names the tunnels."
+  },
+  {
+   "date": "0963",
+   "label": "The Byzantine silence",
+   "eyes": [
+    "leo",
+    "ramsay"
+   ],
+   "note": "Leo gives one etymology about cave-dwellers, and Ramsay maps the frontier roads the raiders used. The refuges themselves have no surviving firsthand account."
+  },
+  {
+   "date": "1839",
+   "label": "Travellers on the surface",
+   "eyes": [
+    "lucas",
+    "texier",
+    "hamilton"
+   ],
+   "note": "For more than a century Europeans described cones, façades and imagined monks. None of them, as far as could be checked, went below. The landscape they drew was also the roof of the underground cities."
+  },
+  {
+   "date": "1909-07",
+   "label": "Three scholarly campaigns, 1907–1911",
+   "eyes": [
+    "jerphanion",
+    "dawkins",
+    "ramsay"
+   ],
+   "note": "In the same few summers a Jesuit records painted churches, a linguist records village speech and the tunnels' local name, and Ramsay publishes on Byzantine churches to the south-west. Only Dawkins, listening to villagers, writes about the underground."
+  },
+  {
+   "date": "1923-01-30",
+   "label": "The exchange empties the villages Dawkins recorded",
+   "eyes": [
+    "lausanne",
+    "cams",
+    "dawkins"
+   ],
+   "note": "A treaty text defines people by religion, refugees later remember the departure in interviews, and Dawkins's book of 1916 becomes the record of a speech community about to be scattered."
+  },
+  {
+   "date": "1963",
+   "label": "Rediscovery and opening",
+   "eyes": [
+    "householder",
+    "ministry"
+   ],
+   "note": "A private renovation in 1963 and state openings in 1964 and the mid-to-late 1960s. The firsthand voice is missing from the first, and the documentary record disagrees on the year of the second."
+  },
+  {
+   "date": "1985",
+   "label": "From village refuge to world heritage",
+   "eyes": [
+    "ministry",
+    "jerphanion"
+   ],
+   "note": "The 1985 nomination and its bibliography rest on Jerphanion's corpus of the churches, while the underground cities enter the listing through a few lines of description."
+  },
+  {
+   "date": "2018",
+   "label": "Estimates under scrutiny",
+   "eyes": [
+    "unver",
+    "kocalar"
+   ],
+   "note": "In the same year a mayor announces large areas and long galleries for Nevşehir, and a regional scholar warns that the most-repeated figures for Derinkuyu lack sources."
+  },
+  {
+   "date": "2013",
+   "label": "Building work opens the ground again",
+   "eyes": [
+    "unver",
+    "householder"
+   ],
+   "note": "Fifty years apart, a house alteration and a state housing scheme each broke into forgotten spaces, and in both cases residents had used parts of them as cellars."
+  }
+ ],
+ "ties": [
+  {
+   "a": "dawkins",
+   "b": "lausanne",
+   "kind": "influenced",
+   "note": "The 1923 convention moved the Greek-speaking Orthodox villagers whose speech Dawkins had recorded in 1909–11, making his book the record of a community that no longer lived there."
+  },
+  {
+   "a": "lausanne",
+   "b": "cams",
+   "kind": "influenced",
+   "note": "The refugees whose testimonies the Centre recorded were people moved under the Lausanne convention."
+  },
+  {
+   "a": "dawkins",
+   "b": "cams",
+   "kind": "read each other",
+   "note": "Dawkins's 1916 book remained the basic description of the Cappadocian Greek that the refugees brought with them; a Greek translation of it is used in University of Athens teaching."
+  },
+  {
+   "a": "dawkins",
+   "b": "jerphanion",
+   "kind": "same street",
+   "note": "Both worked among the rock-cut churches and villages of Cappadocia in the same summers of 1907–1911. Dawkins and Halliday photographed the rock dwellings of Matchan (Göreme)."
+  },
+  {
+   "a": "ramsay",
+   "b": "hamilton",
+   "kind": "read each other",
+   "note": "Ramsay's historical geography of 1890 built on the itineraries of earlier British travellers such as Hamilton."
+  },
+  {
+   "a": "texier",
+   "b": "lucas",
+   "kind": "same street",
+   "note": "Both French, both on official missions, more than a century apart. They helped fix the European view of Cappadocia as a land of carved façades and monks."
+  },
+  {
+   "a": "householder",
+   "b": "ministry",
+   "kind": "influenced",
+   "note": "The 1963 find led directly to the clearing, lighting and opening of Derinkuyu to visitors within a few years."
+  },
+  {
+   "a": "ministry",
+   "b": "jerphanion",
+   "kind": "mentioned",
+   "note": "Jerphanion's corpus of 1925–42 is cited in the bibliography behind the Göreme World Heritage description."
+  },
+  {
+   "a": "kocalar",
+   "b": "householder",
+   "kind": "mentioned",
+   "note": "Kocalar's 2018 article records the 1963 chance discovery without naming the discoverer, like every other source consulted."
+  },
+  {
+   "a": "kocalar",
+   "b": "ministry",
+   "kind": "mentioned",
+   "note": "His article examines conservation problems at the Ministry-run sites of Derinkuyu and Kaymaklı."
+  },
+  {
+   "a": "unver",
+   "b": "householder",
+   "kind": "mentioned",
+   "note": "Reports on the Nevşehir find of 2014–15 measured it against Derinkuyu, the underground city opened after the 1963 discovery."
+  }
+ ],
+ "threads_out": [
+  {
+   "to": "v2:babylon-331",
+   "note": "Arrian, an eye in the Babylon chapter, governed Cappadocia for Hadrian in the 130s AD and named his Anabasis of Alexander after Xenophon's Anabasis, the book that holds the oldest dated description of underground houses on the plateau."
+  },
+  {
+   "to": "lascaux-1940",
+   "note": "Lascaux was closed to the public on 20 April 1963, the same year a Derinkuyu householder's broken wall opened the way to the underground city. Both underground sites were found by chance and became World Heritage sites, Lascaux in 1979 and Göreme with its underground cities in 1985."
+  },
+  {
+   "to": "v1:ww1",
+   "note": "The Lausanne exchange convention of 1923 required the neutral members of its Mixed Commission to come from powers that had not fought in the 1914–1918 war. It settled populations displaced by the wars of 1912–22, which emptied Malakopi of its Orthodox inhabitants."
+  },
+  {
+   "to": "v2:constantinople-1453",
+   "note": "Article 2 of the 1923 convention exempted the Greek Orthodox of Constantinople, the community that had remained in the city since 1453, while the Orthodox of Cappadocia, including Malakopi, were compelled to leave."
+  }
+ ],
+ "images": [
+  {
+   "url": "https://www.bsa.ac.uk/wp-content/uploads/2019/08/SPHS_4339.jpg",
+   "title": "Axo (Hasaköy), Cappadocia",
+   "caption": "Photograph from the Dawkins–Halliday journeys of 1909–11 showing Axo, the village whose people Dawkins recorded taking refuge in their underground chambers in 1909.",
+   "date": "1909–1911",
+   "credit": "British School at Athens, SPHS 01/1727.4339"
+  },
+  {
+   "url": "https://www.bsa.ac.uk/wp-content/uploads/2019/08/SPHS_4354.jpg",
+   "title": "Rock-cut dwellings at Matchan (Göreme)",
+   "caption": "Rock-cut houses photographed during the dialect journeys. These were the surface dwellings that travellers had described since 1712, still lived in before the exchange.",
+   "date": "1909–1911",
+   "credit": "British School at Athens, SPHS 01/1742.4354"
+  },
+  {
+   "url": "https://www.bsa.ac.uk/wp-content/uploads/2019/08/SPHS_4366.jpg",
+   "title": "Dawkins collecting folk tales at Pharasa",
+   "caption": "Dawkins recording stories from villagers. This was the fieldwork method that also captured what villagers said about the katafygia, their underground refuges.",
+   "date": "1909–1911",
+   "credit": "British School at Athens, SPHS 03/1753.4366"
+  },
+  {
+   "url": "https://www.bsa.ac.uk/wp-content/uploads/2019/08/GkDialects_map.jpg",
+   "title": "Map of the Greek-speaking villages visited",
+   "caption": "Map of the places Dawkins and Halliday visited, Malakopi (Derinkuyu) among them.",
+   "date": "modern map",
+   "credit": "British School at Athens"
+  },
+  {
+   "url": "https://turkishmuseums.kprod.kultur.gov.tr/museum/detail/2207-nevsehir-kaymakli-underground-city/2207/4",
+   "title": "Kaymaklı Underground City (Ministry page)",
+   "caption": "The Ministry of Culture and Tourism's page for Kaymaklı, opened in 1964. Four of eight levels are lit for visitors.",
+   "date": "current",
+   "credit": "Republic of Türkiye Ministry of Culture and Tourism"
+  },
+  {
+   "url": "https://www.nationalgeographic.com/news/2015/03/150325-underground-city-cappadocia-turkey-archaeology/",
+   "title": "An opening to the underground city in Nevşehir",
+   "caption": "National Geographic's 2015 report with photographs of the passages exposed beneath Nevşehir castle after the housing demolitions.",
+   "date": "2015",
+   "credit": "National Geographic"
+  }
+ ],
+ "claims": [
+  {
+   "date_iso": "-0400",
+   "date_display": "Winter 401–400 BC",
+   "eye": "xenophon",
+   "claim": "Comparison only (Armenia): houses dug underground, entered by a well-like shaft and ladder, with livestock and grain stores inside; no depth given",
+   "form": "memoir",
+   "evidence": "Anabasis IV.5.25–27 (Dakyns trans.)",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "0963",
+   "date_display": "Spring 963",
+   "eye": "leo",
+   "claim": "Cappadocians formerly called 'troglodytes' because they lived in holes, clefts and burrows; no underground city named, no figures",
+   "form": "other",
+   "evidence": "Leo the Deacon, History III.1 (Talbot and Sullivan 2005)",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "0964",
+   "date_display": "7th–11th centuries AD",
+   "eye": "leo",
+   "claim": "Expansion of the refuges during the Arab–Byzantine wars (7th–10th centuries) is inferred from archaeology; no surviving firsthand account found",
+   "form": "other",
+   "evidence": "UNEP-WCMC datasheet (7th century); encyclopedia summaries (780–1180)",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1909-04",
+   "date_display": "April 1909",
+   "eye": "dawkins",
+   "claim": "A large part of Axo's population sheltered underground after news of the Adana massacres; time spent below not recorded",
+   "form": "memoir",
+   "evidence": "Dawkins, Modern Greek in Asia Minor (1916), as quoted in encyclopedia summaries",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1916",
+   "date_display": "1916",
+   "eye": "dawkins",
+   "claim": "Villagers' name for the chambers recorded as καταφύγια ('refuges'), with a tradition of defence against Timur's raiders (c. 1400)",
+   "form": "memoir",
+   "evidence": "Dawkins 1916, pp. 16–17 (cited)",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1923-01-30",
+   "date_display": "30 January 1923",
+   "eye": "lausanne",
+   "claim": "Compulsory exchange from 1 May 1923 of Orthodox Christians of Turkey and Muslims of Greece, about 2 million people in all; the people of Malakopi included",
+   "form": "report",
+   "evidence": "Lausanne exchange convention, Art. 1–2; Koç University page",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1963",
+   "date_display": "1963",
+   "eye": "householder",
+   "claim": "Hidden room found behind a house wall in Derinkuyu, leading to the underground city; discoverer's name and month not recorded",
+   "form": "other",
+   "evidence": "Küre Ansiklopedi; Kocalar 2018; History.com 2026",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1964",
+   "date_display": "1964",
+   "eye": "ministry",
+   "claim": "Kaymaklı opened: 8 levels known, 4 lit and open",
+   "form": "report",
+   "evidence": "Ministry of Culture and Tourism museum page",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1965",
+   "date_display": "1965–1969",
+   "eye": "ministry",
+   "claim": "Derinkuyu opened to visitors; year given as 1965, 1967 or 1969; share open put at about 10% to about 50%",
+   "form": "report",
+   "evidence": "Küre; Kocalar 2018; showcaves.com",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1985-12",
+   "date_display": "December 1985",
+   "eye": "ministry",
+   "claim": "Göreme National Park and the Rock Sites of Cappadocia inscribed (criteria i, ii, v, vii), including the underground cities",
+   "form": "report",
+   "evidence": "UNESCO decision 9 COM X.A; UNEP-WCMC datasheet",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "2014-12-28",
+   "date_display": "28 December 2014",
+   "eye": "unver",
+   "claim": "Nevşehir find announced beneath 45 of 75 ha of a renewal project; about 7 km (4.3 mi) of tunnels mentioned; age 'about 5,000 years' asserted",
+   "form": "newspaper",
+   "evidence": "Hürriyet Daily News, 28 Dec 2014",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "2015-03-26",
+   "date_display": "26 March 2015",
+   "eye": "unver",
+   "claim": "Survey estimate for Nevşehir: about 460,000 m² (5 million sq ft); corridors perhaps 113 m (371 ft) deep, from 33 geophysical measurements",
+   "form": "newspaper",
+   "evidence": "National Geographic, 26 Mar 2015",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "2018-03-17",
+   "date_display": "17 March 2018",
+   "eye": "unver",
+   "claim": "Nevşehir total given as 396,000 m², with 100,000 m² (about 25%) to open; 7 km (4.3 mi) of galleries; about 80,000 Ottoman archive documents used",
+   "form": "newspaper",
+   "evidence": "Hürriyet Daily News, 17 Mar 2018",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "2018-07",
+   "date_display": "July 2018",
+   "eye": "kocalar",
+   "claim": "Derinkuyu: 8 levels open to about 50 m (164 ft); total estimated at about 85 m (279 ft) and 12–13 levels, with 52 wells; capacity claims of 20,000–50,000 people are estimates without primary evidence (popular sources also give 'at least 18 levels')",
+   "form": "report",
+   "evidence": "Kocalar 2018; History.com 2026 (18 levels, 280 ft, 20,000)",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "2020-08",
+   "date_display": "August 2020",
+   "eye": "unver",
+   "claim": "Nevşehir underground settlement partly opened to visitors, mostly one or perhaps two levels below the surface",
+   "form": "other",
+   "evidence": "showcaves.com, Nevşehir",
+   "confidence": "approx"
+  }
+ ],
+ "further": [
+  {
+   "title": "Xenophon, Anabasis, trans. H. G. Dakyns (Project Gutenberg)",
+   "url": "https://gutenberg.org/cache/epub/1170/pg1170-images.html"
+  },
+  {
+   "title": "The History of Leo the Deacon, trans. Talbot and Sullivan (2005)",
+   "url": "https://terpconnect.umd.edu/~sullivan/LeoTheDeacon.pdf"
+  },
+  {
+   "title": "British School at Athens: Dawkins and Halliday in Central Anatolia 1909–1911",
+   "url": "https://www.bsa.ac.uk/?p=12561"
+  },
+  {
+   "title": "V. Kalas, 'Early explorations of Cappadocia and the monastic myth', BMGS 28 (2004)",
+   "url": "https://cambridge.org/core/journals/byzantine-and-modern-greek-studies/article/early-explorations-of-cappadocia-and-the-monastic-myth/A7CD1A737B2F3325ECA15A2625411747"
+  },
+  {
+   "title": "Convention Concerning the Exchange of Greek and Turkish Populations (1923)",
+   "url": "https://www.mfa.gov.tr/lausanne-peace-treaty-vi_-convention-concerning-the-exchange-of-greek-and-turkish-populations-signed-at-lausanne_.en.mfa"
+  },
+  {
+   "title": "A. C. Kocalar, 'Arkeolojik Yeraltı Yerleşmeleri ve Koruma Sorunları' (2018)",
+   "url": "https://dergipark.org.tr/en/download/article-file/656823"
+  },
+  {
+   "title": "UNESCO World Heritage: Göreme National Park and the Rock Sites of Cappadocia, documents",
+   "url": "https://whc.unesco.org/en/list/357/documents"
+  },
+  {
+   "title": "National Geographic: the Nevşehir underground city (2015)",
+   "url": "https://www.nationalgeographic.com/news/2015/03/150325-underground-city-cappadocia-turkey-archaeology/"
+  }
+ ],
+ "vantage_key": "0 = at the site itself (the householder, the mayor at the new find); 1 = on the scene as visitor or fieldworker; 2 = regional or state vantage; 3 = same world at a distance in place or time (chroniclers, refugees remembering); 4 = far away (diplomats at Lausanne, Xenophon's comparison)."
+}
