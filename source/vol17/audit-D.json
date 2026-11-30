@@ -1,0 +1,410 @@
+[
+ {
+  "chapter": "derinkuyu-1963",
+  "where": "entry:12",
+  "severity": "error",
+  "problem": "The Axo wording is known only through modern encyclopedia quotations of Dawkins (1916); the 1916 text could not be reached to confirm it, so the quotation must go. The substance (Axo villagers sheltering underground on news of the Adana massacres) stays as a digest.",
+  "fix": {
+   "quote": ""
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "derinkuyu-1963",
+  "where": "entry:2",
+  "severity": "doubt",
+  "problem": "The Ibn Hawqal comparison is known only from the translators' footnote, and the source note says the passage itself was not checked. The digest states it as fact.",
+  "fix": {
+   "text_replace": {
+    "old": "His translators note that the tenth-century Arab geographer Ibn Hawqal describes the region's cave-dwellers in the same way.",
+    "new": "His translators' notes point to a similar description of the region's cave-dwellers by the tenth-century Arab geographer Ibn Hawqal; that passage was not checked here."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "derinkuyu-1963",
+  "where": "entry:16",
+  "severity": "doubt",
+  "problem": "The arrow-through-the-doorway story from Timur's invasion rests on secondary summaries of Dawkins pp. 16–17 that were not seen directly. That level of detail goes beyond what can be confirmed.",
+  "fix": {
+   "text_replace": {
+    "old": "He records a tradition from Timur's invasion around 1400 of a raider's captain killed by an arrow shot through a doorway.",
+    "new": "Secondary summaries of the same pages say he also recorded a local tradition linking the refuges to Timur's invasion around 1400."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "derinkuyu-1963",
+  "where": "entry:30",
+  "severity": "error",
+  "problem": "The criteria are wrong. UNESCO's decision record (9 COM X.A) lists C(i)(iii)(v) N(iii), which is (i)(iii)(v)(vii) in today's numbering, not (i)(ii)(v)(vii).",
+  "fix": {
+   "text_replace": {
+    "old": "UNEP-WCMC datasheet (criteria i, ii, v, vii)",
+    "new": "UNEP-WCMC datasheet; UNESCO decision record lists criteria C(i)(iii)(v) and N(iii), i.e. (i)(iii)(v)(vii) in current numbering"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "derinkuyu-1963",
+  "where": "claim:9",
+  "severity": "error",
+  "problem": "The criteria are wrong. UNESCO decision 9 COM X.A gives cultural (i)(iii)(v) and natural (iii), i.e. (i)(iii)(v)(vii).",
+  "fix": {
+   "text_replace": {
+    "old": "(criteria i, ii, v, vii)",
+    "new": "(criteria i, iii, v, vii)"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "derinkuyu-1963",
+  "where": "threads_out:1",
+  "severity": "doubt",
+  "problem": "This link rests only on a same-year coincidence (Lascaux closed in April 1963) and on both sites becoming World Heritage sites. That is not a specific connection between the two chapters.",
+  "fix": {
+   "to": ""
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "derinkuyu-1963",
+  "where": "threads_out:3",
+  "severity": "style",
+  "problem": "Article 2 exempts 'the Greek inhabitants of Constantinople' who were established there before 30 October 1918. The phrase 'the community that had remained in the city since 1453' overstates continuity, since many had settled there later.",
+  "fix": {
+   "text_replace": {
+    "old": "the Greek Orthodox of Constantinople, the community that had remained in the city since 1453,",
+    "new": "the Greek inhabitants of Constantinople, the Orthodox community that had lived on in the city under Ottoman rule after 1453,"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "derinkuyu-1963",
+  "where": "eye:lausanne",
+  "severity": "error",
+  "problem": "The Turkish signatories of the convention were İsmet, Dr Rıza Nur and Hasan (Saka). Hasan is missing from the role.",
+  "fix": {
+   "text_replace": {
+    "old": "with D. Caclamanos and Dr Rıza Nur they signed the exchange convention",
+    "new": "with D. Caclamanos, Dr Rıza Nur and Hasan (Saka) they signed the exchange convention"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "derinkuyu-1963",
+  "where": "entry:19",
+  "severity": "doubt",
+  "problem": "'Around two million… most of them refugees since 1912' is loose. Common counts for the exchange are about 1.2 million Orthodox and about 400,000 Muslims (about 1.6 million), while 'about two million' appears in some summaries. The phrase 'refugees since 1912' is unclear.",
+  "fix": {
+   "text_replace": {
+    "old": "Around two million people were moved in all under the exchange, most of them refugees since 1912.",
+    "new": "Estimates of the people affected by the exchange range from about 1.6 million (roughly 1.2 million Orthodox and 400,000 Muslims) to about two million; many of the Orthodox had already fled during the wars of 1912–22."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "derinkuyu-1963",
+  "where": "claim:5",
+  "severity": "doubt",
+  "problem": "The total for the exchange is given as a single 'verified' figure, but estimates vary: about 1.6 million is commonly given, and about two million in some summaries.",
+  "fix": {
+   "claim": "Compulsory exchange from 1 May 1923 of Orthodox Christians of Turkey and Muslims of Greece, about 1.6–2 million people in all by different estimates; the people of Malakopi included",
+   "confidence": "approx"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "derinkuyu-1963",
+  "where": "entry:26",
+  "severity": "style",
+  "problem": "The source note cites 'task brief', a compiler's note that should not appear in the book.",
+  "fix": {
+   "text_replace": {
+    "old": "1965: popular accounts (task brief);",
+    "new": "1965: popular accounts;"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "derinkuyu-1963",
+  "where": "entry:37",
+  "severity": "error",
+  "problem": "Anadolu Agency (Yeni Şafak, 10 Aug 2020) says the site opened to tourism in July 2020 (showcaves.com says August). 'Kayaşehir' is the name under which it opened, and the Turkish press describes it as a historical slope settlement carved from rock. No dispute over the name is documented, so 'remained in dispute' is unsupported.",
+  "fix": {
+   "date_iso": "2020-07",
+   "date_display": "Summer 2020 (July per Anadolu Agency; August per showcaves.com)",
+   "digest": "After excavation from 2014, the Nevşehir site opens in part to visitors as Kayaşehir, two years later than announced. Turkish press reports call it a historical slope settlement carved out of the rock. A cave-specialist website agrees that it is not really an underground city: many rooms have their own surface entrances instead of linking tunnels, which makes it a 'rock city'.",
+   "source_note": "Anadolu Agency via Yeni Şafak, 10 Aug 2020 (opened July 2020; 'historical slope settlement'); showcaves.com, Nevşehir (opened August 2020; 'Kayaşehir (rock city)')."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "derinkuyu-1963",
+  "where": "claim:14",
+  "severity": "style",
+  "problem": "The opening month is reported as July (Anadolu Agency) and as August (showcaves.com).",
+  "fix": {
+   "date_iso": "2020-07",
+   "date_display": "Summer 2020",
+   "claim": "Nevşehir site partly opened to visitors as Kayaşehir, mostly one or perhaps two levels below the surface",
+   "evidence": "Anadolu Agency (Yeni Şafak, 10 Aug 2020); showcaves.com, Nevşehir"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "derinkuyu-1963",
+  "where": "ties:4",
+  "severity": "style",
+  "problem": "Hamilton died in 1867 and could not read Ramsay's 1890 book, so 'read each other' is wrong for a one-way debt.",
+  "fix": {
+   "kind": "mentioned"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "derinkuyu-1963",
+  "where": "claim:2",
+  "severity": "style",
+  "problem": "The date_display (7th–11th centuries) does not match the claim text (7th–10th centuries).",
+  "fix": {
+   "date_display": "7th–10th centuries AD (inferred)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "vostok-1961",
+  "where": "entry:21",
+  "severity": "error",
+  "problem": "The OKB-1 report of 3 May 1961 gives the braking engine (TDU) as turned on at 10:25:04.2 and off at 10:25:48.2, a 44-second burn. 10:25:48 is the shutdown, not the start, and 40 seconds is Gagarin's own estimate.",
+  "fix": {
+   "date_display": "12 April 1961, 10:25:04–10:25:48 Moscow time (07:25:04–07:25:48 UTC)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "vostok-1961",
+  "where": "entry:21",
+  "severity": "error",
+  "problem": "The burn length needs both figures: about 40 s in Gagarin's report and 44 s in the OKB-1 report.",
+  "fix": {
+   "text_replace": {
+    "old": "The braking engine fired for 40 seconds.",
+    "new": "The braking engine fired for about 40 seconds by his account (44 seconds, 10:25:04 to 10:25:48, in the OKB-1 report)."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "vostok-1961",
+  "where": "claim:4",
+  "severity": "error",
+  "problem": "In the OKB-1 report the TDU ran from 10:25:04.2 to 10:25:48.2 (44 s), so 10:25:48 is the cutoff. The same report records an over-spin of up to 6° per second in pitch after the separation command, against Gagarin's estimate of about 30° per second.",
+  "fix": {
+   "date_display": "12 April 1961, 10:25:04–10:25:48 Moscow time (07:25:04–07:25:48 UTC)",
+   "claim": "Braking engine burns about 40 seconds by the pilot's account (44 s in the OKB-1 report); the craft then spins, at about 30° per second by Gagarin's estimate (the OKB-1 report records a pitch over-spin of up to 6° per second)",
+   "evidence": "Gagarin's report, 13 April 1961; OKB-1 report, 3 May 1961 (TDU on 10:25:04.2, off 10:25:48.2)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "vostok-1961",
+  "where": "claim:1",
+  "severity": "error",
+  "problem": "RussianSpaceWeb puts the core-stage (second-stage) cutoff at about five minutes after launch, with separation at T+299 s. The figure 'about 211 s' is wrong.",
+  "fix": {
+   "text_replace": {
+    "old": "second-stage cut-off (about 211 s)",
+    "new": "second-stage cut-off (about five minutes after launch)"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "vostok-1961",
+  "where": "entry:38",
+  "severity": "doubt",
+  "problem": "The launch at 08:59:57 and landing at 10:11 the next day imply about 25 h 11 min, not the official 25 h 18 min. RussianSpaceWeb gives both sets of figures, so they are internally inconsistent.",
+  "fix": {
+   "text_replace": {
+    "old": "Titov lifted off at 08:59:57 Moscow time on 6 August and landed at 10:11 the next day after 25 hours 18 minutes.",
+    "new": "Titov lifted off at 08:59:57 Moscow time on 6 August and landed the next morning; the official duration was 25 hours 18 minutes (RussianSpaceWeb's landing time of 10:11 would make it about 25 hours 11 minutes)."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "vostok-1961",
+  "where": "calendar_note:0",
+  "severity": "doubt",
+  "problem": "Washington almost certainly observed daylight saving time from the last Sunday in April (30 April 1961), so it was not on EST on 5 May. Shepard's launch time of 9:34 a.m. is Cape (Florida) time on EST, as NASA gives it.",
+  "fix": {
+   "text_replace": {
+    "old": "Washington was on Eastern Standard Time (UTC−5) on 12 April and 5 May 1961, so",
+    "new": "Washington was on Eastern Standard Time (UTC−5) on 12 April 1961, so"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "vostok-1961",
+  "where": "calendar_note:0",
+  "severity": "doubt",
+  "problem": "This adds an explicit note on Shepard's time zone to go with the edit above.",
+  "fix": {
+   "text_replace": {
+    "old": "The official duration of 108 minutes",
+    "new": "Shepard's launch time on 5 May (9:34 a.m.) is Cape Canaveral time, Eastern Standard Time (UTC−5), as NASA records it. The official duration of 108 minutes"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "vostok-1961",
+  "where": "entry:33",
+  "severity": "error",
+  "problem": "The memo's '1966 or 1967' sentence refers to a crewed trip around the Moon and a crewed round trip to the Moon: 'the United States could conceivably be first in those two accomplishments by 1966 or 1967'. The cost estimate was an average of about $1 billion a year above current estimates over ten years.",
+  "fix": {
+   "text_replace": {
+    "old": "It saw a crewed lunar landing by 1966 or 1967 as the first dramatic goal the United States might reach first, and called for a bold, open programme costing about a billion dollars a year more.",
+    "new": "It judged that with a strong effort the United States could conceivably be first to send men round the Moon and on a round trip to it, by 1966 or 1967, and called for a bold programme costing on average about a billion dollars a year more over ten years."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "vostok-1961",
+  "where": "entry:40",
+  "severity": "style",
+  "problem": "This New Ocean is hedged: Gagarin's orbit 'seems to have removed any lingering medical qualms', and 'a majority surely felt' the sting. The digest makes both sound certain.",
+  "fix": {
+   "text_replace": {
+    "old": "recorded that most Americans felt the Soviet lead keenly",
+    "new": "judged that a majority of Americans surely felt the Soviet lead keenly"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "vostok-1961",
+  "where": "entry:40",
+  "severity": "style",
+  "problem": "The digest should keep the source's hedge on the medical point.",
+  "fix": {
+   "text_replace": {
+    "old": "It also noted that Vostok had removed lingering medical doubts",
+    "new": "It also judged that Vostok seemed to have removed lingering medical doubts"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "apollo13-1970",
+  "where": "entry:6",
+  "severity": "doubt",
+  "problem": "In the Apollo Flight Journal Swigert's call is broken: 'Okay, Houston' and then, after an interjection from Lovell, 'we've had a problem here.' The quote joins them as one sentence. Quoting only the unbroken part is safer.",
+  "fix": {
+   "quote": "we've had a problem here."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "apollo13-1970",
+  "where": "entry:24",
+  "severity": "error",
+  "problem": "NASA's SP-4029 timeline gives the PC+2 (transearth injection) DPS burn as 263.82 s, from 79:27:38.95 to 79:32:02.77 GET, i.e. about 4 min 24 s. 'About five minutes' is Lovell's later round figure.",
+  "fix": {
+   "text_replace": {
+    "old": "the LM descent engine fired for about five minutes,",
+    "new": "the LM descent engine fired for 4 minutes 24 seconds (263.8 seconds in NASA's timeline; Lovell later recalled about five minutes),"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "apollo13-1970",
+  "where": "claim:6",
+  "severity": "error",
+  "problem": "The burn lasted 263.82 s (about 4 min 24 s) per the SP-4029 timeline.",
+  "fix": {
+   "text_replace": {
+    "old": "PC+2 descent-engine burn of about 5 minutes",
+    "new": "PC+2 descent-engine burn of 263.8 seconds (about 4 min 24 s)"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "apollo13-1970",
+  "where": "entry:24",
+  "severity": "style",
+  "problem": "The source note should give the measured burn length.",
+  "fix": {
+   "text_replace": {
+    "old": "SP-4029 timeline (transearth injection ignition, LM DPS, 079:27:38.95);",
+    "new": "SP-4029 timeline (transearth injection ignition, LM DPS, 079:27:38.95; duration 263.82 s);"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "apollo13-1970",
+  "where": "claim:4",
+  "severity": "style",
+  "problem": "SP-4029 times the free-return DPS burn at 34.23 s (61:29:43.49–61:30:17.72), so the precise figure can replace the approximate one.",
+  "fix": {
+   "text_replace": {
+    "old": "LM descent engine burn of about 35 seconds",
+    "new": "LM descent engine burn of 34.2 seconds"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "apollo13-1970",
+  "where": "entry:23",
+  "severity": "style",
+  "problem": "The Artemis II claim is confirmed by NASA's own release: the record was passed on 6 April 2026 at 12:56 p.m. CDT (17:56 UTC), at 248,655 miles. A primary source should be added beside Al Jazeera.",
+  "fix": {
+   "text_replace": {
+    "old": "Al Jazeera, 6 April 2026 (Artemis II).",
+    "new": "Al Jazeera, 6 April 2026; NASA news release 'NASA's Artemis II crew eclipses record for farthest human spaceflight' (record passed 6 April 2026, 12:56 p.m. CDT)."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "apollo13-1970",
+  "where": "entry:20",
+  "severity": "style",
+  "problem": "NASA's 1970 chronology (citing AP) says Mrs Lovell and Mrs Haise 'kept older children home from school', not all the children.",
+  "fix": {
+   "text_replace": {
+    "old": "The Lovell and Haise children stayed home from school",
+    "new": "The older Lovell and Haise children stayed home from school"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "apollo13-1970",
+  "where": "entry:31",
+  "severity": "style",
+  "problem": "The NASA chronology records TASS calling the Chumikan a fishing trawler (with two cargo ships), and the New York Times reporting that it was a missile-instrumentation ship already in the area. The digest should give both.",
+  "fix": {
+   "text_replace": {
+    "old": "among them the Chumikan,",
+    "new": "among them the Chumikan (a fishing trawler according to TASS; a missile-instrumentation ship already in the area according to the New York Times),"
+   }
+  },
+  "confidence": "verified"
+ }
+]
