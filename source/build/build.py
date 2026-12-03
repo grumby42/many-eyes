@@ -84,9 +84,14 @@ for cid_, plist in PATCHES.items():
 MANIFEST = json.loads((ROOT / "images" / "manifest.json").read_text(encoding="utf-8")) if (ROOT / "images" / "manifest.json").exists() else []
 REJECT = set(json.loads((ROOT / "images" / "reject.json").read_text())) if (ROOT / "images" / "reject.json").exists() else set()
 
+IMG_PROBLEMS = []
 def embed_image(path):
     from PIL import Image
-    im = Image.open(path); im = im.convert("RGB")
+    im = Image.open(path)
+    if im.format == "JPEG" and max(im.size) <= 1000 and im.mode == "RGB":
+        # already at final size (e.g. recovered from a shipped volume): embed unchanged, no generation loss
+        return "data:image/jpeg;base64," + base64.b64encode(pathlib.Path(path).read_bytes()).decode()
+    im = im.convert("RGB")
     im.thumbnail((1000, 1000))
     buf = io.BytesIO(); im.save(buf, "JPEG", quality=78, optimize=True, progressive=True)
     return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
@@ -449,13 +454,14 @@ for cid in ORDER:
     for m in MANIFEST:
         if m.get("chapter") != cid or m.get("file") in REJECT: continue
         fpth = ROOT / "images" / "raw" / pathlib.Path(m["file"]).name
-        if not fpth.exists(): continue
+        if not fpth.exists():
+            log.append(f"{cid}: image {m.get('file')} MISSING from images/raw"); IMG_PROBLEMS.append(m.get('file')); continue
         try:
             ch["images"].insert(0, {"embed": embed_image(fpth), "title": m.get("title", ""), "caption": m.get("caption", ""),
                 "date": m.get("date", ""), "credit": " · ".join(x for x in [m.get("creator", ""), ("original: " + m["original_holder"]) if m.get("original_holder") else "", "public domain"] if x),
                 "url": ""})
         except Exception as ex:
-            log.append(f"{cid}: image {m.get('file')} failed {ex}")
+            log.append(f"{cid}: image {m.get('file')} failed {ex}"); IMG_PROBLEMS.append(m.get('file'))
     ch = scrub(ch)
     chapters.append(ch)
     log.append(f"{cid}: {len(eyes)} eyes, {len(good)} entries, {len(ch.get('convergences', []))} convergences, {len(ch.get('images', []))} plates")
@@ -499,3 +505,4 @@ html = tpl.replace("__TITLE__", META["html_title"]).replace("__DATA__", data).re
 out_path.write_text(html, encoding="utf-8")
 print("\n".join(log)); print(f"fixes applied: {sum(1 for x in FIXLOG if 'applied' in x)}, failed: {[x for x in FIXLOG if 'FAILED' in x]}")
 print(f"wrote {out_path} ({len(html)//1024} KB) build={build} stamp={stamp}")
+if IMG_PROBLEMS: print(f"WARNING: {len(IMG_PROBLEMS)} image(s) missing or failed and NOT embedded: {IMG_PROBLEMS}")
