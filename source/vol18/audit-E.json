@@ -1,0 +1,430 @@
+[
+ {
+  "chapter": "tutankhamun-1922",
+  "where": "entry:32",
+  "severity": "error",
+  "problem": "Internally inconsistent: date_display says Dec 1923–Jan 1924 while the digest and source_note place the partition wall's demolition at 25 Nov–1 Dec 1923 (Met dates the print only to 1923).",
+  "fix": {
+   "date_iso": "1923-11-28",
+   "date_display": "Late November – early December 1923 (Met: 1923)",
+   "confidence": "approx"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "tutankhamun-1922",
+  "where": "entry:8",
+  "severity": "doubt",
+  "problem": "The Griffith transcription of Carter's 26 Nov 1922 entry reads that Carnarvon, Lady Evelyn and Callender 'with the Reises' waited while he looked in (plural), not a single 'reis'.",
+  "fix": {
+   "text_replace": {
+    "old": "Carter's journal lists 'the reis' among those present at the first look into the Antechamber, without giving his name. The head reis of the excavation was Ahmed Gerigar, but the journal entry does not say which foreman stood there.",
+    "new": "Carter's journal has Carnarvon, Lady Evelyn and Callender 'with the Reises' waiting while he widened the breach and looked into the Antechamber, without naming the foremen. The head reis of the excavation was Ahmed Gerigar, but the entry does not say which foremen were there."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "tutankhamun-1922",
+  "where": "intro:0",
+  "severity": "doubt",
+  "problem": "Carter's journal for 26 Nov 1922 names 'the Reises' (plural) as present, not a single head foreman.",
+  "fix": {
+   "text_replace": {
+    "old": "Arthur Callender and the head foreman.",
+    "new": "Arthur Callender and the foremen (reises)."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "tutankhamun-1922",
+  "where": "convergence:1",
+  "severity": "doubt",
+  "problem": "The journal says 'the Reises' (plural) were with the party; 'five people' and 'the reis' follow the singular reading.",
+  "fix": {
+   "text_replace": {
+    "old": "Five people at a candle-lit hole. The journal and the book disagree over Carter's words; Lady Evelyn and the reis are only names in Carter's list.",
+    "new": "A small party at a candle-lit hole. The journal and the book disagree over Carter's words; Lady Evelyn and the reises are only names in Carter's list."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "tutankhamun-1922",
+  "where": "eye:mace",
+  "severity": "error",
+  "problem": "Catalogue numbers: the Griffith Institute lists Mace's 1st-season journal as TAA iv.2 but his 2nd-season journal as TAA i.2.2 (as the chapter's own season-2 source URL shows), so 'TAA iv.2' for both seasons is wrong.",
+  "fix": {
+   "text_replace": {
+    "old": "Diaries for 1922–23 and 1923–24 are in the Griffith Institute (TAA iv.2), catalogued and transcribed as Mace's;",
+    "new": "Diaries for 1922–23 (TAA iv.2) and 1923–24 (TAA i.2.2) are in the Griffith Institute, catalogued and transcribed as Mace's;"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "tutankhamun-1922",
+  "where": "eye:mace",
+  "severity": "doubt",
+  "problem": "Not established from the sources cited that Mace himself 'offered his services by cable'; the 1923 book has the Metropolitan Museum (Lythgoe) offering Burton and other staff by cable, and Mace came as one of the lent staff.",
+  "fix": {
+   "text_replace": {
+    "old": "Mace offered his services by cable in December 1922, arrived on Christmas Day",
+    "new": "Lent to Carter by the Metropolitan Museum in December 1922, Mace arrived on Christmas Day"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "tutankhamun-1922",
+  "where": "eye:corelli",
+  "severity": "doubt",
+  "problem": "The newspaper is not settled: Marchant (Aeon) dates the letter 24 March 1923 and says only that it circulated in the British press; Colavito traces it to her statement to the New York World, printed in varying wording in several papers. 'Published in the Daily Express' is stated too firmly.",
+  "fix": {
+   "text_replace": {
+    "old": "Her letter of 24 March 1923, published in the Daily Express, is cited by Tyldesley (University of Manchester, 2013) and Marchant (Aeon, 2013). Pre-1929 English and quotable.",
+    "new": "Her warning, dated 24 March 1923, circulated in the British and American press (the Daily Express and the New York World are both named in later studies, and printings differ in wording); it is cited by Tyldesley (University of Manchester, 2013) and Marchant (Aeon, 2013). Pre-1929 English and quotable."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "tutankhamun-1922",
+  "where": "entry:25",
+  "severity": "doubt",
+  "problem": "Place field names the Daily Express as fact; sources differ on which paper first printed the statement (see eye:corelli).",
+  "fix": {
+   "place": "England (statement to the press)",
+   "source_note": "Marchant (Aeon, 2013), dating it 24 Mar 1923 and quoting the phrase; Tyldesley (Univ. of Manchester, 2013); J. Colavito on the New York World printing and variant wordings."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "tutankhamun-1922",
+  "where": "entry:36",
+  "severity": "doubt",
+  "problem": "Colla's ch. 4 epigraph confirms the title and date ('Ila Tutankhamun', al-Ahram, 20 Feb 1924), so the date can be marked verified; but Fikri Abaza was associated with the Nationalist (Watani) Party, so 'Wafd-era journalist' risks implying a Wafdist.",
+  "fix": {
+   "text_replace": {
+    "old": "The satirist and Wafd-era journalist Fikri Abaza published a piece in al-Ahram addressed to the dead king",
+    "new": "The satirist and journalist Fikri Abaza published a piece in al-Ahram, 'Ila Tutankhamun' (To Tutankhamun), addressed to the dead king"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "tutankhamun-1922",
+  "where": "entry:36",
+  "severity": "style",
+  "problem": "Title and date confirmed by Colla's ch. 4 epigraph ('Ila Tutankhamun', al-Ahram, 20 Feb 1924).",
+  "fix": {
+   "confidence": "verified",
+   "source_note": "Colla, Conflicted Antiquities (2007), ch. 4 epigraph ('Ila Tutankhamun', al-Ahram, 20 Feb 1924); Elkashef & Zaki (2022) on Lisan al-Hal, Feb–Mar 1924. Article text not read beyond the epigraph."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "tutankhamun-1922",
+  "where": "entry:37",
+  "severity": "style",
+  "problem": "Colla describes the press comparison as to the Ottoman-era 'concessions' (imtiyazat); align wording with the cited source.",
+  "fix": {
+   "text_replace": {
+    "old": "In the Egyptian press the concession itself was now compared to the old capitulations that had privileged foreigners.",
+    "new": "In the Egyptian press the concession itself was now likened to the Ottoman-era 'concessions' (imtiyazat), the privileges long enjoyed by foreigners."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "tutankhamun-1922",
+  "where": "entry:49",
+  "severity": "error",
+  "problem": "'Everything taken from the tomb was in Egypt' is misleading (nothing had been divided or exported) and incomplete: the king's body, the outermost coffin and the sarcophagus stayed in KV62.",
+  "fix": {
+   "text_replace": {
+    "old": "Ten years after the first step, everything taken from the tomb was in Egypt.",
+    "new": "Ten years after the first step, the objects cleared from the tomb were in Cairo; the king's body, in its outermost coffin, stayed in the sarcophagus in KV62."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "tutankhamun-1922",
+  "where": "entry:48",
+  "severity": "style",
+  "problem": "Carter's printed spellings of two reises in vol. 2 (1927) are 'Hussein Ahmed Saide' and 'Hussein Abou Owad'; worth noting since the chapter quotes his list.",
+  "fix": {
+   "text_replace": {
+    "old": "named and thanked his four reises, Ahmed Gerigar, Hussein Ahmed Said, Gad Hassan and Hussein Abu Awad.",
+    "new": "named and thanked his four reises, Ahmed Gerigar, Hussein Ahmed Said, Gad Hassan and Hussein Abu Awad (printed as Hussein Ahmed Saide and Hussein Abou Owad)."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "tutankhamun-1922",
+  "where": "threads_out:1",
+  "severity": "doubt",
+  "problem": "'Both mark the years when source countries began to control their antiquities' is a loose generalisation; the specific, documented link is that Warner's return to Dunhuang in 1925 was blocked by Chinese officials and local opposition.",
+  "fix": {
+   "text_replace": {
+    "old": "Both mark the years when source countries began to control their antiquities.",
+    "new": "When Warner returned to Dunhuang in 1925, Chinese officials and local people stopped any further removals."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "tutankhamun-1922",
+  "where": "entry:6",
+  "severity": "style",
+  "problem": "Verified: journal has 'Yes, it is wonderful'; 1923 book prints 'Can you see anything?' / 'Yes, wonderful things.' No change needed beyond noting verification of quotes in entries 0, 3, 6, 7, 20 and 48 against the Griffith PDFs (book: cable sent 'morning of November 6th'; 'Friday, the 17th' and 'a solid wall of gold' confirmed).",
+  "fix": {
+   "source_note": "Carter journal, 1st season, 26 Nov 1922 ('Yes, it is wonderful', digested); quote from Carter & Mace vol. 1 (1923)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "tutankhamun-1922",
+  "where": "image:2",
+  "severity": "style",
+  "problem": "The Met marks this image as restricted (not Open Access); the negative belongs to the Griffith Institute. Credit should say so.",
+  "fix": {
+   "credit": "Harry Burton; Griffith Institute, University of Oxford (negative P0504); print in the Metropolitan Museum of Art (image restricted)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "tutankhamun-1922",
+  "where": "eye:lucas",
+  "severity": "style",
+  "problem": "Griffith Institute gives Lucas's life as 1867–1945 (confirmed) and says he was appointed Chemist to the Antiquities Service in 1923 and lent to Carter; role wording can be tightened.",
+  "fix": {
+   "text_replace": {
+    "old": "Chemist, aged 55, in Egyptian government service; later described by Carter as Government Chemist to the Cairo Museum",
+    "new": "Chemist, aged 55, in Egyptian government service, lent to Carter; appointed Chemist to the Antiquities Service in 1923"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "angkor-1586",
+  "where": "entry:2",
+  "severity": "error",
+  "problem": "Conflation: Jinah Kim (2010), quoting Zhou in translation, has Zhou say that 'Lou Pan's tomb' stood a short distance outside the south gate, and it is this 'tomb of Lu Ban' that scholars identify with Angkor Wat. The 'built in a single night' story is not attached to it in the cited source. Kim also notes Zhou does not seem to have visited the monument.",
+  "fix": {
+   "digest": "Among the monuments outside the city, Zhou noted the tomb of Lu Ban, the legendary master craftsman of China, standing a short distance beyond the south gate; scholars identify it with Angkor Wat, and some once took his word 'tomb' as evidence of the temple's purpose. Jinah Kim observes that Zhou does not seem to have visited it himself. He recorded the temple under a Chinese name, not its builders' names. Mouhot, five and a half centuries later, would record Khmer stories about its builders.",
+   "source_note": "Kim 2010 (quoting Zhou on 'Lou Pan's tomb' and its identification with Angkor Wat). Not checked against the Chinese text; no quotation (translations post-1928).",
+   "confidence": "approx"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "angkor-1586",
+  "where": "convergence:4",
+  "severity": "error",
+  "problem": "Same conflation as entry:2: the cited source has Zhou name Angkor Wat the tomb of Lu Ban, not a monument Lu Ban built in a night.",
+  "fix": {
+   "text_replace": {
+    "old": "Zhou in 1296 heard that Lu Ban had built a great monument in a night;",
+    "new": "Zhou in 1296 recorded the temple as the tomb of Lu Ban, China's legendary master craftsman;"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "angkor-1586",
+  "where": "tie:7",
+  "severity": "error",
+  "problem": "Same conflation as entry:2. Also 'influenced' is not shown: nothing cited shows Mouhot read Zhou.",
+  "fix": {
+   "text_replace": {
+    "old": "Lu Ban in a night (1296)",
+    "new": "the tomb of Lu Ban (1296)"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "angkor-1586",
+  "where": "tie:7",
+  "severity": "style",
+  "problem": "Kind 'influenced' is not shown: nothing cited shows that Mouhot read Zhou; the tie is a parallel, not influence.",
+  "fix": {
+   "kind": "mentioned"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "angkor-1586",
+  "where": "threads_out:2",
+  "severity": "error",
+  "problem": "The link rests on Ishizawa's 'possibly built the church' at Ponhea Lu plus a 'probably'; no specific evidence ties the Angkor pilgrims to Japanese Christians.",
+  "fix": {
+   "to": ""
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "angkor-1586",
+  "where": "eye:morimoto",
+  "severity": "error",
+  "problem": "Overstates Ishizawa: he thinks 'Shimano Kenryō' highly likely an alias and only asks whether it could refer to Morimoto (Ukondayū); he does not make Morimoto 'the likely mapmaker'.",
+  "fix": {
+   "text_replace": {
+    "old": "Ishizawa suggests the name may be an alias and Morimoto the likely mapmaker, which remains a hypothesis.",
+    "new": "Ishizawa judges the name highly likely to be an alias and asks whether it could refer to Morimoto; that remains an open question."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "angkor-1586",
+  "where": "entry:21",
+  "severity": "doubt",
+  "problem": "Ishizawa poses Morimoto as the mapmaker only as a question, after judging 'Shimano Kenryō' probably an alias.",
+  "fix": {
+   "text_replace": {
+    "old": "Ishizawa suggests the mapmaker may have been Morimoto himself.",
+    "new": "Ishizawa judges Shimano Kenryō probably an alias and asks whether it could stand for Morimoto himself."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "angkor-1586",
+  "where": "entry:19",
+  "severity": "style",
+  "problem": "Date confirmed: Ishizawa's translation gives the 20th day of the New Year, Kan'ei 9 (1632), with footnote 'For the Gregorian calendar, it was on February 28th.' Source note can say so.",
+  "fix": {
+   "source_note": "Ishizawa (PDF): inscription translation and footnote giving 28 February 1632 (Gregorian); Wikiwand, Ukondayu Kazufusa (gives January 1632)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "angkor-1586",
+  "where": "entry:37",
+  "severity": "error",
+  "problem": "Misreads Thomson: The Straits of Malacca says his party was looked on as demons by devout Buddhists for slaying an ox, not that he was 'told' ox-killing was a sin. The fever/Kennedy detail is not in the cited Angkor Database extract.",
+  "fix": {
+   "text_replace": {
+    "old": "he was told that Buddhists there counted the killing of an ox a sin, and he noted a Lao chief who had come on pilgrimage.",
+    "new": "after his party slaughtered an ox, devout Buddhists there looked on them as demons, and he noted a Lao chief who had come with an escort on pilgrimage to Nakhon Wat."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "angkor-1586",
+  "where": "eye:chevreul",
+  "severity": "doubt",
+  "problem": "Identification can be firmer and life date hedged: the MEP's IRFA biography gives Louis Chevreuil, born about 1627, died 10 Nov 1693 at Ayutthaya, in Cambodia 1665–69, who wrote of the 'very famous' temple 'Ongeo'. Kim gives 1665–1670 for his Cambodian stay and the letter date 11 June 1668.",
+  "fix": {
+   "text_replace": {
+    "old": "The identification with Louis Chevreuil of the MEP follows the usual reading of the name in the literature and is given as approximate.",
+    "new": "The writer is Louis Chevreuil of the MEP (IRFA biography: born about 1627, died at Ayutthaya 1693, in Cambodia 1665–69), who also wrote of Angkor as a very famous temple, 'Ongeo'."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "angkor-1586",
+  "where": "eye:chevreul",
+  "severity": "style",
+  "problem": "IRFA gives his birth as about 1627.",
+  "fix": {
+   "life": "c. 1627–1693"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "angkor-1586",
+  "where": "entry:23",
+  "severity": "style",
+  "problem": "Kim quotes the letter as listing pilgrims from 'Siam, Pegu, Laos, Ternacerim [Tenasserim], and other Kingdoms'; add Tenasserim for completeness.",
+  "fix": {
+   "text_replace": {
+    "old": "pilgrims came from Siam, Pegu, Laos and other kingdoms, even during wars.",
+    "new": "pilgrims came from Siam, Pegu, Laos, Tenasserim and other kingdoms, even during wars."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "angkor-1586",
+  "where": "intro:1",
+  "severity": "style",
+  "problem": "'A garbled version' presents Ribadeneyra's and Quiroga's printed reports as derived from Madalena/Couto, which is not shown (Couto's chapter stayed unpublished); neutral wording is safer.",
+  "fix": {
+   "text_replace": {
+    "old": "Spanish friars put a garbled version into print in 1601 and 1604",
+    "new": "Spanish friars put second-hand reports of the ruins into print in 1601 and 1604"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "angkor-1586",
+  "where": "entry:32",
+  "severity": "style",
+  "problem": "Compiler's verdict ('his frame ... ignored the monks living in its shadow') goes beyond the cited text; better to set the contrast out as record.",
+  "fix": {
+   "text_replace": {
+    "old": "His wonder is real; his frame, of a vanished civilisation, ignored the monks living in its shadow.",
+    "new": "He framed the temple as the work of a vanished civilisation; the photographs of 1866 show monks' dwellings at the temple."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "angkor-1586",
+  "where": "entry:35",
+  "severity": "style",
+  "problem": "Vague source ('Cornell dissertation chapter') and an awkward compiler aside; state as a position of later historians.",
+  "fix": {
+   "text_replace": {
+    "old": "Later historians have read the book's framing of a lost city as a case made for French intervention in the region; that is a dated reading of the text, not of Angkor.",
+    "new": "Some later historians have read the book's framing of a lost city as an argument for French intervention in the region; that is their reading of the text."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "angkor-1586",
+  "where": "image:2",
+  "severity": "style",
+  "problem": "URL points to the Met's Chinese-language page; use the English collection URL.",
+  "fix": {
+   "url": "https://www.metmuseum.org/art/collection/search/286880"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "angkor-1586",
+  "where": "eye:morimoto",
+  "severity": "style",
+  "problem": "Ishizawa's quoted source (Kasshi Yawa) calls Morimoto Gidayū an 'attendant' of Katō Kiyomasa; 'senior vassal' is stronger than the cited text.",
+  "fix": {
+   "text_replace": {
+    "old": "son of Morimoto Kazuhisa (Gidayū), a senior vassal of Katō Kiyomasa",
+    "new": "son of Morimoto Kazuhisa (Gidayū), a retainer of Katō Kiyomasa"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "angkor-1586",
+  "where": "threads_out:1",
+  "severity": "style",
+  "problem": "Same: 'senior vassal' stronger than Ishizawa's source ('attendant').",
+  "fix": {
+   "text_replace": {
+    "old": "was a senior vassal of Katō Kiyomasa",
+    "new": "was a retainer of Katō Kiyomasa"
+   }
+  },
+  "confidence": "approx"
+ }
+]
