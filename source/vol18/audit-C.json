@@ -1,0 +1,451 @@
+[
+ {
+  "chapter": "rosetta-1822",
+  "where": "calendar_note:0",
+  "severity": "error",
+  "problem": "The Stone's find date is not converted or explained; sources differ between 15 July 1799 (27 messidor an VII) and 19 July 1799 (1 thermidor an VII).",
+  "fix": {
+   "text_replace": {
+    "old": "All dates are Gregorian.",
+    "new": "All dates are Gregorian. The Stone's discovery at Rosetta, which belongs to the prologue, is dated by different sources to 15 July 1799 (27 messidor an VII) or 19 July 1799 (1 thermidor an VII)."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "rosetta-1822",
+  "where": "threads_out:0",
+  "severity": "error",
+  "problem": "States the find date as 19 July 1799 as fact; other sources (e.g. the British Museum tradition) give 15 July 1799. Both should be shown with their Republican equivalents.",
+  "fix": {
+   "text_replace": {
+    "old": "at Rosetta on 19 July 1799 during",
+    "new": "at Rosetta in mid-July 1799 (15 July = 27 messidor or 19 July = 1 thermidor an VII, by different accounts) during"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "rosetta-1822",
+  "where": "threads_out:1",
+  "severity": "doubt",
+  "problem": "The claim that Jomard made a cast of the Stone in 1815 could not be confirmed in any source checked; the thread stands without it.",
+  "fix": {
+   "text_replace": {
+    "old": " under Jomard, the Description de l'Égypte veteran who had made a cast of the Stone in 1815, and",
+    "new": " under Jomard, the Description de l'Égypte veteran, and"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "rosetta-1822",
+  "where": "threads_out:3",
+  "severity": "style",
+  "problem": "'An antiquities service descended from the 1835 decree' is a loose causal claim; the Antiquities Service dates from Mariette's 1858 appointment.",
+  "fix": {
+   "text_replace": {
+    "old": "came under an antiquities service descended from the 1835 decree and Mariette's 1858 appointment.",
+    "new": "came under the Egyptian Antiquities Service, founded with Mariette's appointment in 1858."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "rosetta-1822",
+  "where": "claim:0",
+  "severity": "error",
+  "problem": "Says the Stone was 'taken under article 16' as the volume's own verdict on title. Turner's own account says Menou first claimed it as his private property and gave way only under pressure. The title should be given as a dated British position.",
+  "fix": {
+   "claim": "Lands at Portsmouth after being handed over at Alexandria under the British reading of article 16 of the 1801 capitulation (Menou had first claimed it as his private property, by Turner's account); it is now in the British Museum (EA 24)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "rosetta-1822",
+  "where": "eye:turner",
+  "severity": "error",
+  "problem": "The bio presents removal 'under article 16' as settled. Turner's 1812 letter records Menou's claim that the Stone was his private property, so this is a contested position, not a fact.",
+  "fix": {
+   "text_replace": {
+    "old": "Turner removed the Stone from General Menou's house under article 16 of the capitulation and sailed",
+    "new": "Turner removed the Stone from General Menou's house, citing article 16 of the capitulation over Menou's claim that it was his private property, and sailed"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "rosetta-1822",
+  "where": "intro:4",
+  "severity": "doubt",
+  "problem": "The repatriation positions are not dated. AP reported in November 2022 that two petitions (one organised by Monica Hanna, about 4,200 signatures; one backed by Zahi Hawass, over 100,000), and the British Museum's reply that the Egyptian government had made no formal request and that the 1801 treaty carried the signature of an Ottoman representative.",
+  "fix": {
+   "text_replace": {
+    "old": "Since the 2000s Egyptian officials and scholars have asked for the Stone's return, while the British Museum has relied on its title under the 1801 capitulation and British law.",
+    "new": "Since the 2000s Egyptian officials and scholars have asked for the Stone's return; in November 2022 two petitions, one organised by Monica Hanna and one backed by the former antiquities minister Zahi Hawass, asked again. The British Museum's position then was that the Egyptian government had made no formal request and that the 1801 treaty included the signature of a representative of Egypt's Ottoman sovereign."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "rosetta-1822",
+  "where": "entry:17",
+  "severity": "error",
+  "problem": "Marked 'verified' for a day-level date, but the 14 September date rests on the same later family account as the 'Je tiens l'affaire' story (Polis 2022 gives it only as family tradition passed on by biographers); the arrival of Huyot's drawings that morning comes from a modern popular retelling (Adkins).",
+  "fix": {
+   "date_display": "14 September 1822 (date from later family accounts)",
+   "confidence": "approx",
+   "source_note": "Adkins, The Keys of Egypt, via BYU RSC; Polis (2022), pp. 208–209, treats the 14 September date as family tradition retold by biographers. No contemporary record fixes the day."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "rosetta-1822",
+  "where": "claim:8",
+  "severity": "error",
+  "problem": "Same problem as entry 17: the 14 September date is from later family tradition, not a contemporary document.",
+  "fix": {
+   "date_display": "14 September 1822 (later family account)",
+   "confidence": "approx",
+   "evidence": "Later family tradition retold by biographers (Polis 2022); Adkins, Keys of Egypt, via BYU RSC"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "rosetta-1822",
+  "where": "convergence:2",
+  "severity": "style",
+  "problem": "The note should say that the 14 September date and the Huyot-drawings morning both come from the later family account.",
+  "fix": {
+   "text_replace": {
+    "old": "Huyot's drawings arrive, the family tells of a cry and a collapse,",
+    "new": "Huyot's drawings arrive and the family tells of a cry and a collapse (the day itself known only from that later account),"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "rosetta-1822",
+  "where": "entry:40",
+  "severity": "error",
+  "problem": "The digest's idiom does not match the letter. Robinson's translation reads 'Why flog a mummified horse?', not 'beating a dead horse'. The headline also puts a modern translation in quotation marks.",
+  "fix": {
+   "headline": "Champollion loses patience with Young",
+   "digest": "From Thebes Champollion answered his brother's news of Young's continuing claims with irritation, calling Young incorrigible and asking why anyone should keep flogging an old, long-dead quarrel. Young died in London on 10 May, before the letter could matter."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "rosetta-1822",
+  "where": "entry:32",
+  "severity": "style",
+  "problem": "The digest says more than the cited source. Champollion's letter records the audience and permits; the pasha's motive ('one more channel to a useful ally') is the compiler's inference.",
+  "fix": {
+   "digest": "The pasha received the expedition and allowed it to travel and work on the monuments. Nothing from his side of the audience is on record: what he said and granted is known only from Champollion's letter."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "rosetta-1822",
+  "where": "convergence:7",
+  "severity": "style",
+  "problem": "Interpretive claim: that Tahtawi in Paris was 'learning how French museums serve national prestige' and that 'the two arguments meet in the 1835 decree' is the compiler's reading, not a dated record.",
+  "fix": {
+   "text_replace": {
+    "old": "while Tahtawi, still in Paris, is learning how French museums serve national prestige; the two arguments meet in the 1835 decree.",
+    "new": "while Tahtawi is still in Paris; on his return he would argue to the pasha that Europe's collections brought its nations renown (SHEDET 9, 2022)."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "rosetta-1822",
+  "where": "entry:46",
+  "severity": "style",
+  "problem": "1834 overlaps 1249 and 1250 AH (1250 AH began on 10 May 1834); the Hijri year is given without a check of the colophon.",
+  "fix": {
+   "date_display": "1834 (1249/1250 AH)"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "rosetta-1822",
+  "where": "image:4",
+  "severity": "error",
+  "problem": "Modern photographs of 2014–2019 on a blog are not public domain, and the URL is a blog post rather than an image file page.",
+  "fix": {
+   "caption": "Blog page with modern photographs (in copyright, not public domain) of the obelisk Bankes removed from Philae, now at Kingston Lacy, Dorset, with the later pedestal inscription naming Belzoni and 1818. Link only; no image reproduced."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "rosetta-1822",
+  "where": "image:5",
+  "severity": "doubt",
+  "problem": "The Louvre page is a web article, not an image file page, and its photographs are likely Louvre/RMN copyright. It needs a link to a public-domain view of the 1827 rooms, or a caption saying it is a link only.",
+  "fix": {
+   "caption": "Louvre web page (not an image file; its photographs are museum copyright) on the rooms created in 1826–27 for the Egyptian collection Champollion organised, where objects from the 1828–29 expedition, including reliefs from Seti I's tomb, later arrived."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "maya-1839",
+  "where": "entry:15",
+  "severity": "error",
+  "problem": "The quote 'Where was my government?' is not from the December 1839 arrival. In the 1841 text it appears in vol. 2 ('In the midst of this confusion, where was my government?'), in the 1840 chapters about the civil war near San Salvador and Aguachapa.",
+  "fix": {
+   "quote": "",
+   "digest": "Two months to the day after sailing, Stephens reached Guatemala City and found the federation he was accredited to falling apart, with its states divided. Catherwood had stayed behind at Copán to draw."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "maya-1839",
+  "where": "entry:25",
+  "severity": "error",
+  "problem": "The emerald ring was lost at the rancho of Nopa on the road (vol. 2, ch. XVI), not at night at Palenque. The quoted words 'suffered terribly from moschetoes' were not found; the 1841 text has 'the moschetoes were beyond all endurance' (ch. XVIII).",
+  "fix": {
+   "digest": "Catherwood drew the stucco reliefs and the tablets in the temples, while the party slept badly in the palace and Stephens complained of the mosquitoes. Pawling, an American who had joined them, cleaned the carvings with a penknife.",
+   "quote": "the moschetoes were beyond all endurance"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "maya-1839",
+  "where": "entry:17",
+  "severity": "style",
+  "problem": "The quoted phrase 'unfortunate fate' was not found in Stephens's 1841 text where checked; it should not appear as a quotation.",
+  "fix": {
+   "text_replace": {
+    "old": "Stephens later recorded his 'unfortunate fate'.",
+    "new": "Stephens later recorded his death."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "maya-1839",
+  "where": "entry:12",
+  "severity": "doubt",
+  "problem": "The PBS/NOVA transcription of the passage reads 'I paid 50 dollars for Copan.' Whether the 1841 printing has 'fifty' could not be confirmed, so the exact wording is uncertain.",
+  "fix": {
+   "quote": ""
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "maya-1839",
+  "where": "claim:4",
+  "severity": "error",
+  "problem": "Form 'oral history' wrongly suggests a recorded interview; the villagers' answer survives only in Stephens's published narrative.",
+  "fix": {
+   "form": "journal",
+   "evidence": "Stephens, Incidents vol. 1 (1841), pp. 117–119 (villagers' words recorded by Stephens)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "maya-1839",
+  "where": "claim:10",
+  "severity": "style",
+  "problem": "'Without any recorded permit' reads as a verdict. Stephens's stated reason was to save the lintel from 'the wanton machete of an Indian' (Smith College note). The ledger should give the fact and his reason, and say that no government permit is mentioned in the sources cited.",
+  "fix": {
+   "claim": "Carved wooden lintel from Uxmal and carved stones from the Puuc sites taken for shipment to New York; Stephens said he wanted to save the lintel from destruction, and the sources cited mention no government permit"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "maya-1839",
+  "where": "threads_out:1",
+  "severity": "doubt",
+  "problem": "The claim that the Egyptian-origin theory 'came from the Egypt craze that followed the French expedition' is a loose causal link. The specific, documented links are Catherwood's earlier Egyptian drawings and Stephens's explicit 1841 comparison.",
+  "fix": {
+   "note": "Catherwood had drawn the monuments of Egypt before Central America, and in 1841 Stephens compared the Maya ruins point by point with Egyptian work, concluding that there was 'no resemblance in these remains to those of the Egyptians'."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "maya-1839",
+  "where": "entry:14",
+  "severity": "style",
+  "problem": "Repetitive digest: two sentences say the same thing about Stephens describing Carrera.",
+  "fix": {
+   "text_replace": {
+    "old": " Stephens described the young leader and his hold over the highland villages.",
+    "new": ""
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "maya-1839",
+  "where": "entry:46",
+  "severity": "doubt",
+  "problem": "The cited Smith College plate 9 page mentions the lintel and Stephens's reason for removing it but says nothing of the 1842 fire. The loss of the lintel in the fire needs a source such as Stephens's own Yucatan text.",
+  "fix": {
+   "text_replace": {
+    "old": "Smith College plate 9 note (lintel)",
+    "new": "Smith College plate 9 note (lintel's removal; its loss in the fire needs Stephens's own statement)"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "nineveh-1845",
+  "where": "entry:20",
+  "severity": "doubt",
+  "problem": "The quote 'On Christmas-day' was not found in the 1867 abridged text cited, which has 'After Christmas I returned to Nimroud'. Blank it unless it is checked against the 1849 edition.",
+  "fix": {
+   "quote": ""
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "nineveh-1845",
+  "where": "entry:33",
+  "severity": "doubt",
+  "problem": "'The countenance is noble and benevolent in expression' appears on the BAS Library page, but it cannot be confirmed whether these are the ILN's 1850 words or the library's modern description.",
+  "fix": {
+   "quote": ""
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "nineveh-1845",
+  "where": "entry:11",
+  "severity": "style",
+  "problem": "Daoud Agha's admission is known only from Layard; the digest should say who recorded it. The 1867 text reads 'Daoud Agha confessed to me ... that he had received orders to make graves on the mound'.",
+  "fix": {
+   "text_replace": {
+    "old": "Daoud Agha, the officer in charge of the guard, later admitted",
+    "new": "Daoud Agha, the officer in charge of the guard, later admitted to Layard, by Layard's account,"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nineveh-1845",
+  "where": "entry:9",
+  "severity": "style",
+  "problem": "The pasha's words and attitude are known only from Layard's hostile account; the digest should say so.",
+  "fix": {
+   "text_replace": {
+    "old": "Mohammed Pasha professed ignorance",
+    "new": "According to Layard, Mohammed Pasha professed ignorance"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nineveh-1845",
+  "where": "entry:15",
+  "severity": "style",
+  "problem": "The horsemen's 'Hasten, O Bey' is a local voice known only through Layard's English; the digest does not say who recorded it.",
+  "fix": {
+   "text_replace": {
+    "old": "Some workmen ran off in fright, and Layard had to calm the crowd that gathered.",
+    "new": "Some workmen ran off in fright, and Layard had to calm the crowd that gathered. The horsemen's words survive only in Layard's English."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nineveh-1845",
+  "where": "entry:17",
+  "severity": "style",
+  "problem": "The scope of the vizirial letter (to dig and remove) is known only from Layard's description; the document itself and its Hijri date are not cited.",
+  "fix": {
+   "text_replace": {
+    "old": "the Grand Vizier issued a letter authorising Layard",
+    "new": "the Grand Vizier issued a letter which, as Layard describes it, authorised him"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nineveh-1845",
+  "where": "convergence:7",
+  "severity": "doubt",
+  "problem": "The note says the Flood tablet was dug up by 'Rassam's men' nineteen years earlier. Its find-spot within Kuyunjik (Layard's 1850 rooms or Rassam's 1853 North Palace) is not recorded in the sources cited, and ties:11 itself credits 'Rassam's and Layard's diggings'.",
+  "fix": {
+   "text_replace": {
+    "old": "A tablet Rassam's men had dug up nineteen years earlier was read in London;",
+    "new": "A tablet from the Kuyunjik library finds of the early 1850s (Layard's or Rassam's diggings; its exact find-spot is not recorded) was read in London;"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "nineveh-1845",
+  "where": "threads_out:2",
+  "severity": "doubt",
+  "problem": "The last sentence is vague: 'hold the cuneiform records of Hellenistic Babylon' names no specific object or link. The specific, documented link is Rassam's 1879 Babylon work and the Cyrus Cylinder.",
+  "fix": {
+   "text_replace": {
+    "old": " The Museum's Babylonian tablet collections, built up in these years, hold the cuneiform records of Hellenistic Babylon.",
+    "new": ""
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "nineveh-1845",
+  "where": "entry:22",
+  "severity": "style",
+  "problem": "In the cited 1867 abridged edition the removal of the bull and lion, Abd-ur-rahman's 'better knives' remark, Mullah Ali and the 18 March, 20 April and 22 April dates are in ch. XII ('Removal of the Winged Bull and Lion'), not ch. X.",
+  "fix": {
+   "source_note": "Nineveh and Its Remains (1867 ed.), ch. XII (the Abd-ur-rahman passage on 'better knives')."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nineveh-1845",
+  "where": "entry:23",
+  "severity": "style",
+  "problem": "In the cited 1867 abridged edition the removal of the bull and lion, Abd-ur-rahman's 'better knives' remark, Mullah Ali and the 18 March, 20 April and 22 April dates are in ch. XII ('Removal of the Winged Bull and Lion'), not ch. X.",
+  "fix": {
+   "source_note": "Nineveh and Its Remains (1867 ed.), ch. XII; 'Mareh' in OCR."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nineveh-1845",
+  "where": "entry:24",
+  "severity": "style",
+  "problem": "In the cited 1867 abridged edition the removal of the bull and lion, Abd-ur-rahman's 'better knives' remark, Mullah Ali and the 18 March, 20 April and 22 April dates are in ch. XII ('Removal of the Winged Bull and Lion'), not ch. X.",
+  "fix": {
+   "source_note": "Nineveh and Its Remains (1867 ed.), ch. XII; '2oth' in OCR."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nineveh-1845",
+  "where": "entry:25",
+  "severity": "style",
+  "problem": "In the cited 1867 abridged edition the removal of the bull and lion, Abd-ur-rahman's 'better knives' remark, Mullah Ali and the 18 March, 20 April and 22 April dates are in ch. XII ('Removal of the Winged Bull and Lion'), not ch. X.",
+  "fix": {
+   "source_note": "Nineveh and Its Remains (1867 ed.), ch. XII ('zznd' in OCR); AramcoWorld (2018)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nineveh-1845",
+  "where": "image:5",
+  "severity": "error",
+  "problem": "The World History Encyclopedia photo is a modern photograph, usually licensed CC BY-NC-SA, so it is not public domain even though the reliefs are ancient. The URL is a gallery page, not a file page.",
+  "fix": {
+   "caption": "Modern photograph (licensed, not public domain) on a World History Encyclopedia gallery page, showing reliefs from the North Palace at Nineveh that Rassam found in December 1853; in the British Museum since 1856. Link only."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nineveh-1845",
+  "where": "image:0",
+  "severity": "doubt",
+  "problem": "The Louvre collection notice is a catalogue page whose photograph is museum/RMN copyright, not a public-domain file page.",
+  "fix": {
+   "caption": "Louvre collection notice (photograph is museum copyright) for one of the lamassu from Sargon II's palace at Khorsabad, found during Botta's dig; the notice dates the opening of the world's first Assyrian museum to 1 May 1847."
+  },
+  "confidence": "approx"
+ }
+]

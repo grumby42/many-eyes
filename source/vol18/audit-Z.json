@@ -1,0 +1,50 @@
+[
+ {
+  "chapter": "rosetta-1822",
+  "where": "image:4",
+  "severity": "error",
+  "problem": "In-copyright modern photographs; not PD",
+  "fix": {
+   "delete": true
+  }
+ },
+ {
+  "chapter": "rosetta-1822",
+  "where": "image:5",
+  "severity": "error",
+  "problem": "Museum web page, not a PD image file",
+  "fix": {
+   "delete": true
+  }
+ },
+ {
+  "chapter": "nineveh-1845",
+  "where": "image:5",
+  "severity": "error",
+  "problem": "Licensed modern photo; not PD",
+  "fix": {
+   "delete": true
+  }
+ },
+ {
+  "chapter": "nineveh-1845",
+  "where": "image:0",
+  "severity": "error",
+  "problem": "Museum web page, not a PD image file",
+  "fix": {
+   "delete": true
+  }
+ },
+ {
+  "chapter": "nineveh-1845",
+  "where": "subtitle",
+  "severity": "style",
+  "problem": "Subtitle range ends 1872; span and entries run to 1876",
+  "fix": {
+   "text_replace": {
+    "old": "1842–1872",
+    "new": "1842–1876"
+   }
+  }
+ }
+]
