@@ -1,0 +1,587 @@
+[
+ {
+  "chapter": "egypt-1798",
+  "where": "intro:3",
+  "severity": "error",
+  "problem": "Aboukir (1 August) was eleven days after Embabeh (21 July), not ten.",
+  "fix": {
+   "text_replace": {
+    "old": "Ten days after the battle, on 1 August",
+    "new": "Eleven days after the battle, on 1 August"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "calendar_note:0",
+  "severity": "style",
+  "problem": "Entries 41-43 use an VIII dates; Year VIII began on 23 (not 22) September 1799 because an VII had six complementary days. Worth stating, since the conversions depend on it.",
+  "fix": {
+   "text_replace": {
+    "old": "Year VI began on 22 September 1797 and Year VII on 22 September 1798,",
+    "new": "Year VI began on 22 September 1797, Year VII on 22 September 1798 and Year VIII on 23 September 1799 (Year VII had six complementary days),"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "entry:2",
+  "severity": "error",
+  "problem": "The proclamation's articles order villages to display the French flag together with the Ottoman sultan's (QDL catalogue summary of the IOR copy: 'displaying the French and Ottoman flags'), not the tricolour alone.",
+  "fix": {
+   "text_replace": {
+    "old": "villages must surrender and fly the tricolour",
+    "new": "villages must submit and fly the French flag together with the Ottoman sultan's"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "entry:8",
+  "severity": "doubt",
+  "problem": "In the 1798 English text (Napoleon's Egypt blog transcription) Jaubert asks Bruix to destroy the letter after reading; the word 'burn' was not found.",
+  "fix": {
+   "headline": "Commissary Jaubert: please destroy this letter"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "entry:8",
+  "severity": "doubt",
+  "problem": "Same issue in the digest: 'burn' is not the letter's wording.",
+  "fix": {
+   "text_replace": {
+    "old": "He asked the minister to burn the letter.",
+    "new": "He asked the minister to destroy the letter after reading it."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "entry:12",
+  "severity": "doubt",
+  "problem": "First printing of 'forty centuries' can be narrowed: it is commonly traced to the St Helena memoirs published by Gourgaud and Montholon in 1823 (secondary reference only; original not seen). Shannon Selin cites the line from Correspondance de Napoléon Ier vol. 4 (1860), whose editors drew on the St Helena texts. Hedged addition only.",
+  "fix": {
+   "text_replace": {
+    "old": "especially the campaign narratives Bonaparte dictated in exile on St Helena.",
+    "new": "especially the campaign narratives Bonaparte dictated in exile on St Helena; its first appearance in print is commonly traced to the St Helena memoirs published by Gourgaud and Montholon from 1823."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "entry:12",
+  "severity": "style",
+  "problem": "Update source note to record what was found about the first printing.",
+  "fix": {
+   "text_replace": {
+    "old": "The exact first printing was not confirmed this session.",
+    "new": "First printing commonly given as the Gourgaud-Montholon Mémoires (1823), per secondary references; not checked in the original."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "entry:16",
+  "severity": "error",
+  "problem": "The Tarbell text of the 6 thermidor letter says it would be hard to find a land more fertile and a people more miserable, ignorant and abject; 'rich in grain and cattle, a country to be organised' is not in the cited source.",
+  "fix": {
+   "text_replace": {
+    "old": "He described Egypt as rich in grain and cattle, a country to be organised rather than merely held.",
+    "new": "He wrote that it would be hard to find a land more fertile, or a people more miserable and ignorant."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "convergence:2",
+  "severity": "error",
+  "problem": "Matches the correction to entry 16: Bonaparte's letter speaks of a fertile land and a miserable people, not 'a rich country to organise'.",
+  "fix": {
+   "text_replace": {
+    "old": "Bonaparte reports a rich country to organise.",
+    "new": "Bonaparte reports a fertile land and a people he calls miserable and ignorant."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "entry:26",
+  "severity": "error",
+  "problem": "The line that Bonaparte had never yet had to contend with an English officer is in Nelson's 9 August letter to the Governor of Bombay, not his letter to Earl Spencer (wtj.com Nicolas text).",
+  "fix": {
+   "text_replace": {
+    "old": "To Lord Spencer he boasted that Bonaparte had never before had to fight an English officer.",
+    "new": "In the same letter he wrote that Bonaparte had never yet had to contend with an English officer."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "entry:27",
+  "severity": "error",
+  "problem": "The Institut was founded by arrêté of 5 fructidor an VI (22 August 1798) and held its first session on 6 fructidor (23 August) at 7 a.m. (napoleon.org, 'L'Institut d'Égypte et ses travaux'). 3 fructidor (20 August) is wrong.",
+  "fix": {
+   "date_display": "5–6 fructidor an VI (22–23 August 1798): decree and first session",
+   "confidence": "verified",
+   "source_note": "Arrêté of 5 fructidor an VI (22 Aug 1798); first session 6 fructidor (23 Aug), in the palace of Qasim Bey: napoleon.org, 'L'Institut d'Égypte et ses travaux'; Geoffroy, Lettres (1901), preface."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "claim:5",
+  "severity": "error",
+  "problem": "Founding date can be fixed: arrêté of 5 fructidor an VI = 22 August 1798.",
+  "fix": {
+   "date_display": "5 fructidor an VI (22 August 1798)",
+   "confidence": "verified",
+   "evidence": "Arrêté of 5 fructidor an VI; first session 6 fructidor (23 Aug) (napoleon.org, 'L'Institut d'Égypte et ses travaux')"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "entry:30",
+  "severity": "error",
+  "problem": "22 September 1798 is about 11 Rabi' al-Thani 1213 by the tabular calendar (1 Rabi' al-Thani = 12 Sept), not the end of Rabi' al-Awwal; the source note itself cites the Rabi' al-Thani section.",
+  "fix": {
+   "date_display": "Rabi' al-Thani 1213 (tabular 11 Rabi' al-Thani); 1 vendémiaire an VII (22 September 1798)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "entry:36",
+  "severity": "doubt",
+  "problem": "Denon's narrative dates the first sight of Thebes: after 'On the 27th, we left at two in the morning', the column rounds a promontory 'at nine o'clock' and the army stops and claps (English excerpt of chs 35-36, Athena Review 'Southport' sources; translator not named, so no quote taken). Day can be given.",
+  "fix": {
+   "date_display": "27 January 1799, about nine in the morning (8 pluviôse an VII), as dated in Denon's narrative",
+   "precision": "day",
+   "source_note": "Denon, Voyage (1802), chs 35-36, English excerpt on Athena Review 'Southport: Original Sources in Exploration' (entries 'On the 26th [Jan. 1799]', 'On the 27th'); Linda Hall (three passes before drawing). Translator of the excerpt not named, so no quote."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "claim:9",
+  "severity": "style",
+  "problem": "Align with the dated Thebes entry.",
+  "fix": {
+   "date_display": "27 January 1799"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "eye:denon",
+  "severity": "style",
+  "problem": "Authenticity note should record that Denon's own narrative dates the Thebes arrival.",
+  "fix": {
+   "text_replace": {
+    "old": "The English text was not reachable in this session, so entries are digests without quotations, and day dates are approximate.",
+    "new": "The 1803 English text was reachable only in short excerpts, so entries are digests without quotations; the Thebes arrival is dated 27 January 1799 in Denon's narrative, and the other day dates are approximate."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "entry:38",
+  "severity": "error",
+  "problem": "19 July 1799 was 1 thermidor an VII, not late messidor (15 July = 27 messidor).",
+  "fix": {
+   "date_display": "mid-July 1799 (given as 15 or 19 July = 27 messidor or 1 thermidor an VII)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "entry:40",
+  "severity": "doubt",
+  "problem": "The issue date is now confirmed: napoleon.org cites 'Courrier de l'Égypte, n°37, le 29 Fructidor, VIIe année (15 septembre 1799), p. 3-4'.",
+  "fix": {
+   "date_display": "Courier de l'Égypte no. 37, 29 fructidor an VII (15 September 1799)",
+   "confidence": "verified",
+   "source_note": "Courier de l'Égypte no. 37, 29 fructidor an VII (15 Sept 1799), pp. 3-4, as cited by napoleon.org, 'Découverte de la Pierre de Rosette : le rôle oublié de l'adjudant-général Jullien'."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "eye:courier",
+  "severity": "style",
+  "problem": "Issue date confirmed (napoleon.org footnote: no. 37, 29 fructidor an VII, pp. 3-4).",
+  "fix": {
+   "text_replace": {
+    "old": "p. 3. The issue is usually dated 29 fructidor an VII (15 September 1799), but that date was not confirmed this session.",
+    "new": "pp. 3–4, dated 29 fructidor an VII (15 September 1799), as cited by napoleon.org."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "entry:39",
+  "severity": "error",
+  "problem": "5 fructidor an VII was Thursday 22 August 1799; Friday 23 August, the day La Muiron sailed, was 6 fructidor (fructidor an VII began on 18 August).",
+  "fix": {
+   "date_display": "night of 5–6 fructidor an VII (22–23 August 1799); sailed Friday 23 August"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "entry:44",
+  "severity": "doubt",
+  "problem": "Niqula entries are secondary summaries not checked against Wiet's text; the evaluative remark about his attitude to Kléber has no cited support and should be trimmed.",
+  "fix": {
+   "text_replace": {
+    "old": " He presents the general with respect.",
+    "new": ""
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "entry:46",
+  "severity": "doubt",
+  "problem": "The cited summary (History Today) says only that Turner claimed he seized the Stone himself and named no witnesses; the warehouse, mats and artillerymen are not in the cited sources. Trim to what is supported.",
+  "fix": {
+   "text_replace": {
+    "old": "Turner later wrote that he took it himself from a warehouse where it had been stored under mats, and carried it off with a detachment of artillerymen.",
+    "new": "Turner later wrote that he had taken it from the French himself."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "entry:49",
+  "severity": "style",
+  "problem": "Turner's 1810 letter was printed in Archaeologia vol. 16 in 1812 (pp. 208-263, article XXVII with related papers; Cambridge Core record).",
+  "fix": {
+   "date_display": "1810 (printed in Archaeologia, vol. 16, 1812)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "eye:turner",
+  "severity": "error",
+  "problem": "Turner was born 12 January 1764 (UCL Legacies of British Slavery record: 12 Jan 1764 - 6 May 1843), so about 37 in 1801. The authenticity note should give the 1812 printing year.",
+  "fix": {
+   "life": "1764–1843",
+   "role": "British army officer, aged about 37 in 1801; escorted the antiquities ceded under the capitulation to England"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "eye:turner",
+  "severity": "style",
+  "problem": "Add the year Archaeologia vol. 16 was printed.",
+  "fix": {
+   "text_replace": {
+    "old": "printed in Archaeologia, vol. 16.",
+    "new": "printed in Archaeologia, vol. 16 (1812)."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "egypt-1798",
+  "where": "threads_out:2",
+  "severity": "doubt",
+  "problem": "No source found that Abu Taleb sat near Nelson at the Lord Mayor's feast in November 1800 (his Wikipedia biography and searches give only his London stay, 21 Jan 1800 to 7 June 1802). The link rests on nothing verified this session.",
+  "fix": {
+   "to": ""
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "palmyra-1691",
+  "where": "eye:volney",
+  "severity": "doubt",
+  "problem": "Volney's Voyage (vol. 2, Palmyra section) gives Palmyra through Wood's narrative ('Tel est le récit de Wood'), refers readers to Wood's plates and attributes observations to 'les voyageurs anglais'. It never claims a visit of his own. 'Uncertain' understates this.",
+  "fix": {
+   "text_replace": {
+    "old": "Whether Volney himself reached Palmyra is uncertain; the narrator of Les Ruines does.",
+    "new": "His Voyage describes Palmyra by quoting Wood's narrative and citing the English travellers, and nowhere claims a visit of his own; he is generally thought not to have gone. The narrator of Les Ruines does."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "palmyra-1691",
+  "where": "entry:43",
+  "severity": "doubt",
+  "problem": "Same point: the Voyage's Palmyra pages are Wood's account at second hand, and Volney does not claim to have gone there himself.",
+  "fix": {
+   "text_replace": {
+    "old": "His Voyage of 1787 describes Palmyra, but relies heavily on Wood's plates, and whether he himself reached the site is uncertain.",
+    "new": "His Voyage of 1787 describes Palmyra by quoting Wood's narrative at length ('Tel est le récit de Wood') and sending readers to Wood's plates; it nowhere claims that Volney went there himself."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "palmyra-1691",
+  "where": "entry:31",
+  "severity": "doubt",
+  "problem": "The day is in Wood's own narrative ('Le 14 à midi, nous arrivâmes au lieu où les montagnes semblaient se joindre', as quoted by Volney, after leaving Hawarin on the 13th for Qaryatayn). Calendar style still unstated, so keep approx.",
+  "fix": {
+   "date_display": "14 March 1751, at noon (as Wood dates it; calendar style not stated)",
+   "source_note": "Day and hour from Wood's narrative as quoted in French by Volney, Voyage en Syrie (1787), vol. 2 ('Le 14 à midi...'); quote from the 1753 English text as given by romeartlover.it."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "palmyra-1691",
+  "where": "calendar_note:0",
+  "severity": "style",
+  "problem": "Wood's narrative itself gives the arrival day (the 14th, at noon).",
+  "fix": {
+   "text_replace": {
+    "old": "except the arrival day usually cited",
+    "new": "except the arrival day (the 14th), which his narrative gives"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "palmyra-1691",
+  "where": "eye:swinton",
+  "severity": "style",
+  "problem": "The volume can be settled: Phil. Trans. vol. 48 (for 1753-54), pp. 690-756, five letters to Thomas Birch read 20 June, 5 July, 7 Nov and 14 Nov 1754 (JSTOR 105201 record). FINA's 'vol. 49' is the outlier.",
+  "fix": {
+   "text_replace": {
+    "old": "(vol. 48 part 2, issued 1755, per History of Information; some bibliographies give vol. 49)",
+    "new": "(vol. 48 for 1753–54, pp. 690–756, issued 1755; five letters to Thomas Birch, read 20 June, 5 July, 7 and 14 November 1754; one bibliography gives vol. 49)"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "palmyra-1691",
+  "where": "entry:41",
+  "severity": "style",
+  "problem": "Volume confirmed as 48, pp. 690-756.",
+  "fix": {
+   "date_display": "1755 (Phil. Trans. vol. 48, pp. 690–756)",
+   "confidence": "verified",
+   "source_note": "Phil. Trans. vol. 48 (1753-54), pp. 690-756 (JSTOR 105201 record: five letters, read 20 June-14 Nov 1754); History of Information."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "palmyra-1691",
+  "where": "eye:al-asaad",
+  "severity": "doubt",
+  "problem": "Reports differ on his age: NPR '81', PCMA (Warsaw) '1934-2015', Wikipedia born 1 January 1932, 'aged 83'; 82 is only one of the figures.",
+  "fix": {
+   "life": "1932 or 1934–2015 (sources differ)",
+   "role": "Syrian archaeologist, former Director of Antiquities at Palmyra, in his eighties in 2015 (reports give 81 to 83)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "palmyra-1691",
+  "where": "intro:4",
+  "severity": "doubt",
+  "problem": "Age given as a single figure; sources differ (81-83).",
+  "fix": {
+   "text_replace": {
+    "old": "killed Khaled al-Asaad, aged 82,",
+    "new": "killed Khaled al-Asaad, in his eighties (reports give 81 to 83),"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "palmyra-1691",
+  "where": "entry:46",
+  "severity": "doubt",
+  "problem": "Same age issue; he retired in 2003 (Wikipedia).",
+  "fix": {
+   "text_replace": {
+    "old": "Al-Asaad, aged 82 and long retired as director of antiquities,",
+    "new": "Al-Asaad, in his eighties and retired since 2003 as director of antiquities,"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "palmyra-1691",
+  "where": "intro:2",
+  "severity": "style",
+  "problem": "Relocation can be dated more precisely: villagers moved out from 1929, relocation completed 1932 (Wikipedia 'Palmyra (modern)').",
+  "fix": {
+   "text_replace": {
+    "old": "moved it out in the early 1930s",
+    "new": "moved it out between 1929 and 1932"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "palmyra-1691",
+  "where": "entry:19",
+  "severity": "style",
+  "problem": "The 'rude Draught' shown to Assyne is in the printed 1691 journal itself (13 October), not only in Weingarten's reading.",
+  "fix": {
+   "confidence": "verified"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "palmyra-1691",
+  "where": "entry:19",
+  "severity": "style",
+  "problem": "Attribute to the journal directly.",
+  "fix": {
+   "text_replace": {
+    "old": "According to Weingarten's reading of the journal, the travellers showed him",
+    "new": "The journal records that the travellers showed him"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "palmyra-1691",
+  "where": "threads_out:2",
+  "severity": "doubt",
+  "problem": "Not checked this session; hedge the claim that Bonaparte's officers read Volney's Voyage as a guide (widely stated in secondary literature). Volney's personal acquaintance with Bonaparte is standard.",
+  "fix": {
+   "text_replace": {
+    "old": "was read by officers of Bonaparte's expedition as a guide to the country",
+    "new": "is widely reported to have been carried on Bonaparte's expedition as a guide to the country"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "pompeii-1748",
+  "where": "entry:10",
+  "severity": "error",
+  "problem": "The Phil. Trans. text reads 'It is not a month ago, that there have been found many volumes of papirus' (printed spelling 'papirus').",
+  "fix": {
+   "quote": "there have been found many volumes of papirus"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "pompeii-1748",
+  "where": "entry:15",
+  "severity": "error",
+  "problem": "The printed extract (Phil. Trans., read 12 Dec 1754) is dated Naples, 18 October 1754. The quote 'has begun to give us some hopes' is not in it ('some hopes' occurs only in the following letter, by Sir James Gray), and Piaggio is not named in the OCR text. It reports 337 rolls and a room that 'appears to have been a library'.",
+  "fix": {
+   "date_iso": "1754-10-18",
+   "date_display": "Naples, 18 October 1754",
+   "precision": "day",
+   "headline": "A library with inlaid presses",
+   "digest": "Paderni reported that more rolls of papyrus had been found, bringing the number taken out to three hundred and thirty-seven. The room they came from appeared to have been a library, with presses inlaid with different woods set in rows. The letter was read at the Royal Society on 12 December 1754.",
+   "quote": "",
+   "source_note": "Paderni to Hollis, Naples, 18 Oct 1754, Phil. Trans. (read 12 Dec 1754), OCR text on jimclifford.ca (JSTOR 105216); Royal Society L&P/2/543 catalogue gives 28 Oct."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "pompeii-1748",
+  "where": "claim:7",
+  "severity": "error",
+  "problem": "Matches the correction to entry 15: letter dated 18 Oct 1754; Piaggio's progress is not in the printed extract.",
+  "fix": {
+   "date_iso": "1754-10-18",
+   "date_display": "18 October 1754",
+   "claim": "337 rolls taken out of a room that seemed to have been a library",
+   "evidence": "Paderni to Hollis, Phil. Trans. (read 12 Dec 1754); Royal Society L&P/2/543"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "pompeii-1748",
+  "where": "eye:paderni",
+  "severity": "style",
+  "problem": "The printed extract fixes the date of the second 1754 letter.",
+  "fix": {
+   "text_replace": {
+    "old": "Royal Society catalogue dates for the second 1754 letter differ (18 or 28 October).",
+    "new": "The printed extract of the second 1754 letter is dated Naples, 18 October 1754 (the Royal Society catalogue gives 28 October)."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "pompeii-1748",
+  "where": "entry:25",
+  "severity": "doubt",
+  "problem": "Hamilton arrived in Naples on 17 November 1764 (standard biographies, e.g. Wikipedia 'William Hamilton (diplomat)').",
+  "fix": {
+   "date_iso": "1764-11-17",
+   "date_display": "17 November 1764",
+   "precision": "day",
+   "confidence": "verified",
+   "source_note": "Arrival on 17 November 1764 as given in standard biographies (Wikipedia, 'William Hamilton (diplomat)')."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "pompeii-1748",
+  "where": "eye:goethe",
+  "severity": "style",
+  "problem": "The 1881 Morrison text (Project Gutenberg 53205) is the George Bell & Sons edition, not Bohn; Bohn issued the 1849 first edition.",
+  "fix": {
+   "text_replace": {
+    "old": "(Bohn, revised ed. London 1881)",
+    "new": "(first published by Bohn, 1849; text from the George Bell & Sons edition, London 1881)"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "pompeii-1748",
+  "where": "entry:29",
+  "severity": "doubt",
+  "problem": "The Reading 'Winckelmania' exhibit gives 'fleeting as a thought and beautiful as if they were drawn by the Graces' but its only 1771 citation ('Anon. trans. from the French, 1771, p. 78') could not be tied firmly to that sentence. Wording not confirmed against the 1771 book.",
+  "fix": {
+   "confidence": "approx"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "pompeii-1748",
+  "where": "claim:0",
+  "severity": "style",
+  "problem": "Nucerino's well is later local tradition, not a recorded oral history; the park's page gives no year.",
+  "fix": {
+   "form": "other",
+   "evidence": "Later tradition, repeated by the Herculaneum archaeological park, 'The theater' (no year given there)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "pompeii-1748",
+  "where": "entry:0",
+  "severity": "style",
+  "problem": "The park's page names Nucerino and gives d'Elbeuf's nine months but no year; c. 1709-10 comes from later accounts.",
+  "fix": {
+   "text_replace": {
+    "old": "year as usually given, not recorded to the day.",
+    "new": "the park's page gives no year; c. 1709–10 is the date usually given in later accounts."
+   }
+  },
+  "confidence": "verified"
+ }
+]
