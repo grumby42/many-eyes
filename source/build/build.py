@@ -32,7 +32,7 @@ V15ORDER = ["clean-slates", "dream-books", "hildegard-1141", "missing-days", "di
 V13ORDER = ["chappe-1794", "morse-1844", "cables-1858", "telephone-1876", "wireless-1901", "titanic-1912", "zimmermann-1917", "midway-1942", "arpanet-1969"]
 V8ORDER = ["supernova-1054", "halley-1066", "eclipse-1715", "leonids-1833", "carrington-1859", "tunguska-1908", "halley-1910", "eclipse-1919"]
 ORDER = {"1": V1ORDER, "2": V2ORDER, "3": V3ORDER, "4": V4ORDER, "5": V5ORDER, "6": V6ORDER, "7": V7ORDER, "8": V8ORDER, "13": V13ORDER, "15": V15ORDER, "9": V9ORDER, "14": V14ORDER, "10": V10ORDER, "11": V11ORDER, "12": V12ORDER, "16": V16ORDER, "17": V17ORDER, "18": V18ORDER}[VOL]
-ROOT = {"1": SP, "2": SP / "vol2", "3": SP / "vol3", "4": SP / "vol4", "5": SP / "vol5", "6": SP / "vol6", "7": SP / "vol7", "8": SP / "vol8", "13": SP / "vol13", "15": SP / "vol15", "9": SP / "vol9", "14": SP / "vol14", "10": SP / "vol10", "11": SP / "vol11", "12": SP / "vol12", "16": SP / "vol16", "17": SP / "vol17", "18": SP / "vol18"}[VOL]
+ROOT = {"1": SP / "vol1", "2": SP / "vol2", "3": SP / "vol3", "4": SP / "vol4", "5": SP / "vol5", "6": SP / "vol6", "7": SP / "vol7", "8": SP / "vol8", "13": SP / "vol13", "15": SP / "vol15", "9": SP / "vol9", "14": SP / "vol14", "10": SP / "vol10", "11": SP / "vol11", "12": SP / "vol12", "16": SP / "vol16", "17": SP / "vol17", "18": SP / "vol18"}[VOL]
 out_path = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else SP / "build" / "many-eyes.html"
 stamp = sys.argv[2] if len(sys.argv) > 2 else datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 dt = datetime.datetime.strptime(stamp, "%Y-%m-%dT%H:%M:%SZ")
@@ -114,7 +114,7 @@ def _roman(n):
     return out
 if VOL in ("2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18"):
     for i, cid0 in enumerate(V1ORDER):
-        fp = SP / f"ch-{cid0}.json"
+        fp = SP / "vol1" / f"ch-{cid0}.json"
         if fp.exists():
             EXTERNAL["v1:" + cid0] = {"volume": "Volume I", "num": _roman(i + 1), "title": json.loads(fp.read_text(encoding="utf-8")).get("title", cid0)}
 for _v, _vo, _vd, _vn in (("2", V2ORDER, "vol2", "Volume II"), ("3", V3ORDER, "vol3", "Volume III"), ("4", V4ORDER, "vol4", "Volume IV"), ("5", V5ORDER, "vol5", "Volume V"), ("6", V6ORDER, "vol6", "Volume VI"), ("7", V7ORDER, "vol7", "Volume VII"), ("8", V8ORDER, "vol8", "Volume VIII"), ("13", V13ORDER, "vol13", "Volume XIII"), ("15", V15ORDER, "vol15", "Volume XV"), ("9", V9ORDER, "vol9", "Volume IX"), ("14", V14ORDER, "vol14", "Volume XIV"), ("10", V10ORDER, "vol10", "Volume X"), ("11", V11ORDER, "vol11", "Volume XI"), ("12", V12ORDER, "vol12", "Volume XII"), ("16", V16ORDER, "vol16", "Volume XVI"), ("17", V17ORDER, "vol17", "Volume XVII"), ("18", V18ORDER, "vol18", "Volume XVIII")):
@@ -435,6 +435,8 @@ for cid in ORDER:
     ch["claims"] = _cl
     for t in ch["ties"]:
         t["a"], t["b"] = slug(t["a"]), slug(t["b"])
+    _drop = [t.get("to") for t in ch.get("threads_out", []) if t.get("to") and not (t.get("to") in ORDER or t.get("to") in EXTERNAL)]
+    if _drop: log.append(f"{cid}: WARNING threads to unknown targets dropped: {_drop}")
     ch["threads_out"] = [t for t in ch.get("threads_out", []) if (t.get("to") in ORDER or t.get("to") in EXTERNAL) and t.get("to") != cid]
     # ---- map of where they stood ----
     pts = []
