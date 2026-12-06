@@ -1,0 +1,544 @@
+[
+ {
+  "chapter": "troy-1871",
+  "where": "entry:29",
+  "severity": "error",
+  "problem": "Traill (Hesperia, pp. 273-277) shows this report was written in Athens after the chests were unpacked: it was first headed 'Athen 26 Juni' and later redated 'Troja 17 Juni'. The digest presents it as written at the site on closing day.",
+  "fix": {
+   "text_replace": {
+    "old": "His closing report tells how he had the rest break called",
+    "new": "His report headed 'Troy, June 17th, 1873' (Traill shows it was first dated Athens, 26 June, and later redated) tells how he had the rest break called"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "troy-1871",
+  "where": "entry:31",
+  "severity": "doubt",
+  "problem": "Traill records that on reaching Athens Schliemann began writing the new account of the find, the one later redated 17 June. The entry leaves this out.",
+  "fix": {
+   "text_replace": {
+    "old": "Back home, he unpacked the chests the day he arrived and the next day telegraphed his publisher Brockhaus.",
+    "new": "Back home, he unpacked the chests the day he arrived and began writing the account of the find that was later headed 'Troy, June 17th'; the next day he telegraphed his publisher Brockhaus."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "troy-1871",
+  "where": "convergence:5",
+  "severity": "error",
+  "problem": "The note says the report was written on 17 June. Traill shows it was drafted in Athens on 26 June and backdated.",
+  "fix": {
+   "text_replace": {
+    "old": "The report written that day is the account the world read;",
+    "new": "The report dated that day, actually drafted in Athens on 26 June according to Traill, is the account the world read;"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "troy-1871",
+  "where": "entry:30",
+  "severity": "doubt",
+  "problem": "This entry should also say that the report was dated 17 June but, per Traill, written in Athens on 26 June.",
+  "fix": {
+   "text_replace": {
+    "old": "The report placing Sophia beside him at the find was written while she was in Athens.",
+    "new": "The report placing Sophia beside him at the find, dated 17 June but according to Traill drafted in Athens on 26 June, was written while she was in Athens."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "troy-1871",
+  "where": "convergence:4",
+  "severity": "doubt",
+  "problem": "The note gives the workmen's rest break as fact, but it comes only from Schliemann's published story, which Traill disputes.",
+  "fix": {
+   "text_replace": {
+    "old": "and the workmen sent off on their break.",
+    "new": "and the workmen whom, in his published story, he sent off on their break."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "troy-1871",
+  "where": "entry:46",
+  "severity": "error",
+  "problem": "The brief requires the disclosure and the present location. The entry says only that the gold was kept secret and does not say when Russia acknowledged it. Wikipedia (Priam's Treasure) dates the Pushkin Museum's admission to 1994, while other reports give 1993, and the Christian Science Monitor dates the public display to 15 April 1996.",
+  "fix": {
+   "source_note": "Wikipedia (Schliemann; Priam's Treasure: Pushkin admission 1994); Christian Science Monitor, 17 Apr 1996 (display opened 15 April); Moscow Times, 16 Apr 1996."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "troy-1871",
+  "where": "entry:46",
+  "severity": "error",
+  "problem": "The brief requires the disclosure and the present location. The entry says only that the gold was kept secret and does not say when Russia acknowledged it. Wikipedia (Priam's Treasure) dates the Pushkin Museum's admission to 1994, while other reports give 1993, and the Christian Science Monitor dates the public display to 15 April 1996.",
+  "fix": {
+   "text_replace": {
+    "old": "went into storage at the Pushkin Museum, where their presence was kept secret.",
+    "new": "went into storage at the Pushkin Museum, where their presence was kept secret until Russian officials acknowledged it in the early 1990s (1994 by Wikipedia's account; some reports say 1993). The gold went on public display there on 15 April 1996 and remains in Moscow."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "troy-1871",
+  "where": "entry:25",
+  "severity": "doubt",
+  "problem": "Traill gives 19/31 May 1873 as the 'generally agreed' day of a substantial find. Wikipedia (Priam's Treasure) gives 'on or about May 27' from Schliemann's own account, and the published report is dated 17 June. The 14/15 June variant named in the task was not found in these sources. Present the dates as positions.",
+  "fix": {
+   "text_replace": {
+    "old": "His diary and letters give 31 May; some accounts derived from his publications give about 27 May.",
+    "new": "The dates are positions, not settled fact: Traill, from the diary and letters, holds that the find was made on the morning of 31 May; accounts based on Schliemann's own story give 'on or about 27 May'; and the published report carries the date 17 June."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "troy-1871",
+  "where": "entry:48",
+  "severity": "style",
+  "problem": "The Hesperia article runs to pp. 273-277, which matches Hesperia 57 (1988). The year 1988 is likely but was not confirmed directly.",
+  "fix": {
+   "source_note": "Traill, 'How Schliemann smuggled \"Priam's Treasure\" from the Troad to Athens', Hesperia, pp. 273-277 (probably vol. 57, 1988)."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "zimbabwe-1871",
+  "where": "threads_out:3",
+  "severity": "error",
+  "problem": "This is a coincidence of dates and a comparison, not a documented link between the two sites or people.",
+  "fix": {
+   "to": ""
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "zimbabwe-1871",
+  "where": "eye:posselt",
+  "severity": "error",
+  "problem": "The Pioneer Column reached Mashonaland in 1890, one year after Posselt's 1889 visit, not two.",
+  "fix": {
+   "text_replace": {
+    "old": "two years before the British South Africa Company's column arrived",
+    "new": "a year before the British South Africa Company's Pioneer Column arrived in 1890"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "zimbabwe-1871",
+  "where": "entry:24",
+  "severity": "error",
+  "problem": "Removals must be recorded. According to the ArThemis case note, Bent deposited 'four and a half birds' in the South African Museum, Cape Town, and these were returned to Zimbabwe in 1981. The entry says only that he 'recorded' the birds.",
+  "fix": {
+   "source_note": "Bent, Ruined Cities (1892); ArThemis case note (University of Geneva) on the birds Bent deposited in Cape Town."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "zimbabwe-1871",
+  "where": "entry:24",
+  "severity": "error",
+  "problem": "Removals must be recorded. According to the ArThemis case note, Bent deposited 'four and a half birds' in the South African Museum, Cape Town, and these were returned to Zimbabwe in 1981. The entry says only that he 'recorded' the birds.",
+  "fix": {
+   "text_replace": {
+    "old": "recorded the carved soapstone birds on their pillars.",
+    "new": "recorded the carved soapstone birds on their pillars, and removed several of them: the birds he took (four and a half, by the ArThemis count) went to the South African Museum in Cape Town and stayed there until 1981."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "zimbabwe-1871",
+  "where": "image:0",
+  "severity": "error",
+  "problem": "The caption implies the birds stayed at the site. Bent himself removed several of them to Cape Town.",
+  "fix": {
+   "text_replace": {
+    "old": "recorded while most still stood at the site.",
+    "new": "recorded in 1891; Bent himself took several of the birds, which went to the South African Museum in Cape Town."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "zimbabwe-1871",
+  "where": "entry:44",
+  "severity": "doubt",
+  "problem": "The entry does not say where the four birds came from. ArThemis identifies them as the birds Bent deposited in the South African Museum. The insect-exchange detail rests on an AP/BBC report and not on an official document.",
+  "fix": {
+   "source_note": "AP/BBC report, April 2026 (graphic.com.gh: 'around 1,000 kinds of insects'); ArThemis case note (Bent's birds returned 1981)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "zimbabwe-1871",
+  "where": "entry:44",
+  "severity": "doubt",
+  "problem": "The entry does not say where the four birds came from. ArThemis identifies them as the birds Bent deposited in the South African Museum. The insect-exchange detail rests on an AP/BBC report and not on an official document.",
+  "fix": {
+   "text_replace": {
+    "old": "South Africa agreed to release four of the birds held in a Cape Town museum",
+    "new": "South Africa agreed to release four of the birds held in the South African Museum in Cape Town (those Bent had deposited there)"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "zimbabwe-1871",
+  "where": "entry:48",
+  "severity": "error",
+  "problem": "Two problems. Not all eight birds were ever abroad: Hall's 1902 upper half stayed in the country, for example, and Iziko says only 'all but one' had been returned. Also, neither Iziko nor the South African government speech mentions a plinth.",
+  "fix": {
+   "text_replace": {
+    "old": "with the plinth it was cut from and the remains of eight Zimbabwean ancestors held in Cape Town collections. It was the last of the eight birds held abroad.",
+    "new": "with the remains of eight Zimbabwean ancestors held in Cape Town collections. It was the last of the birds still held outside Zimbabwe."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "zimbabwe-1871",
+  "where": "claim:15",
+  "severity": "error",
+  "problem": "The plinth is not supported by the Iziko release or the gov.za speech.",
+  "fix": {
+   "claim": "Last bird held abroad (Rhodes's) handed back in Cape Town with eight ancestors' remains"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "zimbabwe-1871",
+  "where": "entry:49",
+  "severity": "doubt",
+  "problem": "The gov.za speech names the venue as Zimbabwe House, but a Reuters-based report (The Star, 16 April 2026) says State House. BBC/Graphic says the bird was to join its seven siblings at the site museum, which is a plan, not a completed fact.",
+  "fix": {
+   "text_replace": {
+    "old": "It joins the other birds at the site museum.",
+    "new": "It was to join the other seven birds in the site museum at Great Zimbabwe (BBC report, 18 April 2026). Some reports place the Harare ceremony at State House."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "zimbabwe-1871",
+  "where": "convergence:7",
+  "severity": "doubt",
+  "problem": "This states as fact that all eight birds are at the site museum. Reports say only that the bird was to join them there.",
+  "fix": {
+   "text_replace": {
+    "old": "All eight birds are now at the site museum.",
+    "new": "The returned bird was to join the other seven in the site museum."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "zimbabwe-1871",
+  "where": "eye:rhodes",
+  "severity": "style",
+  "problem": "The bio gives an interpretation in the compiler's voice. It should be attributed.",
+  "fix": {
+   "text_replace": {
+    "old": "The site's supposed foreign builders suited the company's claim",
+    "new": "Historians have argued that the theory of foreign builders suited the company's claim"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "zimbabwe-1871",
+  "where": "convergence:3",
+  "severity": "style",
+  "problem": "The note asserts the company's motive and pronounces a verdict ('Bent delivers one'). Attribute and soften.",
+  "fix": {
+   "text_replace": {
+    "old": "and the company that sponsored the dig wants a non-African answer. Bent delivers one.",
+    "new": "and the company that helped fund the dig, which historians argue had an interest in a non-African answer, gets one from Bent."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "zimbabwe-1871",
+  "where": "intro:0",
+  "severity": "style",
+  "problem": "This sentence is an editorial verdict in the compiler's voice and breaks the 'dated positions, not verdicts' rule.",
+  "fix": {
+   "text_replace": {
+    "old": "Their answers said more about the arguers than about the walls. ",
+    "new": ""
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "zimbabwe-1871",
+  "where": "entry:32",
+  "severity": "error",
+  "problem": "The preface is signed 'Havilah Camp, Great Zimbabwe, Rhodesia, S.A., 1st June, 1904' (Gutenberg), not at Bulawayo.",
+  "fix": {
+   "place": "Havilah Camp, Great Zimbabwe"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "zimbabwe-1871",
+  "where": "claim:8",
+  "severity": "doubt",
+  "problem": "Bent first hired thirty men and later writes that he 'employed from fifty to sixty of them'. The claim gives only the first figure.",
+  "fix": {
+   "claim": "Expedition reaches the ruins; about thirty Karanga diggers hired at a blanket a month, later fifty to sixty"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "zimbabwe-1871",
+  "where": "entry:6",
+  "severity": "doubt",
+  "problem": "Per the Zimbabwe Field Guide, Mauch's letter lists 5 September as the 'discovery of the large ruins', while the journal records that day as permission from Chipfunhu Mugabe and records a visit on 11 September. The digest is right, but 'verified' should apply only to the letter's date.",
+  "fix": {
+   "confidence": "approx"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "zimbabwe-1871",
+  "where": "entry:42",
+  "severity": "doubt",
+  "problem": "The source of Sinclair's statement could not be found in this audit. The entry is already hedged, but per the rules it should name who recorded the words.",
+  "fix": {
+   "text_replace": {
+    "old": "The account was given after independence.",
+    "new": "The account was given after independence, in a press interview that this chapter has not identified."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "machu-picchu-1911",
+  "where": "threads_out:2",
+  "severity": "error",
+  "problem": "This is only a comparison. No specific link joins the Machu Picchu export permits to the Tutankhamun division.",
+  "fix": {
+   "to": ""
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "machu-picchu-1911",
+  "where": "threads_out:0",
+  "severity": "style",
+  "problem": "Verified: Bingham commanded the Third Aviation Instruction Center at Issoudun until Christmas 1918, as a Lieutenant-Colonel (his own book, An Explorer in the Air Service, Yale University Press, 1920). Add the source.",
+  "fix": {
+   "text_replace": {
+    "old": "in 1918 he commanded the American flying school at Issoudun in France.",
+    "new": "in 1918 he commanded the Third Aviation Instruction Center at Issoudun in France (his An Explorer in the Air Service, 1920)."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "machu-picchu-1911",
+  "where": "image:0",
+  "severity": "error",
+  "problem": "The URL is the OsmAnd mirror of a Commons file page. Replace it with the canonical Commons URL.",
+  "fix": {
+   "url": "https://commons.wikimedia.org/wiki/File:The_three-windowed_temple_facing_the_plaza_in_Machu_Picchu_1911.jpg",
+   "credit": "Hiram Bingham III (Wikimedia Commons)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "machu-picchu-1911",
+  "where": "image:1",
+  "severity": "error",
+  "problem": "The URL is a mirror; use the canonical Commons URL. The Commons page dates the photo to 24 July 1911, but its author, H. L. Tucker, only reached the site in September 1911. The caption should not imply Bingham's visit.",
+  "fix": {
+   "url": "https://commons.wikimedia.org/wiki/File:Partial_view_of_Machu_Picchu_in_1911.jpg",
+   "caption": "A partial view of the ruins under brush and trees in 1911, published in National Geographic in April 1913 for comparison with the area after the 1912 clearing. The file page credits H. L. Tucker, who mapped the site from September 1911, so the photograph cannot date from Bingham's visit of 24 July despite the file page's date."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "machu-picchu-1911",
+  "where": "image:2",
+  "severity": "error",
+  "problem": "This en.wikipedia.com file page could not be retrieved ('url_not_found'), and the domain is wrong. The image cannot be verified.",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "machu-picchu-1911",
+  "where": "entry:14",
+  "severity": "error",
+  "problem": "The quote 'a jungle-covered maze of small and large walls' could not be confirmed. It is not in the National Geographic April 1913 text, and the Harper's text was not reached. The NG 1913 text does contain 'we could make out a maze of ancient walls', describing the first visit.",
+  "fix": {
+   "quote": "we could make out a maze of ancient walls",
+   "source_note": "Bingham, 'In the Wonderland of Peru', National Geographic, April 1913 (quote); Bastante (three hours, first photographs)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "machu-picchu-1911",
+  "where": "entry:0",
+  "severity": "error",
+  "problem": "Inca Land ch. XVII says Wiener heard of the ruins 'in Ollantaytambo' and 'tried to find them', failing because there was no road. The entry says he did not try.",
+  "fix": {
+   "text_replace": {
+    "old": "Travelling down the Urubamba, Wiener heard from local people of ruins on two mountains he wrote down as Huainan-Picchu and Matcho-Picchu. He did not try to reach them and went on toward the Santa Ana valley.",
+    "new": "At Ollantaytambo Wiener was told of ruins on two mountains he wrote down as Huaina-Picchu and Matcho-Picchu. According to Bingham (1922) he tried to find them but failed for want of a road, and went on toward the Santa Ana valley."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "machu-picchu-1911",
+  "where": "claim:0",
+  "severity": "error",
+  "problem": "Per Inca Land ch. XVII, Wiener tried to reach the ruins, so 'did not reach them' should not imply he did not try.",
+  "fix": {
+   "claim": "Told at Ollantaytambo of ruins on Huaina-Picchu and Matcho-Picchu; tried but failed to reach them (per Bingham)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "machu-picchu-1911",
+  "where": "eye:wiener",
+  "severity": "error",
+  "problem": "Same correction for the bio: Bingham says Wiener tried to find the ruins.",
+  "fix": {
+   "text_replace": {
+    "old": "wrote the names down, and went on without reaching them.",
+    "new": "wrote the names down, and, according to Bingham, tried but failed to reach them for want of a road."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "machu-picchu-1911",
+  "where": "entry:10",
+  "severity": "doubt",
+  "problem": "Inca Land has Carrasco crossing the bridge and interpreting at the farmers' huts, but it does not say he went on into the ruins; the farmers sent a boy as guide. The 'went on with Bingham to the ruins' claim rests on other sources not cited here.",
+  "fix": {
+   "text_replace": {
+    "old": "Carrasco went on with Bingham to the ruins; no words of his own were written down.",
+    "new": "At the farmers' huts Bingham learned through Carrasco that there were more ruins ahead; Inca Land does not say whether the sergeant went on into the ruins. No words of his own were written down."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "machu-picchu-1911",
+  "where": "entry:16",
+  "severity": "doubt",
+  "problem": "The day of the journal note naming Lizárraga could not be confirmed. Wikipedia's article on Lizárraga gives no entry date, and the 25 July date comes only via Wikiwand. Downgrade to the month.",
+  "fix": {
+   "date_iso": "1911-07",
+   "precision": "month",
+   "date_display": "late July 1911 (journal; exact day not confirmed)"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "machu-picchu-1911",
+  "where": "entry:45",
+  "severity": "error",
+  "problem": "The two dates are not rival readings. García announced the deal on Friday 19 November 2010 and Yale issued a statement the same day (Everett Herald/AP), and the memorandum of understanding was signed on 23 November 2010 (ArThemis).",
+  "fix": {
+   "date_iso": "2010-11-19",
+   "precision": "range",
+   "date_display": "19–23 November 2010",
+   "confidence": "verified",
+   "source_note": "Everett Herald (AP), 19 Nov 2010 (announcement); ArThemis (memorandum signed 23 Nov 2010); Wikipedia, Peru–Yale dispute (march of 5 Nov)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "machu-picchu-1911",
+  "where": "entry:45",
+  "severity": "error",
+  "problem": "The two dates are not rival readings. García announced the deal on Friday 19 November 2010 and Yale issued a statement the same day (Everett Herald/AP), and the memorandum of understanding was signed on 23 November 2010 (ArThemis).",
+  "fix": {
+   "text_replace": {
+    "old": "Peru and Yale agreed later that month that all the excavated material would go back to Peru",
+    "new": "President García announced on 19 November that Yale had agreed to return all the excavated material, and a memorandum of understanding was signed on 23 November"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "machu-picchu-1911",
+  "where": "calendar_note:0",
+  "severity": "error",
+  "problem": "The 2010 'discrepancy' is in fact two separate events: the agreement was announced on 19 November and the memorandum signed on 23 November.",
+  "fix": {
+   "text_replace": {
+    "old": "and the 2010 agreement as 19 or 23 November 2010.",
+    "new": "while in 2010 the agreement was announced on 19 November and the memorandum signed on 23 November."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "machu-picchu-1911",
+  "where": "entry:41",
+  "severity": "doubt",
+  "problem": "Bibliographic check: G. F. Eaton, The Collection of Osteological Material from Machu Picchu, Memoirs of the Connecticut Academy of Arts and Sciences vol. 5 (New Haven, 1916), confirmed in a library catalogue (Texas A&M).",
+  "fix": {
+   "confidence": "verified",
+   "source_note": "Eaton, The Collection of Osteological Material from Machu Picchu, Memoirs of the Connecticut Academy of Arts and Sciences 5 (New Haven: Tuttle, Morehouse & Taylor, 1916); library catalogue record."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "machu-picchu-1911",
+  "where": "eye:eaton",
+  "severity": "style",
+  "problem": "The library catalogue gives George Francis Eaton's dates as 1872–1949.",
+  "fix": {
+   "life": "1872–1949"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "machu-picchu-1911",
+  "where": "entry:43",
+  "severity": "doubt",
+  "problem": "The partial return is dated 1921 by ArThemis and 1922 by Wikipedia, after an extension to 1 January 1922. The digest already avoids naming a year, but the source note should flag the conflict.",
+  "fix": {
+   "source_note": "ArThemis case note (claims of 22 Nov 1918 and 26 Oct 1920; partial return dated 1921); Wikipedia, Peru–Yale dispute (extension to 1 Jan 1922; partial return dated 1922). Year of the partial return unresolved."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "machu-picchu-1911",
+  "where": "entry:42",
+  "severity": "doubt",
+  "problem": "ArThemis gives the decree as 17 January 1916 and a Yale student essay gives 27 January. The month-level dating and 'approx' are right; the source note should say ArThemis gives the day.",
+  "fix": {
+   "source_note": "ArThemis case note (decree of 17 January 1916; 18-month return pledge); Yale Review of International Studies essay gives 27 January 1916. Permits in Yale MS 664 b. 2 f. 27."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "machu-picchu-1911",
+  "where": "tie:1",
+  "severity": "doubt",
+  "problem": "The claim that Giesecke met Bingham in Cusco in 1909 is not supported by any cited source.",
+  "fix": {
+   "note": "Giesecke told Bingham about Arteaga's ruins when Bingham reached Cusco in July 1911."
+  },
+  "confidence": "approx"
+ }
+]
