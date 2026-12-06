@@ -47,7 +47,7 @@ COORDS = json.loads((ROOT / "coords.json").read_text(encoding="utf-8")) if (ROOT
 PATCHES = {}
 for fp in sorted(ROOT.glob("patch-*.json")):
     try:
-        pj = json.loads(fp.read_text(encoding="utf-8")); PATCHES.setdefault(pj["chapter"], []).append(pj)
+        pj = json.loads(fp.read_text(encoding="utf-8")); pj["_file"] = fp.name; PATCHES.setdefault(pj["chapter"], []).append(pj)
     except Exception as ex:
         print("BAD PATCH", fp, ex)
 AUDIT2 = []
@@ -58,6 +58,7 @@ for cid_, plist in PATCHES.items():
         dels2 = {}
         for fx in AUDIT2:
             if fx.get("patch") != cid_ or not fx.get("fix"): continue
+            if fx.get("file", f"patch-{cid_}.json") != pj.get("_file"): continue  # audit2 targets one patch file; default = the first-edition patch
             kind, _, key = str(fx.get("where", "")).partition(":")
             f = fx["fix"]
             try:
