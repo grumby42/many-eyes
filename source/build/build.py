@@ -24,18 +24,19 @@ V10ORDER = ["siam-1686", "mehmed-1720", "mai-1774", "abutaleb-1799", "tahtawi-18
 V11ORDER = ["galileo-1633", "charles-1649", "salem-1692", "hastings-1788", "caroline-1820", "amistad-1839", "john-brown-1859", "dreyfus-1894", "nuremberg-1945", "tokyo-1946"]
 V12ORDER = ["lancaster-1744", "greenville-1795", "dancing-rabbit-1830", "batman-1835", "waitangi-1840", "fort-laramie-1851", "medicine-lodge-1867", "treaty-six-1876", "berlin-1884", "rudd-1888"]
 V16ORDER = ["constantine-312", "joan-1429", "loudun-1632", "djinn-1640", "sabbatai-1665", "handsome-lake-1799", "smith-1820", "hong-1837", "bab-1844", "nongqawuse-1856", "mahdi-1881", "wovoka-1889", "fatima-1917"]
+V18ORDER = ["angkor-1586", "persepolis-1621", "palmyra-1691", "pompeii-1748", "egypt-1798", "petra-1812", "rosetta-1822", "maya-1839", "nineveh-1845", "troy-1871", "zimbabwe-1871", "dunhuang-1907", "machu-picchu-1911", "tutankhamun-1922"]
 V17ORDER = ["derinkuyu-1963", "turtle-1776", "mammoth-cave-1838", "hunley-1864", "challenger-1872", "courrieres-1906", "bathysphere-1934", "lascaux-1940", "nautilus-1958", "trieste-1960", "vostok-1961", "apollo13-1970"]
 V14ORDER = ["potosi-1545", "davy-1807", "kohinoor-1849", "california-1848", "kimberley-1867", "mendeleev-1869", "witwatersrand-1886", "argon-1894", "klondike-1896", "cullinan-1905"]
 V9ORDER = ["tenochtitlan-1520", "boston-1721", "philadelphia-1793", "balmis-1803", "cholera-1832", "broad-street-1854", "scutari-1854", "bombay-1896", "influenza-1918", "polio-1954"]
 V15ORDER = ["clean-slates", "dream-books", "hildegard-1141", "missing-days", "diodati-1816", "darwin-1837", "hidden-christians-1865", "waking-ideas", "inflation-1923", "jerusalem-1948", "everett-1957", "berlin-1961", "gold-1971", "private-books"]
 V13ORDER = ["chappe-1794", "morse-1844", "cables-1858", "telephone-1876", "wireless-1901", "titanic-1912", "zimmermann-1917", "midway-1942", "arpanet-1969"]
 V8ORDER = ["supernova-1054", "halley-1066", "eclipse-1715", "leonids-1833", "carrington-1859", "tunguska-1908", "halley-1910", "eclipse-1919"]
-ORDER = {"1": V1ORDER, "2": V2ORDER, "3": V3ORDER, "4": V4ORDER, "5": V5ORDER, "6": V6ORDER, "7": V7ORDER, "8": V8ORDER, "13": V13ORDER, "15": V15ORDER, "9": V9ORDER, "14": V14ORDER, "10": V10ORDER, "11": V11ORDER, "12": V12ORDER, "16": V16ORDER, "17": V17ORDER}[VOL]
-ROOT = {"1": SP, "2": SP / "vol2", "3": SP / "vol3", "4": SP / "vol4", "5": SP / "vol5", "6": SP / "vol6", "7": SP / "vol7", "8": SP / "vol8", "13": SP / "vol13", "15": SP / "vol15", "9": SP / "vol9", "14": SP / "vol14", "10": SP / "vol10", "11": SP / "vol11", "12": SP / "vol12", "16": SP / "vol16", "17": SP / "vol17"}[VOL]
+ORDER = {"1": V1ORDER, "2": V2ORDER, "3": V3ORDER, "4": V4ORDER, "5": V5ORDER, "6": V6ORDER, "7": V7ORDER, "8": V8ORDER, "13": V13ORDER, "15": V15ORDER, "9": V9ORDER, "14": V14ORDER, "10": V10ORDER, "11": V11ORDER, "12": V12ORDER, "16": V16ORDER, "17": V17ORDER, "18": V18ORDER}[VOL]
+ROOT = {"1": SP, "2": SP / "vol2", "3": SP / "vol3", "4": SP / "vol4", "5": SP / "vol5", "6": SP / "vol6", "7": SP / "vol7", "8": SP / "vol8", "13": SP / "vol13", "15": SP / "vol15", "9": SP / "vol9", "14": SP / "vol14", "10": SP / "vol10", "11": SP / "vol11", "12": SP / "vol12", "16": SP / "vol16", "17": SP / "vol17", "18": SP / "vol18"}[VOL]
 out_path = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else SP / "build" / "many-eyes.html"
 stamp = sys.argv[2] if len(sys.argv) > 2 else datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 dt = datetime.datetime.strptime(stamp, "%Y-%m-%dT%H:%M:%SZ")
-build = {"1": "EYES-", "2": "EYES2-", "3": "EYES3-", "4": "EYES4-", "5": "EYES5-", "6": "EYES6-", "7": "EYES7-", "8": "EYES8-", "13": "EYES13-", "15": "EYES15-", "9": "EYES9-", "14": "EYES14-", "10": "EYES10-", "11": "EYES11-", "12": "EYES12-", "16": "EYES16-", "17": "EYES17-"}[VOL] + dt.strftime("%Y%m%d-%H%MZ")
+build = {"1": "EYES-", "2": "EYES2-", "3": "EYES3-", "4": "EYES4-", "5": "EYES5-", "6": "EYES6-", "7": "EYES7-", "8": "EYES8-", "13": "EYES13-", "15": "EYES15-", "9": "EYES9-", "14": "EYES14-", "10": "EYES10-", "11": "EYES11-", "12": "EYES12-", "16": "EYES16-", "17": "EYES17-", "18": "EYES18-"}[VOL] + dt.strftime("%Y%m%d-%H%MZ")
 
 SHORT = {"Murasaki Shikibu": "Murasaki", "Sei Shōnagon": "Sei Shōnagon"}
 SHORTS = json.loads((SP / "build" / "shorts.json").read_text(encoding="utf-8"))
@@ -111,12 +112,12 @@ def _roman(n):
     for k, sym in ((10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")):
         while n >= k: out += sym; n -= k
     return out
-if VOL in ("2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17"):
+if VOL in ("2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18"):
     for i, cid0 in enumerate(V1ORDER):
         fp = SP / f"ch-{cid0}.json"
         if fp.exists():
             EXTERNAL["v1:" + cid0] = {"volume": "Volume I", "num": _roman(i + 1), "title": json.loads(fp.read_text(encoding="utf-8")).get("title", cid0)}
-for _v, _vo, _vd, _vn in (("2", V2ORDER, "vol2", "Volume II"), ("3", V3ORDER, "vol3", "Volume III"), ("4", V4ORDER, "vol4", "Volume IV"), ("5", V5ORDER, "vol5", "Volume V"), ("6", V6ORDER, "vol6", "Volume VI"), ("7", V7ORDER, "vol7", "Volume VII"), ("8", V8ORDER, "vol8", "Volume VIII"), ("13", V13ORDER, "vol13", "Volume XIII"), ("15", V15ORDER, "vol15", "Volume XV"), ("9", V9ORDER, "vol9", "Volume IX"), ("14", V14ORDER, "vol14", "Volume XIV"), ("10", V10ORDER, "vol10", "Volume X"), ("11", V11ORDER, "vol11", "Volume XI"), ("12", V12ORDER, "vol12", "Volume XII"), ("16", V16ORDER, "vol16", "Volume XVI"), ("17", V17ORDER, "vol17", "Volume XVII")):
+for _v, _vo, _vd, _vn in (("2", V2ORDER, "vol2", "Volume II"), ("3", V3ORDER, "vol3", "Volume III"), ("4", V4ORDER, "vol4", "Volume IV"), ("5", V5ORDER, "vol5", "Volume V"), ("6", V6ORDER, "vol6", "Volume VI"), ("7", V7ORDER, "vol7", "Volume VII"), ("8", V8ORDER, "vol8", "Volume VIII"), ("13", V13ORDER, "vol13", "Volume XIII"), ("15", V15ORDER, "vol15", "Volume XV"), ("9", V9ORDER, "vol9", "Volume IX"), ("14", V14ORDER, "vol14", "Volume XIV"), ("10", V10ORDER, "vol10", "Volume X"), ("11", V11ORDER, "vol11", "Volume XI"), ("12", V12ORDER, "vol12", "Volume XII"), ("16", V16ORDER, "vol16", "Volume XVI"), ("17", V17ORDER, "vol17", "Volume XVII"), ("18", V18ORDER, "vol18", "Volume XVIII")):
     if VOL == _v: continue
     for i, cid0 in enumerate(_vo):
         fp = SP / _vd / f"ch-{cid0}.json"
@@ -131,7 +132,13 @@ OUTLINE_TITLE_OF = {"merer": "The Pyramid Logbook", "black-death": "The Great Mo
     "opium-war": "Opium and Gunboats", "irish-famine": "The Great Hunger", "black-ships": "The Black Ships", "delhi-1857": "Delhi, 1857",
     "vesuvius-79": "Ash at Misenum", "spain-1936": "Spain Divided", "moscow-1937": "Moscow, 1937", "partition-1947": "The Sixth River",
     "apollo-11": "One Small Step", "wall-1989": "The Wall Opens"}
-if VOL == "17":
+if VOL == "18":
+    META = {"html_title": "Many Eyes, Volume XVIII — Already Ancient", "kicker": "A synoptic reader", "volume": "Volume XVIII · Already Ancient",
+        "sub": "Travellers, armies and scholars reaching places that were already old to them",
+        "preface": "Volume XVIII follows people arriving at places that were already ancient when they got there: ruined capitals, buried towns, painted tombs, sealed libraries and cities in the forest. Each chapter takes one arrival and lays the visitors' journals, letters and drawings beside the people who lived there or nearby, the guides and landowners who led them in, the foremen and workmen who did the digging, the officials who granted or refused permission, the rival scholars and the press. The chapters run from a Portuguese friar's report of Angkor in the 1580s, through Persepolis seen by Persian princes and European envoys, the English merchants of Aleppo riding out to Palmyra, the excavations at Herculaneum and Pompeii, Bonaparte's army and savants in Egypt, Burckhardt at Petra, the reading of the Rosetta Stone, Stephens and Catherwood among the Maya cities, the digging of Nineveh, Schliemann at Hisarlık, the long argument over who built Great Zimbabwe, the Library Cave at Dunhuang and the Yale expedition at Machu Picchu, to the opening of Tutankhamun's tomb. The place's deep past is background; each timeline is the encounter. Local people are given real weight, and where their words survive only through the visitors, the book says who recorded them. What was taken, by whom, under what permit, and where it is now are given as dated facts; repatriation debates and claims that a site was built by someone other than its builders' descendants are set out as the dated positions of those who made them, with the evidence that answered them. Each chapter adds a find ledger: what was reached, seen, found, read, measured, taken or refused, when, by whom, and in what kind of record. Hijri, French Republican, Chinese reign-year and Old Style dates are converted and explained. English texts and translations printed before 1929 are quoted sparingly; later material is told in digests.",
+        "outline_title": "The series plan", "ledger_title": "The find ledger", "ledger_col": "Reached, found or taken",
+        "ledger_blurb": "What was reached, seen, found, read, measured, taken or refused, when, by whom, and in what kind of record. Where an object left the site, the ledger says who took it and under what permit; where it is now, and any request for its return, are dated facts."}
+elif VOL == "17":
     META = {"html_title": "Many Eyes, Volume XVII — Below and Beyond", "kicker": "A synoptic reader", "volume": "Volume XVII · Below and Beyond",
         "sub": "The depths and the heights: underground cities, caves, mines, submarines, the deep sea and space",
         "preface": "Volume XVII goes where people were not built to go: underground, under the sea and above the air. Each chapter follows one descent or ascent and lays the travellers' own logs, letters, diaries and radio transcripts beside the people who built their vessels, sent them, waited for them, rescued them, studied them or opposed them. The chapters run from the underground cities of Cappadocia, through the Turtle in New York Harbor in 1776, Stephen Bishop's Mammoth Cave, the H. L. Hunley off Charleston, HMS Challenger's soundings of the deep ocean, the Courrières mine disaster, Beebe and Barton's bathysphere off Bermuda, the painted cave at Lascaux, the Nautilus under the North Pole, the Trieste at the bottom of the Challenger Deep, and Yuri Gagarin's single orbit, to Apollo 13's long way home. The poles, the rockets and the first Moon landing already have chapters in Volumes III, VII and II; this book threads to them rather than retelling them. Each chapter adds a depth ledger: what was reached, measured, seen, risked, lost or found, with the figure as the record gives it and a conversion beside it; where later measurement corrected a figure, both are given with their dates. Miners, enslaved guides, ratings, ground crews and families are given voice wherever the record allows. Disasters are told soberly, with the toll as recorded. English texts printed before 1929 and United States government records, including Navy and NASA transcripts, are quoted sparingly; later material is told in digests.",
@@ -477,7 +484,7 @@ if VOL == "2" and V2:
     V2["intro"] = ["These chapters from the Volume II outline are still to come. The names under each are leads chosen because the records are known to exist; none of it has been verified yet, and every date and claim will be checked the way the chapters in this book were."]
     if not V2["parts"]:
         V2 = None
-if VOL in ("3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17"):
+if VOL in ("3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18"):
     SER = json.loads((SP / "build" / "series.json").read_text(encoding="utf-8"))
     built = {c["id"] for c in chapters}
     for pt in SER["parts"]:
@@ -494,8 +501,8 @@ if VOL in ("3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15"
             elif c.get("id") in V15ORDER and VOL in ("9", "10", "14") and (SP / "vol15" / f"ch-{c['id']}.json").exists(): c["status"] = "published in Volume XV"
             elif c.get("id") in V9ORDER and VOL in ("10", "14") and (SP / "vol9" / f"ch-{c['id']}.json").exists(): c["status"] = "published in Volume IX"
             elif c.get("id") in V14ORDER and VOL in ("10",) and (SP / "vol14" / f"ch-{c['id']}.json").exists(): c["status"] = "published in Volume XIV"
-            if not c.get("status") and VOL in ("11", "12", "16", "17"):
-                for _vo2, _vd2, _vn2 in ((V9ORDER, "vol9", "IX"), (V10ORDER, "vol10", "X"), (V13ORDER, "vol13", "XIII"), (V14ORDER, "vol14", "XIV"), (V15ORDER, "vol15", "XV"), (V8ORDER, "vol8", "VIII"), (V11ORDER, "vol11", "XI"), (V12ORDER, "vol12", "XII"), (V16ORDER, "vol16", "XVI")):
+            if not c.get("status") and VOL in ("11", "12", "16", "17", "18"):
+                for _vo2, _vd2, _vn2 in ((V9ORDER, "vol9", "IX"), (V10ORDER, "vol10", "X"), (V13ORDER, "vol13", "XIII"), (V14ORDER, "vol14", "XIV"), (V15ORDER, "vol15", "XV"), (V8ORDER, "vol8", "VIII"), (V11ORDER, "vol11", "XI"), (V12ORDER, "vol12", "XII"), (V16ORDER, "vol16", "XVI"), (V17ORDER, "vol17", "XVII")):
                     if c.get("id") in _vo2 and (SP / _vd2 / f"ch-{c['id']}.json").exists(): c["status"] = "published in Volume " + _vn2; break
     V2 = SER
 data = json.dumps({"chapters": chapters, "volume2": V2, "meta": META, "external": EXTERNAL}, ensure_ascii=False)
