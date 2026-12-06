@@ -46,5 +46,50 @@
     "new": "1842–1876"
    }
   }
+ },
+ {
+  "chapter": "troy-1871",
+  "where": "image:1",
+  "severity": "style",
+  "problem": "Modern photograph, not a period image",
+  "fix": {
+   "delete": true
+  }
+ },
+ {
+  "chapter": "troy-1871",
+  "where": "image:2",
+  "severity": "style",
+  "problem": "Modern photograph, not a period image",
+  "fix": {
+   "delete": true
+  }
+ },
+ {
+  "chapter": "troy-1871",
+  "where": "image:5",
+  "severity": "style",
+  "problem": "Museum news page, not an image",
+  "fix": {
+   "delete": true
+  }
+ },
+ {
+  "chapter": "pompeii-1748",
+  "where": "image:5",
+  "severity": "style",
+  "problem": "Modern photographs of the casts, not period images",
+  "fix": {
+   "delete": true
+  }
+ },
+ {
+  "chapter": "zimbabwe-1871",
+  "where": "image:4",
+  "severity": "style",
+  "problem": "Museum news notice, not an image",
+  "fix": {
+   "delete": true
+  }
  }
 ]
