@@ -1,0 +1,655 @@
+[
+ {
+  "chapter": "petra-1812",
+  "where": "entry:8",
+  "severity": "error",
+  "problem": "Burckhardt's text puts the guide's accusation (p. 428) under the heading 'August 22nd' (p. 418); the next heading, 'August 23d', is on p. 430. The day is therefore 22 August, not a 22–23 range.",
+  "fix": {
+   "date_display": "Saturday 22 August 1812",
+   "precision": "day",
+   "confidence": "verified",
+   "source_note": "Travels in Syria, p. 428, under the heading August 22nd (p. 418); the guide's words as rendered by Burckhardt. The next heading, August 23d, is on p. 430."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "entry:9",
+  "severity": "error",
+  "problem": "The goat passage on p. 430 comes before the 'August 23d' heading, so it falls on 22 August.",
+  "fix": {
+   "date_display": "Saturday 22 August 1812",
+   "precision": "day",
+   "confidence": "verified",
+   "source_note": "Travels in Syria, pp. 428–30, before the heading August 23d on p. 430."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "claim:2",
+  "severity": "error",
+  "problem": "Same correction as the entry: the accusation is under the 22 August heading.",
+  "fix": {
+   "date_display": "22 August 1812",
+   "confidence": "verified"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "claim:3",
+  "severity": "error",
+  "problem": "Same correction: the goat is killed before the 23 August heading.",
+  "fix": {
+   "date_display": "22 August 1812",
+   "confidence": "verified"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "entry:10",
+  "severity": "style",
+  "problem": "Burckhardt's reason for not looking closely (suspicion of being a magician seeking treasure) is given on p. 421, not in the Petra argument on pp. 431–32.",
+  "fix": {
+   "text_replace": {
+    "old": "He added that he could not examine them closely",
+    "new": "Earlier in the passage (p. 421) he had explained that he could not examine them closely"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "entry:1",
+  "severity": "doubt",
+  "problem": "The 'six-hour march' could not be confirmed. The July 15th heading is on p. 376 and begins with leaving the Hamaide encampment; Burckhardt then stayed about twenty days at Kerak.",
+  "fix": {
+   "digest": "Under the heading July 15th Burckhardt left an encampment of the Hamaide and came to Kerak, the hill town east of the Dead Sea. He stayed some twenty days in the Kerak district before moving south, recording the town and the politics of the region's sheikhs.",
+   "source_note": "Travels in Syria, pp. 376–79, entry headed July 15th ('I remained therefore at Kerek for twenty successive days')."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "entry:3",
+  "severity": "style",
+  "problem": "The 'August 19th' heading is on p. 415, not p. 416.",
+  "fix": {
+   "text_replace": {
+    "old": "from p. 416, entry headed August 19th",
+    "new": "from p. 415, entry headed August 19th"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "entry:5",
+  "severity": "doubt",
+  "problem": "On p. 420 Burckhardt says Eldjy is inhabited by the Lyathene, part of whom camp all year in the mountains; that they farmed the terraces is not in the passage checked.",
+  "fix": {
+   "text_replace": {
+    "old": "The people he calls the Lyathene farmed the terraces watered by the spring.",
+    "new": "The village was inhabited by the people he calls the Lyathene, part of whom camped all year in the neighbouring mountains."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "eye:salt",
+  "severity": "error",
+  "problem": "The 4 October onset of dysentery is given in the memoir's own narration, not in Salt's letter; Salt records being sent for on the morning of the 15th and the death at a quarter before midnight.",
+  "fix": {
+   "text_replace": {
+    "old": "His account records the onset of dysentery on 4 October 1817, Burckhardt's dictated wishes for his papers, and a Muslim funeral as he had asked.",
+    "new": "The memoir dates the onset of dysentery to 4 October 1817; Salt's letter records Burckhardt's dictated wishes for his papers, his death at a quarter before midnight on the 15th, and a Muslim funeral as he had asked."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "entry:13",
+  "severity": "error",
+  "problem": "The 4 October date comes from the memoir's narration, not from Salt; 'under the name he had used since Aleppo' is not in the source checked.",
+  "fix": {
+   "digest": "The memoir prefixed to Travels in Nubia dates Burckhardt's dysentery to 4 October. Salt wrote that he was sent for on the morning of the 15th, when Burckhardt, knowing the danger, dictated his wishes; he died at a quarter before midnight, and the funeral, as he had desired, was Muslim."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "entry:15",
+  "severity": "error",
+  "problem": "The travelogues.gr note says Legh 'departed for Constantinople and Palestine on March 15, 1818' after Macmichael had to return to England; it does not say they parted at Constantinople.",
+  "fix": {
+   "place": "Setting out for Constantinople and Palestine",
+   "digest": "According to the catalogue note on Macmichael's book, Thomas Legh set out for Constantinople and Palestine on 15 March 1818, Macmichael having had to return to England. In Palestine he joined Bankes, Irby and Mangles for the attempt on Wadi Musa.",
+   "confidence": "approx"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "eye:legh",
+  "severity": "error",
+  "problem": "Waypoint label says he left Constantinople on 15 March 1818; the source says he set out for Constantinople and Palestine on that date.",
+  "fix": {
+   "where": "To Constantinople and Palestine; with Bankes's party to Petra",
+   "waypoints": [
+    {
+     "lat": 41.01,
+     "lon": 28.97,
+     "label": "Constantinople (set out for it and Palestine, 15 March 1818)"
+    },
+    {
+     "lat": 31.778,
+     "lon": 35.235,
+     "label": "Jerusalem"
+    },
+    {
+     "lat": 30.3285,
+     "lon": 35.4444,
+     "label": "Petra, May 1818"
+    }
+   ]
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "entry:16",
+  "severity": "error",
+  "problem": "The sheikh's name 'Abou Zeitoun' and the armed face-off across the valley were written from memory and could not be checked against Letter V; a GWU study using Kinnear gives Abu Zeitun as the Bdoul sheikh in 1839, so the 1818 attribution may be a conflation. Trimmed to what the Bankes transcript and Stephens support (refusal, then two days granted).",
+  "fix": {
+   "digest": "News that a party of Franks was coming brought the people of Wadi Musa out against them. In the travellers' accounts the party was at first refused entry, and only after negotiation was it allowed two days among the ruins. The names and details of the parley in Irby and Mangles's Letter V have not been checked here.",
+   "source_note": "Lewis, transcript of Bankes's 1818 journals (two days granted); Stephens (1837) also describes the 1818 party as at first refused. Irby and Mangles, Letter V, not checked; exact days not known."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "entry:17",
+  "severity": "error",
+  "problem": "'Threats on both sides' and the terms of 'good behaviour' are not supported by any source consulted; Letter V could not be read.",
+  "fix": {
+   "digest": "The officers recorded the confrontation from their side: an initial refusal, a negotiation, and permission at last to enter the ruins for a limited time. Their fuller account of the parley, in Letter V, is not summarised here because it could not be checked."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "eye:wadimusa",
+  "severity": "error",
+  "problem": "'Abou Zeitoun (1818)' is unverified for 1818 (see entry 16). Kinnear (Spectator review) names old Abed as sheikh of Wadi Musa and Magabel as head of a branch that had broken from him.",
+  "fix": {
+   "role": "Farmers and herders of Eldjy and the valley; sheikhs recorded by Kinnear as Abed and, for a breakaway branch, Magabel (1839)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "intro:3",
+  "severity": "error",
+  "problem": "The 1818 sheikh's name is unverified; Kinnear's 1839 sheikh is named correctly.",
+  "fix": {
+   "text_replace": {
+    "old": "a sheikh of Wadi Musa recorded as Abou Zeitoun who blocked the 1818 party",
+    "new": "the men of Wadi Musa who at first refused the 1818 party"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "entry:19",
+  "severity": "doubt",
+  "problem": "The catalogue note confirms only that the final chapter was largely written or based on Legh's notes; that it covers Petra is the usual statement but was not checked in the 1819 text. Burckhardt's brief Cairo letter of 1812 was also printed in 1819 (Travels in Nubia), so 'first printed eyewitness description' is too strong.",
+  "fix": {
+   "digest": "Legh's notes on the journey were worked into the last chapter of Macmichael's book the next year. Histories of Petra treat it as the first printed account of the 1818 visit; Burckhardt's journal was still unpublished, though his short Cairo letter of 1812 appeared in Travels in Nubia the same year.",
+   "source_note": "Macmichael, Journey from Moscow to Constantinople (1819), final chapter, 'written, or based on notes prepared, by Legh' (travelogues.gr). Petra content not checked against the 1819 text."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "entry:28",
+  "severity": "error",
+  "problem": "Stephens's text: the sheikh's gold story concerns the 1818 party (Legh, Bankes, Irby, Mangles) and Stephens rejects it as 'entirely different from theirs'; a separate story he rejects as contradicting Laborde. The Hebron settlement was not checked; Stephens says he would not pay 'a para' until Hebron, against a demand of 'at least two hundred and fifty dollars'.",
+  "fix": {
+   "digest": "Stephens rejected the sheikh's tale about the gold paid by the 1818 party because it was entirely different from those travellers' own accounts, and dismissed another of his stories as contradicting Laborde's. Against the sheikh's expectation of at least 250 dollars for himself, he would pay nothing until they reached Hebron."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "convergence:4",
+  "severity": "error",
+  "problem": "As above: the gold story was measured against the 1818 travellers' accounts; Laborde's book was used against a different story.",
+  "fix": {
+   "text_replace": {
+    "old": "Stephens measured the sheikh's story about Legh's money against Laborde's book",
+    "new": "Stephens measured the sheikh's stories against the printed accounts of the 1818 party and of Laborde"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "entry:30",
+  "severity": "error",
+  "problem": "These dates come from the introductory 'Notice of Mr. Roberts's Journey in the East' in the Day & Son edition (1855), an editorial summary, not Roberts's journal.",
+  "fix": {
+   "source_note": "'Notice of Mr. Roberts's Journey in the East', introduction to the Day & Son edition of The Holy Land (1855), as given on world4.eu (editorial summary, not Roberts's journal)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "entry:31",
+  "severity": "error",
+  "problem": "These dates come from the introductory 'Notice of Mr. Roberts's Journey in the East' in the Day & Son edition (1855), an editorial summary, not Roberts's journal.",
+  "fix": {
+   "source_note": "'Notice of Mr. Roberts's Journey in the East', introduction to the Day & Son edition of The Holy Land (1855), as given on world4.eu (editorial summary, not Roberts's journal)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "entry:37",
+  "severity": "error",
+  "problem": "These dates come from the introductory 'Notice of Mr. Roberts's Journey in the East' in the Day & Son edition (1855), an editorial summary, not Roberts's journal.",
+  "fix": {
+   "source_note": "'Notice of Mr. Roberts's Journey in the East', introduction to the Day & Son edition of The Holy Land (1855), as given on world4.eu (editorial summary, not Roberts's journal)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "entry:32",
+  "severity": "style",
+  "problem": "The quote is from the journal entry dated 6 March 1839 on the world4.eu El Deir page; the 'first permitted to pitch their tents within Petra' statement is from the editorial Notice.",
+  "fix": {
+   "source_note": "Roberts's journal entry dated March 6, 1839 (world4.eu/el-deir); 'the first who had been permitted to pitch their tents within Petra' is from the introductory Notice in the Day & Son edition (1855)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "entry:36",
+  "severity": "error",
+  "problem": "The Notice says 'some of their amis' were carried off (the transcription is unclear; it does not say animals) and that the travellers suspected their guides of conniving; it is not Roberts's journal.",
+  "fix": {
+   "digest": "On the fifth night of the stay the camp was attacked by Wadi Musa men and some of the party's property was carried off; the travellers suspected that their guides, impatient to leave, had connived at it. The party left the next morning.",
+   "source_note": "Introductory Notice to the Day & Son edition (1855), via world4.eu; the night is 'the fifth' after the arrival on 6 March."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "entry:34",
+  "severity": "error",
+  "problem": "The Spectator review shows the sabre-passing hearing was over a donkey said to have been stolen, judged by three sheikhs; the tribute quarrel was a separate episode in which armed men of a branch that had revolted from Abed, under Sheikh Magabel, demanded a share and Abed threw down his 150 piastres.",
+  "fix": {
+   "headline": "Sheikh Abed, the tribute and the drawn sabre",
+   "digest": "Kinnear recorded old Abed as sheikh of Wadi Musa. Armed men of a branch that had broken from his authority, under a sheikh he calls Magabel, came to the camp demanding a share of the tribute, and Abed threw down the 150 piastres he had been paid. A separate dispute, over a donkey said to have been stolen, was heard by three sheikhs sitting as judges, each speaker holding a drawn sabre while he spoke."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "claim:14",
+  "severity": "error",
+  "problem": "The formal hearing concerned a stolen donkey, not the tribute.",
+  "fix": {
+   "claim": "Breakaway Wadi Musa men demand a share of tribute; a donkey dispute is heard by three sheikhs with a drawn sabre"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "eye:kinnear",
+  "severity": "error",
+  "problem": "Same correction to the bio.",
+  "fix": {
+   "text_replace": {
+    "old": "naming a sheikh of Wadi Musa and describing a formal judgement over shares of the travellers' tribute",
+    "new": "naming the sheikh of Wadi Musa and a rival sheikh, the quarrel over the travellers' tribute, and a formal hearing over a stolen donkey"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "tie:13",
+  "severity": "error",
+  "problem": "Same correction.",
+  "fix": {
+   "note": "Recorded old Abed as sheikh of Wadi Musa, the breakaway men who demanded a share of tribute, and the sabre-passing hearing over a donkey."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "threads_out:2",
+  "severity": "error",
+  "problem": "Burckhardt's 1810 Palmyra visit is confirmed in the Travels in Nubia memoir and his letter from Damascus of 15 August 1810 (on Tedmor); Sukhne is not mentioned in the passages checked. Thread kept, wording corrected.",
+  "fix": {
+   "text_replace": {
+    "old": "refer to Sukhne and Palmyra on the desert road from Aleppo",
+    "new": "describe his visit to Tedmor (Palmyra) in the summer of 1810"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "calendar_note:0",
+  "severity": "style",
+  "problem": "The 6 March date is a journal entry, not a drawing; only the El Deir drawing is dated 8 March.",
+  "fix": {
+   "text_replace": {
+    "old": "Roberts dated his drawings, so 6 and 8 March 1839 are firm.",
+    "new": "Roberts's journal entry of 6 March and his drawing dated 8 March 1839 are firm."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "petra-1812",
+  "where": "image:5",
+  "severity": "style",
+  "problem": "The BnF record captions the plan 'Plan de la ville de Petra et de ses environs. L. de Laborde. 1829'.",
+  "fix": {
+   "date": "1829",
+   "caption": "Laborde's 'Plan de la ville de Petra et de ses environs', dated 1829, as reproduced by the Bibliothèque nationale de France."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "dunhuang-1907",
+  "where": "eye:warner",
+  "severity": "error",
+  "problem": "Warner did not reach Dunhuang in 1925; Horace Jayne led the party there while Warner was separated from it (Jacobs, The Silk Road 11, 2013).",
+  "fix": {
+   "where": "Mogao caves, January 1924 (he did not reach Dunhuang with the 1925 expedition)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "dunhuang-1907",
+  "where": "eye:warner",
+  "severity": "error",
+  "problem": "Same: the 1925 refusal was met by the expedition under Jayne, not by Warner in person.",
+  "fix": {
+   "text_replace": {
+    "old": "When he returned in 1925 local people and officials would not let him repeat it.",
+    "new": "When his second expedition reached Dunhuang in May 1925 without him, local people and officials would not let it repeat the removals."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "dunhuang-1907",
+  "where": "tie:12",
+  "severity": "error",
+  "problem": "Warner was separated from the 1925 party and never reached Dunhuang that year; 'travelled together' overstates it.",
+  "fix": {
+   "note": "Members of the same 1925 Fogg expedition; Chen went with the party to Dunhuang, while Warner was separated from it on the road and did not reach the caves that year."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "dunhuang-1907",
+  "where": "threads_out:1",
+  "severity": "doubt",
+  "problem": "The link to Tutankhamun is only a coincidence of months plus a broad generalisation about source countries; no specific person, institution or consequence connects them.",
+  "fix": {
+   "to": ""
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "dunhuang-1907",
+  "where": "entry:39",
+  "severity": "doubt",
+  "problem": "The Ritsumeikan excerpt for 10 October records a long negotiation over Tang sutras; the claim that the diary 'does not say a deal was struck' is not supported (the excerpt may record agreement). Removed rather than guessed.",
+  "fix": {
+   "text_replace": {
+    "old": " The diary does not say a deal was struck that day.",
+    "new": ""
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "dunhuang-1907",
+  "where": "entry:7",
+  "severity": "style",
+  "problem": "Stein's p. 67 says the recess was reported 'completely filled with manuscript rolls' and that orders were said to have come from the Viceroy to restore the find to its original place of deposit, not that he ordered it sealed.",
+  "fix": {
+   "text_replace": {
+    "old": "He was told the recess was full and that the viceroy had ordered it sealed.",
+    "new": "He was told the recess had been found filled with rolls, and that orders were supposed to have come from the Viceroy to restore the find to its original place of deposit."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "dunhuang-1907",
+  "where": "intro:2",
+  "severity": "doubt",
+  "problem": "Whitfield's reconstruction counts about 90 bundles (c. 1,200 items) in May–June 1907 plus 220–230 bundles (c. 3,000 scrolls) bought for Stein by Jiang Xiaowan in October 1907; the intro omits the second purchase.",
+  "fix": {
+   "text_replace": {
+    "old": "Stein took about ninety bundles and many paintings in May–June 1907, among them the Diamond Sutra of 868,",
+    "new": "Stein took about ninety bundles and many paintings in May–June 1907, among them the Diamond Sutra of 868, and his secretary bought some 220 more bundles for him in October 1907;"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "dunhuang-1907",
+  "where": "entry:5",
+  "severity": "style",
+  "problem": "Rong Xinjiang gives the 1904 order as one of several accounts, not a settled fact.",
+  "fix": {
+   "text_replace": {
+    "old": "Rong Xinjiang on the 1904 order.",
+    "new": "Rong Xinjiang on the 1904 order, which he gives as one of several accounts rather than a settled fact."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "persepolis-1621",
+  "where": "intro:0",
+  "severity": "doubt",
+  "problem": "Leube (2018), the chapter's own source, cites the Venetian Giosafat Barbaro, who passed in the 1470s and called the site Chihil Minar; Europeans did not first come in the seventeenth century.",
+  "fix": {
+   "text_replace": {
+    "old": "When Europeans began to come in the early seventeenth century, none of them knew what it was until",
+    "new": "A Venetian envoy, Giosafat Barbaro, had passed in the 1470s and heard it called Chihil Minar; when Europeans began to come regularly in the early seventeenth century, none of them knew what it was until"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "persepolis-1621",
+  "where": "entry:2",
+  "severity": "error",
+  "problem": "Booth (1902): the tomb on the mountainside was 'generally attributed to Cyrus', while Gouveia thought the ruins more probably the work of Ahasuerus or Artaxerxes (and the tomb his wife Vashti's). Booth also says he set out in May 1602.",
+  "fix": {
+   "text_replace": {
+    "old": "He thought the tomb there might be Cyrus's or perhaps an Artaxerxes'.",
+    "new": "He heard the tomb on the mountainside generally attributed to Cyrus, but thought the ruins more probably the work of Ahasuerus or Artaxerxes."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "persepolis-1621",
+  "where": "entry:12",
+  "severity": "doubt",
+  "problem": "The day-dates 13 and 14 October 1621 rest on Davis (FONTES 66), which could not be reached; Booth confirms only departure from Isfahan on 1 October and the letter from Shiraz of 21 October.",
+  "fix": {
+   "confidence": "approx"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "persepolis-1621",
+  "where": "entry:13",
+  "severity": "doubt",
+  "problem": "The day-dates 13 and 14 October 1621 rest on Davis (FONTES 66), which could not be reached; Booth confirms only departure from Isfahan on 1 October and the letter from Shiraz of 21 October.",
+  "fix": {
+   "confidence": "approx"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "persepolis-1621",
+  "where": "entry:14",
+  "severity": "doubt",
+  "problem": "The day-dates 13 and 14 October 1621 rest on Davis (FONTES 66), which could not be reached; Booth confirms only departure from Isfahan on 1 October and the letter from Shiraz of 21 October.",
+  "fix": {
+   "confidence": "approx"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "persepolis-1621",
+  "where": "claim:4",
+  "severity": "doubt",
+  "problem": "Same: 13 October not independently confirmed.",
+  "fix": {
+   "confidence": "approx"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "persepolis-1621",
+  "where": "entry:28",
+  "severity": "error",
+  "problem": "Booth's summary of Chardin: a governor of Shiraz ordered sixty men to destroy the human figures and the orders were not fully carried out; Chardin blamed most of the damage on Muslim religious zeal rather than time. The entry fuses these into the governor's motive.",
+  "fix": {
+   "digest": "On his third visit Chardin brought the draughtsman Guillaume-Joseph Grelot, whose drawings fill the Persepolis plates of the Voyages. Chardin recorded that not long before, a governor of Shiraz had ordered sixty men to destroy the human figures, and that the order was not fully carried out. More generally he blamed the damage on religious zeal rather than on time; Booth (1902) links governors' attempts on the ruins to the cost of entertaining visitors."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "persepolis-1621",
+  "where": "eye:villagers",
+  "severity": "error",
+  "problem": "Booth says the governors of Shiraz found their revenues taxed by the obligations of hospitality; the cost did not fall on the villagers in the source.",
+  "fix": {
+   "text_replace": {
+    "old": "They also guided the travellers, and bore the cost of entertaining them, which is the reason one governor gave for trying to deface the figures.",
+    "new": "They also guided the travellers. The cost of entertaining distinguished visitors fell on the governors of Shiraz, and Booth (1902) links one governor's attempt to deface the figures to that burden."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "persepolis-1621",
+  "where": "tie:11",
+  "severity": "error",
+  "problem": "No source says the defacing order fell on the villages; 'opposite sides' is unsupported.",
+  "fix": {
+   "kind": "mentioned",
+   "note": "Chardin reported a Shiraz governor's order to deface the figures, left unfinished; who was set to carry it out is not stated in the sources seen."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "persepolis-1621",
+  "where": "eye:chardin",
+  "severity": "style",
+  "problem": "Chardin reported the order (it came 'not long before' his visit); he did not see it.",
+  "fix": {
+   "text_replace": {
+    "old": "something no one else saw",
+    "new": "something no other visitor recorded"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "persepolis-1621",
+  "where": "entry:33",
+  "severity": "error",
+  "problem": "Iranica ('Kaempfer') says Fabritius had asked Kaempfer to make the drawing; the entry omits that Iranica attributes it to Kaempfer.",
+  "fix": {
+   "text_replace": {
+    "old": "Encyclopaedia Iranica says Witsen had it from Fabritius, head of the Swedish embassy Kaempfer served;",
+    "new": "Encyclopaedia Iranica says Witsen had it from Fabritius, head of the Swedish embassy, who had asked Kaempfer to make it;"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "persepolis-1621",
+  "where": "image:1",
+  "severity": "error",
+  "problem": "Same: Iranica attributes the drawing to Kaempfer, at Fabritius's request.",
+  "fix": {
+   "text_replace": {
+    "old": "Encyclopaedia Iranica traces it to the Swedish envoy Fabritius.",
+    "new": "Encyclopaedia Iranica says Kaempfer drew it at the request of the Swedish envoy Fabritius."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "persepolis-1621",
+  "where": "tie:7",
+  "severity": "error",
+  "problem": "Same.",
+  "fix": {
+   "note": "The 1694 Philosophical Transactions drawing is attributed by Iranica to Kaempfer, made at Fabritius's request, and by the Royal Society to de Bruijn."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "persepolis-1621",
+  "where": "eye:flower",
+  "severity": "doubt",
+  "problem": "The chapter itself (entry 23) says della Valle's five signs were printed in 1658, so Flower's 1693 copy cannot be called the first printed specimen of Persepolis cuneiform.",
+  "fix": {
+   "text_replace": {
+    "old": "published them as the first printed specimen of cuneiform from Persepolis.",
+    "new": "published them as one of the earliest printed copies of Persepolis cuneiform, after della Valle's five signs."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "persepolis-1621",
+  "where": "image:0",
+  "severity": "doubt",
+  "problem": "Same contradiction with entry 23 (della Valle's signs printed 1658).",
+  "fix": {
+   "text_replace": {
+    "old": "the first published Persepolis cuneiform.",
+    "new": "among the earliest published Persepolis cuneiform, after della Valle's five signs of 1658."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "persepolis-1621",
+  "where": "entry:43",
+  "severity": "style",
+  "problem": "Booth: Niebuhr 'remained till the 3rd of April' and then 'returned for two days to compare his sketches with the original'.",
+  "fix": {
+   "text_replace": {
+    "old": "Niebuhr left on 3 April after going back to check his sketches against the stones.",
+    "new": "Niebuhr stayed until 3 April, and went back for two days to compare his sketches with the stones."
+   }
+  },
+  "confidence": "verified"
+ }
+]
