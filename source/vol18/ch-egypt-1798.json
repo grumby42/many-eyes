@@ -1,0 +1,1549 @@
+{
+ "id": "egypt-1798",
+ "title": "Bonaparte at the Pyramids: Egypt Seen from Every Side, 1798–1801",
+ "short_title": "Bonaparte at the Pyramids",
+ "subtitle": "The French invasion of Egypt, the Battle of the Nile, the savants in Upper Egypt and the Rosetta Stone, 1798–1809",
+ "span": "1798–1809",
+ "intro": [
+  "On the night of 1–2 July 1798 a French army of some thirty thousand men came ashore west of Alexandria. With it came more than 150 scholars, engineers and artists. Three weeks later, on 21 July, the army met the Mamluk cavalry of Murad Bey at Embabeh on the west bank of the Nile, opposite Cairo, with the pyramids of Giza on the horizon. The French called the battle after the pyramids. Cairo's chronicler 'Abd al-Rahman al-Jabarti recorded it as the day the Egyptian army was broken at Embabeh and Bulaq, and the night the city emptied in panic. This chapter lays those two accounts side by side, along with as many others as the record honestly allows.",
+  "The sources are mostly not diaries. They are proclamations and dispatches (Bonaparte), a chronicle kept month by month in Cairo (al-Jabarti) and another by a Christian from Mount Lebanon (Niqula al-Turk), letters, a travel journal published in 1802 (Vivant Denon), a soldier's journal written up later (Captain Charles François), a naval letter-book (Nelson) and a sailor's memoir published in 1822 (John Nicol). One unusual source is the French army's own private mail. The Royal Navy captured it at sea, and between 1798 and 1800 a London bookseller printed it in French and English as Copies of Original Letters from the Army of General Bonaparte in Egypt. Officers complain there of hunger, of heat, and of Cairo itself, in words never meant for print. The form tags say what each source is.",
+  "The place was already ancient to everyone involved, but in different ways. To al-Jabarti, Giza and Upper Egypt's temples were part of a country with a thousand years of Islamic history, scholars and law. To the French officers, the pyramids were a landmark from their schoolbooks, and to Denon, sketching at Dendera, Thebes and Philae in early 1799, the temples were a revelation. The famous line about forty centuries looking down from the pyramids appears in no document of July 1798. It is a later telling, and is labelled as such here.",
+  "Ten days after the battle, on 1 August, Nelson's squadron destroyed the French fleet at anchor in Aboukir Bay, and the army was cut off. What followed is told more briefly: the Cairo revolt of October 1798, the savants' Institut, Denon's march with Desaix up the Nile, the finding of an inscribed stone in the walls of Fort Julien near Rashid (Rosetta) in July 1799, Bonaparte's departure in August 1799, and Kléber's assassination in June 1800. In 1801 the French surrendered. Under the capitulation of Alexandria the Stone passed to Britain, while the savants kept their notes and specimens by threatening to burn them. The Stone has been in the British Museum since 1802. Egyptian archaeologists have asked for its return, and the Museum has said it has received no official request from the Egyptian government. These are set out as dated positions.",
+  "Violence runs through all of it: the storming of Alexandria, the battle, the night at Aboukir, the suppression of the revolt (including cavalry in al-Azhar), and the execution of Kléber's assassin. It is reported soberly, as the writers recorded it. Murad Bey and Ibrahim Bey, the Mamluk leaders, left no accounts of their own and are seen here through al-Jabarti, Niqula and the French. The Ottoman sultan's side appears through the documents the chroniclers copied, and Britain's through Nelson, a sailor, a diplomat in Baghdad and the officer who brought the Stone to London."
+ ],
+ "calendar_note": "Three calendars run through this chapter. The French army dated everything by the Republican calendar. Year VI began on 22 September 1797 and Year VII on 22 September 1798, so 13 messidor an VI = 1 July 1798, 25 messidor = 13 July, 3 thermidor = 21 July (the battle), 6 thermidor = 24 July and 14 thermidor = 1 August (Aboukir). Bonaparte's proclamation to the Egyptians is dated 13 messidor (1 July); it is usually given as 2 July, the day Alexandria fell and it began to circulate (the Moreh translation of al-Jabarti brackets it as 2 July). Al-Jabarti dated by the Islamic lunar calendar: 1 Muharram 1213 fell on about 15 June 1798, so his Friday 29 Muharram is 13 July (Shubra Khit) and Saturday 7 Safar is 21 July (Embabeh). Lunar months began on sighting the new moon, so his weekdays sometimes sit a day off the tabular conversion, and his date for the first English ships off Alexandria (Thursday 8 Muharram, tabular 22 June) does not match the British record of 28 June. Kléber's assassination on 14 June 1800 fell on 21 Muharram 1215. In date_iso every date is Gregorian; the original date is shown in date_display where the source gives one.",
+ "eyes": [
+  {
+   "id": "bonaparte",
+   "short": "Bonaparte",
+   "name": "Napoléon Bonaparte",
+   "life": "1769–1821",
+   "role": "General-in-chief of the Army of the East, aged 28 at the landing",
+   "side": "French Republic",
+   "where": "Alexandria, the Nile march, Cairo (Azbakiyya), Syria; sailed from near Alexandria 23 August 1799",
+   "lat": 30.05,
+   "lon": 31.25,
+   "waypoints": [
+    {
+     "lat": 31.2,
+     "lon": 29.92,
+     "label": "Alexandria, 2 July 1798"
+    },
+    {
+     "lat": 31.03,
+     "lon": 30.71,
+     "label": "Shubra Khit, 13 July"
+    },
+    {
+     "lat": 30.08,
+     "lon": 31.21,
+     "label": "Embabeh, 21 July"
+    },
+    {
+     "lat": 30.05,
+     "lon": 31.25,
+     "label": "Cairo, from 24 July"
+    },
+    {
+     "lat": 31.2,
+     "lon": 29.92,
+     "label": "Sails for France, 23 Aug 1799"
+    }
+   ],
+   "vantage": 0,
+   "vantage_label": "the commander who wrote the official story",
+   "form": "proclamations, orders and dispatches; later memoirs dictated at St Helena",
+   "language": "French (proclamation also in Arabic)",
+   "authenticity": "His orders and dispatches are in the Correspondance de Napoléon Ier (1858–70). Contemporary printings include the Pièces diverses et correspondance relatives aux opérations de l'armée d'Orient (Paris, 1801), and English translations of the main proclamations appear in Ida Tarbell's Napoleon's Addresses (1897). Dispatches inflate enemy losses and minimise French ones. The Arabic proclamation was translated by orientalists on the expedition and printed on the army's press. Remarks attributed to him later, including 'forty centuries', come from accounts written long afterwards and are flagged.",
+   "bio": "Bonaparte sold the expedition to the Directory as a blow at Britain's route to India. He arrived with a printing press in Arabic type and a proclamation claiming friendship with Islam. His dispatches are the official French record of the campaign, and they were written to be read in Paris.",
+   "sources": [
+    {
+     "title": "Bonaparte's despatches from Egypt, Part I (napoleon.org)",
+     "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/bonapartes-despatches-from-egypt-part-i"
+    },
+    {
+     "title": "Napoleon in Egypt texts (from Tarbell, Napoleon's Addresses, 1897), UBC",
+     "url": "https://friedrichs.arts.ubc.ca/files/2019/08/Napoleon-in-Egypt-texts.pdf"
+    },
+    {
+     "title": "The French in Egypt: proclamation of 2 July 1798, teaching packet (UT Austin)",
+     "url": "https://www.laits.utexas.edu/cairo/teachers/napoleon.pdf"
+    }
+   ]
+  },
+  {
+   "id": "jabarti",
+   "short": "al-Jabarti",
+   "name": "'Abd al-Rahman al-Jabarti",
+   "life": "1754–1822",
+   "role": "Cairo scholar of al-Azhar, aged about 44; later appointed to the French-sponsored Diwan",
+   "side": "Egypt (Ottoman province); Cairo 'ulama",
+   "where": "Cairo",
+   "lat": 30.046,
+   "lon": 31.262,
+   "vantage": 1,
+   "vantage_label": "the city's own chronicler",
+   "form": "chronicle (kept month by month, later revised)",
+   "language": "Arabic",
+   "authenticity": "Three works. Tarikh muddat al-Faransis bi-Misr covers Muharram–Rajab 1213 (June–December 1798) and was written during the events; it is edited and translated by Shmuel Moreh (Brill 1975; Napoleon in Egypt, 1993/2004). Mazhar al-taqdis bi-dhahab dawlat al-Faransis (1801) is a harsher revision written for the returning Ottomans. 'Aja'ib al-athar is his great chronicle, completed later. The three differ in tone, and quotations here are paraphrased from modern translations.",
+   "bio": "Al-Jabarti came from a family of scholars and had a scientist's curiosity. He copied Bonaparte's Arabic proclamation into his chronicle and took apart its grammar and its claims line by line. He was impressed by the French library and their courts, and appalled by the sack of al-Azhar. He is the single most important Egyptian eye on the occupation.",
+   "sources": [
+    {
+     "title": "Al-Jabarti's Chronicle, excerpt from Napoleon in Egypt (trans. S. Moreh), Clare Hall Cambridge PDF",
+     "url": "https://www.clarehall.cam.ac.uk/wp-content/uploads/2026/02/Al-Jabartis-chronicle.pdf"
+    },
+    {
+     "title": "Mazhar al-taqdis, manuscript (Princeton, Garrett no. 187H)",
+     "url": "https://digital-collections.princeton.edu/i/مظهر-التقديس-بذهاب-دولة-الفرنسيس/item/8b7fcabe-5616-432d-8a6e-57a33839a481"
+    }
+   ]
+  },
+  {
+   "id": "niqula",
+   "short": "Niqula al-Turk",
+   "name": "Niqula ibn Yusuf al-Turk (Nicolas Turc)",
+   "life": "1763–1828",
+   "role": "Greek Catholic poet and historian from Dayr al-Qamar at the court of Amir Bashir Shihab II of Mount Lebanon; in Egypt during the occupation",
+   "side": "Syrian (Levantine) Christian observer",
+   "where": "Cairo and Damietta",
+   "lat": 30.05,
+   "lon": 31.24,
+   "waypoints": [
+    {
+     "lat": 33.695,
+     "lon": 35.56,
+     "label": "Dayr al-Qamar, Mount Lebanon"
+    },
+    {
+     "lat": 31.42,
+     "lon": 31.81,
+     "label": "Damietta"
+    },
+    {
+     "lat": 30.05,
+     "lon": 31.24,
+     "label": "Cairo"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "an outsider among Cairo's Christians",
+   "form": "chronicle (memoirs)",
+   "language": "Arabic",
+   "authenticity": "His chronicle was published with a French translation by Alix Desgranges as Histoire de l'expédition des Français en Égypte (1839), and by Gaston Wiet as Chronique d'Égypte 1798–1804 (Cairo, 1950). No pre-1929 English translation is known, so all entries are digests. Dates in it are often only to the month; those here are approximate.",
+   "bio": "Niqula was a Levantine Christian with a poet's eye. Historians commonly describe him as sent to Egypt to report to his patron in Lebanon. He admired Bonaparte's energy more than al-Jabarti did, but he also recorded the Mamluks' courage and the misery of the revolt. Set beside al-Jabarti, he shows how differently Muslims and Christians of the region could experience the same occupation.",
+   "sources": [
+    {
+     "title": "Niqula al-Turk (encyclopedia summary)",
+     "url": "https://en.wikipedia.org/wiki/Niqula_al-Turk"
+    },
+    {
+     "title": "Chronique d'Égypte 1798–1804, ed. and trans. G. Wiet (catalogue record)",
+     "url": "https://library.arce.org/portal/Record/40980/Description"
+    },
+    {
+     "title": "The chronicle of Niqula al-Turk as a source on Bonaparte's Syrian campaign (Cambridge)",
+     "url": "https://cambridge.org/core/books/oriental-languages-and-civilizations/chronicle-of-niqula-alturk-as-a-source-on-thehistory-of-the-campaign-of-bonaparte-in-syria-in1799/008BF93137948E091F0D7E0EF56330B6"
+    }
+   ]
+  },
+  {
+   "id": "intercepted",
+   "short": "Intercepted mail",
+   "name": "Letters of the Army of the East, intercepted by Nelson's fleet",
+   "life": "letters 1798–1799; printed London 1798–1800",
+   "role": "Private and official letters by officers and soldiers (Louis Bonaparte, the commissary Jaubert, General Perrée, Colbert, Damas, Captain Shechy, Avrieury, Rear Admiral Ganteaume and others), captured at sea by the Royal Navy",
+   "side": "French army (published by its enemies)",
+   "where": "Alexandria, Aboukir roads, the Nile, Giza and Bulaq",
+   "lat": 31.2,
+   "lon": 29.92,
+   "waypoints": [
+    {
+     "lat": 31.2,
+     "lon": 29.92,
+     "label": "Alexandria"
+    },
+    {
+     "lat": 31.32,
+     "lon": 30.07,
+     "label": "Off Aboukir"
+    },
+    {
+     "lat": 30.01,
+     "lon": 31.21,
+     "label": "Giza"
+    },
+    {
+     "lat": 30.06,
+     "lon": 31.23,
+     "label": "Bulaq"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "the army's private mail, read by the enemy",
+   "form": "dated letters (captured and published)",
+   "language": "French, with English translation printed alongside (1798–1800)",
+   "authenticity": "Printed by J. Wright of London as Copies of Original Letters from the Army of General Bonaparte in Egypt, Intercepted by the Fleet under the Command of Admiral Lord Nelson (Part 1, 1798, many editions; Part 2; Part 3, 1800, from the French Army in Egypt). A Paris edition (Garnery, an VII) answered it. The British editors added hostile footnotes, and the selection was made for propaganda; the letters themselves are generally accepted as genuine. Wording here follows the 1798 English translation as reproduced on Juan Cole's Napoleon's Egypt blog.",
+   "bio": "These are the closest thing the campaign has to soldiers' diaries written on the day. Men who expected their letters to reach wives and friends in Paris wrote frankly about hunger, nakedness, the shallow Nile and a disappointing Cairo. The British printed them to show that the army was in despair, so they record both what the French felt and how London wanted that read.",
+   "sources": [
+    {
+     "title": "Copies of original letters ... (HathiTrust catalogue record, 3 parts, 1798–1800)",
+     "url": "https://catalog.hathitrust.org/Record/000645625"
+    },
+    {
+     "title": "Wellcome Collection copy, Part the first, 1798",
+     "url": "https://wellcomecollection.org/works/e7x5v5dg"
+    },
+    {
+     "title": "Les lettres interceptées (napoleon.org)",
+     "url": "https://www.napoleon.org/magazine/plaisirs-napoleoniens/un-mille-feuille-editorial-ledition-de-lettres-de-larmee-francaise-en-egypte-interceptees-par-les-anglais/"
+    },
+    {
+     "title": "Napoleon's Egypt blog: transcriptions of the 1798 English text",
+     "url": "https://napoleonsegypt.blogspot.com/2007/10/napoleons-brother-is-told-victory-of.html"
+    }
+   ]
+  },
+  {
+   "id": "francois",
+   "short": "Capt. François",
+   "name": "Charles François",
+   "life": "c. 1775–1853",
+   "role": "Infantry officer in the Army of the East; later served in the dromedary corps, hence his nickname 'le Dromadaire d'Égypte'",
+   "side": "French army, ranks",
+   "where": "The desert march from Alexandria, the Nile, Embabeh; later Upper Egypt and Syria",
+   "lat": 30.08,
+   "lon": 31.21,
+   "waypoints": [
+    {
+     "lat": 31.2,
+     "lon": 29.92,
+     "label": "Alexandria"
+    },
+    {
+     "lat": 31.03,
+     "lon": 30.47,
+     "label": "Damanhur"
+    },
+    {
+     "lat": 30.08,
+     "lon": 31.21,
+     "label": "Embabeh"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "a junior officer in the ranks",
+   "form": "journal (written up from notes, published 1903–04)",
+   "language": "French",
+   "authenticity": "Published as Journal du capitaine François, dit le Dromadaire d'Égypte, 1792–1830 (1903–04; reissued Tallandier 1984 and 2003). In its printed form it is a continuous narrative worked up from notes, not a day-by-day diary. Entries here are digests and are marked approximate; his dates were not checked against the printed page.",
+   "bio": "François gives the infantryman's experience: thirst on the march to Damanhur, Bedouin killing stragglers, and the squares at Embabeh. His long career from Valmy to Waterloo makes Egypt one episode among many, which keeps the grand rhetoric out of it.",
+   "sources": [
+    {
+     "title": "Journal du capitaine François, dit le dromadaire d'Égypte (napoleon.org review)",
+     "url": "https://www.napoleon.org/magazine/livres/journal-du-capitaine-francois-dit-le-dromadaire-degypte/"
+    }
+   ]
+  },
+  {
+   "id": "nelson",
+   "short": "Nelson",
+   "name": "Horatio Nelson",
+   "life": "1758–1805",
+   "role": "Rear-Admiral commanding the British squadron detached into the Mediterranean, aged 39",
+   "side": "Great Britain, Royal Navy",
+   "where": "HMS Vanguard, Aboukir Bay ('Road of Bequier')",
+   "lat": 31.33,
+   "lon": 30.08,
+   "vantage": 0,
+   "vantage_label": "the admiral who cut the army off",
+   "form": "dated letters and letter-book",
+   "language": "English",
+   "authenticity": "His letters are printed in Nicolas, Dispatches and Letters of Vice Admiral Lord Viscount Nelson, vol. 3 (1845), from his letter-books and the London Gazette Extraordinary of 2 October 1798. A contemporary manuscript copy of the 3 August letter is at the National Maritime Museum (AGC/N/15). English, pre-1929: quotable.",
+   "bio": "Nelson had raced to Alexandria in June, found it empty and left again, missing the French by days. He came back on 1 August and attacked the anchored fleet at once. His letters from the bay show him thinking at once about India: within a week he sent an officer overland to warn Bombay.",
+   "sources": [
+    {
+     "title": "Nelson letters, 1–3 August 1798 (Nicolas text)",
+     "url": "https://www.wtj.com/archives/nelson/1798_08a.htm"
+    },
+    {
+     "title": "Nelson letters, 3–9 August 1798 (Nicolas text)",
+     "url": "https://www.wtj.com/archives/nelson/1798_08b.htm"
+    },
+    {
+     "title": "Contemporary copy of letter to St Vincent (National Maritime Museum)",
+     "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-507431"
+    }
+   ]
+  },
+  {
+   "id": "nicol",
+   "short": "John Nicol",
+   "name": "John Nicol",
+   "life": "1755–c. 1825",
+   "role": "Scottish seaman, aged about 43; cooper and gunner's helper aboard HMS Goliath",
+   "side": "Great Britain, lower deck",
+   "where": "Powder magazine of HMS Goliath, Aboukir Bay",
+   "lat": 31.33,
+   "lon": 30.07,
+   "vantage": 1,
+   "vantage_label": "below the waterline in the magazine",
+   "form": "memoir (written later)",
+   "language": "English",
+   "authenticity": "The Life and Adventures of John Nicol, Mariner (Edinburgh: Blackwood, 1822) was taken down from his telling by John Howell when Nicol was old and poor. It is a recollection decades after the battle, but specific and unboastful. English, pre-1929: quotable.",
+   "bio": "Nicol saw almost nothing of the most famous sea battle of the age. He spent it handing powder in the Goliath's magazine and learned what was happening from the boys and women who carried the cartridges. His account is valuable for the women aboard, who are otherwise missing from the record.",
+   "sources": [
+    {
+     "title": "The Life and Adventures of John Nicol, Mariner (Project Gutenberg Australia)",
+     "url": "https://gutenberg.net.au/ebooks16/1600031h.html"
+    },
+    {
+     "title": "Royal Museums Greenwich library record",
+     "url": "https://www.rmg.co.uk/collections/library/rmgl-148128"
+    }
+   ]
+  },
+  {
+   "id": "geoffroy",
+   "short": "Geoffroy",
+   "name": "Étienne Geoffroy Saint-Hilaire",
+   "life": "1772–1844",
+   "role": "Zoologist, aged 26; professor at the Muséum d'histoire naturelle and member of the Commission of Sciences and Arts and the Institut d'Égypte",
+   "side": "French savants",
+   "where": "Rosetta, Cairo, Upper Egypt, Alexandria",
+   "lat": 31.4,
+   "lon": 30.42,
+   "waypoints": [
+    {
+     "lat": 43.12,
+     "lon": 5.93,
+     "label": "Toulon, May 1798"
+    },
+    {
+     "lat": 31.4,
+     "lon": 30.42,
+     "label": "Rosetta, July–Aug 1798"
+    },
+    {
+     "lat": 30.05,
+     "lon": 31.25,
+     "label": "Cairo, Institut"
+    },
+    {
+     "lat": 31.2,
+     "lon": 29.92,
+     "label": "Alexandria, 1801"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "a scientist with the army",
+   "form": "dated letters",
+   "language": "French",
+   "authenticity": "His letters to Cuvier, his father and brother, and colleagues were published as Lettres écrites d'Égypte (Paris: Hachette, 1901), with a preface listing about 60 letters; some, including those from Upper Egypt, are lost. French, published 1901: digests only.",
+   "bio": "Geoffroy was one of the youngest senior savants. He studied the Nile's fish and later its mummified animals, which fed his later ideas on the unity of animal form. At the surrender in 1801 he led the savants' refusal to hand over their collections, and he kept them.",
+   "sources": [
+    {
+     "title": "Geoffroy Saint-Hilaire, Lettres écrites d'Égypte (1901), Lillonum PDF",
+     "url": "https://lillonum.univ-lille.fr/files/original/f6099a405e5ec425e5740e381954a15fc661f177.pdf"
+    }
+   ]
+  },
+  {
+   "id": "denon",
+   "short": "Denon",
+   "name": "Dominique-Vivant Denon",
+   "life": "1747–1825",
+   "role": "Artist, engraver and former diplomat, aged 51; attached to General Desaix's division in Upper Egypt",
+   "side": "French savants and artists",
+   "where": "With Desaix's columns up the Nile: Dendera, Thebes, Esna, Aswan, Philae",
+   "lat": 25.7,
+   "lon": 32.64,
+   "waypoints": [
+    {
+     "lat": 31.4,
+     "lon": 30.42,
+     "label": "Rosetta, Aug 1798"
+    },
+    {
+     "lat": 29.98,
+     "lon": 31.13,
+     "label": "Giza"
+    },
+    {
+     "lat": 26.14,
+     "lon": 32.67,
+     "label": "Dendera"
+    },
+    {
+     "lat": 25.7,
+     "lon": 32.64,
+     "label": "Thebes (Luxor, Karnak)"
+    },
+    {
+     "lat": 24.03,
+     "lon": 32.88,
+     "label": "Philae"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "the artist sketching under fire",
+   "form": "travel journal (published 1802) and dated drawings",
+   "language": "French (English translation 1803)",
+   "authenticity": "Voyage dans la Basse et la Haute Égypte (Paris: Didot, 1802) was written up from his notebooks and published within months of his return. It was translated into English in 1803 (by Arthur Aikin; another version by Francis Blagdon). The English text was not reachable in this session, so entries are digests without quotations, and day dates are approximate.",
+   "bio": "Denon was more than fifty when he sailed. He rode with the cavalry into Upper Egypt, drawing on his knee while the column kept moving. His book and plates gave Europe its first accurate pictures of the Upper Egyptian temples and prepared the way for the Description de l'Égypte. He later became director of the Louvre, then called the Musée Napoléon.",
+   "sources": [
+    {
+     "title": "Linda Hall Library: Denon discovers ancient Egypt",
+     "url": "https://www.lindahall.org/experience/digital-exhibitions/napoleon-and-the-scientific-expedition-to-egypt/10-denon-discovers-ancient-egypt/"
+    },
+    {
+     "title": "Travels in Upper and Lower Egypt, excerpt (Romantic Circles; Aikin translation 1803)",
+     "url": "https://romantic-circles.org/sites/default/files/RCOldSite/www/rchs/denon.htm"
+    },
+    {
+     "title": "Travels in Upper and Lower Egypt (Cambridge reissue)",
+     "url": "https://cambridge.org/core/books/travels-in-upper-and-lower-egypt/A82881810086B48D3512AFF54D3ECC03"
+    }
+   ]
+  },
+  {
+   "id": "kleber",
+   "short": "Kléber",
+   "name": "Jean-Baptiste Kléber",
+   "life": "1753–1800",
+   "role": "General of division, aged 45 at the landing; commander-in-chief in Egypt from August 1799",
+   "side": "French army",
+   "where": "Alexandria (wounded at the storming); later Cairo",
+   "lat": 30.05,
+   "lon": 31.25,
+   "waypoints": [
+    {
+     "lat": 31.2,
+     "lon": 29.92,
+     "label": "Alexandria, 1798"
+    },
+    {
+     "lat": 30.05,
+     "lon": 31.25,
+     "label": "Cairo, 1799–1800"
+    }
+   ],
+   "vantage": 0,
+   "vantage_label": "the general left holding Egypt",
+   "form": "dated letters and proclamations",
+   "language": "French",
+   "authenticity": "His report to the Directory of 26 September 1799 (copies also dated 8 October) was captured at sea and published in London in the Mercure britannique on 25 January 1800, and in English in the third part of the intercepted letters. His correspondence is printed in later French editions. Digests only.",
+   "bio": "Kléber was the army's most respected soldier after Bonaparte, and its most outspoken critic of the venture. Left in command by a sealed letter, he told Paris bluntly that the army was short of men, money and clothing. The British published his report. He won at Heliopolis in March 1800 and was stabbed to death in Cairo three months later.",
+   "sources": [
+    {
+     "title": "L'Égypte française, du départ de Bonaparte à l'assassinat de Kléber (napoleon.org)",
+     "url": "https://www.napoleon.org/histoire-des-2-empires/articles/legypte-francaise-du-depart-de-bonaparte-a-lassassinat-de-kleber-23-aout-1799-14-juin-1800/"
+    }
+   ]
+  },
+  {
+   "id": "courier",
+   "short": "Courier d'Égypte",
+   "name": "Courier de l'Égypte (with the finder of the Stone, Pierre-François Bouchard)",
+   "life": "newspaper 1798–1801; Bouchard 1771–1822",
+   "role": "The French army's newspaper, printed in Cairo; Lieutenant of engineers Bouchard directed the works at Fort Julien where the Stone was found",
+   "side": "French army press",
+   "where": "Cairo (press); Fort Julien near Rashid (Rosetta)",
+   "lat": 31.43,
+   "lon": 30.4,
+   "vantage": 2,
+   "vantage_label": "the army's own press",
+   "form": "newspaper",
+   "language": "French",
+   "authenticity": "The find was announced in Courier de l'Égypte no. 37, p. 3. The issue is usually dated 29 fructidor an VII (15 September 1799), but that date was not confirmed this session. The day of the find is given variously as 15 or 19 July 1799. Bouchard's own report does not survive as a separate published text; what is known of him comes through the Courier and the Institut's records.",
+   "bio": "The Courier carried army orders, Institut news and local reports. Its short notice of a black stone inscribed in three scripts, one of them Greek, was the first public word of the Rosetta Stone, and it already suggested the stone might be a key to hieroglyphs.",
+   "sources": [
+    {
+     "title": "The Rosetta Stone: a journey from Alexandria to London (napoleon.org)",
+     "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/the-rosetta-stone/"
+    }
+   ]
+  },
+  {
+   "id": "harford-jones",
+   "short": "Harford Jones",
+   "name": "Harford Jones (later Sir Harford Jones Brydges)",
+   "life": "1764–1847",
+   "role": "East India Company Resident at Baghdad, aged 34",
+   "side": "Great Britain, East India Company",
+   "where": "Baghdad",
+   "lat": 33.31,
+   "lon": 44.36,
+   "vantage": 4,
+   "vantage_label": "abroad, intercepting the paper war",
+   "form": "official letter with enclosures",
+   "language": "English (enclosure in French)",
+   "authenticity": "British Library, India Office Records IOR/L/PS/9/76/42–44, digitised by the Qatar Digital Library. The enclosure is a copy of Bonaparte's proclamation dated 13 messidor an VI.",
+   "bio": "From Baghdad, Jones watched the Ottoman world's reaction to the invasion and forwarded what reached him to London. That included a copy of the very proclamation al-Jabarti copied in Cairo. His packet shows how quickly Bonaparte's words travelled up the caravan and courier routes toward India.",
+   "sources": [
+    {
+     "title": "Enclosure in letter from Harford Jones to Henry Dundas, 31 Oct 1798 (Qatar Digital Library)",
+     "url": "https://www.qdl.qa/archive/81055/vdc_100109378670.0x000001"
+    }
+   ]
+  },
+  {
+   "id": "turner",
+   "short": "Col. Turner",
+   "name": "Tomkyns Hilgrove Turner",
+   "life": "1766–1843",
+   "role": "British army officer, aged about 35 in 1801; escorted the antiquities ceded under the capitulation to England",
+   "side": "Great Britain, army",
+   "where": "Alexandria (1801); HMS Égyptienne; Portsmouth and London (1802)",
+   "lat": 31.2,
+   "lon": 29.92,
+   "waypoints": [
+    {
+     "lat": 31.2,
+     "lon": 29.92,
+     "label": "Alexandria, Sept 1801"
+    },
+    {
+     "lat": 50.8,
+     "lon": -1.09,
+     "label": "Portsmouth, Feb 1802"
+    },
+    {
+     "lat": 51.52,
+     "lon": -0.127,
+     "label": "London"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "the officer who carried the Stone away",
+   "form": "letter-report (written later, 1810)",
+   "language": "English",
+   "authenticity": "His account was written in 1810 for the Society of Antiquaries of London and printed in Archaeologia, vol. 16. It is a retrospective, self-justifying account that names no witnesses to the handover. English, pre-1929: quotable.",
+   "bio": "Turner took charge of the Stone after the French surrender and brought it to England on a captured French frigate. In the account he wrote nine years later he presented it as a trophy of war, honourably acquired, which is the British case in its own words.",
+   "sources": [
+    {
+     "title": "History Today, 'Romancing the Stone'",
+     "url": "https://www.historytoday.com/archive/romancing-stone"
+    },
+    {
+     "title": "The Rosetta Stone: a journey from Alexandria to London (napoleon.org)",
+     "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/the-rosetta-stone/"
+    }
+   ]
+  }
+ ],
+ "entries": [
+  {
+   "date_iso": "1798-06-22",
+   "date_display": "4 messidor an VI (22 June 1798), aboard L'Orient",
+   "precision": "day",
+   "eye": "bonaparte",
+   "place": "At sea, aboard the flagship L'Orient",
+   "headline": "Orders at sea: respect the muftis and the mosques",
+   "digest": "Days before landfall Bonaparte issued a proclamation to his troops. The people they were about to meet were Muslims, he told them, and they should treat muftis and imams as they had treated rabbis and bishops in Italy and not contradict them. Pillage, he said, dishonoured the army and turned people into enemies. The same text promised them the Mamluks' defeat.",
+   "quote": "Do not contradict them",
+   "confidence": "verified",
+   "source_note": "Proclamation dated 4 messidor an VI, English trans. in I. Tarbell, Napoleon's Addresses (Boston, 1897), as reproduced in the UBC 'Napoleon in Egypt texts' PDF."
+  },
+  {
+   "date_iso": "1798-06-28",
+   "date_display": "Thursday 8 Muharram 1213, as al-Jabarti dates it (British record: 28 June 1798)",
+   "precision": "day",
+   "eye": "jabarti",
+   "place": "Cairo (news from Alexandria)",
+   "headline": "Ten foreign ships off Alexandria, hunting the French",
+   "digest": "Al-Jabarti opens his chronicle of 1213 with messengers reaching Cairo on Sunday 10 Muharram. They brought news that ten European ships had anchored off Alexandria; they were English, and their men said they were looking for a French fleet. The town's notables did not believe them and sent them away. Ten days later, he writes, the French themselves came. The ships match Nelson's squadron, which called on 28 June. Al-Jabarti's own date converts to about 22 June.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Al-Jabarti, Tarikh muddat al-Faransis, trans. Moreh, Napoleon in Egypt (2004), opening of 1213 (Clare Hall PDF). Date mismatch discussed in calendar_note."
+  },
+  {
+   "date_iso": "1798-07-01",
+   "date_display": "13 messidor an VI (1 July 1798); usually given as 2 July",
+   "precision": "day",
+   "eye": "bonaparte",
+   "place": "Camp before Alexandria (landing at Marabout, al-'Ajami)",
+   "headline": "Landing at night, and an Arabic proclamation",
+   "digest": "The army began landing at Marabout beach west of Alexandria on the evening of 1 July and stormed the city the next day. Bonaparte's proclamation to the people of Egypt was dated 13 messidor and printed in Arabic and French. It said he had come to free them from the Mamluks, not to destroy their religion, that he respected God, the Prophet and the Qur'an more than the Mamluks did, and that the French were true friends of Muslims, as the overthrow of the Pope and the Knights of Malta proved. It ended with orders: villages must surrender and fly the tricolour.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Proclamation text as in UT Austin teaching packet (French and Arabic versions) and Moreh's translation in al-Jabarti; dateline '13 Messidor' in both, bracketed '[2 July 1798]' by Moreh; landing date from Geoffroy, Lettres (1901), preface."
+  },
+  {
+   "date_iso": "1798-07-02",
+   "date_display": "14 messidor an VI (2 July 1798)",
+   "precision": "day",
+   "eye": "kleber",
+   "place": "Walls of Alexandria",
+   "headline": "Kléber shot in the head at the walls",
+   "digest": "Leading his division against Alexandria's old Arab walls, Kléber was struck in the forehead by a bullet. The wound kept him out of the march on Cairo, and he stayed behind as governor of Alexandria. The army he would later command went up the Nile without him.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Standard narratives of the storming of Alexandria; his absence from the Cairo march is reflected in Damas's letter to him from Bulaq, 27 July (intercepted letters, vol. 1, pp. 76–79). His own letter on the wound not seen this session."
+  },
+  {
+   "date_iso": "1798-07-02",
+   "date_display": "Monday 18 Muharram 1213 (2 July 1798)",
+   "precision": "day",
+   "eye": "jabarti",
+   "place": "Cairo (reporting Alexandria)",
+   "headline": "The French reach al-'Ajami; Alexandria falls",
+   "digest": "On Monday 18 Muharram, al-Jabarti records, the people of Alexandria woke to find the French ships at al-'Ajami and soldiers already ashore. The defenders were too few and the town was taken. Letters with the news reached Cairo on Wednesday the 20th (4 July), and the Mamluk grandees met in council. Murad Bey began gathering troops to go north.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Al-Jabarti, trans. Moreh (Clare Hall PDF): 'on Monday the eighteenth ... reached al-'Ajami'; 'On Wednesday, the twentieth of Muharram, news and letters arrived'."
+  },
+  {
+   "date_iso": "1798-07-04",
+   "date_display": "about 20 Muharram 1213 (early July 1798)",
+   "precision": "range",
+   "eye": "jabarti",
+   "place": "Cairo",
+   "headline": "Copying the proclamation and correcting its Arabic",
+   "digest": "When the French proclamation reached Cairo, al-Jabarti copied it into his chronicle and then took it apart. He listed its grammatical errors and clumsy phrasing as proof that its authors knew neither Arabic nor Islam. He noted that men who had killed their own king and rejected all religion could hardly call themselves Muslims. He read the claim of friendship as a trick.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Al-Jabarti, trans. Moreh (Clare Hall PDF), proclamation and commentary; UT Austin packet notes al-Jabarti's reference to the regicide 'six years' earlier."
+  },
+  {
+   "date_iso": "1798-07-06",
+   "date_display": "Alexandria, 6 July 1798",
+   "precision": "day",
+   "eye": "intercepted",
+   "place": "Alexandria",
+   "headline": "Louis Bonaparte: Pompey's Pillar and an unmoved people",
+   "digest": "The general's younger brother Louis wrote to their brother Joseph in Paris. Alexandria had been taken by assault for about a hundred killed. Bedouin who had read the proclamation had returned thirty prisoners and offered to fight the Mamluks. He was struck by the townspeople's calm, the veiled women, Pompey's Pillar and Cleopatra's Needles. Of the desert tribes he wrote that they could not be conquered.",
+   "quote": "They are an invincible people, inhabiting a burning desert",
+   "confidence": "verified",
+   "source_note": "L. Bonaparte to Joseph Bonaparte, Alexandria, 6 July 1798, Copies of Original Letters (London: J. Wright, 1798), vol. 1, pp. 5–10, as transcribed on the Napoleon's Egypt blog."
+  },
+  {
+   "date_iso": "1798-07-08",
+   "date_display": "early to mid July 1798",
+   "precision": "range",
+   "eye": "francois",
+   "place": "Desert road, Alexandria to Damanhur",
+   "headline": "Thirst on the road to Damanhur",
+   "digest": "François's journal describes the march inland from Alexandria in woollen uniforms under the July sun. The wells were few, and some had been fouled or filled. Men fell out and were killed or carried off by Bedouin riders shadowing the column. Mirages showed lakes that were not there.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Journal du capitaine François (1903–04; Tallandier 2003), Egypt chapter; days not checked against the printed page."
+  },
+  {
+   "date_iso": "1798-07-09",
+   "date_display": "'July 9', at anchor off Aboukir (1798)",
+   "precision": "day",
+   "eye": "intercepted",
+   "place": "Off Aboukir, aboard the fleet",
+   "headline": "Commissary Jaubert: please burn this letter",
+   "digest": "The fleet's commissary Jaubert wrote privately to the navy minister. Army and navy officers were not speaking, the ships were crowded and short of food, and Bonaparte had overruled the plan to take the fleet to Corfu. Instead it lay moored in Aboukir Bay with the English somewhere near. He asked the minister to burn the letter. It was captured instead, and three weeks later the fleet he described was destroyed where it lay.",
+   "quote": "THE GENERAL HAS DECIDED IT OTHERWISE",
+   "confidence": "verified",
+   "source_note": "Jaubert to Bruix, off Aboukir, 9 July [1798], Copies of Original Letters, vol. 1, pp. 28–36 (Napoleon's Egypt blog)."
+  },
+  {
+   "date_iso": "1798-07-13",
+   "date_display": "25 messidor an VI (13 July 1798)",
+   "precision": "day",
+   "eye": "bonaparte",
+   "place": "Shubra Khit (Chebreiss) on the Nile",
+   "headline": "First clash with Murad Bey at Shubra Khit",
+   "digest": "Bonaparte reported meeting Murad Bey's horsemen and river flotilla at dawn near the village of Shubra Khit. He had only about 200 cavalry, and the infantry formed squares that the Mamluk charges could not break. On the river, Perrée's flotilla lost and then retook boats. He put enemy losses at about three hundred. Eight days of marching followed, and on 2 thermidor (20 July) the army sighted the pyramids.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Dispatch of 24 messidor ff., Pièces diverses et correspondance (Paris, an IX/1801), as given in 'Bonaparte's despatches from Egypt, Part I' (napoleon.org)."
+  },
+  {
+   "date_iso": "1798-07-15",
+   "date_display": "Sunday 1 Safar 1213 (15 July 1798), reporting Friday 29 Muharram (13 July)",
+   "precision": "day",
+   "eye": "jabarti",
+   "place": "Cairo",
+   "headline": "News of the first defeat; Cairo arms itself",
+   "digest": "On Sunday 1 Safar, al-Jabarti writes, word came that on the Friday the Egyptian forces had met the French and been routed. Murad Bey fled and his flagship was burned. Cairo prepared to resist. Ibrahim Bey and the notables fortified Bulaq, and townspeople were called out. The shaykhs held prayers at al-Azhar, and people bought weapons at rising prices.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Al-Jabarti, trans. Moreh (Clare Hall PDF): 'On Sunday the first of Safar, news came that on Friday the twenty-ninth'."
+  },
+  {
+   "date_iso": "1798-07-21",
+   "date_display": "3 thermidor an VI (Saturday 21 July 1798)",
+   "precision": "day",
+   "eye": "bonaparte",
+   "place": "Embabeh, west bank of the Nile opposite Cairo",
+   "headline": "The battle the French named after the pyramids",
+   "digest": "Bonaparte's dispatch describes his divisions in squares facing Murad Bey's entrenched camp at Embabeh and the Mamluk cavalry. The Mamluk charges broke against the squares, and the entrenchments were taken with some fifty guns and more than 400 camels. Murad was wounded in the cheek and fled south. Bonaparte put Mamluk losses at two thousand picked horsemen and French losses at 20 to 30 dead and 120 wounded. Many Mamluks drowned trying to swim the Nile.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Dispatch on the battle of Embabeh, Pièces diverses (1801), via 'Bonaparte's despatches from Egypt, Part I' (napoleon.org). Figures are Bonaparte's own and are low for French losses by most estimates."
+  },
+  {
+   "date_iso": "1798-07-21",
+   "date_display": "21 July 1798, as told later",
+   "precision": "day",
+   "eye": "bonaparte",
+   "place": "Before the battle, within sight of the pyramids",
+   "headline": "'Forty centuries': a line from later tellings",
+   "digest": "The most famous words of the campaign tell the soldiers that forty centuries look down on them from the pyramids. No dispatch, order or letter of July 1798 contains them, and the pyramids stood more than ten kilometres from the field. The line is known from accounts written long afterwards, especially the campaign narratives Bonaparte dictated in exile on St Helena. Some historians treat it as later invention. It belongs to the legend of the day, not its record.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Absent from the 1798 dispatches (napoleon.org, Part I) and from Tarbell's 1897 selection. Hérodote.net calls the harangue invented after the event. The exact first printing was not confirmed this session."
+  },
+  {
+   "date_iso": "1798-07-21",
+   "date_display": "Saturday 7 Safar 1213 (21 July 1798)",
+   "precision": "day",
+   "eye": "jabarti",
+   "place": "Cairo and Bulaq, watching the west bank",
+   "headline": "Embabeh seen from across the river; a city in flight",
+   "digest": "Al-Jabarti describes Murad Bey's forces at Embabeh and Ibrahim Bey's men on the Bulaq side, with crowds crying out to God. A wind blew dust into the defenders' faces, and the river kept the two Mamluk armies apart. The French broke Murad's camp in under an hour. That night Ibrahim Bey and the grandees left Cairo for the east. Thousands of townspeople fled after them and were robbed on the roads by Bedouin and peasants.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Al-Jabarti, trans. Moreh (Clare Hall PDF), Safar 6–7 entries: arrival at al-Jisr al-Aswad and Umm Dinar, battle on the Bulaq and Giza banks, Ibrahim Bey's night withdrawal."
+  },
+  {
+   "date_iso": "1798-07-21",
+   "date_display": "21 July 1798",
+   "precision": "day",
+   "eye": "francois",
+   "place": "In a divisional square at Embabeh",
+   "headline": "Inside the square as the Mamluks charge",
+   "digest": "François's journal describes the infantry's view of the battle: the ranks closing, volleys at short range, and riders in rich dress and mail falling just short of the bayonets. Afterwards soldiers stripped the Mamluk dead of gold, weapons and fine clothes, and fished bodies from the Nile for the money sewn into them.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Journal du capitaine François (1903–04), Embabeh passage; wording and page not checked this session."
+  },
+  {
+   "date_iso": "1798-07-21",
+   "date_display": "Safar 1213 (July 1798)",
+   "precision": "month",
+   "eye": "niqula",
+   "place": "Cairo",
+   "headline": "Mamluk courage against a new kind of war",
+   "digest": "Niqula's chronicle gives the Mamluks credit for reckless bravery and shows them helpless against massed musketry and artillery. He presents the French victory as a shift in what power meant in Egypt. His tone toward the French commander is more admiring than al-Jabarti's.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Niqula al-Turk, Chronique d'Égypte 1798–1804, ed. and trans. G. Wiet (1950); summary from secondary accounts, not checked against the text this session."
+  },
+  {
+   "date_iso": "1798-07-24",
+   "date_display": "Cairo, 6 thermidor an VI (24 July 1798)",
+   "precision": "day",
+   "eye": "bonaparte",
+   "place": "Cairo",
+   "headline": "Report to the Directory from Cairo",
+   "digest": "From Cairo Bonaparte reported the victory to the Directory. He wrote that the Mamluks had charged repeatedly and been destroyed. He reported that General Mireur, riding a short way from camp, had been killed by Bedouin. He described Egypt as rich in grain and cattle, a country to be organised rather than merely held.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Bonaparte to the Directory, Cairo, 6 thermidor an VI, English trans. in Tarbell, Napoleon's Addresses (1897), via UBC PDF."
+  },
+  {
+   "date_iso": "1798-07-24",
+   "date_display": "Giza, 'July 24' (1798)",
+   "precision": "day",
+   "eye": "intercepted",
+   "place": "Giza",
+   "headline": "General Perrée: the Nile is not what we were told",
+   "digest": "The commander of the river flotilla wrote to Admiral Brueys at Alexandria. On 13 July he had fought the Mamluk boats, with a sword struck from his hand. His men had lived on watermelons under fire from the banks, and the river had been far shallower than expected, leaving boats stranded below Cairo. He asked for officers and men. Brueys would be dead within a week.",
+   "quote": "The Nile is very far from answering the description",
+   "confidence": "verified",
+   "source_note": "Perrée to Brueys, Giza, 24 July [1798], Copies of Original Letters, vol. 1, pp. 48–51 (Napoleon's Egypt blog)."
+  },
+  {
+   "date_iso": "1798-07-25",
+   "date_display": "Terzi, 'July 25th' (1798)",
+   "precision": "day",
+   "eye": "intercepted",
+   "place": "Terzi, near Cairo",
+   "headline": "Colbert: hungry, half-naked and far from friends",
+   "digest": "An officer named Colbert wrote to a friend in charge at Alexandria asking for his trunks. He had nothing but the shirt he had marched in. Food was better now, he said, but that did not make them happier. He refused to describe the victories.",
+   "quote": "Three-fourths of the time we have been dying with hunger!",
+   "confidence": "verified",
+   "source_note": "Colbert to Collasse, Terzi, 25 July [1798], Copies of Original Letters, vol. 1, pp. 52–53 (Napoleon's Egypt blog)."
+  },
+  {
+   "date_iso": "1798-07-25",
+   "date_display": "Rosette, 7 thermidor an VI (25 July 1798)",
+   "precision": "day",
+   "eye": "geoffroy",
+   "place": "Rosetta (Rashid)",
+   "headline": "A naturalist at Rosetta, sending for a painter",
+   "digest": "While the army fought near Cairo, Geoffroy and other savants were at Rosetta near the Nile mouth. He wrote to the young painter Redouté urging him to come and join the scientific commission there, and asked for birds and small rodents to be collected. For the scholars the first weeks in Egypt were mostly waiting and collecting.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Geoffroy to Redouté jeune, Rosette, 7 thermidor an VI, letter XII, Lettres écrites d'Égypte (1901), Lillonum PDF."
+  },
+  {
+   "date_iso": "1798-07-26",
+   "date_display": "Thursday 13 Safar 1213 (French sources: entry on 24 July)",
+   "precision": "day",
+   "eye": "jabarti",
+   "place": "Cairo, Azbakiyya",
+   "headline": "Bonaparte moves into a Mamluk palace; a Diwan is formed",
+   "digest": "Al-Jabarti records the shaykhs meeting the French commander and the creation of a council (Diwan) of notables. On the same day, by his dating, Bonaparte crossed to the Cairo side and settled in the house of Muhammad Bey al-Alfi in Azbakiyya. The ruling Mamluk houses were emptied. Their wives and properties were taxed or seized, and the shaykhs were made to deal with the new power.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Al-Jabarti, trans. Moreh (Clare Hall PDF): 'On Thursday 13 Safar they convened with the chief of the Diwan ... General Bonaparte crossed to the Cairo side'."
+  },
+  {
+   "date_iso": "1798-07-27",
+   "date_display": "Boulac, near Cairo, 'July 27th' (1798)",
+   "precision": "day",
+   "eye": "intercepted",
+   "place": "Bulaq, Cairo's river port",
+   "headline": "Damas to Kléber: Cairo is a disappointment",
+   "digest": "General Damas wrote to his wounded friend Kléber at Alexandria. Cairo was miserable, and only the Mamluk quarter was fit to live in. The troops were lodged in abandoned houses at Bulaq, unpaid and badly fed, and Bedouin had killed officers on the march. He put Mamluk losses at the pyramids at 700–800, far below Bonaparte's figure, and begged Kléber to come with an escort.",
+   "quote": "This execrable doghole of a city",
+   "confidence": "verified",
+   "source_note": "Damas to Kléber, Boulac, 27 July [1798], Copies of Original Letters, vol. 1, pp. 76–79 (Napoleon's Egypt blog). Same day: Bourrienne to Louis Bonaparte from Giza, vol. 1, p. 93."
+  },
+  {
+   "date_iso": "1798-08-01",
+   "date_display": "Wednesday 1 August 1798 (14 thermidor an VI)",
+   "precision": "day",
+   "eye": "nicol",
+   "place": "Powder magazine, HMS Goliath, Aboukir Bay",
+   "headline": "In the magazine: news comes down with the powder",
+   "digest": "The Goliath led the British line round the head of the anchored French fleet, inside it, at about sunset. Nicol spent the battle in the powder magazine with the gunner and learned what was happening from the boys and women carrying cartridges. The gunner's wife gave them drinks of wine. Some women were wounded and one, from Leith, later died and was buried on an island in the bay; another, from Edinburgh, gave birth during the action. They felt the shock of L'Orient exploding without knowing what it was.",
+   "quote": "the busiest night in my life",
+   "confidence": "verified",
+   "source_note": "The Life and Adventures of John Nicol, Mariner (1822), ch. on Aboukir Bay (Project Gutenberg Australia text). Memoir written later."
+  },
+  {
+   "date_iso": "1798-08-01",
+   "date_display": "August 1798 (thermidor an VI)",
+   "precision": "month",
+   "eye": "geoffroy",
+   "place": "Rosetta, on the coast near Aboukir",
+   "headline": "The savants hear L'Orient explode",
+   "digest": "Writing to his brother in the weeks after, Geoffroy described the battle seen and heard from the coast. He blamed Admiral Brueys for anchoring in a line the enemy could get round, and described the flagship L'Orient blowing up in the night. For the scholars the news meant there was no way home.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Geoffroy to Marc-Antoine Geoffroy, thermidor an VI, letter XIII, Lettres écrites d'Égypte (1901), Lillonum PDF (exact day not legible in the excerpt)."
+  },
+  {
+   "date_iso": "1798-08-02",
+   "date_display": "Thursday 2 August 1798",
+   "precision": "day",
+   "eye": "nicol",
+   "place": "Aboukir Bay",
+   "headline": "The morning after",
+   "digest": "When Nicol came on deck the bay was full of the dead and the wreckage of the French fleet. British boats picked up survivors. He remembered the women's courage, later rewarded, he said, by the Ottoman sultan.",
+   "quote": "The whole bay was covered with dead bodies, mangled, wounded and scorched",
+   "confidence": "verified",
+   "source_note": "Nicol, Life and Adventures (1822), Aboukir chapter (Project Gutenberg Australia)."
+  },
+  {
+   "date_iso": "1798-08-03",
+   "date_display": "Vanguard, off the Mouth of the Nile, 3 August 1798",
+   "precision": "day",
+   "eye": "nelson",
+   "place": "HMS Vanguard, Aboukir Bay",
+   "headline": "'Almighty God has blessed his Majesty's Arms'",
+   "digest": "Nelson reported to Earl St Vincent that he had attacked the French fleet at anchor at sunset on 1 August. Of thirteen ships of the line, only two had escaped, along with two frigates; L'Orient had burned and blown up with the French commander-in-chief. He mentioned briefly that he had been wounded in the head. The day before, he had ordered thanksgiving services in every ship.",
+   "quote": "Almighty God has blessed his Majesty's Arms in the late Battle",
+   "confidence": "verified",
+   "source_note": "Nelson to St Vincent, 3 Aug 1798 (letter-book; London Gazette Extraordinary, 2 Oct 1798), and memorandum to captains, 2 Aug, via wtj.com transcription of Nicolas vol. 3; NMM copy AGC/N/15."
+  },
+  {
+   "date_iso": "1798-08-09",
+   "date_display": "Vanguard, Mouth of the Nile, 9 August 1798",
+   "precision": "day",
+   "eye": "nelson",
+   "place": "Road of Bequier (Aboukir)",
+   "headline": "A warning sent overland to Bombay",
+   "digest": "Nelson wrote to the Governor of Bombay that he believed the French aimed at India, and sent Lieutenant Duval overland by Aleppo and Baghdad to carry the news. He reported Alexandria short of food and the French army cut off by sea. To Lord Spencer he boasted that Bonaparte had never before had to fight an English officer.",
+   "quote": "Bombay, if they can get there, I know is their first object",
+   "confidence": "verified",
+   "source_note": "Nelson to the Governor of Bombay, to Lt Duval, and to Earl Spencer, 9 Aug 1798 (wtj.com transcription of Nicolas vol. 3)."
+  },
+  {
+   "date_iso": "1798-08-22",
+   "date_display": "about 3–5 fructidor an VI (20–22 August 1798)",
+   "precision": "range",
+   "eye": "bonaparte",
+   "place": "Cairo, the Nasriyya quarter",
+   "headline": "Founding the Institut d'Égypte",
+   "digest": "Three weeks after losing his fleet, Bonaparte set up an Institut d'Égypte in confiscated Mamluk houses in Cairo, with sections for mathematics, physics, political economy and the arts. He sat in it as a member. Its first questions were practical (baking bread, purifying Nile water, making gunpowder) alongside antiquities and natural history.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Geoffroy, Lettres (1901), preface (decree in fructidor an VI; first session late August). Sources differ on the exact day."
+  },
+  {
+   "date_iso": "1798-08-29",
+   "date_display": "Alexandria, 12 fructidor (29 August 1798)",
+   "precision": "day",
+   "eye": "intercepted",
+   "place": "Alexandria",
+   "headline": "'This infernal Egypt': a letter to a wife in Paris",
+   "digest": "A man named Avrieury wrote to his wife in the Faubourg Saint-Honoré. The port was blockaded, and letters rarely got out; this one was intercepted. Alexandria was poor, with ragged people and low houses, and Egypt was a wasteland. Everyone wanted to go home, and the defeat at sea was blamed on the admiral and the Provençal crews.",
+   "quote": "This infernal Egypt! nothing but a waste of sand.",
+   "confidence": "verified",
+   "source_note": "Avrieury to Citizeness Descorches, Alexandria, 12 fructidor / 29 Aug, Copies of Original Letters, vol. 2, pp. 180–186 (Napoleon's Egypt blog)."
+  },
+  {
+   "date_iso": "1798-09-02",
+   "date_display": "Alexandria, 'September 2d' (1798)",
+   "precision": "day",
+   "eye": "intercepted",
+   "place": "Alexandria",
+   "headline": "Admiral Ganteaume: the enemy holds the coast",
+   "digest": "One of the few senior naval officers to survive Aboukir wrote to the commanders at Malta. The fleet had been beaten on the first of the previous month, from six in the evening to the next forenoon, with eleven ships of the line lost. The army held Lower Egypt and Desaix was chasing Murad Bey. Egypt could be held only if help came from France during the winter.",
+   "quote": "the enemy is the master of the coast",
+   "confidence": "verified",
+   "source_note": "Ganteaume to the generals at Malta, Alexandria, 2 Sept [1798], Copies of Original Letters, vol. 2, pp. 189–191 (Napoleon's Egypt blog)."
+  },
+  {
+   "date_iso": "1798-09-22",
+   "date_display": "end of Rabi' al-Awwal 1213; 1 vendémiaire an VII (22 September 1798)",
+   "precision": "day",
+   "eye": "jabarti",
+   "place": "Birkat al-Azbakiyya, Cairo",
+   "headline": "The Republic's birthday, and rosettes on the shaykhs",
+   "digest": "Al-Jabarti describes the French preparing a feast at the Azbakiyya pool for the anniversary of their Republic, which he notes fell at the autumn equinox. They put up a tall mast, a gateway for fireworks and lamps all round. The shaykhs were made to wear tricolour rosettes. Al-Jabarti records that they could not refuse, and that some took them off as soon as they could.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Al-Jabarti, trans. Moreh (Clare Hall PDF), Rabi' al-Thani section on the feast and the rosettes; the date of the festival from the Republican calendar."
+  },
+  {
+   "date_iso": "1798-10-21",
+   "date_display": "Sunday, Jumada al-Ula 1213 (21–22 October 1798; 30 vendémiaire – 1 brumaire an VII)",
+   "precision": "range",
+   "eye": "jabarti",
+   "place": "Cairo, around al-Azhar",
+   "headline": "The Cairo revolt and the horses in al-Azhar",
+   "digest": "New taxes, house registrations and the demolition of city gates set off a rising in the quarters around al-Azhar. The French commandant of Cairo, General Dupuy, was killed in the streets on the first day. On the second day French guns on the heights above the city bombarded the quarters and the mosque. Cavalry then entered al-Azhar, tethered horses in the prayer hall and scattered books and lamps. Al-Jabarti records the sacrilege with anguish, and also the executions of shaykhs held responsible.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Al-Jabarti, Tarikh muddat al-Faransis, trans. Moreh (1975/2004), Jumada I 1213; tabular 11 Jumada I = Sunday 21 Oct 1798. Excerpt read this session stops before this section."
+  },
+  {
+   "date_iso": "1798-10-22",
+   "date_display": "Jumada al-Ula 1213 (October 1798)",
+   "precision": "month",
+   "eye": "niqula",
+   "place": "Cairo",
+   "headline": "The revolt seen from the Christian quarters",
+   "digest": "Niqula describes the rising as a popular fury that also threatened Cairo's Christians, whom crowds suspected of siding with the French. He records the bombardment and the restoration of order, and the fear in the minority quarters during the two days. His emphasis differs from al-Jabarti's grief over al-Azhar.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Niqula al-Turk, Chronique d'Égypte, ed. Wiet (1950); summary from secondary accounts, wording not checked this session."
+  },
+  {
+   "date_iso": "1798-10-31",
+   "date_display": "Baghdad, 31 October 1798",
+   "precision": "day",
+   "eye": "harford-jones",
+   "place": "Baghdad",
+   "headline": "Bonaparte's proclamation, forwarded from Baghdad to London",
+   "digest": "The Company's Resident at Baghdad sent Henry Dundas, Secretary of State for War, a packet of enclosures on the French in Egypt. Among them was a copy of the proclamation dated 13 messidor, with its claim that the French were true Muslims and its six articles of demands on the villages. The text al-Jabarti had picked apart in Cairo was now being read in Whitehall.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "British Library IOR/L/PS/9/76/42 (Qatar Digital Library record 81055), enclosure in Harford Jones to Dundas, 31 Oct 1798."
+  },
+  {
+   "date_iso": "1798-12",
+   "date_display": "1213 AH (late 1798 or early 1799)",
+   "precision": "range",
+   "eye": "jabarti",
+   "place": "The French library, Nasriyya, Cairo",
+   "headline": "A visit to the French library",
+   "digest": "In his later chronicle al-Jabarti describes the French scholars' library in a confiscated house. It was open to Muslim visitors, its keepers were glad to show books, and among them were illustrated works on the Prophet and Islamic history, maps and natural history. He also describes chemical demonstrations that astonished him. He admired the order and learning without changing his judgement of the occupation.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Al-Jabarti, 'Aja'ib al-athar, trans. ed. Philipp and Perlmann (1994), year 1213; date of visit not given precisely."
+  },
+  {
+   "date_iso": "1799-01-25",
+   "date_display": "late January 1799 (pluviôse an VII)",
+   "precision": "range",
+   "eye": "denon",
+   "place": "Dendera (Tentyris)",
+   "headline": "First sight of Dendera, in a hurry",
+   "digest": "Riding with the division chasing Murad Bey upstream, Denon reached the temple of Hathor at Dendera and was overwhelmed by its portico, sculpture and painted ceilings. He found a circular zodiac in a small chapel on the roof. The column moved on in less than a day, and he came back months later to draw it. The zodiac itself was cut out and taken to Paris in 1821 and is in the Louvre.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Linda Hall Library exhibition 'Denon discovers ancient Egypt' (first visit under a day; return May 1799); Denon, Voyage (1802). Day not confirmed. Zodiac removal 1821: general record."
+  },
+  {
+   "date_iso": "1799-01-27",
+   "date_display": "late January 1799 (about 8 pluviôse an VII)",
+   "precision": "range",
+   "eye": "denon",
+   "place": "Thebes (Luxor and Karnak)",
+   "headline": "The army halts at Thebes and applauds",
+   "digest": "Rounding a bend of the Nile, the whole division came in sight of the ruins of Thebes. In Denon's account the soldiers stopped of their own accord and clapped their hands, as if a long march had reached its goal. He tried to sketch while the column pressed on. He passed through Thebes three times before he was able to draw it properly.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Denon, Voyage (1802; Eng. trans. 1803); applause scene as summarised in Warfare History Network; Linda Hall (three passes before drawing). Exact day not confirmed this session."
+  },
+  {
+   "date_iso": "1799-02-02",
+   "date_display": "early February 1799 (pluviôse an VII)",
+   "precision": "range",
+   "eye": "denon",
+   "place": "Aswan (Syene) and Philae",
+   "headline": "Philae, at the end of Egypt",
+   "digest": "Denon reached Aswan by early February and went up to the island of Philae above the First Cataract. He drew its temples, colonnades and kiosk and called the next day the finest of all his travels. Philae's inhabitants resisted the French and were eventually driven from the island by force.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Linda Hall Library exhibition (Syene by early Feb 1799; Philae; inhabitants forcibly evicted); Denon, Voyage (1802)."
+  },
+  {
+   "date_iso": "1799-07-15",
+   "date_display": "mid-July 1799 (late messidor an VII; given as 15 or 19 July)",
+   "precision": "range",
+   "eye": "courier",
+   "place": "Fort Julien, near Rashid (Rosetta)",
+   "headline": "A black stone in an old wall",
+   "digest": "Soldiers rebuilding the old fort at Rashid, renamed Fort Julien, under the officer of engineers Pierre-François Bouchard, pulled out a dark granite slab with three blocks of writing: hieroglyphs, a cursive script and Greek. Bouchard saw that it mattered and reported it to his commander, d'Hautpoul. It was sent on to the Institut in Cairo. Its Egyptian finders, if any of the labourers were Egyptian, are not named.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "'The Rosetta Stone: a journey from Alexandria to London' (napoleon.org) gives 19 July 1799, Fort Julien, Bouchard under d'Hautpoul; other accounts give 15 July."
+  },
+  {
+   "date_iso": "1799-08-23",
+   "date_display": "5 fructidor an VII (Friday 23 August 1799)",
+   "precision": "day",
+   "eye": "bonaparte",
+   "place": "Coast near Alexandria; frigate La Muiron",
+   "headline": "Bonaparte slips away to France",
+   "digest": "After the failed Syrian campaign and the defeat of an Ottoman landing at Aboukir in July, Bonaparte sailed secretly for France on the frigate La Muiron with Berthier, Lannes, Murat, Marmont and a few others. His farewell proclamation told the army he had been called to France and left Kléber in command. He did not wait to hand over in person; Kléber learned of it by sealed letter.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "napoleon.org, 'L'Égypte française du départ de Bonaparte à l'assassinat de Kléber'; proclamation of departure in Tarbell (1897), via UBC PDF."
+  },
+  {
+   "date_iso": "1799-09-15",
+   "date_display": "Courier de l'Égypte no. 37 (usually dated 29 fructidor an VII, 15 September 1799)",
+   "precision": "day",
+   "eye": "courier",
+   "place": "Cairo (army press)",
+   "headline": "First printed notice of the Rosetta Stone",
+   "digest": "The army newspaper reported that in the works at Fort Julien a stone had been found with three inscriptions, one in Greek, which might shed light on the hieroglyphs. Members of the Institut were already making copies and ink rubbings. Within months the texts were circulating among scholars in Europe, years before the stone itself left Egypt.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Courier de l'Égypte no. 37, p. 3, as cited by napoleon.org ('The Rosetta Stone'). Issue date commonly given as 15 Sept 1799, not confirmed this session."
+  },
+  {
+   "date_iso": "1799-09-26",
+   "date_display": "Cairo, 26 September 1799 (4 vendémiaire an VIII)",
+   "precision": "day",
+   "eye": "kleber",
+   "place": "Cairo",
+   "headline": "A blunt report to Paris, read first in London",
+   "digest": "Kléber told the Directory that the army was much reduced, short of money, arms and clothing, and could not hold out long against the Ottomans and British. He was frank about the state Bonaparte had left. The dispatch boat Marianne sailed from Alexandria on 4 November and was taken off Toulon. The papers, thrown overboard, were recovered and printed in London in January 1800, by then embarrassing the new First Consul.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "napoleon.org, 'L'Égypte française ...' (report of 26 Sept, copies 8 Oct; Marianne captured; Mercure britannique, 25 Jan 1800)."
+  },
+  {
+   "date_iso": "1799-11-22",
+   "date_display": "22 November 1799 (1 frimaire an VIII)",
+   "precision": "day",
+   "eye": "kleber",
+   "place": "Cairo",
+   "headline": "Gathering the savants' work into one book",
+   "digest": "Kléber proposed that the surveys, drawings and memoirs of the scholars and engineers be gathered into a single collective work. That project became the Description de l'Égypte.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "napoleon.org, 'L'Égypte française ...' (Kléber's proposal of 22 November 1799)."
+  },
+  {
+   "date_iso": "1800-06-14",
+   "date_display": "Saturday 21 Muharram 1215 (14 June 1800; 25 prairial an VIII)",
+   "precision": "day",
+   "eye": "jabarti",
+   "place": "Cairo, garden of the general's headquarters in Azbakiyya",
+   "headline": "Kléber killed; the French put the assassin on trial",
+   "digest": "A young man from Aleppo, Sulayman al-Halabi, who had studied at al-Azhar, stabbed Kléber to death in the garden of his headquarters. Al-Jabarti copies the French trial record into his chronicle at length: the interrogations, the confession, and the shaykhs Sulayman had confided in. He remarks on the French insistence on procedure and evidence, then records the sentence. Sulayman was executed by impalement after his hand was burned, and three Azhar shaykhs were beheaded.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Al-Jabarti, 'Aja'ib al-athar (year 1215), trial documents; date and penalties from napoleon.org, 'L'Égypte française ...'."
+  },
+  {
+   "date_iso": "1800-06-14",
+   "date_display": "June 1800 (Muharram 1215)",
+   "precision": "month",
+   "eye": "niqula",
+   "place": "Cairo",
+   "headline": "Niqula on the death of Kléber",
+   "digest": "Niqula records Kléber's assassination and the shock in the French army and among the city's Christians, who feared reprisals and a change of regime. He presents the general with respect. The command passed to General Menou, a convert to Islam who had married an Egyptian wife.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Niqula al-Turk, Chronique d'Égypte, ed. Wiet (1950); summary from secondary accounts. Menou succession from napoleon.org."
+  },
+  {
+   "date_iso": "1801-09-02",
+   "date_display": "late August – 2 September 1801 (fructidor an IX)",
+   "precision": "range",
+   "eye": "geoffroy",
+   "place": "Alexandria, during the capitulation",
+   "headline": "'We will burn our riches ourselves'",
+   "digest": "The British commander's terms (Article 16 of the capitulation) made the savants' collections and antiquities British. The scholars protested. When the British negotiator William Hamilton would not give way, Geoffroy said they would sooner burn their collections and notes than hand them over, and that history would record the burning. The British backed down on the natural history and the papers but kept the large antiquities, the Rosetta Stone among them.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Geoffroy, Lettres écrites d'Égypte (1901), preface (Article 16; Hamilton; 'Nous brûlerons nous-mêmes nos richesses'); exact day of the exchange not given."
+  },
+  {
+   "date_iso": "1801-09-02",
+   "date_display": "2 September 1801",
+   "precision": "day",
+   "eye": "turner",
+   "place": "Alexandria",
+   "headline": "Menou surrenders; the Stone is claimed for the Crown",
+   "digest": "General Menou surrendered Alexandria. He had argued that the Stone was his private property and tried to keep it. Under the capitulation it was ceded with the other large antiquities. Turner later wrote that he took it himself from a warehouse where it had been stored under mats, and carried it off with a detachment of artillerymen. No one else recorded the handover.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "napoleon.org, 'The Rosetta Stone' (Menou's claim; surrender 2 Sept); Turner's 1810 account (Archaeologia 16) as summarised by History Today. Details of the seizure rest on Turner alone."
+  },
+  {
+   "date_iso": "1802-02",
+   "date_display": "February 1802",
+   "precision": "month",
+   "eye": "turner",
+   "place": "Portsmouth; then London",
+   "headline": "The Stone lands at Portsmouth",
+   "digest": "Turner arrived at Portsmouth aboard the captured French frigate L'Égyptienne with the Stone. It went by Deptford to the Society of Antiquaries in London, where casts were made and sent to universities, and then to the British Museum, where it has been ever since.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "napoleon.org, 'The Rosetta Stone' (Turner, Égyptienne, Portsmouth Feb 1802, Deptford, Society of Antiquaries); History Today."
+  },
+  {
+   "date_iso": "1809",
+   "date_display": "1809 (volumes issued 1809–1828)",
+   "precision": "year",
+   "eye": "geoffroy",
+   "place": "Paris",
+   "headline": "The Description de l'Égypte begins to appear",
+   "digest": "The first volumes of the Description de l'Égypte were issued in 1809, dedicated to the emperor the general had become. The plates of Dendera, Thebes and Philae drew on the measured drawings of the engineers and of Denon. Geoffroy's work on Egypt's fishes and other animals went into its natural history volumes. The work ran to more than twenty volumes and was completed in 1828.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Linda Hall Library exhibition ('Antiquités planches' 1809–1828); Kléber's 1799 proposal (napoleon.org). Geoffroy's precise contribution not checked this session."
+  },
+  {
+   "date_iso": "1810",
+   "date_display": "1810 (printed in Archaeologia, vol. 16)",
+   "precision": "year",
+   "eye": "turner",
+   "place": "London, Society of Antiquaries",
+   "headline": "'A proud trophy of the arms of Britain'",
+   "digest": "Asked for an account of how the Stone was obtained, Turner described it as honourably won by the fortune of war, not plundered from defenceless inhabitants. He said he had seized it from the French himself. His letter is the founding statement of the British title to the Stone and has been quoted ever since, both in its defence and against it.",
+   "quote": "a proud trophy of the arms of Britain",
+   "confidence": "verified",
+   "source_note": "Turner's account to the Society of Antiquaries (1810), Archaeologia 16; wording as quoted in History Today, 'Romancing the Stone'."
+  }
+ ],
+ "claims": [
+  {
+   "date_iso": "1798-07-01",
+   "date_display": "13 messidor an VI (1 July 1798)",
+   "eye": "bonaparte",
+   "claim": "Proclamation to the Egyptians issued in Arabic and French, claiming the French are friends of Islam",
+   "form": "other",
+   "evidence": "Printed proclamation; copies in al-Jabarti's chronicle and in BL IOR/L/PS/9/76/42",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1798-07-04",
+   "date_display": "20 Muharram 1213",
+   "eye": "jabarti",
+   "claim": "Proclamation copied in Cairo and refuted point by point, including its Arabic grammar",
+   "form": "chronicle",
+   "evidence": "Tarikh muddat al-Faransis, trans. Moreh",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1798-07-20",
+   "date_display": "2 thermidor an VI",
+   "eye": "bonaparte",
+   "claim": "Army sights the pyramids of Giza after eight days' march from Shubra Khit",
+   "form": "report",
+   "evidence": "Dispatch in Pièces diverses (1801)",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1798-07-21",
+   "date_display": "21 July 1798",
+   "eye": "bonaparte",
+   "claim": "'Forty centuries look down' speech: not in any 1798 document; known from later tellings",
+   "form": "memoir",
+   "evidence": "Absent from 1798 dispatches; later St Helena narratives",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1798-07-24",
+   "date_display": "24 July 1798",
+   "eye": "intercepted",
+   "claim": "Nile found far shallower than the army had been told; flotilla stranded below Cairo",
+   "form": "letter",
+   "evidence": "Perrée to Brueys, Copies of Original Letters vol. 1",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1798-08-22",
+   "date_display": "fructidor an VI",
+   "eye": "bonaparte",
+   "claim": "Institut d'Égypte founded in confiscated Mamluk houses in Cairo",
+   "form": "other",
+   "evidence": "Decree of fructidor an VI; Geoffroy, Lettres (1901), preface",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1798-10-31",
+   "date_display": "31 October 1798",
+   "eye": "harford-jones",
+   "claim": "Copy of Bonaparte's proclamation obtained at Baghdad and sent to London",
+   "form": "report",
+   "evidence": "BL IOR/L/PS/9/76/42 (Qatar Digital Library)",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1798-12",
+   "date_display": "1213 AH",
+   "eye": "jabarti",
+   "claim": "French library and laboratory in Cairo visited and described by an Azhar scholar",
+   "form": "chronicle",
+   "evidence": "'Aja'ib al-athar",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1799-01-25",
+   "date_display": "late January 1799",
+   "eye": "denon",
+   "claim": "Temple of Dendera reached and its roof zodiac seen; zodiac later removed to Paris (1821), now in the Louvre",
+   "form": "journal",
+   "evidence": "Denon, Voyage (1802); Linda Hall Library",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1799-01-27",
+   "date_display": "late January 1799",
+   "eye": "denon",
+   "claim": "Thebes reached; the division halts and applauds the ruins",
+   "form": "journal",
+   "evidence": "Denon, Voyage (1802; Eng. 1803)",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1799-02-02",
+   "date_display": "early February 1799",
+   "eye": "denon",
+   "claim": "Philae reached and drawn; its inhabitants later forced off the island",
+   "form": "drawing",
+   "evidence": "Denon, Voyage (1802), plates; Linda Hall Library",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1799-07-15",
+   "date_display": "mid-July 1799",
+   "eye": "courier",
+   "claim": "Inscribed stone in three scripts found in the walls of Fort Julien by Bouchard's work party",
+   "form": "newspaper",
+   "evidence": "Courier de l'Égypte no. 37",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1801-09-02",
+   "date_display": "2 September 1801",
+   "eye": "turner",
+   "claim": "Rosetta Stone ceded to Britain under Article 16 of the capitulation of Alexandria, against Menou's claim that it was his own",
+   "form": "other",
+   "evidence": "Capitulation of Alexandria; Turner (1810)",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1801-09-02",
+   "date_display": "late Aug–2 Sept 1801",
+   "eye": "geoffroy",
+   "claim": "Savants refuse to surrender notes and natural history collections, threatening to burn them, and keep them",
+   "form": "letter",
+   "evidence": "Geoffroy, Lettres écrites d'Égypte (1901), preface",
+   "confidence": "approx"
+  },
+  {
+   "date_iso": "1802-02",
+   "date_display": "February 1802",
+   "eye": "turner",
+   "claim": "Stone landed at Portsmouth from HMS L'Égyptienne; to the Society of Antiquaries, then the British Museum (still there). Return was asked for by Zahi Hawass (committee announced Nov 2019) and a petition of some 2,500 archaeologists (2022); the Museum says it has had no official Egyptian government request",
+   "form": "report",
+   "evidence": "napoleon.org; Returning Heritage (1 Nov 2022)",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1809",
+   "date_display": "1809–1828",
+   "eye": "geoffroy",
+   "claim": "Description de l'Égypte begins publication",
+   "form": "other",
+   "evidence": "Linda Hall Library exhibition",
+   "confidence": "approx"
+  }
+ ],
+ "convergences": [
+  {
+   "date": "1798-07-02",
+   "label": "Alexandria falls",
+   "eyes": [
+    "bonaparte",
+    "kleber",
+    "jabarti",
+    "intercepted"
+   ],
+   "note": "Bonaparte dates his proclamation from the camp, Kléber is shot at the walls, al-Jabarti hears of it in Cairo two days later, and Louis Bonaparte writes home admiring the calm of a conquered town and the ancient columns."
+  },
+  {
+   "date": "1798-07-21",
+   "label": "Embabeh: the Battle of the Pyramids",
+   "eyes": [
+    "bonaparte",
+    "jabarti",
+    "francois",
+    "niqula"
+   ],
+   "note": "Bonaparte counts two thousand Mamluk dead and a few dozen French. Al-Jabarti watches dust, wind and a city emptying at night. François sees it from inside a square, and Niqula sees Mamluk courage defeated by a new kind of war. The pyramids figure only in the French name for the battle."
+  },
+  {
+   "date": "1798-07-24",
+   "label": "Arrival in Cairo",
+   "eyes": [
+    "bonaparte",
+    "intercepted",
+    "jabarti"
+   ],
+   "note": "Bonaparte reports a rich country to organise. His officers write privately of hunger, nakedness and 'this execrable doghole of a city'. Al-Jabarti records a Mamluk palace occupied and the shaykhs drawn into a new Diwan."
+  },
+  {
+   "date": "1798-08-01",
+   "label": "The Battle of the Nile, Aboukir Bay",
+   "eyes": [
+    "nelson",
+    "nicol",
+    "geoffroy",
+    "intercepted"
+   ],
+   "note": "Nelson thanks God in a dispatch, Nicol hands powder in the dark and hears the news from women and boys, Geoffroy hears the flagship explode from the coast, and Ganteaume admits a month later that the British hold the sea. The fleet Jaubert had described on 9 July was destroyed where it lay."
+  },
+  {
+   "date": "1798-10-21",
+   "label": "The Cairo revolt",
+   "eyes": [
+    "jabarti",
+    "niqula"
+   ],
+   "note": "The two Arabic chroniclers saw the same two days from different communities. Al-Jabarti grieved for al-Azhar and its shaykhs, while Niqula wrote of the danger to Christians from the crowd."
+  },
+  {
+   "date": "1799-01-27",
+   "label": "Upper Egypt: Dendera, Thebes, Philae",
+   "eyes": [
+    "denon"
+   ],
+   "note": "The chapter's title arrival. A pursuit column became, for a few weeks, the first European survey of the Upper Egyptian temples. Desaix's soldiers stopped and applauded the ruins they were marching through."
+  },
+  {
+   "date": "1799-09-15",
+   "label": "The Stone and the general's departure",
+   "eyes": [
+    "courier",
+    "bonaparte",
+    "kleber"
+   ],
+   "note": "Between the Stone's discovery in July and its announcement in September, Bonaparte sailed for France and Kléber took over a stranded army. The find was made in the middle of a collapse."
+  },
+  {
+   "date": "1800-06-14",
+   "label": "Kléber's assassination",
+   "eyes": [
+    "kleber",
+    "jabarti",
+    "niqula"
+   ],
+   "note": "Al-Jabarti copies the French trial papers with a mixture of horror and interest in their procedure. Niqula records the shock in the army and among Christians."
+  },
+  {
+   "date": "1801-09-02",
+   "label": "Capitulation of Alexandria",
+   "eyes": [
+    "geoffroy",
+    "turner"
+   ],
+   "note": "Geoffroy saves the scholars' notes and specimens by threatening to burn them. Turner carries the Stone away and later calls it a trophy honourably won."
+  }
+ ],
+ "ties": [
+  {
+   "a": "bonaparte",
+   "b": "jabarti",
+   "kind": "opposite sides",
+   "note": "Al-Jabarti copied Bonaparte's Arabic proclamation into his chronicle and refuted it line by line."
+  },
+  {
+   "a": "bonaparte",
+   "b": "nelson",
+   "kind": "opposite sides",
+   "note": "Nelson missed the French fleet at sea, destroyed it at Aboukir, and wrote that Bonaparte had never before fought an English officer."
+  },
+  {
+   "a": "nelson",
+   "b": "nicol",
+   "kind": "same street",
+   "note": "Nicol's ship, the Goliath, led Nelson's line round the head of the anchored French fleet on 1 August."
+  },
+  {
+   "a": "nelson",
+   "b": "intercepted",
+   "kind": "opposite sides",
+   "note": "Nelson's ships captured the French mail. London printed it in three parts with hostile notes, as propaganda against the expedition."
+  },
+  {
+   "a": "bonaparte",
+   "b": "kleber",
+   "kind": "met",
+   "note": "Bonaparte left Kléber in command by sealed letter in August 1799. Kléber's frank report on the army's condition was captured and published in London."
+  },
+  {
+   "a": "intercepted",
+   "b": "kleber",
+   "kind": "mentioned",
+   "note": "General Damas's intercepted letter of 27 July 1798 from Bulaq was addressed to Kléber, then recovering from his wound at Alexandria."
+  },
+  {
+   "a": "kleber",
+   "b": "jabarti",
+   "kind": "mentioned",
+   "note": "Al-Jabarti recorded Kléber's assassination and copied the French trial of Sulayman al-Halabi into his chronicle."
+  },
+  {
+   "a": "jabarti",
+   "b": "niqula",
+   "kind": "same street",
+   "note": "Two Arabic chroniclers in Cairo during the same occupation, one an Azhar Muslim scholar and one a Levantine Christian, who often judged the French differently."
+  },
+  {
+   "a": "harford-jones",
+   "b": "jabarti",
+   "kind": "read each other",
+   "note": "Both read the same proclamation, al-Jabarti in Cairo in July and Harford Jones in Baghdad by October, and both sent their response to a different audience."
+  },
+  {
+   "a": "denon",
+   "b": "bonaparte",
+   "kind": "met",
+   "note": "Denon came out with Bonaparte's expedition and sailed home with him in August 1799; he later directed the Musée Napoléon."
+  },
+  {
+   "a": "geoffroy",
+   "b": "turner",
+   "kind": "opposite sides",
+   "note": "At the 1801 capitulation the savants kept their notes and specimens, while Turner took away the Stone and the large antiquities."
+  },
+  {
+   "a": "courier",
+   "b": "turner",
+   "kind": "influenced",
+   "note": "The Stone first announced in the army's Cairo newspaper in 1799 was the one Turner landed at Portsmouth in 1802."
+  },
+  {
+   "a": "geoffroy",
+   "b": "nicol",
+   "kind": "opposite sides",
+   "note": "On the night of 1 August 1798 one was below decks in a British ship of the line and the other on the Egyptian coast hearing the French flagship explode."
+  }
+ ],
+ "threads_out": [
+  {
+   "to": "rosetta-1822",
+   "note": "The stone found at Fort Julien in July 1799, copied by the French and carried to London by Turner in 1802, is the text Champollion used to break the hieroglyphic script in 1822."
+  },
+  {
+   "to": "v10:tahtawi-1826",
+   "note": "Edme-François Jomard, an engineer on Bonaparte's expedition who measured the pyramids and edited the Description de l'Égypte, supervised the Egyptian student mission in Paris. Its imam, Tahtawi, was a pupil of Hasan al-'Attar, an Azhar scholar who had frequented the French savants in Cairo in 1798–1801."
+  },
+  {
+   "to": "v10:abutaleb-1799",
+   "note": "In November 1800 the Indian traveller Mirza Abu Taleb Khan sat near Nelson, the victor of the Nile, at the Lord Mayor's feast in London, while the army Nelson had cut off was still in Egypt."
+  },
+  {
+   "to": "v1:french-rev",
+   "note": "Al-Jabarti's rebuttal of the proclamation turns on the French having killed their own king, the execution of Louis XVI in January 1793 recorded in the Volume I chapter. The Republican calendar of that revolution dates every French document here."
+  }
+ ],
+ "images": [
+  {
+   "url": "https://www.qdl.qa/archive/81055/vdc_100109378670.0x000001",
+   "title": "Copy of Bonaparte's proclamation, 13 messidor an VI",
+   "caption": "A contemporary copy of the proclamation to the Egyptians, enclosed by Harford Jones at Baghdad to Henry Dundas on 31 October 1798. This is the British intelligence copy of the text al-Jabarti refuted in Cairo.",
+   "date": "1798",
+   "credit": "British Library, IOR/L/PS/9/76/42, via Qatar Digital Library"
+  },
+  {
+   "url": "https://digital-collections.princeton.edu/i/مظهر-التقديس-بذهاب-دولة-الفرنسيس/item/8b7fcabe-5616-432d-8a6e-57a33839a481",
+   "title": "Al-Jabarti, Mazhar al-taqdis bi-dhahab dawlat al-Faransis",
+   "caption": "Nineteenth-century manuscript copy of al-Jabarti's chronicle of the French occupation (1213–1216 AH / 1798–1801), the revised version he wrote as the French left.",
+   "date": "19th-century copy of an 1801 text",
+   "credit": "Princeton University Library, Islamic Manuscripts, Garrett no. 187H"
+  },
+  {
+   "url": "https://rmg.co.uk/collections/objects/rmgc-object-155071",
+   "title": "Print of Nelson's letter from the Mouth of the Nile",
+   "caption": "A commemorative engraved transcript of Nelson's 3 August 1798 letter, published 18 January 1799. It shows how quickly the dispatch became a popular object in Britain.",
+   "date": "18 January 1799",
+   "credit": "Ashby and Tomkins; National Maritime Museum, Greenwich"
+  },
+  {
+   "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-507431",
+   "title": "Contemporary copy of Nelson's letter to St Vincent",
+   "caption": "Manuscript copy of Nelson's account of the Battle of the Nile to Earl St Vincent, 1798.",
+   "date": "1798",
+   "credit": "National Maritime Museum, Greenwich, AGC/N/15"
+  },
+  {
+   "url": "https://www.lindahall.org/experience/digital-exhibitions/napoleon-and-the-scientific-expedition-to-egypt/10-denon-discovers-ancient-egypt/",
+   "title": "Denon's plates of Dendera and Philae",
+   "caption": "Linda Hall Library exhibition page with plates from Denon's Voyage (2nd ed., Paris: Didot, 1802), including the Dendera portico and zodiac, drawn during the 1799 pursuit up the Nile.",
+   "date": "1802",
+   "credit": "Vivant Denon; Linda Hall Library"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/The_Battle_of_the_Pyramids_(painting)",
+   "title": "Antoine-Jean Gros, The Battle of the Pyramids (1810)",
+   "caption": "Imperial history painting made twelve years after the battle, with Bonaparte addressing the troops and the pyramids looming far closer than they stood. It is the legend in pictures, not a witness record.",
+   "date": "1810",
+   "credit": "Antoine-Jean Gros; Palace of Versailles"
+  }
+ ],
+ "further": [
+  {
+   "title": "Al-Jabarti's Chronicle of the First Seven Months of the French Occupation (excerpt, trans. S. Moreh)",
+   "url": "https://www.clarehall.cam.ac.uk/wp-content/uploads/2026/02/Al-Jabartis-chronicle.pdf"
+  },
+  {
+   "title": "Juan Cole's Napoleon's Egypt blog: transcriptions of the intercepted letters",
+   "url": "https://napoleonsegypt.blogspot.com/2007/10/napoleons-brother-is-told-victory-of.html"
+  },
+  {
+   "title": "Bonaparte's despatches from Egypt, Part I (napoleon.org)",
+   "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/bonapartes-despatches-from-egypt-part-i"
+  },
+  {
+   "title": "L'Égypte française, du départ de Bonaparte à l'assassinat de Kléber (napoleon.org)",
+   "url": "https://www.napoleon.org/histoire-des-2-empires/articles/legypte-francaise-du-depart-de-bonaparte-a-lassassinat-de-kleber-23-aout-1799-14-juin-1800/"
+  },
+  {
+   "title": "The Rosetta Stone: a journey from Alexandria to London (napoleon.org)",
+   "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/the-rosetta-stone/"
+  },
+  {
+   "title": "Linda Hall Library: Napoleon and the Scientific Expedition to Egypt",
+   "url": "https://www.lindahall.org/experience/digital-exhibitions/napoleon-and-the-scientific-expedition-to-egypt/11-engineering-archaeologists/"
+  },
+  {
+   "title": "The Life and Adventures of John Nicol, Mariner (1822)",
+   "url": "https://gutenberg.net.au/ebooks16/1600031h.html"
+  },
+  {
+   "title": "Returning Heritage: the Rosetta Stone and restitution (2022)",
+   "url": "https://www.returningheritage.com/rosetta-stone-no-priority-for-restitution"
+  }
+ ],
+ "vantage_key": "0 = commanders who made the decisions; 1 = eyewitnesses on the spot (soldiers, sailors, savants, Cairo's chroniclers); 2 = the army's press reporting at a remove; 3 = elsewhere in the Ottoman lands; 4 = abroad, receiving news and documents."
+}
