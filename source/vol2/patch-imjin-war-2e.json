@@ -1,0 +1,456 @@
+{
+ "chapter": "imjin-war",
+ "add_eyes": [
+  {
+   "id": "sillok",
+   "name": "Seonjo Sillok (Veritable Records of King Seonjo), compiled by Joseon court historians",
+   "short": "Seonjo Sillok",
+   "life": "compiled 1609–1616; revised edition (Sujeong sillok) 1657",
+   "role": "The official day-by-day annal of the Joseon court, assembled after the king's death from historians' drafts, court diaries, memorials and, where those were lost, officials' private diaries",
+   "side": "Joseon court",
+   "where": "With the court on its flight north (Pyongyang, Uiju, 1592–93), then back in Seoul",
+   "lat": 37.57,
+   "lon": 126.98,
+   "waypoints": [
+    {
+     "lat": 39.03,
+     "lon": 125.75,
+     "label": "Pyongyang, temporary court (June–July 1592)"
+    },
+    {
+     "lat": 40.2,
+     "lon": 124.53,
+     "label": "Uiju on the Yalu, refuge court (1592–93)"
+    },
+    {
+     "lat": 37.57,
+     "lon": 126.98,
+     "label": "Seoul, court restored (late 1593)"
+    }
+   ],
+   "vantage": 2,
+   "vantage_label": "the state's own record, written at court",
+   "form": "chronicle",
+   "language": "Literary Chinese (hanmun)",
+   "authenticity": "Part of the Joseon Wangjo Sillok (UNESCO Memory of the World). Dated by reign year, lunar month and day with sexagenary day names. Not a diary: compiled under Gwanghaegun from 1609, using officials' private diaries because court historians' drafts had been burned or abandoned during the 1592 flight; a factional Revised Sillok (1657), arranged mostly by month, sometimes contradicts it. Entries here were checked through Academy of Korean Studies reference pages, not the full text.",
+   "bio": "The court's annal is a collective voice rather than one person, and it is the record against which every private diary of the war is usually checked. It contains royal debates, generals' dispatches and the historians' own comments, and it also records how its own pre-war volumes were lost. Unlike Ryu's memoir it was not one man's verdict, but the factions that compiled it shaped it.",
+   "sources": [
+    {
+     "title": "Academy of Korean Studies wiki: Battle of Pyongyang (cites Seonjo Sillok 26/1/11)",
+     "url": "https://dh.aks.ac.kr/wiki/index.php/%ED%8F%89%EC%96%91%EC%A0%84%ED%88%AC"
+    },
+    {
+     "title": "AKS Sillok wiki: Noryang (cites Seonjo Sillok 31/11/27)",
+     "url": "https://dh.aks.ac.kr/sillokwiki/index.php/%EB%85%B8%EB%9F%89%EC%A7%80%EC%A0%84(%E9%9C%B2%E6%A2%81%E4%B9%8B%E6%88%B0)"
+    },
+    {
+     "title": "Kyunghyang Shinmun (2013): the lost historians' drafts and the compiling of the Seonjo Sillok",
+     "url": "https://www.khan.co.kr/article/201307301151151"
+    },
+    {
+     "title": "itwiki: Battle of Noryang (summarises Seonjo Sillok vol. 106, 31/11/27)",
+     "url": "https://itwiki.kr/w/%EB%85%B8%EB%9F%89_%ED%95%B4%EC%A0%84"
+    }
+   ]
+  },
+  {
+   "id": "mingshilu",
+   "name": "Ming Shenzong Shilu (Veritable Records of the Wanli Emperor)",
+   "short": "Ming Shilu",
+   "life": "compiled after 1620; completed c. 1630",
+   "role": "The Ming dynasty's official day-by-day court record, condensed from memorials, edicts and ministry reports",
+   "side": "Ming China (imperial court)",
+   "where": "Beijing, the imperial court",
+   "lat": 39.9,
+   "lon": 116.4,
+   "vantage": 4,
+   "vantage_label": "the distant imperial court",
+   "form": "chronicle",
+   "language": "Classical Chinese",
+   "authenticity": "Compiled by the Historiographical Office after the Wanli emperor's death from court archives; each entry is dated by reign year, lunar month and sexagenary day. Standard modern edition: Zhongyang Yanjiuyuan (Academia Sinica) Ming Shilu. Entries here are cited through Geoff Wade's translated database (NUS) and Chinese scholarly articles that give juan and date; I did not read the full Chinese text.",
+   "bio": "The war as the Ming court recorded it: memorials arguing over whether Korea was worth defending, appointments, offers of allies and, years later, quarrels over rewards. It runs alongside Song Yingchang's own papers and often argues with them. It shows the third power in the war through its bureaucracy rather than through any one person.",
+   "sources": [
+    {
+     "title": "Geoff Wade, Southeast Asia in the Ming Shi-lu: comment on Wanli 21/1/6 (the 'Kampaku' entry)",
+     "url": "https://epress.nus.edu.sg/msl/comment/26"
+    },
+    {
+     "title": "Southeast Asia in the Ming Shi-lu: Wanli reign date table",
+     "url": "https://epress.nus.edu.sg/msl/reign/wan-li?page=8"
+    },
+    {
+     "title": "Wang Xijue and the Wanli Korean War (Journal of University of Jinan; cites Shenzong Shilu juan 248–277)",
+     "url": "https://journal.ujn.edu.cn/rc-pub/front/front-article/download/42443759/lowqualitypdf/明代内阁首辅王锡爵与万历朝鲜战争.pdf"
+    },
+    {
+     "title": "CSSN: Song Yingchang's eastern campaign and his writing of its history",
+     "url": "https://www.cssn.cn/lsx/lsx_zgs/202210/t20221024_5552438.shtml"
+    }
+   ]
+  },
+  {
+   "id": "frois",
+   "name": "Luís Fróis",
+   "short": "Fróis",
+   "life": "1532–1597",
+   "role": "Portuguese Jesuit priest, some thirty years in Japan; the mission's historian, writing the Historia de Japam",
+   "side": "Society of Jesus (Portuguese mission in Japan)",
+   "where": "Nagasaki in 1592; Macao from October 1592 to 1595, writing from Jesuit letters and Konishi Yukinaga's reports",
+   "lat": 32.75,
+   "lon": 129.87,
+   "waypoints": [
+    {
+     "lat": 32.75,
+     "lon": 129.87,
+     "label": "Nagasaki (1592)"
+    },
+    {
+     "lat": 22.19,
+     "lon": 113.54,
+     "label": "Macao, writing the Historia (1592–95)"
+    }
+   ],
+   "vantage": 4,
+   "vantage_label": "foreign historian, news from the invaders' Christian circle",
+   "form": "chronicle",
+   "language": "Portuguese",
+   "authenticity": "The Historia de Japam survived in manuscript copies and was published in full only in the 20th century (ed. Josef Wicki, Lisbon, 1976–84, 5 vols; the Korean war is in vol. 5). It is a history written close to the events, not a diary. Fróis was never in Korea: he relied on Konishi Yukinaga's reports and the letters of Gregorio de Céspedes, which he copied in. Dates are Gregorian.",
+   "bio": "The most detailed European account of the war, and openly partial: it was written to commemorate Christian daimyo, Konishi above all. Fróis gives Japanese-side figures and stories that appear in no Korean record, and he reaches a hard verdict on how many Japanese the war consumed. Modern readers rate him more sober than later Jesuit writers, but find his account of the peace talks confused.",
+   "sources": [
+    {
+     "title": "Giuseppe Marino, 'Luís Fróis y la Imjin waeran: una relectura de la História de Japam', Nuevas de Indias VIII (2023)",
+     "url": "https://ddd.uab.cat/pub/nuevasdeindias/nuevasdeindias_a2023v8/nuevasdeindias_a2023v8p62.pdf"
+    },
+    {
+     "title": "Luís Fróis (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Lu%C3%ADs_Fr%C3%B3is"
+    }
+   ]
+  },
+  {
+   "id": "jeong",
+   "name": "Jeong Hui-deuk",
+   "short": "Jeong Hui-deuk",
+   "life": "b. 1573 (death date given variously)",
+   "role": "Young Confucian scholar of Hampyeong, Jeolla, aged about 24, fleeing the second invasion with his extended family",
+   "side": "Joseon Korea (captive)",
+   "where": "Captured at sea off Yeonggwang (Chilsan waters), autumn 1597; prisoner in Awa province (Tokushima), Japan, until 1599",
+   "lat": 34.07,
+   "lon": 134.55,
+   "waypoints": [
+    {
+     "lat": 35.1,
+     "lon": 126.52,
+     "label": "Hampyeong: leaves home (Sept 1597)"
+    },
+    {
+     "lat": 35.21,
+     "lon": 126.3,
+     "label": "Chilsan sea off Yeonggwang: captured (Nov 1597)"
+    },
+    {
+     "lat": 34.07,
+     "lon": 134.55,
+     "label": "Awa province, Hachisuka's castle town (1598–99)"
+    }
+   ],
+   "vantage": 0,
+   "vantage_label": "captive taken to Japan",
+   "form": "diary",
+   "language": "Literary Chinese (hanmun)",
+   "authenticity": "His Haesangnok (first titled Mansarok, renamed by a great-grandson; printed 1786, also called Wolbong haesangnok) has a memorial, a description of Japan, a dated daily log (illok) and poems; Korean translation in the Haehaeng chongjae series. His elder brother Jeong Gyeong-deuk kept a separate diary of the same captivity. Dates here come from a summary (haeje) of the log, not from the text itself.",
+   "bio": "A second captive voice beside Kang Hang's, but from a family that was not of the court. On the day he was taken, the women of his family drowned themselves at sea. Their deaths were later honoured by the Joseon state, which makes this a rare record of what the war did to women and of how the state remembered it. In Japan he recorded the death and mistreatment of fellow prisoners.",
+   "sources": [
+    {
+     "title": "Haeje (introduction) to Jeong Hui-deuk's Haesangnok, with dated itinerary",
+     "url": "https://m.cafe.daum.net/jangdalsoo/kPux/60"
+    },
+    {
+     "title": "Encyclopedia of Korean Culture: Mansarok (Jeong Gyeong-deuk; compares Wolbong haesangnok)",
+     "url": "https://encykorea.aks.ac.kr/Article/E0017615"
+    },
+    {
+     "title": "Gwangju digital archive wiki: Wolbong haesangnok",
+     "url": "https://dh.aks.ac.kr/~gwangju/wiki/index.php/%EC%9B%94%EB%B4%89%ED%95%B4%EC%83%81%EB%A1%9D"
+    }
+   ]
+  }
+ ],
+ "add_entries": [
+  {
+   "date_iso": "1592-05-24",
+   "date_display": "24 May 1592 (Gregorian; date per modern reckoning, Fróis's own day not checked)",
+   "precision": "day",
+   "eye": "frois",
+   "place": "Nagasaki (account written later in Macao)",
+   "headline": "Busan falls, counted from the invaders' side",
+   "digest": "Fróis describes Konishi Yukinaga's first contingent crossing in more than 700 ships with over 15,000 fighting men, storming Busan, then Dongnae the next day. His figures are lopsided: thousands of Korean dead against about a hundred Japanese killed at Dongnae. His information came largely from Konishi's own reports, and modern estimates of the crossing (about 400 ships, 18,700 men) differ from his.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Historia de Japam vol. 5, as analysed in Marino, Nuevas de Indias VIII (2023); battle date 24 May 1592 per Hawley as cited there; https://ddd.uab.cat/pub/nuevasdeindias/nuevasdeindias_a2023v8/nuevasdeindias_a2023v8p62.pdf"
+  },
+  {
+   "date_iso": "1592-07-09",
+   "date_display": "Imjin year, 6th month (entered under the 1st day in the Revised Sillok)",
+   "precision": "month",
+   "eye": "sillok",
+   "place": "With the court on the flight north (Pyongyang–Uiju road)",
+   "headline": "The court historians desert, and the record burns",
+   "digest": "The Revised Sillok records that four court historians, Jo Jon-se, Kim Seon-yeo, Im Chwi-jeong and Park Jeong-hyeon, ran away by night once the king resolved to seek refuge in Liaodong. They were said to have burned their draft records in a pit first, though a later entry says they simply left them behind. That is why the annal's 25 pre-war years fill only 26 volumes, and why its compilers later had to borrow officials' private diaries.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Seonjo sujeong sillok 25/6/1 (month-heading entry) and Seonjo Sillok 25/12/4, per Kyunghyang Shinmun, https://www.khan.co.kr/article/201307301151151; Gregorian = 1st day of the 6th month"
+  },
+  {
+   "date_iso": "1592-09-01",
+   "date_display": "Wanli 20, 7th month, guiwei day (26th) (Chinese lunar)",
+   "precision": "day",
+   "eye": "mingshilu",
+   "place": "Beijing",
+   "headline": "After weeks of debate, the emperor resolves to rescue Korea",
+   "digest": "Through the 7th month the Shilu records a divided court. One memorial argued against defending Korea at all, while the Ministry of War warned that if Korea fell, Liaodong and the approaches to the capital were next. On this day the emperor decided to send help promptly. The same day, far to the south, a stranded Korean scholar was just hearing of the victory at Hansan.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Shenzong Shilu juan 250, Wanli 20/7/guiwei (p. 4665), with 7/gengshen, guiyou, bingzi, as cited in the Journal of University of Jinan article; guiwei computed as the 26th day of the month = 1 Sep 1592"
+  },
+  {
+   "date_iso": "1592-09-23",
+   "date_display": "Wanli 20, 8th month, yisi day (18th)",
+   "precision": "day",
+   "eye": "mingshilu",
+   "place": "Beijing",
+   "headline": "Song Yingchang named Superintendent for the Korean war",
+   "digest": "The Shilu records Song Yingchang's appointment as military superintendent (jinglüe) for the defence against the Japanese, and days later confirms that provincial governors may not obstruct him. When Song, under criticism, tried to decline the post on the 9th day of the next month (13 October), the emperor refused. Li Rusong was named field commander on 19 November.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Shenzong Shilu juan 251 (8/yisi, 8/renzi), juan 253 (10/renyin), per Journal of University of Jinan article; 9/9 refusal per CSSN article (https://www.cssn.cn/lsx/lsx_zgs/202210/t20221024_5552438.shtml); Gregorian dates computed from the NUS Wanli date table"
+  },
+  {
+   "date_iso": "1593-02-06",
+   "date_display": "Wanli 21, 1st month, 6th day",
+   "precision": "day",
+   "eye": "mingshilu",
+   "place": "Beijing",
+   "headline": "Siam offers troops against the 'Kampaku'",
+   "digest": "Two days before Pyongyang was stormed, the Shilu records that a tribute envoy from Siam had offered to help against Japan. The entry names the Kampaku, Hideyoshi's title, and shows that Ming intelligence already knew his real target was China. The Ministry of War proposed ordering Siam to send troops, and the proposal was approved. No Siamese army ever came.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Shenzong Shilu juan 256.1b–2a (Academia Sinica ed. vol. 107, pp. 4752/53), as translated and annotated in Geoff Wade, Southeast Asia in the Ming Shi-lu; https://epress.nus.edu.sg/msl/comment/26"
+  },
+  {
+   "date_iso": "1593-02-08",
+   "date_display": "Gyesa year / Wanli 21, 1st month, 8th day (retrospective)",
+   "precision": "day",
+   "eye": "ryu",
+   "place": "(retrospective, written at Hahoe)",
+   "headline": "Pyongyang stormed, and Konishi allowed to slip away",
+   "digest": "Ryu describes the Ming army battering the Botong and Chilseong gates with cannon and fire arrows and driving the Japanese back into the inner citadel. Konishi's force then withdrew by night. Ryu's bitterness is that no Korean force struck the retreating column and the Ming did not pursue: in his judgement, taking Konishi there would have shortened the war.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Jingbirok, section on the Ming relief army (passages quoted on the AKS wiki page), https://dh.aks.ac.kr/wiki/index.php/%ED%8F%89%EC%96%91%EC%A0%84%ED%88%AC. Memoir."
+  },
+  {
+   "date_iso": "1593-02-08",
+   "date_display": "Early February 1593 (Gregorian; Fróis gives the fighting as a two-day battle)",
+   "precision": "range",
+   "eye": "frois",
+   "place": "Macao (from Japanese reports)",
+   "headline": "Pyongyang as the losers told it: held, then left by night",
+   "digest": "In Fróis's version, Konishi's roughly 5,000 men held off 'innumerable' Chinese for two days. The allies then asked for a parley and fired cannon without shot to frighten them. Konishi then withdrew at night, leaving his banners up and fires burning as usual. Fróis records the dead among the Christian lords, including Konishi's brother, and a hungry retreat over the frozen Taedong in straw sandals.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Historia de Japam vol. 5, pp. 582–588 (Wicki ed.), as summarised in Marino (2023)"
+  },
+  {
+   "date_iso": "1593-02-11",
+   "date_display": "Gyesa year (Seonjo 26), 1st month, 11th day, byeongin",
+   "precision": "day",
+   "eye": "sillok",
+   "place": "Refuge court (Uiju region)",
+   "headline": "Whose heads? The Pyongyang count questioned",
+   "digest": "Filed under this day, the annal records that about half of the heads the Ming army submitted as Japanese dead at Pyongyang were said to be Korean townspeople. More than ten thousand residents were reported to have died by fire or drowning. The Ming court ordered an on-the-spot check, and Joseon was asked to report the facts. The same annal also credits the Ming soldiers' heavy losses and the Korean troops' courage.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Seonjo Sillok vol. 34, 26/1/11 (byeongin), article 13, as quoted on the AKS wiki page; sexagenary day checked against 11 Feb 1593; https://dh.aks.ac.kr/wiki/index.php/%ED%8F%89%EC%96%91%EC%A0%84%ED%88%AC"
+  },
+  {
+   "date_iso": "1593-05-09",
+   "date_display": "9 May 1593 (Gregorian, as Fróis gives it)",
+   "precision": "day",
+   "eye": "frois",
+   "place": "Macao (from Japanese reports)",
+   "headline": "The Japanese hand Seoul to the Chinese",
+   "digest": "Fróis dates the Japanese handover of Seoul to the Ming to 9 May 1593, as part of a truce Konishi had arranged with the Ming envoy Shen Weijing, whose promises Fróis dismisses as lies. Most modern reckonings put the evacuation about ten days later, so his date may reflect the start of the agreement or a slip. His account of the peace talks is the most confused part of his history.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Historia de Japam vol. 5, pp. 584, 592–595, per Marino (2023), who also calls the peace narrative 'muy confusa'; comparison with later dating is my approximate note"
+  },
+  {
+   "date_iso": "1594-02-07",
+   "date_display": "7 February 1594 (Gregorian)",
+   "precision": "day",
+   "eye": "cespedes",
+   "place": "Japanese coastal fort, Ungcheon",
+   "headline": "The last letter from the Korean garrison",
+   "digest": "This is the date of the last Céspedes letter that Fróis copied into his history, and the last date in Fróis's whole account of Korea. Céspedes's letters from the coastal forts also report that Katō Kiyomasa had destroyed more than a thousand Buddhist temples. After this the only European voice inside the war goes silent.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Historia de Japam vol. 5, pp. 574–575 and 600 (Wicki ed.), per Marino (2023)"
+  },
+  {
+   "date_iso": "1594-06-01",
+   "date_display": "1594 (Fróis's closing reckoning; written in Macao)",
+   "precision": "year",
+   "eye": "frois",
+   "place": "Macao",
+   "headline": "Fifty thousand Japanese dead, most of them not in battle",
+   "digest": "Closing his account of the war, Fróis estimated that some 50,000 of about 150,000 Japanese sent to Korea had died. Most, he wrote, were killed not by the enemy but by hard labour, hunger, cold and disease. It is the invading army's cost, counted by an outsider sympathetic to its Christian lords.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Historia de Japam vol. 5, p. 599, per Marino (2023)"
+  },
+  {
+   "date_iso": "1594-10-14",
+   "date_display": "Wanli 22, 9th month, 1st day (bingzi)",
+   "precision": "day",
+   "eye": "mingshilu",
+   "place": "Beijing",
+   "headline": "Twenty months late, rewards for Pyongyang",
+   "digest": "Only after a long review of disputed claims did the Ministry of War announce rewards for the Eastern campaign, including Song Yingchang and Li Rusong. In the meantime, the question of how many of the Pyongyang heads were really Japanese, raised in the Korean annal, had been investigated. The rewards were granted without a final ruling on it. By then Song had been recalled and the war had become a negotiation.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Shenzong Shilu, Wanli 22/9/bingzi (juan given as 277 and 297 in the article), and 22/7/xinsi (Zhou Weihan's review), per Journal of University of Jinan article; bingzi = 14 Oct 1594 checked against NUS date table"
+  },
+  {
+   "date_iso": "1597-09-22",
+   "date_display": "Jeongyu year, 8th month, 12th day",
+   "precision": "day",
+   "eye": "jeong",
+   "place": "Hampyeong, Jeolla",
+   "headline": "A family leaves home ahead of the invaders",
+   "digest": "As Japanese armies pushed into Jeolla, Jeong set out with his parents, wife, brother's family and sister. A week later they reached a village in Yeonggwang, and in the middle of the 9th month they took to a boat, then waited for days among the offshore islands. On the same day he left home, Keinen was with the army coming in from the east.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Haesangnok daily log, 8/12, 8/19, 9/15–26, per the haeje at https://m.cafe.daum.net/jangdalsoo/kPux/60; Gregorian conversion from the chapter's Korean tables (±1 day)"
+  },
+  {
+   "date_iso": "1597-11-05",
+   "date_display": "Jeongyu year, 9th month, 27th day",
+   "precision": "day",
+   "eye": "jeong",
+   "place": "At sea off Chilsan, Yeonggwang",
+   "headline": "Captured at sea; the women of his family drown themselves",
+   "digest": "Ships of the Awa (Hachisuka) navy caught the family's boat. That day Jeong's mother, wife, sister-in-law and sister threw themselves into the sea rather than be taken. Two days later his elderly father and the small children were let go. Jeong and his elder brother were kept and shipped to Japan with more than a hundred other captives. The Joseon court later honoured the four women with a memorial gate.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Haesangnok, 9/27 and 9/29, per haeje (https://m.cafe.daum.net/jangdalsoo/kPux/60); capture and the women's deaths corroborated in Encyclopedia of Korean Culture, Mansarok (https://encykorea.aks.ac.kr/Article/E0017615)"
+  },
+  {
+   "date_iso": "1598-02-05",
+   "date_display": "Jeongyu year, 12th month, 30th day (last day of the year)",
+   "precision": "day",
+   "eye": "jeong",
+   "place": "Awa province (Tokushima), Japan",
+   "headline": "New Year's Eve in an enemy castle town",
+   "digest": "Jeong arrived in Awa, the domain of the Hachisuka family, on the last day of the lunar year. The next day, New Year's Day, a fellow captive died, and Jeong recorded with horror that the body was used to test swords. He and his brother later set up altars facing their king, their home and the sea and kept the 1st and 15th of each month there.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Haesangnok 12/30 and Musul 1/1, per haeje; altars per Encyclopedia of Korean Culture (Mansarok). Gregorian approximate (Korean New Year 1598 taken as 6 Feb)"
+  },
+  {
+   "date_iso": "1598-12-24",
+   "date_display": "Musul year (Seonjo 31), 11th month, 27th day",
+   "precision": "day",
+   "eye": "sillok",
+   "place": "Seoul",
+   "headline": "The dispatch from Noryang reaches the court",
+   "digest": "The annal enters the report of the Left State Councillor Yi Deok-hyeong. About 300 Japanese ships from Sacheon, Namhae and Goseong reached Noryang on the 19th, and Yi Sun-sin engaged them with the Ming fleet joining. More than 200 were destroyed. Yi and about ten officers were killed by gunfire. In this version it was Yi Mun-uk who hid the admiral's body and kept the drum beating, which differs from the account later made famous.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Seonjo Sillok vol. 106, 31/11/27, article 5, as cited on AKS Sillok wiki and summarised on itwiki (https://itwiki.kr/w/%EB%85%B8%EB%9F%89_%ED%95%B4%EC%A0%84); Gregorian from the chapter's 11/19 = 16 Dec"
+  }
+ ],
+ "add_convergences": [
+  {
+   "date": "1593-02-08",
+   "label": "The Ming and Korean armies retake Pyongyang (Wanli 21, 1st month, 8th day)",
+   "eyes": [
+    "song",
+    "mingshilu",
+    "ryu",
+    "frois",
+    "sillok"
+   ],
+   "note": "Five records give five versions of one day. Two days earlier the Ming court was weighing an offer of Siamese troops. Song's papers claim the victory as the result of his own planning. Ryu wishes Konishi had been cut off, and Fróis, working from Konishi's side, describes an orderly night withdrawal after two days of holding out. Three days after the battle the Korean annal raises the question no victor wanted: how many of the heads were Korean."
+  },
+  {
+   "date": "1592-09-01",
+   "label": "Beijing decides to intervene; Hansan's news reaches the provinces",
+   "eyes": [
+    "mingshilu",
+    "oh",
+    "tenkei"
+   ],
+   "note": "On the day the Ming emperor resolved to rescue Korea, Oh Hui-mun in Jeolla was just hearing, wrongly attributed, of the naval victory that had already wrecked Japan's sea plan. A few days earlier a Japanese monk in Seoul was counting storehouses as if the occupation would last."
+  },
+  {
+   "date": "1597-11-05",
+   "label": "Captives off the Yeonggwang coast (Jeongyu year, 9th month)",
+   "eyes": [
+    "jeong",
+    "kang"
+   ],
+   "note": "Ten days after Myeongnyang, Japanese squadrons sweeping the same Jeolla islands took two scholars' families at sea. Women in both families died in the water. Both men were carried to Shikoku and both wrote about it later. Jeong kept a daily log, while Kang's account was compiled after his return."
+  }
+ ],
+ "add_ties": [
+  {
+   "a": "sillok",
+   "b": "yi",
+   "kind": "mentioned",
+   "note": "The annal records Yi's death at Noryang from the official dispatch, crediting Yi Mun-uk with concealing it, which differs from the better-known account in Ryu's Jingbirok."
+  },
+  {
+   "a": "sillok",
+   "b": "ryu",
+   "kind": "mentioned",
+   "note": "Ryu's memorials and appointments run all through the Seonjo Sillok, while his Jingbirok gives his own version of the same court decisions."
+  },
+  {
+   "a": "frois",
+   "b": "cespedes",
+   "kind": "read each other",
+   "note": "Fróis copied Céspedes's letters from the Korean forts into his Historia de Japam, and the last of them, dated 7 February 1594, ends his account of the war."
+  },
+  {
+   "a": "frois",
+   "b": "hideyoshi",
+   "kind": "mentioned",
+   "note": "Fróis included Hideyoshi's 1592 letter to Hidetsugu about conquering China in his history. A Jesuit in Macao read the same plan that Hideyoshi sent his nephew from Nagoya Castle in Hizen."
+  },
+  {
+   "a": "mingshilu",
+   "b": "song",
+   "kind": "mentioned",
+   "note": "The Shilu records Song's appointment as superintendent, the emperor's refusal of his resignation and, two years on, his delayed rewards. Song's own papers tell the same campaign to his credit."
+  }
+ ],
+ "add_images": [],
+ "add_further": [
+  {
+   "title": "Giuseppe Marino, 'Luís Fróis y la Imjin waeran: una relectura de la História de Japam' (Nuevas de Indias, 2023)",
+   "url": "https://ddd.uab.cat/pub/nuevasdeindias/nuevasdeindias_a2023v8/nuevasdeindias_a2023v8p62.pdf"
+  },
+  {
+   "title": "Geoff Wade, Southeast Asia in the Ming Shi-lu (NUS open-access database; Wanli 21/1/6 comment)",
+   "url": "https://epress.nus.edu.sg/msl/comment/26"
+  },
+  {
+   "title": "Academy of Korean Studies wiki: the Battle of Pyongyang in the Sillok and the Jingbirok",
+   "url": "https://dh.aks.ac.kr/wiki/index.php/%ED%8F%89%EC%96%91%EC%A0%84%ED%88%AC"
+  }
+ ],
+ "add_claims": [],
+ "add_threads_out": [],
+ "updates": []
+}

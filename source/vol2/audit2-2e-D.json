@@ -1,0 +1,337 @@
+[
+ {
+  "patch": "vienna-1683",
+  "file": "patch-vienna-1683-2e.json",
+  "where": "add_entries:2",
+  "severity": "error",
+  "problem": "Angyal (MEK 05641) says Thököly sent Ghiza and Absolon as soon as Sobieski's letter came; they REACHED the Polish camp on 16 Sept and were received on 17 Sept. The patch says they were sent on the 16th. Also, Sobieski met Leopold on 15 Sept, so the 17th was two days later, not the day after.",
+  "fix": {
+   "text_replace": {
+    "old": "On 16 September Thököly sent two envoys, Kázmér Ghiza and Dániel Absolon, to the Polish camp. They were received on 17 September, the day after Sobieski's cool meeting with Leopold.",
+    "new": "Thököly at once sent two envoys, Kázmér Ghiza and Dániel Absolon. They reached the Polish camp on 16 September and Sobieski received them on the 17th, two days after his cool meeting with Leopold."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "vienna-1683",
+  "file": "patch-vienna-1683-2e.json",
+  "where": "add_entries:2",
+  "severity": "style",
+  "problem": "The source note says the envoys were sent on 16 Sept. In Angyal that is the day they arrived.",
+  "fix": {
+   "source_note": "Angyal, Thököly Imre II (MEK 05641): Kara Mustafa's order of 27 Aug; envoys reached the Polish camp 16 Sept, received 17 Sept (c. 24–25 Ramazan 1094)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "vienna-1683",
+  "file": "patch-vienna-1683-2e.json",
+  "where": "add_ties:0",
+  "severity": "error",
+  "problem": "Arrival date is wrong. Angyal has the envoys reaching the Polish camp on 16 Sept; they were received on the 17th.",
+  "fix": {
+   "text_replace": {
+    "old": "Thököly's envoys reached the Polish camp on 17 September",
+    "new": "Thököly's envoys reached the Polish camp on 16 September and were received on the 17th"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "vienna-1683",
+  "file": "patch-vienna-1683-2e.json",
+  "where": "add_entries:0",
+  "severity": "doubt",
+  "problem": "Angyal does not say that 'no letter of Thököly's own survives for the day'. He simply quotes none. The patch claims more than the source.",
+  "fix": {
+   "text_replace": {
+    "old": "Angyal notes that no letter of Thököly's own survives for the day itself.",
+    "new": "Angyal quotes no letter of Thököly's own from that day."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "vienna-1683",
+  "file": "patch-vienna-1683-2e.json",
+  "where": "add_entries:4",
+  "severity": "error",
+  "problem": "Misreads Marczali. His n. 27 dates the Schotten fire to 14 July. Only n. 28 cites the official account for the evening of the 15th. So Marczali's notes do not simply 'also give the 15th'.",
+  "fix": {
+   "text_replace": {
+    "old": "The garrison journal puts the Schottenhof fire on the 15th, and Marczali's footnotes to the Frosasco letters also give the evening of the 15th.",
+    "new": "The garrison journal puts the Schottenhof fire on the 15th. Marczali's footnotes to the Frosasco letters give both days: one note dates it to the 14th, another cites the official account for the evening of the 15th."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "vienna-1683",
+  "file": "patch-vienna-1683-2e.json",
+  "where": "add_convergences:1",
+  "severity": "error",
+  "problem": "Same misreading as add_entries:4. Marczali's notes give both the 14th (n. 27) and the 15th (n. 28, citing the official account).",
+  "fix": {
+   "text_replace": {
+    "old": "The garrison journal and Marczali's notes put it on the 15th.",
+    "new": "The garrison journal puts it on the 15th; Marczali's notes give both days."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "vienna-1683",
+  "file": "patch-vienna-1683-2e.json",
+  "where": "add_eyes:hippoliti",
+  "severity": "error",
+  "problem": "Rank is wrong for 1683. In his own letter (c. 43v) Hippoliti says that during the siege he was made ensign (alfiere) after a vacancy. He became a lieutenant only in December 1683 (under Count Vecchi), and was named captain by March 1684. The editors and his signature use 'tenente', but that is his later rank.",
+  "fix": {
+   "role": "Infantry officer from the Valsugana (Tyrol), aged 31; a volunteer recommended by Lorraine, made ensign (alfiere) during the siege in the regiments of Starhemberg and Amatori; lieutenant from December 1683"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "vienna-1683",
+  "file": "patch-vienna-1683-2e.json",
+  "where": "add_eyes:hippoliti",
+  "severity": "doubt",
+  "problem": "The edition says he was wounded by an arrow during a sortie (plus a mine blast and a musket wound to both thighs). 'On the walls' is not what it says.",
+  "fix": {
+   "text_replace": {
+    "old": "was wounded on the walls",
+    "new": "was wounded in the fighting, once by an arrow in a sortie"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "vienna-1683",
+  "file": "patch-vienna-1683-2e.json",
+  "where": "add_entries:6",
+  "severity": "doubt",
+  "problem": "He was an ensign at the time of the 16 Sept letter, not a lieutenant (see add_eyes:hippoliti).",
+  "fix": {
+   "headline": "A wounded ensign writes home to his brother"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "vienna-1683",
+  "file": "patch-vienna-1683-2e.json",
+  "where": "add_ties:2",
+  "severity": "doubt",
+  "problem": "'Met' is not supported: the source shows only that he served in Starhemberg's regiment. He was an ensign, not a lieutenant, and the order of his regiments in his letter is unclear.",
+  "fix": {
+   "kind": "same street",
+   "note": "During the siege Hippoliti served in Starhemberg's own regiment, made ensign there after a vacancy, and also in Amatori's Italian regiment; the diary gives the junior officer's view of the commandant's defence."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "vienna-1683",
+  "file": "patch-vienna-1683-2e.json",
+  "where": "add_eyes:frosasco",
+  "severity": "doubt",
+  "problem": "Marczali calls the identification 'évidente' and beyond doubt. He bases it on a match with a letter signed 'il conte di Frosasco', Vienna, 13 July 1683, in the Turin archives. 'Not proven' is the compiler's own verdict; it should say what the evidence is and that it was not checked independently. Also, the text speaks of the Emperor's 'mésintelligence' with the French court; it does not name Louis XIV.",
+  "fix": {
+   "text_replace": {
+    "old": "The attribution is Marczali's, not proven.",
+    "new": "Marczali thought the identification certain, matching the text to a letter signed 'il conte di Frosasco' (Vienna, 13 July 1683) in the Turin archives; it has not been checked independently here."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "vienna-1683",
+  "file": "patch-vienna-1683-2e.json",
+  "where": "add_eyes:frosasco",
+  "severity": "style",
+  "problem": "The relation mentions only the Emperor's 'mésintelligence avec la cour de France'. It does not name Louis XIV.",
+  "fix": {
+   "text_replace": {
+    "old": "not Louis XIV, whose quarrel with Leopold he mentions",
+    "new": "not Louis XIV; he mentions the Emperor's ill terms with the French court"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "vienna-1683",
+  "file": "patch-vienna-1683-2e.json",
+  "where": "add_entries:10",
+  "severity": "doubt",
+  "problem": "Marczali n. 62 lists Balassagyarmat, Kis-Szeben and Lőcse followed by '(le 12 déc. 1683)'. It is unclear whether the date belongs to Lőcse alone or to all three. Entry already approx; widen the display.",
+  "fix": {
+   "date_display": "c. 12 December 1683 (date in Marczali n. 62; uncertain whether it belongs to Lőcse alone)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "vienna-1683",
+  "file": "patch-vienna-1683-2e.json",
+  "where": "add_entries:13",
+  "severity": "style",
+  "problem": "Quote checked against London Gazette (2–6 Dec 1683 O.S.) OCR: '...to have the chief or rather sole direction of the affairs...'. The words are verbatim, so no fix to the quote. The 'quote spelling normalised' note is unnecessary.",
+  "fix": {
+   "source_note": "London Gazette, 2–6 Dec 1683 O.S. (no. 1883), Vienna 17 Nov and Linz 30 Nov letters; quoted words verbatim from the issue (OCR checked)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "merer",
+  "file": "patch-merer-2e.json",
+  "where": "add_entries:6",
+  "severity": "error",
+  "problem": "The Vyse quote could not be confirmed verbatim. The IA full text and the Heidelberg OCR were not reachable, the exact phrase has no hits on the web, and the patch's only source is a quotation on grahamhancock.com. Blank it under rule 1. Two sources disagree on the day (6 vs 9 May), so widen.",
+  "fix": {
+   "quote": "",
+   "precision": "range",
+   "date_display": "6 or 9 May 1837 (Vyse's printed journal gives 6 May; Hill's facsimile sheet gives 9 May)"
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "merer",
+  "file": "patch-merer-2e.json",
+  "where": "add_entries:5",
+  "severity": "doubt",
+  "problem": "12 Feb 1837 comes only from Colin Wilson, via a 1997 sci.archaeology post, and was not checked against Operations. Unconfirmable at day level, so widen to month.",
+  "fix": {
+   "date_iso": "1837-02",
+   "precision": "month",
+   "date_display": "February 1837 (12 February in Colin Wilson's account; not checked against Vyse's printed journal)"
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "merer",
+  "file": "patch-merer-2e.json",
+  "where": "add_entries:7",
+  "severity": "doubt",
+  "problem": "The 19 May date rests on one secondary website's account of the Hill facsimile sheets and could not be checked against Operations. Widen to month.",
+  "fix": {
+   "date_iso": "1837-05",
+   "precision": "month",
+   "date_display": "May 1837 (Hill's sheets reportedly dated 'Ghizeh, 19 May 1837')"
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "merer",
+  "file": "patch-merer-2e.json",
+  "where": "add_eyes:dakhla",
+  "severity": "doubt",
+  "problem": "'The one other dated text known from Merer's exact year' is a claim the sources (Wikivoyage, wikiwand Khufu) do not make.",
+  "fix": {
+   "text_replace": {
+    "old": "Their inscription is the one other dated text known from Merer's exact year",
+    "new": "Their inscription is one of very few dated texts from Merer's exact year"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "babylon-331",
+  "file": "patch-babylon-331-2e.json",
+  "where": "add_eyes:bactria-scribes",
+  "severity": "error",
+  "problem": "Wrong count. The Khalili collection has 48 documents in all: 30 on leather and 18 wooden tally sticks (Wikipedia, citing Naveh & Shaked). It is not 48 on leather plus 18 sticks.",
+  "fix": {
+   "text_replace": {
+    "old": "Some 48 documents on leather plus 18 inscribed wooden tally sticks",
+    "new": "Some 48 documents (30 on leather and 18 inscribed wooden tally sticks)"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "babylon-331",
+  "file": "patch-babylon-331-2e.json",
+  "where": "add_entries:2",
+  "severity": "doubt",
+  "problem": "Says Darius was 'killed weeks earlier' as fact. Both the trial date (July/Aug 330) and the death (Hecatombaeon / month IV) are only known to about the month, so the order is not certain. Soften.",
+  "fix": {
+   "text_replace": {
+    "old": "the news that Darius had been killed weeks earlier in Parthia may not yet have reached Athens",
+    "new": "news of Darius' death in Parthia, about the same time, may not yet have reached Athens"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "vesuvius-79",
+  "file": "patch-vesuvius-79-2e.json",
+  "where": "add_images:0",
+  "severity": "error",
+  "problem": "The Judaism and Rome record (heurist view/210) has no image; its 'preferred image' field is empty. The image item points to a page with no picture and no licence. Delete it.",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "vesuvius-79",
+  "file": "patch-vesuvius-79-2e.json",
+  "where": "add_eyes:statius",
+  "severity": "style",
+  "problem": "'The first writer to ask...' is a superlative no cited source supports.",
+  "fix": {
+   "text_replace": {
+    "old": "He is the first writer to ask whether later ages will believe",
+    "new": "He asks whether later ages will believe"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "apollo-11",
+  "file": "patch-apollo-11-2e.json",
+  "where": "add_entries:3",
+  "severity": "doubt",
+  "problem": "NASA's chronology (15 July entry) says the last Soviet press mention of Apollo 11 had been the 9 July meeting with Podgorny (Borman's visit). It was not simply 'a meeting with Frank Borman'.",
+  "fix": {
+   "text_replace": {
+    "old": "had been a meeting with Frank Borman on 9 July",
+    "new": "had been Frank Borman's meeting with President Podgorny on 9 July"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "apollo-11",
+  "file": "patch-apollo-11-2e.json",
+  "where": "add_entries:2",
+  "severity": "style",
+  "problem": "The NASA 1969 chronology (15 July) gives Paine's words as 'It will be a lot harder to solve the problems of hunger and poverty than it is to send men to the moon.' The quote is verbatim, but it begins mid-sentence, so use lower case.",
+  "fix": {
+   "quote": "a lot harder to solve the problems of hunger and poverty"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "apollo-11",
+  "file": "patch-apollo-11-2e.json",
+  "where": "add_entries:4",
+  "severity": "style",
+  "problem": "Safire memo text reads 'Fate has ordained that the men who went to the moon to explore in peace will stay...'. The quote is verbatim from a mid-sentence fragment, so use lower case.",
+  "fix": {
+   "quote": "the men who went to the moon to explore in peace"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "apollo-11",
+  "file": "patch-apollo-11-2e.json",
+  "where": "add_ties:3",
+  "severity": "doubt",
+  "problem": "Cecil King's entry (22 July) asks about cities, race relations, Vietnam, inflation and the arms race. It does not mention 'the poor'. The tie claims more than the diary says.",
+  "fix": {
+   "text_replace": {
+    "old": "both asked what the Moon would do for the poor and the cities",
+    "new": "both set the Moon against unsolved problems at home: Abernathy hunger and poverty, King the cities and race relations"
+   }
+  },
+  "confidence": "verified"
+ }
+]
