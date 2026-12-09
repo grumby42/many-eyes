@@ -1,0 +1,263 @@
+[
+ {
+  "patch": "us-civil-war",
+  "file": "patch-us-civil-war-2e.json",
+  "where": "add_eyes:gooding",
+  "severity": "doubt",
+  "problem": "Early-life claims rest on Wikipedia only. The NPS New Bedford biography says little is known of his early life, that he was most likely the son of a white master and an enslaved mother, and says nothing of the Colored Orphan Asylum. Present the claims as reported, not as fact.",
+  "fix": {
+   "text_replace": {
+    "old": "Born into slavery in North Carolina, Gooding grew up in New York, where biographical accounts say he was schooled at the Colored Orphan Asylum, then shipped out on New Bedford whalers.",
+    "new": "Little is known of his early life: some biographical accounts say he was born enslaved in North Carolina and was schooled at the Colored Orphan Asylum in New York. He later shipped out on New Bedford whalers."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "us-civil-war",
+  "file": "patch-us-civil-war-2e.json",
+  "where": "add_ties:1",
+  "severity": "doubt",
+  "problem": "Gooding–Strong 'same street' tie rests entirely on the Wikipedia-only claim that Gooding was schooled at the Colored Orphan Asylum; the NPS biography does not support it, and the two men had no connection. Too thin for a tie.",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "us-civil-war",
+  "file": "patch-us-civil-war-2e.json",
+  "where": "add_convergences:2",
+  "severity": "doubt",
+  "problem": "The note restates the unconfirmed orphan-asylum link as a hinge. It also says Strong 'watched' the asylum burn, though the chapter entry says only that he described it, and it ends with compiler meta-text (the review's proposal of Daly 'could not be checked here') that should not reach readers.",
+  "fix": {
+   "text_replace": {
+    "old": "On 13 July Strong watched the mob that burned the Colored Orphan Asylum, where Gooding, by biographical accounts, had been schooled as a boy. Five days later",
+    "new": "On 13 July Strong described the mob attacks on Black New Yorkers and the burning of the Colored Orphan Asylum. Five days later"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "us-civil-war",
+  "file": "patch-us-civil-war-2e.json",
+  "where": "add_convergences:2",
+  "severity": "style",
+  "problem": "Remove compiler meta-text from reader-facing note (second fix on same item; apply after the previous one).",
+  "fix": {
+   "text_replace": {
+    "old": " The relief committee's 1863 report records Black New Yorkers' own testimony of the riots; Maria Lydig Daly's diary, which the review proposed, could not be checked here.",
+    "new": " The relief committee's 1863 report records Black New Yorkers' own testimony of the riots."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "us-civil-war",
+  "file": "patch-us-civil-war-2e.json",
+  "where": "add_convergences:1",
+  "severity": "doubt",
+  "problem": "'Black Philadelphians kept watch night in church' is attributed to no source: the chapter's Emilie Davis entry is dated 1 Jan 1863 and mentions church gatherings and celebration, not a watch night on the 31st. 'Spoke for people who had never seen an enslaved person' is the compiler's unsupported generalisation.",
+  "fix": {
+   "text_replace": {
+    "old": "Black Philadelphians kept watch night in church, and by the next day",
+    "new": "by the next day Emilie Davis was noting church gatherings in Black Philadelphia, and"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "us-civil-war",
+  "file": "patch-us-civil-war-2e.json",
+  "where": "add_convergences:1",
+  "severity": "doubt",
+  "problem": "Unsupported generalisation about the Manchester crowd (second fix on same item).",
+  "fix": {
+   "text_replace": {
+    "old": "The Manchester address spoke for people who had never seen an enslaved person; the people",
+    "new": "The Manchester address spoke for people an ocean away from slavery; the people"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "us-civil-war",
+  "file": "patch-us-civil-war-2e.json",
+  "where": "add_entries:1",
+  "severity": "style",
+  "problem": "Morgan's 16 Sept 1862 entry was written at Clinton ('this village', 'the meanest place for news'); she is at Linwood from 26 Sept.",
+  "fix": {
+   "place": "Clinton, Louisiana (refugee)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "us-civil-war",
+  "file": "patch-us-civil-war-2e.json",
+  "where": "add_entries:13",
+  "severity": "doubt",
+  "problem": "Gutenberg text: the 11 Feb entry has Miriam receiving a letter that says 'George is dead!', followed by a letter from Dr. Mitchell read aloud. That Miriam 'collapsed' is not in the text fetched. The 5 Feb letter is from Colonel Steadman; the dates and the inferred year check out.",
+  "fix": {
+   "text_replace": {
+    "old": "Six days later came word that her brother George was dead too, and her sister Miriam collapsed.",
+    "new": "Six days later a letter to her sister Miriam brought word that their brother George was dead too."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "ww1",
+  "file": "patch-ww1-2e.json",
+  "where": "add_entries:2",
+  "severity": "error",
+  "problem": "The quote 'hungry vultures hovering over the remains' appears only in a modern secondary source (the EBSCO Research Starters analysis), and no primary transcription of Davis's 30 June 1915 letter could be found. A search for the exact phrase returned nothing. Unconfirmable, so blank it. The date and substance are consistent with Davis's known 30 June 1915 dispatch, but the source is a modern summary.",
+  "fix": {
+   "quote": "",
+   "confidence": "approx"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "ww1",
+  "file": "patch-ww1-2e.json",
+  "where": "add_eyes:davis",
+  "severity": "style",
+  "problem": "Authenticity says his reports 'are quoted directly here', but the only quote was blanked (no verbatim check possible).",
+  "fix": {
+   "text_replace": {
+    "old": " As US-government records they are quoted directly here.",
+    "new": " The entries here are paraphrased from them."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "ww1",
+  "file": "patch-ww1-2e.json",
+  "where": "add_entries:6",
+  "severity": "style",
+  "problem": "The Lake Goeljuk rides have no established dates: Wikipedia says only 'during his trips to the lake', and date_iso is a placeholder. Make the display say so plainly.",
+  "fix": {
+   "date_display": "1915 (exact dates of the rides not established)",
+   "precision": "year"
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "ww1",
+  "file": "patch-ww1-2e.json",
+  "where": "add_ties:1",
+  "severity": "doubt",
+  "problem": "Calling Kartar Singh 'a cavalry trooper' goes beyond the source: the censor's extract gives only a letter to a risaldar in Sangrur, which does not establish his own arm or rank.",
+  "fix": {
+   "text_replace": {
+    "old": "Kartar Singh as a cavalry trooper in 1917",
+    "new": "Kartar Singh as an Indian soldier in France in 1917"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "russia-1917",
+  "file": "patch-russia-1917-2e.json",
+  "where": "add_ties:1",
+  "severity": "error",
+  "problem": "The Dickinson entry for 3 March 1917 contradicts the note. The page mentions no manifesto, and Petrushevsky calls the news a disgrace and fears a republic and a separate peace; nothing says he was moved. Nicholas's diary line about betrayal is in the chapter, so that half stands.",
+  "fix": {
+   "note": "News of the abdication Nicholas signed at Pskov reached Petrushevsky's regiment as an officer's report; he called it a disgrace and his men said the Tsar had abandoned them without calling on them, while Nicholas's own diary blamed treason and betrayal around him."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "russia-1917",
+  "file": "patch-russia-1917-2e.json",
+  "where": "add_convergences:0",
+  "severity": "doubt",
+  "problem": "'Meriel Buchanan watches from the embassy windows' is not supported: the chapter's own 17 July entry for her says what she personally saw has not been checked, only that two chapters cover the rising.",
+  "fix": {
+   "text_replace": {
+    "old": "Meriel Buchanan watches from the embassy windows, while",
+    "new": "Meriel Buchanan's memoir gives the rising two chapters, while"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "nanjing-1937",
+  "file": "patch-nanjing-1937-2e.json",
+  "where": "add_entries:1",
+  "severity": "doubt",
+  "problem": "Atcheson's report (FRUS doc. 385) puts the Japanese army boarding party, four soldiers with fixed bayonets at the gangway, in the morning, about an hour after the shelling forced the move and around 10 a.m., not 'around noon'. Other details check out: bombing shortly after 1:30 p.m., sinking at 3:54 p.m. (quote verbatim), carrying Hughes, the reeds.",
+  "fix": {
+   "text_replace": {
+    "old": "Around noon a Japanese army unit stops",
+    "new": "Later that morning a Japanese army unit stops"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "nanjing-1937",
+  "file": "patch-nanjing-1937-2e.json",
+  "where": "add_entries:2",
+  "severity": "doubt",
+  "problem": "'The first State Department notice ... comes from a missionary doctor's report and a broken-off radio message' is not supported by the cited documents as checked. Doc. 623 supports only Ambassador Johnson's press statement that the Panay's radio stopped in the middle of a message. Hohsien, the deaths of Sandri and Ensminger, and the junk to Hanshan are confirmed in doc. 385.",
+  "fix": {
+   "text_replace": {
+    "old": "In Washington and Tokyo, the first State Department notice of the sinking comes not from its own officials but from a missionary doctor's report and a broken-off radio message.",
+    "new": "In Hankow, Ambassador Johnson tells the press only that the Panay's radio had stopped in the midst of a message."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "nanjing-1937",
+  "file": "patch-nanjing-1937-2e.json",
+  "where": "add_entries:6",
+  "severity": "doubt",
+  "problem": "The Ishii diary entry (6 Jan 1938, Ishii Itarō nikki p. 240) could not be fetched or confirmed this session: the cited mirror was not reachable, and the ne.jp Nanjing pages consulted cite only his memoir. The date and gist match the widely cited passage (a letter from Shanghai reporting looting and rape; 'is this the Imperial Army?'; a sign of moral decay and a great social problem), but 'verified' overstates it.",
+  "fix": {
+   "confidence": "approx"
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "nanjing-1937",
+  "file": "patch-nanjing-1937-2e.json",
+  "where": "add_ties:2",
+  "severity": "error",
+  "problem": "'Matsui's own diary from the same weeks records his private dismay' contradicts the chapter, which says the 18 Dec and 1 Jan remarks were recorded by people around him, not in his diary.",
+  "fix": {
+   "text_replace": {
+    "old": "Matsui's own diary from the same weeks records his private dismay.",
+    "new": "In the same weeks people around Matsui recorded remarks of private dismay from him."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "nanjing-1937",
+  "file": "patch-nanjing-1937-2e.json",
+  "where": "add_ties:3",
+  "severity": "error",
+  "problem": "Allison and Smythe were not on opposite sides: both were Americans in occupied Nanjing in January 1938, and Allison's telegrams drew on the same American residents' reports.",
+  "fix": {
+   "kind": "same street"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "nanjing-1937",
+  "file": "patch-nanjing-1937-2e.json",
+  "where": "add_convergences:1",
+  "severity": "doubt",
+  "problem": "'The capture of Nanjing comes over the wire as a one-line announcement from Matsui's headquarters' is not supported by any cited document.",
+  "fix": {
+   "text_replace": {
+    "old": " In Tokyo and Washington the American gunboat dominates the cables while the capture of Nanjing comes over the wire as a one-line announcement from Matsui's headquarters.",
+    "new": " In Tokyo and Washington the American gunboat dominates the cables."
+   }
+  },
+  "confidence": "approx"
+ }
+]
