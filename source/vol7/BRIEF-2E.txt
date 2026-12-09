@@ -1,0 +1,28 @@
+SECOND EDITION (review-driven) — "Many Eyes", Volume VII (getting there: transportation)
+
+You are adding the missing vantage points to ONE published chapter. Read, in order:
+ 1. /tmp/claude-0/-home-claude/fa284f55-6839-573e-8ba4-d29a7355a349/scratchpad/SPEC.md (rules: authentic only, verify dates,
+    digests in your own words, quotes <=12 words and only from English originals published before 1929 or
+    pre-1929 English translations or US-government records, real URLs only, New Style date_iso, form tags honest)
+ 2. /tmp/claude-0/-home-claude/fa284f55-6839-573e-8ba4-d29a7355a349/scratchpad/vol5/SPEC-PATCH.md (the PATCH file format; follow it exactly)
+ 3. The chapter's section in /tmp/claude-0/-home-claude/fa284f55-6839-573e-8ba4-d29a7355a349/scratchpad/review/vol7-review.md
+    (an expert review: gaps, named sources marked known/check, convergence days, additions)
+ 4. The chapter file vol7/ch-<id>.json AND any existing vol7/patch-<id>.json (an earlier gap-fill already
+    applied). Do not duplicate eyes or entries that already exist in either.
+
+GOAL: 2–4 NEW eyes from the missing side(s) the review names (the governed, the colonised, workers, women,
+opponents, non-European records), 8–16 new dated entries (new and existing eyes) that fill the empty
+years and build the review's convergence days, 1–3 new convergences, 2–5 ties, 0–2 threads_out, 0–2 images
+(real museum/library/archive page URLs or Commons FILE pages you actually saw; PD; honest captions),
+1–3 further-reading items. Use `updates` only to correct an existing entry you verified to be wrong.
+"check" items in the review need a fetched/found source before they enter; if you can't confirm, leave them out.
+Never use: the "Jingshan diary" (Backhouse forgery), "Last Letters from Stalingrad", the "Gerald Keegan famine diary".
+Violence and atrocity: sober, scale and reactions, no graphic detail. Political evenhandedness: describe what
+each side recorded; no verdicts of your own.
+Each new eye needs "short" (<=16 chars), lat/lon, and the same fields as existing eyes in this chapter.
+Entries' "eye" must be an existing or new eye id. Keep the chapter's existing field names exactly (copy
+the shape of an existing entry and eye from the chapter file).
+
+Write the patch to vol7/patch-<id>-2e.json (path in your task), validate it with
+python3 -c "import json;json.load(open(PATH))", and reply with a short summary: new eyes, entries, convergences,
+and what you could not verify.
