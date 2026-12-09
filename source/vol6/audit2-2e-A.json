@@ -1,0 +1,248 @@
+[
+ {
+  "patch": "paris-1919",
+  "file": "patch-paris-1919-2e.json",
+  "where": "add_entries:6",
+  "severity": "error",
+  "problem": "Quote not verbatim as printed: FRUS 1919 vol. II doc. 131 prints the verb as an editorial conjecture in brackets, '[deplore] the effort to obtain such rights by anarchy and violence'. The bracket must be kept.",
+  "fix": {
+   "quote": "[deplore] the effort to obtain such rights by anarchy and violence"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "paris-1919",
+  "file": "patch-paris-1919-2e.json",
+  "where": "add_entries:7",
+  "severity": "error",
+  "problem": "Zaghlul's 6 June letter does not use the word 'betrayal'. It says the recognition was published soon after his request, and that Egyptians could not believe the President's principles would 'consecrate the servitude of a whole nation'.",
+  "fix": {
+   "text_replace": {
+    "old": "Zaghlul later wrote that Egyptians took it as a betrayal by the man in whose name they had risen.",
+    "new": "In June Zaghlul wrote that Egyptians could not believe the President's principles would be used to confirm a whole nation's servitude."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "paris-1919",
+  "file": "patch-paris-1919-2e.json",
+  "where": "add_ties:2",
+  "severity": "doubt",
+  "problem": "Same unsupported 'betrayal' wording. The source is Zaghlul's protest in his 6 June letter.",
+  "fix": {
+   "text_replace": {
+    "old": "the decision Zaghlul called a betrayal.",
+    "new": "the decision Zaghlul protested to Wilson in his letter of 6 June."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "paris-1919",
+  "file": "patch-paris-1919-2e.json",
+  "where": "add_convergences:0",
+  "severity": "style",
+  "problem": "The 21 April cable went from Paris to Washington and was received there on 22 April. In Cairo the American agent separately notified Allenby on 22 April (FRUS doc. 132). The cable itself did not 'reach Cairo'.",
+  "fix": {
+   "text_replace": {
+    "old": "Lansing's cable recognising the protectorate reaches Cairo,",
+    "new": "Lansing's cable recognising the protectorate reaches Washington and the American agent in Cairo tells Allenby,"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "paris-1919",
+  "file": "patch-paris-1919-2e.json",
+  "where": "add_images:0",
+  "severity": "doubt",
+  "problem": "The fetched TNA education page shows only a transcript of FO 608/210/3. No image of the telegram and no licence statement could be confirmed, so the caption cannot be checked against an image. The page is already listed as a source of the beijing-students eye.",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "bandung",
+  "file": "patch-bandung-2e.json",
+  "where": "add_images:0",
+  "severity": "error",
+  "problem": "The PD status of a 1955 Indonesian government photograph (ANRI, via Google Arts & Culture) is not clear. The brief says to delete it unless it is clearly free.",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "bandung",
+  "file": "patch-bandung-2e.json",
+  "where": "add_entries:3",
+  "severity": "doubt",
+  "problem": "Bunting ch. 12 says Nasser 'was immediately prepared to accept their credentials'. They learned of his statement of support later, in New Delhi. He did not promise support at the meeting.",
+  "fix": {
+   "text_replace": {
+    "old": "before Kotane saw Nasser, who promised support.",
+    "new": "before Kotane saw Nasser, who at once accepted their credentials."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "bandung",
+  "file": "patch-bandung-2e.json",
+  "where": "add_entries:10",
+  "severity": "error",
+  "problem": "In Bunting ch. 12, the remarks about the Chinese naming American imperialism as the main enemy, and about the American effort to break up the conference failing, come from Kotane's later recollection of his 1955 China visit, not from the New Age report. As written, the entry presents them as part of the report. The headline rests on that material too.",
+  "fix": {
+   "headline": "Crowds, quiet police and lobbying émigrés",
+   "text_replace": {
+    "old": "The Chinese, he wrote, named American imperialism as their main enemy and held their ground when other delegates argued with them; he judged the American effort to break up the conference a failure.",
+    "new": "Recalling the year later, after a visit to China, he said the Chinese had named American imperialism as their main enemy, and he judged the American effort to break up the conference a failure."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "bandung",
+  "file": "patch-bandung-2e.json",
+  "where": "add_ties:0",
+  "severity": "doubt",
+  "problem": "Same point as entry 3. In Cairo Nasser accepted their credentials; Bunting does not say he agreed there to back them. They did meet him again at Bandung, which is confirmed.",
+  "fix": {
+   "text_replace": {
+    "old": "who agreed to back the South African observers;",
+    "new": "who at once accepted their credentials;"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "bandung",
+  "file": "patch-bandung-2e.json",
+  "where": "add_entries:4",
+  "severity": "doubt",
+  "problem": "McCann cites two TNA FCO 141/5051 documents, 6 April and 2 May 1955 (Cummings's record of a talk with Dei-Anang). The remark may be in the later record, after the conference. 'Before the Gold Coast delegation left' and a day-precision date of 6 April are therefore not supported.",
+  "fix": {
+   "date_display": "April–May 1955 (British records of 6 April and 2 May)",
+   "precision": "range",
+   "text_replace": {
+    "old": "Before the Gold Coast delegation left, a member of Botsio's own team",
+    "new": "A member of Botsio's own team"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "yalta",
+  "file": "patch-yalta-2e.json",
+  "where": "add_entries:1",
+  "severity": "error",
+  "problem": "Quote not verbatim. Grew's memorandum (FRUS 1945 VII doc. 636) reads 'he is not in a position to expand the interpretation of it'.",
+  "fix": {
+   "quote": "not in a position to expand the interpretation of it"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "yalta",
+  "file": "patch-yalta-2e.json",
+  "where": "add_entries:7",
+  "severity": "style",
+  "problem": "The time and date of the hand-over (12 Feb, 7:30 p.m.) are in the body of Ciechanowski's note (FRUS 1945 V doc. 111), not in a footnote. The footnote only identifies Raczyński.",
+  "fix": {
+   "source_note": "FRUS 1945 vol. V, doc. 111 (Ciechanowski's note of 15 Feb): the Foreign Office handed the text to the Polish ambassador in London 'On Feb. 12, at 7:30 P.M.'; footnote identifies Count Edward Raczyński."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "yalta",
+  "file": "patch-yalta-2e.json",
+  "where": "add_entries:9",
+  "severity": "style",
+  "problem": "The place field is confusing. The entry records the release of Bohlen's minutes in Washington, not anything Bohlen wrote, and he was in Moscow at the time. Dates (15/16/17/18/21 March) were confirmed against the Office of the Historian article.",
+  "fix": {
+   "place": "Washington (release of the Yalta papers; Bohlen was then ambassador in Moscow)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "yalta",
+  "file": "patch-yalta-2e.json",
+  "where": "add_eyes:goebbels",
+  "severity": "style",
+  "problem": "'Helped to spread' goes beyond the cited source. GPA notes only that Goebbels did not coin the phrase and that Churchill made it famous.",
+  "fix": {
+   "text_replace": {
+    "old": "a phrase he did not coin but helped to spread before Churchill made it famous.",
+    "new": "a phrase he did not coin and that Churchill made famous a year later."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "philadelphia-1787",
+  "file": "patch-philadelphia-1787-2e.json",
+  "where": "updates:0",
+  "severity": "error",
+  "problem": "Wrong target index. Entry 46 (0-based) in ch-philadelphia-1787.json is McHenry's undated 'A republic, if you can keep it' entry. The Jackson 19 September entry this update corrects is entry 47. As written, the update would overwrite McHenry's entry with Jackson's text. The content itself is confirmed by the CSAC/DHRC introduction: Jackson left on the morning of 18 Sept, delivered to Thomson on 19 Sept, and the text was read in Congress on 20 Sept. [Applied by editing the patch target directly to entry:47.]",
+  "fix": {},
+  "confidence": "verified"
+ },
+ {
+  "patch": "philadelphia-1787",
+  "file": "patch-philadelphia-1787-2e.json",
+  "where": "add_entries:14",
+  "severity": "error",
+  "problem": "Butler is misreported. Madison has Butler say 'The security the Southn. States want is that their negroes may not be taken from them', which is about protecting slavery, not about counting. The vote (nine ay, Delaware divided) and Wilson's quote are confirmed (Avalon, Madison's notes, 13 July).",
+  "fix": {
+   "text_replace": {
+    "old": "Butler says the South's security needs its enslaved people counted.",
+    "new": "Butler says the security the South wants is that its enslaved people cannot be taken from it."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "philadelphia-1787",
+  "file": "patch-philadelphia-1787-2e.json",
+  "where": "add_entries:10",
+  "severity": "error",
+  "problem": "The order is reversed. The Founders Online note says the letter to Jefferson 'preceded by five days' Otto's letter to Montmorin, so the Montmorin dispatch came five days later, not earlier. Both reached Paris on 15 Nov by the same ship (confirmed). The note also says Adams had already forwarded Jefferson a copy two days before.",
+  "fix": {
+   "text_replace": {
+    "old": "He had sent the same news to Montmorin five days earlier.",
+    "new": "He sent the same news to Montmorin five days later."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "philadelphia-1787",
+  "file": "patch-philadelphia-1787-2e.json",
+  "where": "add_entries:5",
+  "severity": "doubt",
+  "problem": "The printed Extracts (Parsons ed., Internet Archive) place the 'only his coachman Giles with him' line under 2 July 1787, on a ride to the meadow with his daughter Hannah. The Founders Online editors attach it to Washington's diary for Tuesday 3 July ('On this day'). The day cannot be fixed, so the date should be a range. The quote itself is verified.",
+  "fix": {
+   "date_display": "2 or 3 July 1787",
+   "precision": "range",
+   "date_iso": "1787-07-02",
+   "source_note": "Hiltzheimer, Extracts (Parsons ed.), printed under 2 July 1787; the Founders Online note attaches it to Washington's diary for 3 July 1787 (Hiltzheimer, 128); Mount Vernon Digital Encyclopedia, 'Giles'"
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "philadelphia-1787",
+  "file": "patch-philadelphia-1787-2e.json",
+  "where": "add_eyes:fas",
+  "severity": "style",
+  "problem": "The NPS page gives only 'April 1787' and notes 'The correct date is 1787'. The day, 12 April 1787, comes from Douglass's introduction, which was confirmed.",
+  "fix": {
+   "text_replace": {
+    "old": "Douglass's own introduction and the National Park Service date the founding to 12 April 1787.",
+    "new": "Douglass's own introduction dates the founding to 12 April 1787, and the National Park Service transcription notes that the correct year is 1787."
+   }
+  },
+  "confidence": "verified"
+ }
+]
