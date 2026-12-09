@@ -1,0 +1,12 @@
+[
+ {
+  "patch": "transits-of-venus",
+  "file": "patch-transits-of-venus-2e.json",
+  "where": "add_threads_out:0",
+  "severity": "style",
+  "problem": "Duplicates the chapter's existing v3:endeavour thread; Moorea claim unchecked",
+  "fix": {
+   "delete": true
+  }
+ }
+]
