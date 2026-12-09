@@ -1,0 +1,14 @@
+[
+ {
+  "chapter": "merer",
+  "where": "vantage_key",
+  "severity": "style",
+  "problem": "Second edition adds modern finders (Vyse, Lehner) at vantage 4",
+  "fix": {
+   "text_replace": {
+    "old": "operations far away in the Delta.",
+    "new": "operations far away in the Delta; 4 = modern finders and excavators who read the record thousands of years later (Vyse, Lehner)."
+   }
+  }
+ }
+]
