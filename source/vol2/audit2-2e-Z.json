@@ -1,0 +1,12 @@
+[
+ {
+  "patch": "babylon-331",
+  "file": "patch-babylon-331-2e.json",
+  "where": "add_images:0",
+  "severity": "error",
+  "problem": "Khalili collection photo is under the collection's copyright, not PD",
+  "fix": {
+   "delete": true
+  }
+ }
+]
