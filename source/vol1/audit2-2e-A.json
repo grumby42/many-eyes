@@ -306,12 +306,9 @@
   "file": "patch-french-rev-2e.json",
   "where": "add_entries:8",
   "severity": "doubt",
-  "problem": "Wikipedia (the only source seen) places 'Finally we have prevailed' after the execution, not when the sentence was voted; it also cites Lejeune 1996 while the eye says 1995.",
+  "problem": "Wikipedia (the only source seen) places 'Finally we have prevailed' after the execution, not when the sentence was voted; it also cites Lejeune 1996 while the eye says 1995. — Lucile removed with her other entries (sources only via Wikipedia).",
   "fix": {
-   "text_replace": {
-    "old": "When the death sentence is carried, she writes that their side has finally won.",
-    "new": "After the king is condemned and executed, she writes that their side has finally won."
-   }
+   "delete": true
   },
   "confidence": "approx"
  },

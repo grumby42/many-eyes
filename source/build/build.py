@@ -70,7 +70,9 @@ for cid_, plist in PATCHES.items():
                             if isinstance(val, str) and tr["old"] in val: o[fld] = val.replace(tr["old"], tr["new"]); hit = True
                         if not hit: raise ValueError("text_replace old not found")
                     o.update({k: v for k, v in f.items() if k not in ("delete", "text_replace")})
-                if kind == "add_eyes" and not key.isdigit():
+                if kind == "add_eyes" and not key.isdigit() and f.get("delete"):
+                    pj["add_eyes"] = [e for e in pj.get("add_eyes", []) if e.get("id") != key]
+                elif kind == "add_eyes" and not key.isdigit():
                     for e in pj.get("add_eyes", []):
                         if e.get("id") == key: _tr0(e, f)
                 else:
@@ -235,7 +237,7 @@ elif VOL == "2":
 else:
     META = {"html_title": "Many Eyes — Diaries Across History", "kicker": "A synoptic reader", "volume": "",
         "sub": "The same days of history, written down by the people who lived them — across courts, armies, cities and continents",
-        "preface": "Every chapter takes one stretch of history and lays the private records of the people inside it on a single timeline: court ladies and the regent they served; a mercenary and the burgher whose city he burned; a bookseller, a king and an American diplomat on the same July days in Paris; a missionary, her Chinese colleague, a German Nazi Party member and a Japanese general inside the same captured city. Where two or more of them wrote about the same day, the timeline places their entries side by side and marks the row in gold.",
+        "preface": "Every chapter takes one stretch of history and lays the private records of the people inside it on a single timeline: court ladies and the regent they served; a mercenary and the burgher whose city he burned; a bookseller, a king and an American diplomat on the same July days in Paris; a missionary, her Chinese colleague, a German Nazi Party member and a Japanese general inside the same captured city. Where two or more of them wrote about the same day, the timeline places their entries side by side and marks the row in gold. This second edition adds people the first edition left outside: the Saint-Domingue insurgent leaders writing to the French commissioners, a Black corporal of the 54th Massachusetts writing to Lincoln about pay, censored letters of Indian soldiers in France, the American consul at Harput and the ambassador at Constantinople in 1915, a Polish country doctor and a Kyiv diarist in 1941–42, a hussar officer on the Riga front, a prioress in Bavaria, the Japanese ministers and admirals of August 1945, and the Korean annals and returned captives of the 1019 raids on Japan. Several chapters gain new shared days: Thermidor 1794, the week of the New York draft riots and Fort Wagner, Easter 1916, the July Days of 1917, and 9 August 1945.",
         "outline_title": "Volume II — contents"}
 
 _VOICE = [

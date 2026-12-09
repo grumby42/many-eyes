@@ -6,7 +6,7 @@ Each volume is one self-contained offline HTML file. Read online via GitHub Page
 
 | Vol | Title | Chapters | Eyes | Entries | Build |
 |---|---|---|---|---|---|
-| I | [Diaries Across History](many-eyes.html) | 12 | 195 | 674 | `EYES-20261114-2157Z` |
+| I | [Diaries Across History](many-eyes.html) | 12 | 237 | 817 | `EYES-20261209-0316Z` |
 | II | [Diaries Across History, continued](many-eyes-volume-2.html) | 21 | 251 | 831 | `EYES2-20261114-2158Z` |
 | III | [Edges of the Map](many-eyes-volume-3.html) | 12 | 136 | 571 | `EYES3-20261114-2158Z` |
 | IV | [The Notebook](many-eyes-volume-4.html) | 7 | 86 | 325 | `EYES4-20261114-2158Z` |
@@ -27,6 +27,6 @@ Each volume is one self-contained offline HTML file. Read online via GitHub Page
 
 **Sourcing rules.** All sources are real. Entries are digests; quotations are short and limited to English texts published before 1929, world-famous phrases and official US records. Memoirs written later, forgeries and legends are flagged. Contested questions are given as positions with evidence. Each volume was checked by independent fact-check passes before publication.
 
-Compiled by Ted Gransbury with Claude. Generated 2026-12-06T03:13:52Z.
+Compiled by Ted Gransbury with Claude. Generated 2026-12-09T03:16:52Z.
 
 **Licence.** Book text: CC BY 4.0 (see `LICENSE-CONTENT.md`). Build scripts: MIT (see `LICENSE`). Quotations and images are public domain or short quotations for commentary, and keep their own status.
