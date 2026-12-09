@@ -1,0 +1,273 @@
+[
+ {
+  "patch": "ww2-europe",
+  "file": "patch-ww2-europe-2e.json",
+  "where": "add_entries:5",
+  "severity": "error",
+  "problem": "Khoroshunova 28 Sep 1941: full entry now read (gordonua.com …-99448, headline 'Немцы в зону … никого не пускали. И никто не знает, тушили они или жгли'). She does NOT attribute the Khreshchatyk explosions to Soviet mines; she records competing rumours (Jews with a booby-trapped radio, which she calls an obvious provocation; Germans burning the city; partisans; mines) and finds unsigned German notices ordering Kyiv's Jews to report near the Lukianivka cemetery on 29 Sept. The digest's flat statement that Soviet mines caused the blasts is the compiler's, not the diarist's, and not sourced in the patch.",
+  "fix": {
+   "digest": "Nine days into the occupation, the centre of Kyiv was still burning after the explosions that began on 24 September on the main street, Khreshchatyk. Khoroshunova noted that the Germans let no one into the fire zone, and that no one could tell whether they were putting the fires out or spreading them. She set down the competing rumours: that the city had been mined, that the Germans meant to burn it, that partisans were at work, and that Jews were to blame, which she called an obvious provocation. At the Artillery School she found unsigned German notices ordering the Jews of Kyiv to report near the Lukianivka cemetery on 29 September.",
+   "confidence": "verified",
+   "source_note": "Gordon serialisation, entry 28 September 1941 (gordonua.com/publications/kievlyanka-horoshunova-v-dnevnike-1941-goda--99448.html), full text read."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "ww2-europe",
+  "file": "patch-ww2-europe-2e.json",
+  "where": "add_entries:9",
+  "severity": "error",
+  "problem": "Klukowski 8 Aug 1942: Yizkor excerpt says Jews were ordered to the market HALL, not the market square; the ~1,000 deported to Zwierzyniec station were from Biłgoraj and nearby. The claim that officials said openly the final liquidation was near is not in the 8–12 Aug excerpts.",
+  "fix": {
+   "headline": "The first great roundup, from the market hall to the trains",
+   "digest": "The Jews of Szczebrzeszyn were ordered to the market hall; the search for those in hiding was violent, and shooting broke out as people were taken to the railway in the evening. About a thousand Jews from Biłgoraj and nearby were brought to the station at Zwierzyniec, and Klukowski believed they were sent to their deaths. In the following days he noted three Jewish women shot, a ban on selling to Jews, a state of emergency in which shooting was permitted for small offences, and Jewish medical and dental equipment sealed by an official."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "ww2-europe",
+  "file": "patch-ww2-europe-2e.json",
+  "where": "add_entries:10",
+  "severity": "error",
+  "problem": "Klukowski 21 Oct 1942: '900 led to the Jewish cemetery and shot' and 'some 2,000 thought to be hiding' are not supported as stated. The Yizkor excerpt has about 900 marched out and shot along the route and in the cemetery area; the 70 Voices excerpt gives Klukowski's own estimate of 400–500 dead. The forces named are gendarmes, SS and Polish 'blue' police (no separate 'German police'); the 2,000-in-hiding figure was not found.",
+  "fix": {
+   "digest": "From six in the morning gendarmes, SS men and Polish 'blue' police rounded up the remaining Jews of the town. Hundreds were shot in the streets, on the way out of town and at the Jewish cemetery; Klukowski's own estimate of the dead was 400 to 500, and Poles were forced to bury them. Over the next days he recorded the hunt for those in hiding, Jewish houses sealed and then broken into and looted, and townspeople who helped the searchers. On 22 October he wrote that the Polish population had not behaved correctly, a sentence he did not soften."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "ww2-europe",
+  "file": "patch-ww2-europe-2e.json",
+  "where": "add_entries:3",
+  "severity": "style",
+  "problem": "Halder quote checked verbatim against US Army CMH, Stalingrad to Berlin, ch. 1: educate the General Staff in \"fanatical faith in the Idea\" (n. 8: Halder Diary, vol. VII, 24 Sep 42). US-government record, so the quote may stand. Minor: CMH says Hitler judged Halder's nerves worn out and his own no longer fresh, not 'both their nerves were worn out'.",
+  "fix": {
+   "text_replace": {
+    "old": "Hitler told him that both their nerves were worn out and they should part",
+    "new": "Hitler told him that Halder's nerves were worn out, his own no longer fresh, and they should part"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "ww2-europe",
+  "file": "patch-ww2-europe-2e.json",
+  "where": "add_entries:12",
+  "severity": "doubt",
+  "problem": "Origo 17 Nov 1943: the entry (quoted on Wikipedia, pp. 123–24) lists fugitive Italian soldiers, airmen from Albania and four British POWs living in a cave fed by farmers. The statement that feeding and hiding them was a capital offence is the compiler's addition, not in the cited source.",
+  "fix": {
+   "text_replace": {
+    "old": "Feeding and hiding them was a capital offence under the German occupation and the new Fascist republic. The farmers did it anyway.",
+    "new": "Four of the British prisoners from the local camp had been living for weeks in a cave nearby, fed by the farmers."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "ww2-europe",
+  "file": "patch-ww2-europe-2e.json",
+  "where": "add_entries:14",
+  "severity": "style",
+  "problem": "Origo 22 June 1944: the date comes only from the LensCulture photo-project page (no diary citation); Wikipedia says only that the flight is described on pp. 228 ff. Already 'approx' - keep, but widen the display so it does not read as a confirmed diary date.",
+  "fix": {
+   "date_display": "about 22 June 1944",
+   "precision": "range"
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "ww2-europe",
+  "file": "patch-ww2-europe-2e.json",
+  "where": "add_convergences:0",
+  "severity": "style",
+  "problem": "Halder has no entry on 29 July 1941 (his entries are 3 Jul, 8 Jul, 11 Aug); the note explains this, so it is acceptable, but the label should signal a span.",
+  "fix": {
+   "label": "Summer 1941: July–August, the first weeks of the invasion of the USSR"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "japan-1945",
+  "file": "patch-japan-1945-2e.json",
+  "where": "add_entries:10",
+  "severity": "error",
+  "problem": "Ugaki 15 Aug: 'writes that he has never felt so ashamed' is not supported by the sources fetched (Diary Junction/Wikipedia: he noted no cease-fire order had arrived, blamed himself alone for his aviators' failure, and resolved to lead a last attack). Pacific Wrecks confirms the 7:24 p.m. final radio message.",
+  "fix": {
+   "text_replace": {
+    "old": "writes that he has never felt so ashamed, and resolves",
+    "new": "takes the blame for his airmen's failure on himself alone, and resolves"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "japan-1945",
+  "file": "patch-japan-1945-2e.json",
+  "where": "add_eyes:ugaki",
+  "severity": "error",
+  "problem": "Authenticity: the withheld entries are not 'later entries' but April 1943 to February 1944 (his son Hiromitsu refused permission; covers the period after he was shot down with Yamamoto); the lost volume covers the first three months of 1943 (Diary Junction review of Fading Victory). 'His family kept it after the war' is unsourced.",
+  "fix": {
+   "text_replace": {
+    "old": "One volume for early 1943 was lost, and his son withheld some later entries.",
+    "new": "The volume for January to March 1943 was lost after the war, and his son withheld the entries for April 1943 to February 1944."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "japan-1945",
+  "file": "patch-japan-1945-2e.json",
+  "where": "add_entries:9",
+  "severity": "error",
+  "problem": "Takagi 15 Aug (NDL transcription): rebels attacked the private residences of Kido and Imperial Household Minister Ishiwatari, who had both left in time; the diary as transcribed does not mention the prime minister's residence. Anami's suicide is timed about 05:00 (died about 07:00).",
+  "fix": {
+   "text_replace": {
+    "old": "Other groups attacked the prime minister's residence and burned private homes. War Minister Anami killed himself before dawn.",
+    "new": "Other groups attacked the homes of Kido and the Imperial Household Minister, both of whom had been warned and had left. War Minister Anami killed himself at about five in the morning."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "japan-1945",
+  "file": "patch-japan-1945-2e.json",
+  "where": "add_entries:8",
+  "severity": "doubt",
+  "problem": "Kido night of 14–15 Aug: the source_note misstates Takagi. Takagi records attacks on Kido's and Ishiwatari's HOMES (both had left), not on Kido in the palace; the vault and the palace search come from Kyūjō-incident narratives only. Keep approx but correct the note.",
+  "fix": {
+   "source_note": "Takagi's diary for 15 Aug (NDL transcription) records that rebels attacked the private residences of Kido and the Imperial Household Minister, both of whom had left in time; the search inside the palace and Kido's hiding in the Imperial Household Ministry vault are from narratives of the Kyūjō incident. Kido's own diary text for that night was not seen."
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "japan-1945",
+  "file": "patch-japan-1945-2e.json",
+  "where": "add_entries:4",
+  "severity": "doubt",
+  "problem": "Kido 9 Aug: Hasegawa (APJ 2007) says only that the Shigemitsu meeting 'eventually led to Kido's meeting with Hirohito'; 'Kido brings the Emperor round' is an interpretation beyond the cited text.",
+  "fix": {
+   "text_replace": {
+    "old": "That meeting leads to a further audience in which Kido brings the Emperor round to a plan for an imperial 'sacred decision' to break the deadlock.",
+    "new": "In Hasegawa's account that meeting led to a further audience with the Emperor, out of which came the plan for an imperial 'sacred decision' to break the deadlock."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "japan-1945",
+  "file": "patch-japan-1945-2e.json",
+  "where": "add_ties:2",
+  "severity": "style",
+  "problem": "The Imperial Household Ministry and the Diet building are about a kilometre apart, not 'a few hundred metres'.",
+  "fix": {
+   "text_replace": {
+    "old": "A few hundred metres apart",
+    "new": "About a kilometre apart"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "japan-1945",
+  "file": "patch-japan-1945-2e.json",
+  "where": "add_eyes:kido",
+  "severity": "style",
+  "problem": "Third source is the Takagi diary transcription, which is not a source for Kido; replace it with the National Security Archive briefing book (URL seen in search results).",
+  "fix": {
+   "sources": [
+    {
+     "title": "Tsuyoshi Hasegawa, 'The Atomic Bombs and the Soviet Invasion: What Drove Japan's Decision to Surrender?' (Asia-Pacific Journal, 2007)",
+     "url": "https://apjjf.org/?p=22204"
+    },
+    {
+     "title": "US Strategic Bombing Survey, Japan's Struggle to End the War (1 July 1946), Navy Department Library",
+     "url": "https://history.navy.mil/research/library/online-reading-room/title-list-alphabetically/j/japans-struggle-end-war-1946.html"
+    },
+    {
+     "title": "National Security Archive, 'The Atomic Bomb and the End of World War II' (Electronic Briefing Book 162)",
+     "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB162/index.htm"
+    }
+   ]
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "heian",
+  "file": "patch-heian-2e.json",
+  "where": "add_entries:8",
+  "severity": "error",
+  "problem": "Shōyūki 4.27 per Gendai Business: the council discussed the captives' unclear nationality and noted that the Dazaifu report omitted the killing of the Iki governor Tadamasa; nothing about ordering frontier guards and provisions.",
+  "fix": {
+   "headline": "Council on the prisoners and a gap in the report",
+   "digest": "The nobles deliberate on the Dazaifu report with so few present that a major counsellor has to be summoned. They decide to ask the Dazaifu where the captured raiders really came from, which is still unclear, and note that the report leaves out the killing of the Iki governor. The later questioning of prisoners points to Goryeo's troubled north-east coast, which feeds the court's wariness of Goryeo itself."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "heian",
+  "file": "patch-heian-2e.json",
+  "where": "add_entries:3",
+  "severity": "style",
+  "problem": "Gendai Business says Takaie's letter (書状) reached Sanesuke; it does not call it private.",
+  "fix": {
+   "text_replace": {
+    "old": "Sanesuke also receives a private letter from Takaie",
+    "new": "Sanesuke also receives a letter from Takaie"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "heian",
+  "file": "patch-heian-2e.json",
+  "where": "add_entries:11",
+  "severity": "error",
+  "problem": "Captives: 'captives were thrown into the sea' is not in the cited Wikipedia article (it mentions only the detailed reports of the two women and that rescued captives got white clothes and meals with silverware). Date unknown, so 'range' with a July date_iso overstates; widen to the year.",
+  "fix": {
+   "date_iso": "1019",
+   "precision": "year",
+   "digest": "Questioned after their return, Kura no Iwame and Tajihi no Akomi describe being carried off with many others and freed when Goryeo warships attacked the raiders' fleet. In Goryeo, they said, the rescued captives were given white clothes and fed from silver dishes. Their account told the court that Goryeo had rescued Japanese people, not taken part in the raid."
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "heian",
+  "file": "patch-heian-2e.json",
+  "where": "add_eyes:takaie",
+  "severity": "doubt",
+  "problem": "Bio: Takaie was not a prince; and 'he wrote to Sanesuke, not to Michinaga' goes beyond the source (Gendai Business says only that his letter reached Sanesuke).",
+  "fix": {
+   "text_replace": {
+    "old": "In 1019 the defeated faction's last prince was the man who beat off the only foreign attack of the age, and he wrote to Sanesuke, not to Michinaga.",
+    "new": "In 1019 this survivor of the defeated faction was the man who beat off the only foreign attack of the age, and his letter with the news went to Sanesuke."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "heian",
+  "file": "patch-heian-2e.json",
+  "where": "add_ties:0",
+  "severity": "doubt",
+  "problem": "Kind 'met' and the earlier eye-ailment consultation are unsourced in the patch; 'trusted the critic, not the victor' is a compiler verdict.",
+  "fix": {
+   "kind": "mentioned",
+   "note": "Takaie's letter with the news of the raid reached Sanesuke on the 17th day of the 4th month, Kannin 3 (1019), and Sanesuke recorded it in his diary."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "heian",
+  "file": "patch-heian-2e.json",
+  "where": "add_entries:0",
+  "severity": "style",
+  "problem": "Calendar check: astronomical new moon fell late on 7 May 1019 (Julian) at Kyoto time, so the month start is borderline; with 4.1 = 8 May (戊子), 4.10 = 17 May (丁酉) and 4.22 = 29 May (己酉), the second cock day, which is the Kamo festival's rule. The 3rd month began 8 April, so 3.21 = 28 April (Michinaga's tonsure, matches chapter) and 3.27 = 4 May, the commonly cited start of the Toi raid. All 2e heian conversions (4.9=16 May, 4.16=23 May, 4.17=24 May, 4.25=1 Jun, 4.27=3 Jun, 5.3=8 Jun) are consistent. No change to dates; the long repeated calendar sentence in every source_note could be shortened to 'Julian; see calendar note'.",
+  "fix": {
+   "text_replace": {
+    "old": "Julian date computed from astronomical new moons at Kyoto time, checked against the chapter's existing anchors; the 4th month of Kannin 3 is fixed to begin on 8 May 1019 because the Kamo festival (4.22) must fall on a cock (tori) day, and 29 May 1019 is kiyū/己酉.",
+    "new": "Julian date computed from astronomical new moons at Kyoto time; 4th month of Kannin 3 begins 8 May 1019, confirmed by the Kamo festival (4.22, second tori day) falling on 29 May 1019, kiyū/己酉."
+   }
+  },
+  "confidence": "verified"
+ }
+]

@@ -1,0 +1,395 @@
+[
+ {
+  "patch": "thirty-years",
+  "file": "patch-thirty-years-2e.json",
+  "where": "add_eyes:anhalt",
+  "severity": "error",
+  "problem": "The cited page deutsche-biographie.de/sfz8255.html is the ADB article (Siebigk, 1876), not NDB. ADB does not say when the diary begins and does not say it drew on the diaries; it cites a printed 'Tagebuch Christian des Jüngern' (Leipzig 1858), so 'never been printed' is wrong.",
+  "fix": {
+   "authenticity": "The diary runs from 1621 to 1656 in 23 manuscript volumes (about 17,400 pages), almost all in his own hand, in the Landesarchiv Sachsen-Anhalt at Dessau (Z 18, A 9b Nr. 14). Only a small part has been printed: his 19th-century biographer cites a 'Tagebuch Christian des Jüngern' published at Leipzig in 1858. A digital edition by the Herzog August Bibliothek Wolfenbüttel has been in progress since 2013, starting with January 1635 to August 1637. The diary BEGINS AFTER the battle, so his day at the White Mountain is told here from his biography in the Allgemeine Deutsche Biographie (1876), not from a diary entry, and the other entries below also follow that biography. As a Protestant prince he probably kept Old Style dates, so day-dates other than the battle are marked approximate.",
+   "sources": [
+    {
+     "title": "Allgemeine Deutsche Biographie, vol. 4 (1876): Christian II., Fürst von Anhalt-Bernburg (Deutsche Biographie)",
+     "url": "https://www.deutsche-biographie.de/sfz8255.html"
+    },
+    {
+     "title": "HAB Wolfenbüttel: Digital edition of the diaries of Christian II of Anhalt-Bernburg (project description)",
+     "url": "https://www.hab.de/en/wp-json/wp/v2/posts/17000"
+    },
+    {
+     "title": "idw press release (25 March 2015): first part of the diary edition online",
+     "url": "https://idw-online.de/en/news628178"
+    },
+    {
+     "title": "Landesarchiv Sachsen-Anhalt: Tagebücher Fürst Christians II. von Bernburg, 1621–1656",
+     "url": "https://recherche.lha.sachsen-anhalt.de/query/detail.aspx?ID=382844"
+    },
+    {
+     "title": "Christian II, Prince of Anhalt-Bernburg — Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Christian_II,_Prince_of_Anhalt-Bernburg"
+    }
+   ]
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "thirty-years",
+  "file": "patch-thirty-years-2e.json",
+  "where": "add_entries:0",
+  "severity": "style",
+  "problem": "Source is ADB (1876), not NDB. Content (two regiments, early wound, second wound, capture by Verdugo who did not at first recognise him) confirmed in ADB.",
+  "fix": {
+   "text_replace": {
+    "old": "from NDB (Christian II., Fürst von Anhalt-Bernburg)",
+    "new": "from ADB (Allgemeine Deutsche Biographie, vol. 4, 1876), 'Christian II., Fürst von Anhalt-Bernburg'"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "thirty-years",
+  "file": "patch-thirty-years-2e.json",
+  "where": "add_entries:1",
+  "severity": "style",
+  "problem": "Source is ADB, not NDB. Winter at Iglau, move to Vienna May 1621, half a year at Wiener Neustadt and 35,000 gulden confirmed in ADB.",
+  "fix": {
+   "text_replace": {
+    "old": "NDB biography.",
+    "new": "ADB (Allgemeine Deutsche Biographie, vol. 4, 1876) biography."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "thirty-years",
+  "file": "patch-thirty-years-2e.json",
+  "where": "add_entries:2",
+  "severity": "style",
+  "problem": "Source is ADB, not NDB. Arrival in Vienna 25 Nov 1621 and audience 12 Dec confirmed in ADB.",
+  "fix": {
+   "text_replace": {
+    "old": "NDB biography (arrival",
+    "new": "ADB (Allgemeine Deutsche Biographie, vol. 4, 1876) biography (arrival"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "thirty-years",
+  "file": "patch-thirty-years-2e.json",
+  "where": "add_entries:3",
+  "severity": "style",
+  "problem": "Source is ADB, not NDB. ADB confirms Saxon general Wilsdorf drove the Swedes out on 11 March (1636).",
+  "fix": {
+   "text_replace": {
+    "old": "NDB biography gives the date.",
+    "new": "ADB (Allgemeine Deutsche Biographie, vol. 4, 1876) gives the date (the Saxon general Wilsdorf drove the Swedes out on 11 March)."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "thirty-years",
+  "file": "patch-thirty-years-2e.json",
+  "where": "add_eyes:skala",
+  "severity": "style",
+  "problem": "Source 'wiki.1209k.com' is an unofficial mirror of Wikisource, not a real Wikisource page; drop it.",
+  "fix": {
+   "sources": [
+    {
+     "title": "Studia Theologica 6 (2004), 'Bělohorské události: příčiny a důsledky v dílech pobělohorských exulantů' (PDF)",
+     "url": "https://studiatheologica.eu/pdfs/sth/2004/03/06.pdf"
+    },
+    {
+     "title": "Pavla Skály ze Zhoře Historie česká od r. 1602 do r. 1623 (library record)",
+     "url": "https://kat.martin-opitz-bibliothek.de/vufind/Record/0481640"
+    }
+   ]
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "thirty-years",
+  "file": "patch-thirty-years-2e.json",
+  "where": "add_entries:9",
+  "severity": "doubt",
+  "problem": "The Vienna thesis (p. 56, Fina p. 123) says only that Staiger stayed in Ingolstadt with five other sisters; 'the five youngest' and leaving the older ones behind are not confirmed there. The December 1633 encounter with Swedish troops is confirmed (Fina p. 111).",
+  "fix": {
+   "text_replace": {
+    "old": "Staiger takes the five youngest nuns to the fortress town of Ingolstadt and leaves the older ones behind.",
+    "new": "Staiger takes refuge in the fortress town of Ingolstadt with five of her sisters."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "thirty-years",
+  "file": "patch-thirty-years-2e.json",
+  "where": "add_images:0",
+  "severity": "error",
+  "problem": "GHDI credits the print to Caspar Luyken and dates it c. 1634, which is impossible (Luyken b. 1672), and the GHDI/bpk image is rights-managed. The same subject is held by the Rijksmuseum (RP-P-1896-A-19368-1948): attributed to Caspar Luyken, published by Johann David Zunner, Frankfurt, dated 1701, public domain (PDM 1.0). Replace with that record and an honest date.",
+  "fix": {
+   "url": "https://www.rijksmuseum.nl/en/collection/object/RP-P-1896-A-19368-1948--f4a939d8c4712f27151793197d3775b8",
+   "title": "Wallenstein murdered by his own soldiers, 1634",
+   "caption": "The killing of the imperial generalissimo Albrecht von Wallenstein at Eger (Cheb) on 25 February 1634 by officers of his own army, carried out with the emperor's sanction. This is not an eyewitness picture: it is an etching made about 67 years later for a history book published at Frankfurt.",
+   "date": "1701",
+   "credit": "Attributed to Caspar Luyken; published by Johann David Zunner, Frankfurt am Main. Rijksmuseum, Amsterdam (public domain)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "thirty-years",
+  "file": "patch-thirty-years-2e.json",
+  "where": "add_convergences:1",
+  "severity": "style",
+  "problem": "Pappenheim has no entry anywhere near Lützen (his only entry is May 1631); a convergence should list eyes who wrote about the moment. Keep him in the note only.",
+  "fix": {
+   "eyes": [
+    "staiger",
+    "oxenstierna"
+   ]
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "london-1666",
+  "file": "patch-london-1666-2e.json",
+  "where": "add_convergences:1",
+  "severity": "doubt",
+  "problem": "The Gazette has no entry on 5 September O.S. (its entries are 2 and 10 Sept); listing it as an eye for the day the fire was checked overstates it.",
+  "fix": {
+   "eyes": [
+    "pepys",
+    "evelyn",
+    "hobart"
+   ],
+   "note": "Pepys sees the saddest sight of desolation from Barking church tower. Evelyn holds the line at Fetter Lane on the King's orders. One street west, in Chancery Lane, Lady Hobart writes that her goods are in the fields and her house is still standing. Five days later the Gazette's printed account would say the wind slackened on the Tuesday night and give the credit to the Duke of York and the gunpowder."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "london-1666",
+  "file": "patch-london-1666-2e.json",
+  "where": "add_entries:6",
+  "severity": "style",
+  "problem": "TNA (ZJ 1/1, f. 84v) gives the dateline as 'London, Sept. 2.', not Whitehall; quote 'a sudden and lamentable fire brake out in this City' confirmed verbatim in TNA's original-spelling transcript.",
+  "fix": {
+   "place": "London (notice datelined 'London, Sept. 2.')"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "london-1666",
+  "file": "patch-london-1666-2e.json",
+  "where": "add_entries:2",
+  "severity": "style",
+  "problem": "Pepys calls Hewer and Edwards 'both my servants', not clerks. Quote and the other details confirmed on pepysdiary.com.",
+  "fix": {
+   "text_replace": {
+    "old": "both his clerks' fathers dead of plague that week",
+    "new": "the fathers of both his servants, Will Hewer and Tom Edwards, dead of plague that week"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "london-1666",
+  "file": "patch-london-1666-2e.json",
+  "where": "add_eyes:hobart",
+  "severity": "style",
+  "problem": "In the 1899 text the words '6 September the 3. ten aclock' stand at the close of the letter (p. 138), not as its heading; the editor's '[she is writing on Monday]' (p. 137) fixes the day. Quotes 'I am sory to be the mesinger' and 'we are all undon' confirmed (pp. 137-138).",
+  "fix": {
+   "text_replace": {
+    "old": "Her first Fire letter is headed",
+    "new": "Her first Fire letter is dated at its close"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "french-rev",
+  "file": "patch-french-rev-2e.json",
+  "where": "add_entries:10",
+  "severity": "doubt",
+  "problem": "The letter as printed is dated 'Prison of the Luxemborg 30 Thermidor'; 30 Thermidor Year II = Sunday 17 August 1794 (computed). The 18 August date is the modern editors'. The letter's own date should lead; keep 18 Aug as the editors' reading. Quote 'I have escaped with life from more dangers than one.' confirmed verbatim; the 169 prisoners ('executed all but eight') and 'seven months' confirmed.",
+  "fix": {
+   "date_iso": "1794-08-17",
+   "date_display": "30 Thermidor Year II (Sunday 17 August 1794); dated 18 August 1794 by its modern editors",
+   "precision": "range",
+   "source_note": "Paine to Monroe, 'Prison of the Luxemborg 30 Thermidor' (Thomas Paine NHA transcription, thomaspaine.org ?p=5691, which dates it 18 Aug. 1794). 30 Thermidor II converts to 17 Aug. 1794; the editors' 18 Aug. may be a misconversion or a date of sending."
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "french-rev",
+  "file": "patch-french-rev-2e.json",
+  "where": "add_ties:3",
+  "severity": "doubt",
+  "problem": "The letter says only that Paine 'then applied to G. Morris, to reclaim me as an official part of his duty'; it does not grant that Morris raised his case.",
+  "fix": {
+   "note": "Paine's prison letter says he applied to Gouverneur Morris to reclaim him as an American, and then heard nothing from any American for seven months. Morris was still the US minister in Paris until Monroe arrived in August 1794."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "french-rev",
+  "file": "patch-french-rev-2e.json",
+  "where": "add_convergences:2",
+  "severity": "doubt",
+  "problem": "Monroe's letter to Jefferson of 7 Sept 1794 says only that he had been in Paris 'rather more than a month'; '3 August' is not supported (the quoted phrase 'demonstrations of joy rarely seen' is confirmed).",
+  "fix": {
+   "text_replace": {
+    "old": "reached Paris on 3 August",
+    "new": "reached Paris in early August"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "french-rev",
+  "file": "patch-french-rev-2e.json",
+  "where": "add_convergences:0",
+  "severity": "error",
+  "problem": "Marie-Thérèse was born 19 December 1778, so in June 1791 she was twelve, not thirteen. (Fersen's pencilled times and Bondy at half past one confirmed in Wormeley 1902.)",
+  "fix": {
+   "text_replace": {
+    "old": "a thirteen-year-old girl",
+    "new": "a twelve-year-old girl"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "french-rev",
+  "file": "patch-french-rev-2e.json",
+  "where": "add_eyes:landes-deputy",
+  "severity": "style",
+  "problem": "RRCHNM does not call the writer a deputy; that is inferred from the letter ('when we went to the Convention'). Other digest points (Luxembourg not opened, 'destiny decided otherwise', unease that one man's death counts as a great event) confirmed.",
+  "fix": {
+   "text_replace": {
+    "old": "The page does not name the writer.",
+    "new": "The page does not name the writer or call him a deputy; that he sat in the Convention is inferred from his 'when we went to the Convention'."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "french-rev",
+  "file": "patch-french-rev-2e.json",
+  "where": "add_eyes:jf-biassou",
+  "severity": "style",
+  "problem": "Popkin's abstract says a previously overlooked archival source 'strengthens the case for the Letter's authenticity' and clarifies when it was written; it does not settle it. Avoid presenting it as a verdict.",
+  "fix": {
+   "text_replace": {
+    "old": "argues from a newly found source that it is authentic",
+    "new": "argues that a previously overlooked archival source strengthens the case for its authenticity"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "french-rev",
+  "file": "patch-french-rev-2e.json",
+  "where": "add_entries:6",
+  "severity": "style",
+  "problem": "Same as eye note: Popkin argues new evidence strengthens the case, not that the letter is proven authentic.",
+  "fix": {
+   "text_replace": {
+    "old": "a 2022 study argues that the letter is authentic",
+    "new": "a 2022 study argues that newly found evidence strengthens the case for its authenticity"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "french-rev",
+  "file": "patch-french-rev-2e.json",
+  "where": "add_entries:8",
+  "severity": "doubt",
+  "problem": "Wikipedia (the only source seen) places 'Finally we have prevailed' after the execution, not when the sentence was voted; it also cites Lejeune 1996 while the eye says 1995.",
+  "fix": {
+   "text_replace": {
+    "old": "When the death sentence is carried, she writes that their side has finally won.",
+    "new": "After the king is condemned and executed, she writes that their side has finally won."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "french-rev",
+  "file": "patch-french-rev-2e.json",
+  "where": "add_eyes:lucile",
+  "severity": "doubt",
+  "problem": "Fifth new eye (cap 4). Fersen, Paine, Jean-François/Biassou and the Landes deputy are each checked against a primary text or a printed translation; Lucile rests only on Wikipedia's summary of the Lejeune edition, and no journal text was opened. If the cap is enforced, she is the one to drop (with add_entries 7 and 8 and add_ties 2). If kept, her content as summarised matches Wikipedia (journal survives for 1788, 1789, June 1792 to Feb 1793; 10 August with Gabrielle Danton and Louise de Kéralio at Danton's apartment; executed 13 April 1794).",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "french-rev",
+  "file": "patch-french-rev-2e.json",
+  "where": "add_entries:7",
+  "severity": "doubt",
+  "problem": "Depends on add_eyes:lucile; delete together if that eye is dropped.",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "french-rev",
+  "file": "patch-french-rev-2e.json",
+  "where": "add_ties:2",
+  "severity": "doubt",
+  "problem": "Depends on add_eyes:lucile; delete together if that eye is dropped.",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "russia-1812",
+  "file": "patch-russia-1812-2e.json",
+  "where": "add_entries:7",
+  "severity": "style",
+  "problem": "Russian Life gives Pushin's entry 'Wednesday, 6 November': Kutuzov 'arrived at our camp with a huge number of enemy flags'; it does not say he rode along the line. 152 guns, uncounted prisoners, tears and 'Hurrah' confirmed. Weekday and conversion (6 Nov O.S. = Wed 18 Nov N.S.) correct.",
+  "fix": {
+   "headline": "Kutuzov brings captured flags to the Guards and they cheer",
+   "text_replace": {
+    "old": "Kutuzov came along the line with a crowd of captured French standards",
+    "new": "Kutuzov arrived at their camp with a great many captured French standards"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "russia-1812",
+  "file": "patch-russia-1812-2e.json",
+  "where": "add_ties:1",
+  "severity": "style",
+  "problem": "Source says Kutuzov came to the Guards' camp, not that he rode along the line.",
+  "fix": {
+   "text_replace": {
+    "old": "Kutuzov riding along the Guards with captured standards",
+    "new": "Kutuzov coming to the Guards' camp with captured standards"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "russia-1812",
+  "file": "patch-russia-1812-2e.json",
+  "where": "add_convergences:2",
+  "severity": "style",
+  "problem": "Kutuzov has no entry near 18 Nov 1812; he appears only inside Pushin's entry.",
+  "fix": {
+   "eyes": [
+    "pushin",
+    "wilson",
+    "roeder"
+   ]
+  },
+  "confidence": "verified"
+ }
+]
