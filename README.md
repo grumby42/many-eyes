@@ -11,7 +11,7 @@ Each volume is one self-contained offline HTML file. Read online via GitHub Page
 | III | [Edges of the Map](many-eyes-volume-3.html) | 12 | 178 | 743 | `EYES3-20261209-0434Z` |
 | IV | [The Notebook](many-eyes-volume-4.html) | 7 | 111 | 415 | `EYES4-20261209-0451Z` |
 | V | [The Studio](many-eyes-volume-5.html) | 14 | 216 | 746 | `EYES5-20261114-2254Z` |
-| VI | [The Room](many-eyes-volume-6.html) | 8 | 105 | 399 | `EYES6-20261114-2158Z` |
+| VI | [The Room](many-eyes-volume-6.html) | 8 | 134 | 503 | `EYES6-20261209-0512Z` |
 | VII | [Getting There](many-eyes-volume-7.html) | 11 | 153 | 512 | `EYES7-20261114-2158Z` |
 | VIII | [The Same Sky](many-eyes-volume-8.html) | 8 | 113 | 330 | `EYES8-20261114-2158Z` |
 | IX | [The Ward](many-eyes-volume-9.html) | 10 | 133 | 454 | `EYES9-20261115-1730Z` |
@@ -27,6 +27,6 @@ Each volume is one self-contained offline HTML file. Read online via GitHub Page
 
 **Sourcing rules.** All sources are real. Entries are digests; quotations are short and limited to English texts published before 1929, world-famous phrases and official US records. Memoirs written later, forgeries and legends are flagged. Contested questions are given as positions with evidence. Each volume was checked by independent fact-check passes before publication.
 
-Compiled by Ted Gransbury with Claude. Generated 2026-12-09T04:51:24Z.
+Compiled by Ted Gransbury with Claude. Generated 2026-12-09T05:12:52Z.
 
 **Licence.** Book text: CC BY 4.0 (see `LICENSE-CONTENT.md`). Build scripts: MIT (see `LICENSE`). Quotations and images are public domain or short quotations for commentary, and keep their own status.
