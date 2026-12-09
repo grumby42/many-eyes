@@ -1,0 +1,269 @@
+[
+ {
+  "patch": "livingstone-1871",
+  "file": "patch-livingstone-1871-2e.json",
+  "where": "add_entries:13",
+  "severity": "doubt",
+  "problem": "Stanley quote 'the butcher of women and fusillader of children' could not be confirmed verbatim: Gutenberg #76825 was not reachable as text, and searches for the phrase return nothing. The rest of the entry is left as it is.",
+  "fix": {
+   "quote": ""
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "livingstone-1871",
+  "file": "patch-livingstone-1871-2e.json",
+  "where": "add_entries:8",
+  "severity": "doubt",
+  "problem": "Wainwright extract (One More Voice liv_000075): at Mpwapwa on 20 Jan the party meets the European, and men are sent to Zanzibar with letters 'the next day' (21 Jan). Famine is noted on 22 Jan at Toohugwe, after Mpwapwa, so it is not on the Ugogo road before it. The hail is in Ugogo (Kanyenye). 'Mr Moffie' in the diary is taken to be Murphy, which is a reasonable reading.",
+  "fix": {
+   "date_display": "20–21 January 1874",
+   "precision": "range",
+   "digest": "After paying tribute across Ugogo, where hail as big as hens' eggs fell on them, the party reaches Mpwapwa, where a European resident welcomes Lieutenant Murphy (Wainwright's 'Mr Moffie'), who is travelling with them. The next day men are sent on to Zanzibar with letters for the consul, the first word from the carriers themselves that the body is coming."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "livingstone-1871",
+  "file": "patch-livingstone-1871-2e.json",
+  "where": "add_entries:9",
+  "severity": "style",
+  "problem": "Wainwright's 1 Feb entry: some men cross, the new bridge breaks again, and the rest stay the night and cross the next morning. That makes 1–2 February, not 1–3.",
+  "fix": {
+   "date_display": "1–2 February 1874",
+   "digest": "At the Uzigua border the Mkata is in flood and its bridge has been swept away. The men build a new one; it breaks again with only some across, and the rest spend the night on the bank and cross the next morning. Within a fortnight they will be at Bagamoyo."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "livingstone-1871",
+  "file": "patch-livingstone-1871-2e.json",
+  "where": "add_entries:2",
+  "severity": "style",
+  "problem": "The quote 'you may consider the Treaty signed' is verbatim from Kirk to Granville, 5 June 1873 (pdavis.nl/Zanzibar_2.htm). It is Barghash's reply as Kirk rendered it in English, and the source note should say so.",
+  "fix": {
+   "text_replace": {
+    "old": "The objection is Kirk's paraphrase, not Barghash's words.",
+    "new": "The objection is Kirk's paraphrase; the quoted reply is Barghash's as rendered in Kirk's English despatch."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "livingstone-1871",
+  "file": "patch-livingstone-1871-2e.json",
+  "where": "add_eyes:barghash",
+  "severity": "doubt",
+  "problem": "The bio states what the closing of the market meant 'seen from the palace', but no source gives Barghash's own view beyond Kirk's report of his protest. That is the compiler's verdict. Also, 5 June is about a month after the death (1 or 4 May), not four weeks.",
+  "fix": {
+   "bio": "Barghash had to choose between British naval power and the revenues and loyalties of the Zanzibari trading world that Dugumbe and Tippu Tip belonged to. He refused Frere's treaty in early 1873, then signed under Kirk's threat of a blockade about a month after Livingstone's death. In Kirk's report he protested that a treaty should not be made by force; in Britain the treaty was welcomed by the campaign that Livingstone's Nyangwe letter had helped to build."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "corps-of-discovery",
+  "file": "patch-corps-of-discovery-2e.json",
+  "where": "add_entries:1",
+  "severity": "error",
+  "problem": "UNL 9 Oct 1804: Whitehouse calls it 'a Stormy day' and says the party 'delayed here all day in order to counsel'. It is Ordway, not Whitehouse, who says cold and wind kept the Arikara from assembling. Whitehouse names neither Frenchman. The editors identify the trader as Tabeau and the interpreter as 'Joseph Gravelines or perhaps Joseph Garreau'.",
+  "fix": {
+   "headline": "Whitehouse: a stormy day, and two friendly Frenchmen",
+   "digest": "Whitehouse calls it a stormy day, with the party held there all day waiting to hold a council (Ordway says the cold and wind kept the Arikara from assembling). He notes two Frenchmen who live with the Arikara, appear very friendly, and come to camp and stay the night; the editors identify them as the trader Tabeau and an interpreter, probably Joseph Gravelines. For the private, the day is about weather and the strangers who will translate."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "corps-of-discovery",
+  "file": "patch-corps-of-discovery-2e.json",
+  "where": "add_entries:2",
+  "severity": "error",
+  "problem": "The quote is not verbatim. The UNL text of Clark's 9 Oct entry reads 'much asstonished at my black Servent' (lower-case b). The words 'the Indians' before it were not confirmed.",
+  "fix": {
+   "quote": "much asstonished at my black Servent"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "corps-of-discovery",
+  "file": "patch-corps-of-discovery-2e.json",
+  "where": "add_entries:3",
+  "severity": "error",
+  "problem": "Two problems with Ronda (UNL lc.sup.ronda.01.03). (1) It was Gravelines who met Lewis on the sandbar and interpreted Lewis's speech; Tabeau and Gravelines together sent the invitations. Nothing makes Tabeau 'the first man to meet the boats'. (2) Tabeau's description of York (pp. 200–1) is 'a large fine man, black as a bear', not 'handsome'. The Arikara talk of the sextant, magnet (and phosphorus) is about the captains' spirit powers.",
+  "fix": {
+   "digest": "Tabeau, who with Joseph Gravelines spoke Arikara and Lakota, helps arrange the council; Gravelines interprets. In his narrative he notes that the captains' presents contained no liquor and that the Arikara did not want any. He describes York as a large, fine man, black as a bear, who played up to the wonder he caused, and he writes that the sextant, the magnet and York were what the Arikara talked of as signs of the captains' powers."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "corps-of-discovery",
+  "file": "patch-corps-of-discovery-2e.json",
+  "where": "add_entries:5",
+  "severity": "doubt",
+  "problem": "lewis-clark.org 12 Oct 1804: the ten bushels of corn are in Clark's entry ('he gave us 10 bushels of Corn'), not Ordway's. Ordway's 1 o'clock departure with fiddle and horns, and the two young women, are confirmed.",
+  "fix": {
+   "text_replace": {
+    "old": "After a last council, at which the third chief gives ten bushels of corn, the boats push off",
+    "new": "After a last council, at which (Clark records) the third chief gives ten bushels of corn, the boats push off"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "corps-of-discovery",
+  "file": "patch-corps-of-discovery-2e.json",
+  "where": "add_ties:0",
+  "severity": "doubt",
+  "problem": "Gravelines, not Tabeau, met Lewis on 8 Oct. The UNL notes place Tabeau with the captains on 9 Oct, and he helped arrange the council rather than interpret it.",
+  "fix": {
+   "text_replace": {
+    "old": "Tabeau met the boats on 8–9 Oct 1804, helped at the Arikara council",
+    "new": "Tabeau met the captains on 9 Oct 1804, helped arrange the Arikara council"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "corps-of-discovery",
+  "file": "patch-corps-of-discovery-2e.json",
+  "where": "add_entries:7",
+  "severity": "style",
+  "problem": "lewis-clark.org dates McKenzie's arrival with Larocque at the Knife River villages to 27 Nov 1804. A date_iso of 26 Nov puts his report before he was there. 28 Nov lines up with the existing 28 Nov convergence.",
+  "fix": {
+   "date_iso": "1804-11-28"
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "endeavour",
+  "file": "patch-endeavour-2e.json",
+  "where": "add_convergences:1",
+  "severity": "doubt",
+  "problem": "CCS 'Civil Time, Ship's Time' gives the death at 4 p.m. on 15 April 1771 (civil), which is ship's date 16 April. Pickersgill's appointment is dated 16 April, apparently by the ship's reckoning, with no separate day given. So 'the next day' is not supported; it may be the same ship's day.",
+  "fix": {
+   "text_replace": {
+    "old": "Cook logs Molyneux's death in one line; the next day Pickersgill, two days short of his twenty-second birthday, becomes master.",
+    "new": "Cook logs Molyneux's death in one line, and Pickersgill, two days short of his twenty-second birthday, is made master in his place (16 April by the ship's reckoning)."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "endeavour",
+  "file": "patch-endeavour-2e.json",
+  "where": "add_entries:12",
+  "severity": "doubt",
+  "problem": "The claim about Wharton's edition was not confirmed. The CCS page quotes Cook's own explanation: Molineux had given himself up to 'extravecancy and intemperance', which brought on the disorders that killed him. The quote, the 4 p.m. time and 15 April (civil) are confirmed.",
+  "fix": {
+   "text_replace": {
+    "old": "He was not one of the Batavia dysentery victims; Wharton's edition says he died after the Cape and not of dysentery.",
+    "new": "He was not one of the Batavia dysentery victims; Cook put his death down to intemperance."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "treasure-fleets",
+  "file": "patch-treasure-fleets-2e.json",
+  "where": "add_further:2",
+  "severity": "style",
+  "problem": "The URL www.wikipedia.org/wiki/A_Complete_History_of_the_Great_Viet is not a canonical article URL; the root portal domain may not resolve it. Use the English Wikipedia article title instead. The new URL was not fetched.",
+  "fix": {
+   "url": "https://en.wikipedia.org/wiki/Đại_Việt_sử_ký_toàn_thư"
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "fram",
+  "file": "patch-fram-2e.json",
+  "where": "add_entries:12",
+  "severity": "error",
+  "problem": "In Gutenberg #63603, 'the season is now too far advanced to attempt such a voyage' is under 'Friday, August 14th (19th day of inflation), 7 a.m.', not 17 August. The 17 Aug entry (valves opened 'after twenty-one days of waiting') is confirmed.",
+  "fix": {
+   "quote": "",
+   "source_note": "Andrée and his Balloon (1898): entry for Monday 17 Aug 1896 (valves opened after twenty-one days of waiting); the judgement that the season was too far advanced is in the entry for Friday 14 Aug (Gutenberg #63603)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "fram",
+  "file": "patch-fram-2e.json",
+  "where": "add_entries:8",
+  "severity": "error",
+  "problem": "Johansen (1899) says Koettlitz brought out English comic papers and was 'indefatigable in translating the text into German' for him. It does not say Koettlitz taught him English. The bear shot by Nansen and Armitage on 5 July is confirmed.",
+  "fix": {
+   "headline": "Guests at Elmwood: books, soap and comic papers",
+   "digest": "Johansen records Nansen and Jackson's second-in-command Albert Armitage shooting a bear together that day. He describes the comforts of Elmwood: one large and four small houses, shelves of books, a music box, soap and water before every meal. The doctor, Reginald Koettlitz, brought out English comic papers and translated them into German for him, and Armitage gave up his room to him."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "fram",
+  "file": "patch-fram-2e.json",
+  "where": "add_eyes:lachambre",
+  "severity": "doubt",
+  "problem": "Authenticity: the Introduction is initialled by both authors ('H. L.' and 'A. M.'). The 1896 chapters are signed 'HENRI LACHAMBRE, PARIS, October 14th, 1897' and told in his first person.",
+  "fix": {
+   "text_replace": {
+    "old": "Lachambre signs the introduction; the 1896 narrative is his.",
+    "new": "The introduction is initialled by both authors; the 1896 chapters are signed by Lachambre (Paris, 14 October 1897) and narrated by him."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "fram",
+  "file": "patch-fram-2e.json",
+  "where": "add_eyes:lachambre",
+  "severity": "doubt",
+  "problem": "The bio claims his is 'the only outsider's eyewitness account' of the meeting. That exclusivity is not supported: Andrée's party were also witnesses, and others may have written.",
+  "fix": {
+   "text_replace": {
+    "old": "His record is the only outsider's eyewitness account",
+    "new": "His record is an outsider's dated eyewitness account"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "fram",
+  "file": "patch-fram-2e.json",
+  "where": "add_entries:14",
+  "severity": "doubt",
+  "problem": "The Manawatu Herald article (18 Aug 1896, p. 2) says the Fram had been abandoned. The digest's 'it can say nothing yet' hides the paper's error, which is the point of a news-only eye. Also, on 18 Aug (NZ) Fram was about two to three days from Skjervøy. The quote and the Windward and bear-meat details are confirmed.",
+  "fix": {
+   "text_replace": {
+    "old": "Of Fram itself, then two days from Norway, it can say nothing yet.",
+    "new": "It reports the Fram as abandoned; she was in fact a few days from reaching Norway."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "fram",
+  "file": "patch-fram-2e.json",
+  "where": "add_images:0",
+  "severity": "doubt",
+  "problem": "The URL is the whole Gutenberg book, not an image file page, and the plate's page number (p. 155) was not confirmed. The image is PD and the caption is otherwise honest. Drop the page number, or point to the plate's own image file.",
+  "fix": {
+   "text_replace": {
+    "old": " (1898, p. 155)",
+    "new": " (1898)"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "fram",
+  "file": "patch-fram-2e.json",
+  "where": "add_entries:1",
+  "severity": "style",
+  "problem": "'a sailor's prejudice' is the compiler's label. The counts (ten Russians, thirty-five Samoyedes) and the anchoring at about 6:30 p.m. on 29 July are confirmed in Johansen ch. II.",
+  "fix": {
+   "text_replace": {
+    "old": "a sailor's prejudice, and the only record",
+    "new": "the prejudice of his time, and the only record"
+   }
+  },
+  "confidence": "verified"
+ }
+]
