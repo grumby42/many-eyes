@@ -56,5 +56,17 @@
     "doz"
    ]
   }
+ },
+ {
+  "chapter": "transits-of-venus",
+  "where": "entry:22",
+  "severity": "error",
+  "problem": "Chappe sailed from Cadiz on 21 Dec 1768 and reached Veracruz on 8 Mar 1769 (Moreno Corral); 8 Mar 1768 conflated the arrival date with the departure year",
+  "fix": {
+   "date_iso": "1768-12-21",
+   "date_display": "Wednesday 21 December 1768",
+   "confidence": "approx",
+   "source_note": "Moreno Corral (sailed Cadiz 21 Dec 1768, reached Veracruz 8 Mar 1769; 77 days); IMCCE fiche 20c (party members). Corrected in the second edition from 8 March 1768."
+  }
  }
 ]
