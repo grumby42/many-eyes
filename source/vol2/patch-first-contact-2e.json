@@ -1,0 +1,439 @@
+{
+ "chapter": "first-contact",
+ "add_eyes": [
+  {
+   "id": "caminha",
+   "short": "Caminha",
+   "name": "Pero Vaz de Caminha",
+   "life": "c. 1450–1500",
+   "role": "Clerk (escrivão) of Pedro Álvares Cabral's India fleet, about 50, named secretary of the planned royal trading post at Calicut",
+   "side": "Kingdom of Portugal",
+   "where": "Off and ashore at Porto Seguro (Coroa Vermelha, Bahia), 22 April–2 May 1500",
+   "lat": -16.33,
+   "lon": -39.02,
+   "waypoints": [
+    {
+     "lat": -16.85,
+     "lon": -39.1,
+     "label": "Land sighted (Monte Pascoal), 22 Apr 1500"
+    },
+    {
+     "lat": -16.33,
+     "lon": -39.02,
+     "label": "Porto Seguro anchorage, 24 Apr–2 May 1500"
+    },
+    {
+     "lat": 11.25,
+     "lon": 75.78,
+     "label": "Calicut, Sept–Dec 1500"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "eyewitness clerk writing for the king",
+   "form": "dated letters",
+   "language": "Portuguese",
+   "authenticity": "A single long letter to King Manuel I, closed 'today, Friday, the first day of May 1500' at Porto Seguro, but written as a running account of each day since land was sighted on Wednesday 22 April. The 27-page original is in the Arquivo Nacional da Torre do Tombo, Lisbon; it lay unknown until Manuel Aires de Casal printed it in 1817. English translation by W. B. Greenlee (Hakluyt Society, 1938) — too late to quote.",
+   "bio": "Caminha was a city official from Porto travelling to India to keep the books of a new trading post, and so he was the clerk on hand when Cabral's fleet, swinging wide into the Atlantic, struck an unknown coast. His letter is the first written description of Brazil and of the Tupiniquim, and it reads like a diary: hats traded for feathers, two men asleep on the captain's carpet, a Mass watched from the beach. He seems to have died seven months later in the attack on the Portuguese post at Calicut.",
+   "sources": [
+    {
+     "title": "Early Americas Digital Archive: from Caminha's letter to King Manuel (Greenlee tr., Hakluyt 1938)",
+     "url": "https://eada.lib.umd.edu/text-entries/pero-vaz-de-caminhas-letter-to-king-dom-manuel"
+    },
+    {
+     "title": "Carta de Pero Vaz de Caminha, Portuguese text (Biblioteca Comum, UEL, PDF)",
+     "url": "https://projetos.uel.br/bibliotecacomum/bc-texto/obras/ua000283.pdf"
+    },
+    {
+     "title": "Letter of Pero Vaz de Caminha (manuscript and context)",
+     "url": "https://en.wikipedia.org/wiki/Letter_of_Pero_Vaz_de_Caminha"
+    },
+    {
+     "title": "Pero Vaz de Caminha (biography; death at Calicut)",
+     "url": "https://en.wikipedia.org/wiki/Pero_Vaz_de_Caminha"
+    }
+   ]
+  },
+  {
+   "id": "roteiro",
+   "short": "Gama's journal",
+   "name": "Anonymous journalist of Vasco da Gama's first voyage (the 'Roteiro'; perhaps Álvaro Velho)",
+   "life": "fl. 1497–1499",
+   "role": "A man aboard the São Rafael, probably a soldier or sailor, who went ashore with da Gama at Calicut",
+   "side": "Kingdom of Portugal",
+   "where": "With da Gama's fleet off Calicut and Pandarani (Malabar coast), May–August 1498",
+   "lat": 11.43,
+   "lon": 75.7,
+   "waypoints": [
+    {
+     "lat": 38.7,
+     "lon": -9.21,
+     "label": "Restelo (Lisbon), 8 Jul 1497"
+    },
+    {
+     "lat": -3.22,
+     "lon": 40.12,
+     "label": "Malindi, Apr 1498"
+    },
+    {
+     "lat": 11.43,
+     "lon": 75.7,
+     "label": "Off Calicut / Pandarani, 20 May–29 Aug 1498"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "eyewitness in the landing party",
+   "form": "journal",
+   "language": "Portuguese",
+   "authenticity": "A day-by-day journal surviving in a single copy (Porto public library), printed in 1838. The author is unnamed; Diogo Kopke suggested Álvaro Velho, but the translator E. G. Ravenstein (Hakluyt Society, 1898) thought this unproven. The text breaks off on the homeward voyage. Ravenstein's 1898 English translation may be quoted briefly.",
+   "bio": "The only surviving eyewitness journal of the first European voyage round Africa to India. Its writer was no commander, and he gets much wrong: he took the Hindu temples of Calicut for Christian churches. But he records day by day what the Portuguese saw and heard, and how quickly the meeting went sour once the Zamorin's court and the Muslim merchants saw how little the newcomers had to trade.",
+   "sources": [
+    {
+     "title": "A Journal of the First Voyage of Vasco da Gama, 1497–1499, tr. E. G. Ravenstein (Hakluyt Society, 1898) — Project Gutenberg",
+     "url": "https://gutenberg.org/cache/epub/46440/pg46440-images.html"
+    },
+    {
+     "title": "Cambridge University Press reissue of the Hakluyt edition",
+     "url": "https://www.cambridge.org/core/books/a-journal-of-the-first-voyage-of-vasco-da-gama-1497-1499/B37176D56DC08C06585EAE631D23BA6F"
+    }
+   ]
+  },
+  {
+   "id": "granthavari",
+   "short": "Calicut record",
+   "name": "Anonymous record-keepers of the Zamorin of Calicut (the 'Wye manuscript' palm-leaf history)",
+   "life": "16th century; translated 1800",
+   "role": "Court record-keepers of the Zamorin (Samudri raja), the Hindu ruler of Calicut",
+   "side": "Kingdom of Calicut (Malabar)",
+   "where": "Calicut, Malabar coast",
+   "lat": 11.25,
+   "lon": 75.78,
+   "vantage": 0,
+   "vantage_label": "the host kingdom's own record",
+   "form": "chronicle",
+   "language": "Malayalam (known through an English translation of 1800)",
+   "authenticity": "A palm-leaf (ola) history said to have been presented by a raja of the Zamorin's family; known through an English translation by a man named Wye dated 19 August 1800, now British Library, India Office Records, MSS Eur K.194–195. Used here only through Sebastian Prange's 2017 study, which shows that its account of 1498–1531 agrees closely in dates and motives with the Arabic Tuhfat al-Mujahidin that Shaykh Zayn al-Din of Ponnani finished in 1583. I did not see the manuscript; it is a chronicle compiled later, not a diary, and its Malayalam-era date for 1498 does not match the Portuguese day.",
+   "bio": "Almost everything Europeans read about the Portuguese arrival in India comes from the Portuguese. This record gives the view from the Zamorin's court: three ships of the 'Fringies' arrived, looked about, and left without doing business; two years later six ships came, and Mappila (Malabar Muslim) merchants and the newcomers came to blows. In its account the newcomers are a trade problem, not a turning point of world history.",
+   "sources": [
+    {
+     "title": "S. R. Prange, 'The Pagan King Replies: An Indian Perspective on the Portuguese Arrival in India', Itinerario 41.1 (2017)",
+     "url": "https://www.cambridge.org/core/product/1ED539544CB9F19550CBC77E85D6B6FD/core-reader"
+    },
+    {
+     "title": "Prange, 'Does the Pagan King Reply? Malayalam Documents on the Portuguese Arrival in India', Itinerario (2019)",
+     "url": "https://www.cambridge.org/core/product/5A9056E951B5C7D5A0F0A3AB25FC577B/core-reader"
+    },
+    {
+     "title": "Tuhfat al-Mujahidin (the parallel Arabic chronicle of 1583)",
+     "url": "https://en.wikipedia.org/wiki/Tuhfat_Ul_Mujahideen"
+    }
+   ]
+  },
+  {
+   "id": "lascasas",
+   "short": "Las Casas",
+   "name": "Bartolomé de las Casas",
+   "life": "1484–1566",
+   "role": "Settler with an encomienda of Taíno labourers on Hispaniola and later Cuba, ordained priest c. 1510; from 1514 a campaigner against the conquest",
+   "side": "Castile (a Spanish critic of the conquest)",
+   "where": "Santo Domingo, Hispaniola (1511); Cuba (1513–1514)",
+   "lat": 18.47,
+   "lon": -69.89,
+   "waypoints": [
+    {
+     "lat": 18.47,
+     "lon": -69.89,
+     "label": "Santo Domingo, Dec 1511"
+    },
+    {
+     "lat": 21.93,
+     "lon": -79.44,
+     "label": "Sancti Spíritus, Cuba, 1514"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "a colonist who turned against the conquest",
+   "form": "chronicle",
+   "language": "Spanish (Castilian)",
+   "authenticity": "His Historia de las Indias was written from the 1520s to the 1560s and not printed until 1875; it preserves the only account of Antonio de Montesinos's sermon (Montesinos's own text does not survive). It is a later chronicle by an advocate, not a diary, and its reconstructions of sermons are his own. He also made the abstract of Columbus's log that this chapter uses.",
+   "bio": "Las Casas came to Hispaniola in 1502 as a young settler and lived on Taíno labour like everyone else. He was on the island when the Dominicans first denounced the colonists from the pulpit, and he served as a chaplain in the conquest of Cuba. In 1514 he gave up his Indians and spent fifty years arguing at court that the conquest was unjust. His history is where the first Spanish critics speak.",
+   "sources": [
+    {
+     "title": "Antonio de Montesinos (the 1511 sermon and its aftermath)",
+     "url": "https://en.wikipedia.org/wiki/Antonio_de_Montesinos"
+    },
+    {
+     "title": "Las Casas's account of the sermon (excerpt in English, Miami University)",
+     "url": "https://sites.miamioh.edu/empire/files/2022/08/1510-Las-Casas-Cry-of-Montesinos.pdf"
+    },
+    {
+     "title": "Cambridge University Library, 'Defending human rights (1): Bartolomé de las Casas'",
+     "url": "https://exhibitions.lib.cam.ac.uk/dominicans/?p=28"
+    }
+   ]
+  }
+ ],
+ "add_entries": [
+  {
+   "date_iso": "1498-05-20",
+   "date_display": "Sunday 20 May 1498 (Julian)",
+   "precision": "day",
+   "eye": "roteiro",
+   "place": "Off Calicut, Malabar coast",
+   "headline": "After ten months at sea, anchored off Calicut at night",
+   "digest": "With a pilot taken on at Malindi, the fleet raised the mountains of the Malabar coast and anchored about two leagues from Calicut that night. The pilot had at first mistaken another town for it. The journal records the arrival flatly, as a goal reached rather than a world changed.",
+   "confidence": "verified",
+   "source_note": "Ravenstein 1898, journal entry for 20 May 1498",
+   "quote": ""
+  },
+  {
+   "date_iso": "1498-05-21",
+   "date_display": "Monday 21 May 1498 (Julian)",
+   "precision": "day",
+   "eye": "roteiro",
+   "place": "Calicut",
+   "headline": "The first man ashore is greeted in Spanish by Tunisians",
+   "digest": "A convict was sent ashore and taken to two Muslim merchants from Tunis who spoke Castilian and Genoese. They cursed him and asked what had brought the Portuguese so far. His answer gave the whole purpose of the voyage in two words. The journal shows the Portuguese surprised to find that people who knew the Mediterranean were already here.",
+   "quote": "in search of Christians and of spices",
+   "confidence": "verified",
+   "source_note": "Ravenstein 1898, entry following 20 May 1498"
+  },
+  {
+   "date_iso": "1498-05-28",
+   "date_display": "Monday 28 May 1498 (Julian)",
+   "precision": "day",
+   "eye": "roteiro",
+   "place": "Calicut, the Zamorin's palace",
+   "headline": "Received by the Zamorin, reclining in a small court",
+   "digest": "Da Gama went up to the city with a few men and was led through crowds to the king, who lay on a couch in a small court and had betel and fruit brought. The writer took a Hindu temple passed on the way for a church and its images for saints. The audience was courteous, but nobody yet knew what the Portuguese had to sell.",
+   "confidence": "verified",
+   "source_note": "Ravenstein 1898, entry for Monday 28 May 1498",
+   "quote": ""
+  },
+  {
+   "date_iso": "1498-05-29",
+   "date_display": "Tuesday 29 May 1498 (Julian)",
+   "precision": "day",
+   "eye": "roteiro",
+   "place": "Calicut",
+   "headline": "The present for the king is laughed at",
+   "digest": "Da Gama got ready the gifts he had brought: cloth, hats, coral, basins, a little oil and honey. The king's factor and the Muslim merchants laughed and said this was no present for a king; the poorest trader from Mecca brought more. From here the journal records suspicion on both sides.",
+   "confidence": "verified",
+   "source_note": "Ravenstein 1898, entry for 29 May 1498",
+   "quote": ""
+  },
+  {
+   "date_iso": "1498-05-20",
+   "date_display": "'Talika 904, 6 Karkadom 672' (Malayalam era) — 1498; the day does not match the Portuguese date",
+   "precision": "year",
+   "eye": "granthavari",
+   "place": "Calicut",
+   "headline": "Three ships of the 'Fringies' come to Pandarani",
+   "digest": "The Calicut record notes that three ships of the Franks (Europeans) came to Pandarani, north of Calicut. Its people went to the city, learned how things stood, and sailed home without trading; the record supposes they had come for pepper. No admiral, no audience and no clash: in the court's memory the visit was brief and minor.",
+   "confidence": "approx",
+   "source_note": "Wye MS (BL MSS Eur K.194), fol. 24r, as quoted in Prange, Itinerario 2017; date conversion uncertain",
+   "quote": ""
+  },
+  {
+   "date_iso": "1498-08-29",
+   "date_display": "Wednesday 29 August 1498 (Julian)",
+   "precision": "day",
+   "eye": "roteiro",
+   "place": "Off Calicut",
+   "headline": "Hostages exchanged, and the fleet sails for Portugal",
+   "digest": "After weeks of quarrels, in which da Gama was held at Pandarani from 31 May to 2 June and later took hostages of his own, the Portuguese left Calicut. They took some Malabar men with them to show the king in Lisbon. The writer sets out for home sure that they had found what they came for.",
+   "confidence": "verified",
+   "source_note": "Ravenstein 1898, entries for 31 May–2 June and 27–29 August 1498",
+   "quote": ""
+  },
+  {
+   "date_iso": "1500-04-22",
+   "date_display": "Wednesday 22 April 1500 (Julian), octave of Easter",
+   "precision": "day",
+   "eye": "caminha",
+   "place": "Atlantic, off southern Bahia",
+   "headline": "Seaweed, birds, then a high round hill",
+   "digest": "On the Tuesday after Easter the crews saw long weed floating, and on Wednesday birds. That afternoon they saw land: first a great round hill, then lower ranges and a wooded shore. Cabral named the hill Monte Pascoal for Easter and the country the Land of the True Cross. Caminha counts the leagues as carefully as a clerk should.",
+   "confidence": "verified",
+   "source_note": "Caminha letter, opening passages (Portuguese text, UEL); weekday checked against Julian calendar",
+   "quote": ""
+  },
+  {
+   "date_iso": "1500-04-23",
+   "date_display": "Thursday 23 April 1500 (Julian)",
+   "precision": "day",
+   "eye": "caminha",
+   "place": "Off a river mouth, southern Bahia",
+   "headline": "Hats for a feather headdress at the river mouth",
+   "digest": "The ships stood in and anchored off a river. Nicolau Coelho went in a boat and found eighteen or twenty men on the beach with bows, naked and painted. The surf drowned out speech, so he threw them a red cap, a linen cap and a black hat; one man gave back a hat of long bird feathers and a string of small white beads.",
+   "confidence": "verified",
+   "source_note": "Caminha letter, Thursday passage (Portuguese text, UEL; Greenlee tr. via EADA)",
+   "quote": ""
+  },
+  {
+   "date_iso": "1500-04-24",
+   "date_display": "Friday 24 April 1500 (Julian)",
+   "precision": "day",
+   "eye": "caminha",
+   "place": "The reef anchorage later called Porto Seguro",
+   "headline": "Two guests point at the gold collar, then fall asleep",
+   "digest": "The fleet moved north to a sheltered harbour inside a reef. That night two young men taken from a canoe were brought to Cabral, who sat on a chair with a gold collar on a carpet. They pointed at the collar and at a silver candlestick and then towards the land; the Portuguese read this as a sign of gold there. They would not eat most of the food, ignored a hen, and lay down on the carpet to sleep.",
+   "confidence": "verified",
+   "source_note": "Caminha letter, Friday passage (Portuguese text, UEL; Greenlee tr. via EADA)",
+   "quote": ""
+  },
+  {
+   "date_iso": "1500-04-26",
+   "date_display": "Sunday 26 April 1500 (Julian), Low Sunday",
+   "precision": "day",
+   "eye": "caminha",
+   "place": "An islet in the bay (Coroa Vermelha)",
+   "headline": "The first Mass, watched from the beach",
+   "digest": "Cabral had an altar raised on an islet in the bay, and Frei Henrique of Coimbra said Mass and preached on the Gospel of the day. On the beach Tupiniquim men watched, then played horns and danced when it ended. Caminha took their calm curiosity as readiness to be converted.",
+   "confidence": "verified",
+   "source_note": "Caminha letter, Sunday passage (Portuguese text, UEL); 'First Mass in Brazil'",
+   "quote": ""
+  },
+  {
+   "date_iso": "1500-05-01",
+   "date_display": "Friday 1 May 1500 (Julian)",
+   "precision": "day",
+   "eye": "caminha",
+   "place": "Porto Seguro",
+   "headline": "A wooden cross, a second Mass, and the letter closed",
+   "digest": "The carpenters' great cross was carried ashore and set up, and Mass was said before fifty or sixty local people, who knelt and raised their hands when the Portuguese did. Small tin crosses were hung round their necks. Caminha closes the letter that day: two convicts will stay behind to learn the language, and he thinks the best fruit of the land will be the saving of its people.",
+   "confidence": "verified",
+   "source_note": "Caminha letter, closing passages and date line (Portuguese text, UEL; Greenlee tr. via EADA)",
+   "quote": ""
+  },
+  {
+   "date_iso": "1500-12-16",
+   "date_display": "December 1500 (Julian; the record says only 'two years afterwards')",
+   "precision": "month",
+   "eye": "granthavari",
+   "place": "Calicut",
+   "headline": "Six ships return; Mappilas and Franks come to blows",
+   "digest": "The Calicut record says that two years after the first visit the Franks came back from Portugal with six ships, and that the Mappila merchants and the newcomers fought; seventy of the Portuguese were killed. Portuguese accounts tell the same riot from the other side: the trading post was overrun after Cabral seized a merchant ship, and he then shelled the town. Caminha, the clerk of Porto Seguro, is believed to have died in it.",
+   "confidence": "approx",
+   "source_note": "Wye MS fol. 25r, as quoted in Prange, Itinerario 2017; Portuguese date (c. 15–16 Dec 1500) per Caminha biography",
+   "quote": ""
+  },
+  {
+   "date_iso": "1511-12-21",
+   "date_display": "Sunday 21 December 1511 (Julian), fourth Sunday of Advent",
+   "precision": "day",
+   "eye": "lascasas",
+   "place": "Santo Domingo, Hispaniola",
+   "headline": "A friar tells the colonists they are in mortal sin",
+   "digest": "Las Casas records how the small Dominican community, after agreeing the words together, sent Antonio de Montesinos into the pulpit before the admiral Diego Colón and the town's officials. He called himself a voice crying in the wilderness of the island and asked by what right they held the Taíno in such servitude, and whether these were not human beings. The settlers demanded a retraction; the next Sunday he repeated it, and both sides appealed to King Ferdinand.",
+   "confidence": "verified",
+   "source_note": "Las Casas, Historia de las Indias bk III (written later); date per 'Antonio de Montesinos'. No pre-1929 English translation seen, so no quote",
+   "quote": ""
+  },
+  {
+   "date_iso": "1514-08-15",
+   "date_display": "Pentecost (4 June) to 15 August 1514 (Julian)",
+   "precision": "range",
+   "eye": "lascasas",
+   "place": "Sancti Spíritus, Cuba",
+   "headline": "Preparing a sermon, a settler-priest gives up his Indians",
+   "digest": "By his own later account, Las Casas, preparing to preach in Cuba at Pentecost 1514, read a passage of Ecclesiasticus about offerings made from what is wrongly taken, and saw himself in it. He gave up the Taíno labourers he held and announced from the pulpit why. Tradition sets that sermon on the feast of the Assumption; the exact day is less sure than the turn itself.",
+   "confidence": "approx",
+   "source_note": "Cambridge University Library exhibition (Pentecost 1514, Sirach 34); the 15 August date is traditional, not verified here",
+   "quote": ""
+  },
+  {
+   "date_iso": "1520-05-27",
+   "date_display": "Night of Whitsunday, 27–28 May 1520 (Julian)",
+   "precision": "day",
+   "eye": "cortes",
+   "place": "Cempoala, Gulf coast",
+   "headline": "Cortés reports the night attack on Narváez",
+   "digest": "In his second letter Cortés tells the emperor that Diego Velázquez, governor of Cuba, had sent Pánfilo de Narváez with some 900 men to arrest him, and that Narváez was stirring up the coast against him. Cortés marched down from Tenochtitlan with a few hundred men and fell on Narváez's camp in the small hours of Whitsun. He presents the victory as service to the crown; Narváez's side would call it mutiny.",
+   "confidence": "verified",
+   "source_note": "Second relation letter (MacNutt 1908); date (Pentecost, 27 May) as given by Cortés per M. C. Martínez, 'La derrota de Narváez' (UNAM Noticonquista)",
+   "quote": ""
+  },
+  {
+   "date_iso": "1520-05-27",
+   "date_display": "Night of Whitsunday, 27–28 May 1520 (Julian)",
+   "precision": "day",
+   "eye": "diaz",
+   "place": "Cempoala",
+   "headline": "Spaniard against Spaniard at the temple steps",
+   "digest": "Díaz, who was in the attack, remembers rushing the temple where Narváez had his quarters. A pike struck Narváez in the eye, and he cried out that they had killed him; he was taken prisoner. Most of his men then joined Cortés, and Díaz notes that one of them brought the smallpox ashore. Velázquez's attempt to rein Cortés in had given him reinforcements instead.",
+   "confidence": "verified",
+   "source_note": "Historia verdadera ch. 122 (excerpt, AHA 'Cortés defeats Narváez'); 'Battle of Cempoala'; Martínez on smallpox",
+   "quote": ""
+  }
+ ],
+ "add_convergences": [
+  {
+   "date": "1498-05-20",
+   "label": "Da Gama's ships at Calicut",
+   "eyes": [
+    "roteiro",
+    "granthavari"
+   ],
+   "note": "The Portuguese journal fills a week with audiences, misunderstood temples and insulted gifts; the Calicut record gives the whole visit a sentence: three ships came, looked about, and left without trading. The same event looks enormous from the ship and small from the palace."
+  },
+  {
+   "date": "1520-05-27",
+   "label": "Cempoala: conquistador against conquistador",
+   "eyes": [
+    "cortes",
+    "diaz"
+   ],
+   "note": "Cortés writes for the emperor and casts the governor's men as troublemakers; Díaz, writing decades later, remembers the fight at the temple and Narváez's wound. Neither account comes from Narváez's side, whose complaints survive only in later lawsuits."
+  }
+ ],
+ "add_ties": [
+  {
+   "a": "roteiro",
+   "b": "granthavari",
+   "kind": "opposite sides",
+   "note": "The same 1498 visit to Calicut, recorded by a man in da Gama's landing party and by the Zamorin's record-keepers."
+  },
+  {
+   "a": "caminha",
+   "b": "granthavari",
+   "kind": "opposite sides",
+   "note": "Caminha was bound for Calicut as clerk of the trading post; the Calicut record's fight of 1500, in which seventy Franks died, is the riot in which he is believed to have been killed."
+  },
+  {
+   "a": "caminha",
+   "b": "roteiro",
+   "kind": "influenced",
+   "note": "Cabral's fleet, Caminha's, was sent to follow up the route and the contacts da Gama's journal records; the wide Atlantic swing that brought it to Brazil followed da Gama's sailing advice."
+  },
+  {
+   "a": "lascasas",
+   "b": "columbus",
+   "kind": "influenced",
+   "note": "The Columbus log in this chapter survives only in Las Casas's abstract, made decades later by the man who became the conquest's sharpest Spanish critic."
+  },
+  {
+   "a": "lascasas",
+   "b": "cortes",
+   "kind": "opposite sides",
+   "note": "Both were settlers on Hispaniola and Cuba under Diego Velázquez; one became the conqueror of Mexico, the other the prosecutor of the conquests at the Spanish court."
+  }
+ ],
+ "add_images": [],
+ "add_further": [
+  {
+   "title": "A Journal of the First Voyage of Vasco da Gama, 1497–1499, tr. E. G. Ravenstein (Hakluyt Society, 1898) — Project Gutenberg",
+   "url": "https://gutenberg.org/cache/epub/46440/pg46440-images.html"
+  },
+  {
+   "title": "S. R. Prange, 'The Pagan King Replies: An Indian Perspective on the Portuguese Arrival in India', Itinerario 41.1 (2017)",
+   "url": "https://www.cambridge.org/core/product/1ED539544CB9F19550CBC77E85D6B6FD/core-reader"
+  },
+  {
+   "title": "Las Casas, 'The Cry of Montesinos' (excerpt in English, Miami University)",
+   "url": "https://sites.miamioh.edu/empire/files/2022/08/1510-Las-Casas-Cry-of-Montesinos.pdf"
+  }
+ ],
+ "add_claims": [],
+ "add_threads_out": [],
+ "updates": []
+}
