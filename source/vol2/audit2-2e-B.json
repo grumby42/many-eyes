@@ -1,0 +1,270 @@
+[
+ {
+  "patch": "constantinople-1453",
+  "file": "patch-constantinople-1453-2e.json",
+  "where": "add_images:0",
+  "severity": "doubt",
+  "problem": "The BL blog page (fetched) shows only a DETAIL of Egerton MS 2817: the sultan's monogram and the beginning of the Greek text. It does not show Zaganos's Arabic date and signature at the foot. The BL caption also misprints the date as '1 June 1435'.",
+  "fix": {
+   "caption": "A detail of the sultan's grant of 1 June 1453 to the Genoese of Galata, reproduced on this British Library page: the sultan's monogram above the opening of the Greek text. (The BL caption misprints the year as 1435.) It is the conqueror's own document from the first week after the fall."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "constantinople-1453",
+  "file": "patch-constantinople-1453-2e.json",
+  "where": "add_ties:3",
+  "severity": "doubt",
+  "problem": "Piccolomini and Isidore were on the same side, so 'opposite sides' is wrong. No allowed kind fits: nothing shows that either one read or met the other in 1453.",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "constantinople-1453",
+  "file": "patch-constantinople-1453-2e.json",
+  "where": "add_entries:3",
+  "severity": "style",
+  "problem": "Two sentences are the compiler's own inferences: that Doukas 'followed closely' because of his employers, and that his account 'fits' the grant. Rephrase so they stay within the source.",
+  "fix": {
+   "text_replace": {
+    "old": "Doukas, serving the Genoese lords of Lesbos, followed what happened to their countrymen in Galata closely.",
+    "new": "Doukas, who served the Genoese lords of Lesbos, tells what became of Galata."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "black-death",
+  "file": "patch-black-death-2e.json",
+  "where": "add_entries:4",
+  "severity": "doubt",
+  "problem": "The day is disputed (Horrox gives 10 Jan, Gasquet 17 Jan), so 'verified' overstates it. The quote is verbatim in Gasquet 1908 ('even to a layman, and, if a man is not at hand, then to a woman'), so it may stay. The institution figures 9/32/47 also check out.",
+  "fix": {
+   "confidence": "approx"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "black-death",
+  "file": "patch-black-death-2e.json",
+  "where": "add_ties:3",
+  "severity": "doubt",
+  "problem": "Kind 'mentioned' is false: the Novgorod chronicle does not mention Kantakouzenos. The idea that Novgorod's envoys dealt with him is the compiler's inference.",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "black-death",
+  "file": "patch-black-death-2e.json",
+  "where": "add_convergences:2",
+  "severity": "style",
+  "problem": "Clyn did not count 'the dead of a friary' at Kilkenny. His friar-counts are for Dublin and Drogheda (chapter entry 17). At Kilkenny he records whole households dying (entry 26).",
+  "fix": {
+   "text_replace": {
+    "old": "In Kilkenny Friar Clyn counts the dead of a friary.",
+    "new": "In Kilkenny Friar Clyn watches whole households go to the grave together."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "black-death",
+  "file": "patch-black-death-2e.json",
+  "where": "add_entries:0",
+  "severity": "style",
+  "problem": "Calendar check: by the tabular calendar, 7 Rabi' I 749 = Thursday 5 June 1348 (Julian). The Friday of the source is therefore 6 June, and date_iso 1348-06-06 is right. The display could say so plainly.",
+  "fix": {
+   "date_display": "Friday 7 Rabi' I 749 AH (Friday 6 June 1348, Julian; tabular conversion gives 5 June)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "krakatoa-1883",
+  "file": "patch-krakatoa-1883-2e.json",
+  "where": "add_entries:9",
+  "severity": "doubt",
+  "problem": "The quote does not come from the 1888 Royal Society report. BRANCH cites it from Simkin & Fiske (1983) p. 14 and prints it without a comma. An 1883 printing (Manawatu Standard, 6 Oct 1883, Cooktown wire) reads 'Where Mount Krakatoa stood the sea now plays', a different wording. The exact verbatim wording from a pre-1929 print is unconfirmed, so blank the quote and fix the source note.",
+  "fix": {
+   "quote": "",
+   "source_note": "Noon telegram of 28 August as quoted by Morgan (BRANCH) from Simkin and Fiske (1983), p. 14; an 1883 newspaper printing (Manawatu Standard, 6 Oct 1883) gives a variant wording. Original telegram not seen."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "krakatoa-1883",
+  "file": "patch-krakatoa-1883-2e.json",
+  "where": "add_ties:2",
+  "severity": "style",
+  "problem": "'Same street' does not fit: Anjer and Karangantu are different villages roughly 30 km apart on opposite coasts of Banten. The tie only repeats a geographic point.",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "krakatoa-1883",
+  "file": "patch-krakatoa-1883-2e.json",
+  "where": "add_threads_out:0",
+  "severity": "doubt",
+  "problem": "'Television made Apollo 11 the first event watched live around the world' is false: live global broadcasts such as Our World (1967) came earlier.",
+  "fix": {
+   "text_replace": {
+    "old": "Television made Apollo 11 the first event watched live around the world. Together they mark the beginning and the high point of instant global news.",
+    "new": "In 1969 television let a worldwide audience watch Apollo 11 live. The two events bracket the growth of instant global news."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "krakatoa-1883",
+  "file": "patch-krakatoa-1883-2e.json",
+  "where": "updates:0",
+  "severity": "style",
+  "problem": "Checked: BRANCH (citing Simkin & Fiske 69–73, 80–81) says Anjer's recently appointed telegraph master survived by running to higher ground and later gave an eyewitness account. Acceptable; the source note should name Simkin & Fiske.",
+  "fix": {
+   "text_replace": {
+    "old": "per Morgan (BRANCH), summarising the Royal Society report (1888).",
+    "new": "per Morgan (BRANCH), citing Simkin and Fiske (1983), pp. 69–73, 80–81."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "krakatoa-1883",
+  "file": "patch-krakatoa-1883-2e.json",
+  "where": "updates:1",
+  "severity": "style",
+  "problem": "Checked: BRANCH gives 4 October 1883 for the appointment, and it was a Thursday. The attribution should be corrected: BRANCH does not say the date comes 'from the Royal Society report'.",
+  "fix": {
+   "text_replace": {
+    "old": "Appointment date per Morgan (BRANCH), from the Royal Society report;",
+    "new": "Appointment date per Morgan (BRANCH);"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "irish-famine",
+  "file": "patch-irish-famine-2e.json",
+  "where": "add_entries:9",
+  "severity": "doubt",
+  "problem": "The quote is verbatim in Forbes 1847 (NHHC: '...it was the valley of death and pestilence itself!'). But the NHHC text puts the lane visit after his account of Thursday 22 April, when he 'proceeded to Cork', so '21–22' is unsupported.",
+  "fix": {
+   "date_iso": "1847-04-22",
+   "date_display": "22 April 1847 or just after (undated in the text)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "irish-famine",
+  "file": "patch-irish-famine-2e.json",
+  "where": "add_entries:6",
+  "severity": "doubt",
+  "problem": "The Irish Times (Bunbury), the cited source, confirms 23 March 1847 and $170, but says nothing about a Cherokee meeting ten days earlier. That claim is unsourced.",
+  "fix": {
+   "text_replace": {
+    "old": " Ten days earlier the Cherokee had met for the same purpose.",
+    "new": ""
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "irish-famine",
+  "file": "patch-irish-famine-2e.json",
+  "where": "add_entries:2",
+  "severity": "doubt",
+  "problem": "The Cork Archives calendar for 15 Dec 1846 says the boys and girls were moved into separate dormitories (with a note that females far outnumbered males). It does not say the children were moved 'into the adult wards'. Everything else checks: 591 inmates, the fever-hospital plea, the coal and straw store, and the Skibbereen 80/16 figures.",
+  "fix": {
+   "text_replace": {
+    "old": "and moved the children into the adult wards to make room.",
+    "new": "and rearranged where the boys and girls slept to make room."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "irish-famine",
+  "file": "patch-irish-famine-2e.json",
+  "where": "add_threads_out:0",
+  "severity": "doubt",
+  "problem": "Trevelyan as Governor of Madras is correct: offered the post in 1858, took office in 1859, recalled in 1860. But he was recalled for letting the Madras government's official objection to Wilson's tax plan reach the press, not simply for 'publicly opposing' the taxes. 'In the reorganisation after the 1857 rising' and 'many from famine-era families' are unsourced. A real, documented Delhi link exists: from 4 January 1827 he was assistant to Charles Metcalfe, the commissioner at Delhi (Wikipedia).",
+  "fix": {
+   "note": "Charles Trevelyan, who ran famine relief from the Treasury, had begun his Indian career at Delhi, appointed in January 1827 as assistant to the commissioner Charles Metcalfe. After the 1857 rising he returned to India as Governor of Madras (1859) and was recalled in 1860 after Madras's objection to the new taxes proposed by James Wilson, the finance member, was made public."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "irish-famine",
+  "file": "patch-irish-famine-2e.json",
+  "where": "add_eyes:forbes",
+  "severity": "style",
+  "problem": "Missed cross-chapter link: this Robert Bennet Forbes (1804–1889) is the same man as the 'forbes' eye in opium-war, head of Russell & Co. at Canton in 1838–40. The bio should say so; consider a threads_out to opium-war as well.",
+  "fix": {
+   "text_replace": {
+    "old": "Forbes, a China-trade merchant,",
+    "new": "Forbes, a China-trade merchant who had headed Russell & Co. at Canton during the opium crisis of 1839 (he appears in the Opium War chapter too),"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "opium-war",
+  "file": "patch-opium-war-2e.json",
+  "where": "add_entries:0",
+  "severity": "doubt",
+  "problem": "Gazette 20136 p. 2388 (fetched) reads 'three men only were slightly wounded on the side of the combined forces'. It says 'men', not seamen. The quote 'not less than 500 were killed' is verbatim and is Parker's. The lunar date (1st month, 29th day) is correct: the 1842 new year fell on 10 February.",
+  "fix": {
+   "text_replace": {
+    "old": "He reports only three seamen slightly hurt",
+    "new": "He reports only three men of the combined forces slightly wounded"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "opium-war",
+  "file": "patch-opium-war-2e.json",
+  "where": "add_entries:3",
+  "severity": "error",
+  "problem": "The quote is not Parker's. In the Friend of China it is a correspondent's hurried note dated Chapoo, 26 May, so attaching it to the parker eye misattributes it. The digest also wrongly places the note 'at Hong Kong'. The paper prints extracts of dispatches of 21 and 23 May and a General Order of 19 May; there is no 26 May dispatch.",
+  "fix": {
+   "quote": "",
+   "text_replace": {
+    "old": "A note at Hong Kong on the 26th reported that Chinese officials had made the first offer of peace.",
+    "new": "A correspondent's note dated Zhapu, 26 May, printed in Hong Kong's Friend of China, reported that the Chinese had made the first offer of peace."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "opium-war",
+  "file": "patch-opium-war-2e.json",
+  "where": "add_entries:11",
+  "severity": "doubt",
+  "problem": "In the Nemesis narrative (Gutenberg), the 'not less than three hundred trading-junks' are found while the steamer was pushing up the river; nearby text mentions the 19th. The day is not given, and the passage does not show the junks came 'with the city taken'.",
+  "fix": {
+   "date_display": "July 1842, around the attack on Zhenjiang (day not given)",
+   "text_replace": {
+    "old": "With the city taken, the Nemesis went upriver",
+    "new": "Around the time of the attack on Zhenjiang, the Nemesis went upriver"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "opium-war",
+  "file": "patch-opium-war-2e.json",
+  "where": "add_ties:4",
+  "severity": "doubt",
+  "problem": "'Read each other' is not documented; the note only says modern historians cite both. No allowed kind fits.",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "approx"
+ }
+]
