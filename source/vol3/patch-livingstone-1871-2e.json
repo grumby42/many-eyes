@@ -1,0 +1,368 @@
+{
+ "chapter": "livingstone-1871",
+ "add_eyes": [
+  {
+   "id": "cameron",
+   "name": "Verney Lovett Cameron",
+   "short": "Cameron",
+   "life": "1844–1894",
+   "role": "Royal Navy lieutenant, aged 29, leading the Royal Geographical Society's Livingstone East Coast relief expedition (with Dr W. E. Dillon and Lt Cecil Murphy)",
+   "side": "British (RGS relief expedition)",
+   "where": "Unyanyembe (Tabora) in October 1873, then Ujiji, Nyangwe and on across the continent to the Atlantic",
+   "lat": -5.02,
+   "lon": 32.8,
+   "waypoints": [
+    {
+     "lat": -6.44,
+     "lon": 38.9,
+     "label": "Bagamoyo coast, Mar 1873"
+    },
+    {
+     "lat": -5.02,
+     "lon": 32.8,
+     "label": "Unyanyembe, Oct 1873"
+    },
+    {
+     "lat": -4.91,
+     "lon": 29.68,
+     "label": "Ujiji, early 1874"
+    },
+    {
+     "lat": -4.22,
+     "lon": 26.18,
+     "label": "Nyangwe, 1874"
+    },
+    {
+     "lat": -12.45,
+     "lon": 13.3,
+     "label": "Katombela, Nov 1875"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "the relief party that met the body on the road",
+   "form": "dated letter (Unyanyembe, 20 October 1873, printed in the British press January 1874) and a travel book written later (Across Africa, 1877)",
+   "language": "English",
+   "authenticity": "His letter of 20 October 1873 to the Zanzibar consulate was summarised and quoted in the British press in late January 1874 (The Spectator, Nature). Across Africa (Daldy, Isbister, 1877) is a book written up after his return, not a diary. The fullest account of his meeting with Chuma, Susi and Wainwright is Waller's narrative from the carriers' side; Cameron's own book gives his.",
+   "bio": "Sent to relieve Livingstone, Cameron instead met the men carrying his body. He told them he doubted the corpse could be got safely through Ugogo, and they refused his advice and went on. He then went west to Ujiji and Nyangwe, the town of the 1871 massacre, failed to get canoes to follow the Lualaba, and became the first European known to cross equatorial Africa from east to west.",
+   "sources": [
+    {
+     "title": "Verney Lovett Cameron, 1844–1894 (Princeton University Library, Africa maps)",
+     "url": "https://static-prod.lib.princeton.edu/visual_materials/maps/websites/africa/cameron/cameron.html"
+    },
+    {
+     "title": "The Spectator, 31 January 1874: the report of Dr Livingstone's death",
+     "url": "https://archive.spectator.co.uk/article/31st-january-1874/3/the-report-of-dr-livingstones-death-which-reached-"
+    },
+    {
+     "title": "Nature, 29 January 1874, 'Notes' (Cameron's letter from Unyanyembe)",
+     "url": "https://www.nature.com/articles/009248a0"
+    },
+    {
+     "title": "Across Africa (1877), catalogue description (CNRS Esclavages)",
+     "url": "https://esclavages.cnrs.fr/wp1/across-africa/"
+    }
+   ]
+  },
+  {
+   "id": "barghash",
+   "name": "Sultan Barghash bin Said of Zanzibar",
+   "short": "Sultan Barghash",
+   "life": "c. 1837–1888",
+   "role": "Sultan of Zanzibar from 1870, ruler of the island and of the coastal towns from which the caravans to Unyanyembe, Ujiji and Nyangwe set out",
+   "side": "Sultanate of Zanzibar",
+   "where": "His palace in Zanzibar town",
+   "lat": -6.16,
+   "lon": 39.19,
+   "vantage": 3,
+   "vantage_label": "the ruler at the coast whose port fed the inland trade",
+   "form": "official letters and a treaty ratification in Arabic, known through English translations in British and US government papers; his spoken words reported by Kirk",
+   "language": "Arabic (in English translation)",
+   "authenticity": "No diary is known. His refusal letter to Frere and his ratification of 5 June 1873 survive in contemporary English translations (the ratification was translated by G. P. Badger on 30 June 1873 and transmitted to the US State Department, printed in Foreign Relations of the United States). His words at the 3 June meeting are known only from Kirk's despatches. This column is flagged as a ruler heard mainly through the British officials pressing him.",
+   "bio": "Barghash had to choose between British naval power and the revenues and loyalties of the Zanzibari trading world that Dugumbe and Tippu Tip belonged to. He refused Frere's treaty in early 1873, then signed under Kirk's threat of a blockade four weeks after Livingstone's death. Seen from the palace, the closing of the slave market was a loss of sovereignty imposed by force; seen from London, it was the answer to Nyangwe.",
+   "sources": [
+    {
+     "title": "Treaty with the Sultan of Zanzibar and his ratification, 5 June 1873 (FRUS 1873)",
+     "url": "https://history.state.gov/historicaldocuments/frus1873p1v1/d196"
+    },
+    {
+     "title": "The signing of the Treaty (Kirk's despatches, June 1873; P. Davis)",
+     "url": "https://pdavis.nl/Zanzibar_2.htm"
+    },
+    {
+     "title": "The Zanzibar slave trade: the Frere mission (P. Davis)",
+     "url": "https://pdavis.nl/Frere.htm"
+    },
+    {
+     "title": "Hansard, HC Deb 23 June 1873: East African slave trade, treaty with the Sultan",
+     "url": "https://api.parliament.uk/historic-hansard/commons/1873/jun/23/east-african-slave-trade-treaty-with-the"
+    }
+   ]
+  }
+ ],
+ "add_entries": [
+  {
+   "date_iso": "1873-01-13",
+   "date_display": "12–14 January 1873",
+   "precision": "range",
+   "eye": "barghash",
+   "place": "Zanzibar palace and HMS Enchantress",
+   "headline": "A special envoy arrives to end the trade",
+   "digest": "Sir Bartle Frere's mission, sent from London after Livingstone's letters and the Nyangwe report had stirred opinion, arrives at Zanzibar on 12 January. The envoys call at the palace the next day and the Sultan returns the visit aboard their ship the day after. The talks that follow are handled mostly through the Arabic scholar George Percy Badger.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "P. Davis, 'The Zanzibar slave trade' (pdavis.nl/Frere.htm): arrival 12 Jan, palace 13 Jan, Enchantress 14 Jan 1873. Dates from this secondary compilation of the Frere correspondence; not checked in the Parliamentary Papers."
+  },
+  {
+   "date_iso": "1873-02-15",
+   "date_display": "February 1873 (day not established)",
+   "precision": "month",
+   "eye": "barghash",
+   "place": "Zanzibar",
+   "headline": "The Sultan says no",
+   "digest": "After weeks of talks, and with his council and the French consul urging resistance, Barghash answers Frere in writing. Asked to accept or refuse, he refuses outright, in a single word. Frere leaves at the end of March for Muscat without a treaty, and London turns to its consul, Kirk, and its warships.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "pdavis.nl/Frere.htm (refusal letter after Frere's return on 8 Feb and the French consul's visit c. 10 Feb; Frere leaves end of March). Day of the letter not established; the famous one-word phrasing is left unquoted because the 1873 English printing was not seen."
+  },
+  {
+   "date_iso": "1873-06-03",
+   "date_display": "3 June 1873",
+   "precision": "day",
+   "eye": "barghash",
+   "place": "Zanzibar palace",
+   "headline": "An ultimatum, and a protest about force",
+   "digest": "Kirk meets the Sultan and his council in the morning and delivers London's ultimatum: sign, or face a naval blockade of the island. Barghash objects, in Kirk's report, that a treaty made by force is not how treaties should be made. By evening he tells Kirk he will give way and ratify the treaty with his own hand.",
+   "quote": "you may consider the Treaty signed",
+   "confidence": "verified",
+   "source_note": "Kirk to Granville, 5 June 1873, as given in P. Davis, 'The signing of the Treaty' (pdavis.nl/Zanzibar_2.htm). The objection is Kirk's paraphrase, not Barghash's words."
+  },
+  {
+   "date_iso": "1873-06-05",
+   "date_display": "5 June 1873 (9 Rabi' al-Akhir 1290)",
+   "precision": "day",
+   "eye": "barghash",
+   "place": "Zanzibar",
+   "headline": "The ratification, and the market shut that afternoon",
+   "digest": "Barghash signs his ratification of the treaty: export of slaves from the mainland is to end entirely, the public markets for imported slaves are to close, and freed people are to be protected. The English translation sent to Washington has him binding his heirs as well. The slave market is closed the same afternoon, a month after Livingstone's death at Chitambo's, which nobody at Zanzibar yet knew of.",
+   "quote": "we agree to it and accept it",
+   "confidence": "verified",
+   "source_note": "FRUS 1873, doc. 196 (Thornton to Davis, 18 July 1873, enclosing treaty and the Sultan's ratification dated 5 June 1873, translated by Badger 30 June). Market closure 'yesterday afternoon' in Kirk's letter of 6 June (pdavis.nl/Zanzibar_2.htm)."
+  },
+  {
+   "date_iso": "1873-10-08",
+   "date_display": "8 October 1873",
+   "precision": "day",
+   "eye": "wainwright",
+   "place": "Sultan Mboura's town, Unyamwezi",
+   "headline": "News of a white man ahead: they think it is Livingstone's son",
+   "digest": "Wainwright's diary records the party reaching a chief's town in Unyamwezi, where they hear that an Englishman is at Unyanyembe. They believe it is Oswell Livingstone coming to find his father, and write him a letter. Days later the messenger comes back: it is Lieutenant Cameron, who sends them cloth and gunpowder.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Wainwright diary extract, Livingstone Online liv:000075 (entry 8 Oct 1873; Cameron's reply after some days). Waller's narrative confirms Cameron learned the news from Wainwright's letter."
+  },
+  {
+   "date_iso": "1873-10-20",
+   "date_display": "20 October 1873",
+   "precision": "day",
+   "eye": "cameron",
+   "place": "Unyanyembe (Tabora)",
+   "headline": "The relief expedition reports the death",
+   "digest": "Cameron writes to the Zanzibar consulate from Unyanyembe that one of Livingstone's men, Chuma, has come in with a detailed story of his death from dysentery after wading through marshes south of Lake Bangweulu, and that the body, preserved in salt, is following. He translates the account from Swahili. The letter reaches England in the last week of January 1874, where Nature says the truth depends on the man's word and The Spectator wonders why Cameron is still pushing on toward Ujiji.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "The Spectator, 31 Jan 1874 (Cameron's letter dated 20 Oct, via the Acting Consul-General); Nature 9, 248 (29 Jan 1874). Waller (Last Journals vol. II, ch. XIII) dates Chuma's arrival at Unyanyembe 20 Oct 1873."
+  },
+  {
+   "date_iso": "1873-11-24",
+   "date_display": "24 November 1873 (burial, as Wainwright records it)",
+   "precision": "day",
+   "eye": "wainwright",
+   "place": "Kasekera, west of Unyanyembe",
+   "headline": "Cameron's doctor dies on the road",
+   "digest": "Dr Dillon, Cameron's companion, has turned back toward the coast with the carriers, sick with fever and dysentery. Wainwright notes his death briefly, unsure whether he died of illness or by his own gun, and records his burial on 24 November. Waller's later narrative says he shot himself in delirium. The Africans who had already buried their own master now bury a European relief officer.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Wainwright diary extract, Livingstone Online liv:000075 (burial 24 Nov 1873); Last Journals vol. II, ch. XIII (Dillon at Kasekera, fever and delirium). Day of death not established."
+  },
+  {
+   "date_iso": "1873-11-25",
+   "date_display": "late November 1873",
+   "precision": "range",
+   "eye": "chuma-susi",
+   "place": "Kasekera",
+   "headline": "The body disguised as a bale",
+   "digest": "Fearing that villagers ahead would refuse passage to a corpse, Susi and Chuma rewrap the body in bark and calico so it looks like an ordinary load of goods. They send six men back toward Unyanyembe at sundown with a decoy bundle of stalks, as if returning the body for burial, and the men throw it away in the bush. From here the party walks on with the body hidden among the baggage.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Last Journals vol. II, ch. XIII (Waller's narrative from Chuma and Susi; follows Dillon's death at Kasekera). Exact day not given."
+  },
+  {
+   "date_iso": "1874-01-20",
+   "date_display": "20 January 1874",
+   "precision": "day",
+   "eye": "wainwright",
+   "place": "Mpwapwa",
+   "headline": "Runners sent ahead to the consul",
+   "digest": "After paying tribute across Ugogo in hail and famine country, the party reaches Mpwapwa, where a European resident welcomes Lieutenant Murphy, who is travelling with them. Men are sent on to Zanzibar with letters for the consul, the first word from the carriers themselves that the body is coming.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Wainwright diary extract, Livingstone Online liv:000075 (entries 1–20 Jan 1874)."
+  },
+  {
+   "date_iso": "1874-02-01",
+   "date_display": "1–3 February 1874",
+   "precision": "range",
+   "eye": "wainwright",
+   "place": "Mkata river, Uzigua frontier",
+   "headline": "A bridge built for the last river",
+   "digest": "At the Uzigua border the Mkata is in flood and its bridge has been swept away. The men build a new one and take two days to get everyone and everything across. Within a fortnight they will be at Bagamoyo.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Wainwright diary extract, Livingstone Online liv:000075 (entry 1 Feb 1874)."
+  },
+  {
+   "date_iso": "1874-03-01",
+   "date_display": "early 1874",
+   "precision": "range",
+   "eye": "cameron",
+   "place": "Ujiji",
+   "headline": "Recovering what Livingstone left at Ujiji",
+   "digest": "Having refused to turn back, Cameron reaches Ujiji, the town of the 1871 meeting, and arranges for Livingstone's belongings and papers left there to be shipped home to England. He then heads west toward the Lualaba and Nyangwe, to finish the question Livingstone died on.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Princeton University Library, 'Verney Lovett Cameron, 1844–1894'. Arrival day at Ujiji not verified."
+  },
+  {
+   "date_iso": "1874-08-19",
+   "date_display": "19–26 August 1874",
+   "precision": "range",
+   "eye": "tippu-tip",
+   "place": "Tippu Tip's camp, south of Nyangwe",
+   "headline": "The trader receives the next Englishman",
+   "digest": "Cameron, unable to get canoes at Nyangwe, visits Tippu Tip on 19 August and a week later they set off south together toward Urua. Tippu Tip later told Stanley that Cameron's own men had refused to follow the river because no one knew where it went, and that Cameron declined his offer to take him down it for a fee. The trade network that had carried Livingstone now carried his successor.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Brode, Tippoo Tib (Eng. tr. 1907), narrator's chronology (19 Aug visit, 26 Aug departure, Lusuna's 29th); Stanley, Through the Dark Continent vol. II (Tippu Tip's account of Cameron). Not Tippu Tip's first-person text."
+  },
+  {
+   "date_iso": "1875-11-07",
+   "date_display": "7 November 1875",
+   "precision": "day",
+   "eye": "cameron",
+   "place": "Katombela, Angola coast",
+   "headline": "Across the continent",
+   "digest": "Cameron reaches the Atlantic at Katombela, sick with scurvy and carried in a hammock, and is nursed back to health at Benguela. He is the first European known to have crossed equatorial Africa from east to west. The Lualaba's course, which neither he nor Livingstone could follow from Nyangwe, is still unresolved.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Princeton University Library, 'Verney Lovett Cameron, 1844–1894' (Katombela 7 Nov 1875)."
+  },
+  {
+   "date_iso": "1876-10-28",
+   "date_display": "27–28 October 1876",
+   "precision": "range",
+   "eye": "stanley",
+   "place": "Nyangwe",
+   "headline": "Nyangwe five years on: the same market, the same men",
+   "digest": "On his second expedition Stanley reaches the town of the 1871 massacre. He notes that Dugumbe, the first coastal trader to settle there in 1868, still holds the northern quarter, and that the market still draws one to three thousand people. Of Dugumbe's under-trader Mtagamoyo (Livingstone's Tagamoio) he writes with open loathing, and reports Tippu Tip's view that the man killed people as if they were snakes.",
+   "quote": "the butcher of women and fusillader of children",
+   "confidence": "verified",
+   "source_note": "Stanley, Through the Dark Continent (1878), vol. II, entries 27–28 Oct 1876 (Project Gutenberg #76825)."
+  }
+ ],
+ "add_convergences": [
+  {
+   "date": "1873-10-20",
+   "label": "Unyanyembe: the relief expedition meets the body",
+   "eyes": [
+    "cameron",
+    "chuma-susi",
+    "wainwright"
+   ],
+   "note": "Wainwright's letter brought the news, Chuma walked in to tell it, and Cameron wrote it down for Zanzibar the same day. The relief officer doubted the body could cross Ugogo; the carriers held to their decision. Cameron's letter reached England first, and the carriers' own accounts came later through Waller and, in 2019, through Wainwright's pages."
+  },
+  {
+   "date": "1873-06-05",
+   "label": "The Zanzibar slave market closes, a month after Chitambo",
+   "eyes": [
+    "barghash",
+    "kirk"
+   ],
+   "note": "Kirk records an ultimatum he says was meant to dictate, not discuss; Barghash's ratification records consent given under the threat of blockade. The pressure built partly on Livingstone's Nyangwe letter, and Livingstone, dead since early May, never knew."
+  }
+ ],
+ "add_ties": [
+  {
+   "a": "cameron",
+   "b": "chuma-susi",
+   "kind": "met",
+   "note": "At Unyanyembe in October 1873 Cameron questioned the wisdom of carrying the body through Ugogo; Chuma and Susi refused to leave it."
+  },
+  {
+   "a": "cameron",
+   "b": "wainwright",
+   "kind": "read each other",
+   "note": "Wainwright's letter, addressed to the man he thought was Livingstone's son, gave Cameron the first news; Cameron sent back cloth and powder."
+  },
+  {
+   "a": "cameron",
+   "b": "tippu-tip",
+   "kind": "met",
+   "note": "Tippu Tip received Cameron south of Nyangwe in August 1874 and travelled with him toward Urua, as he had with Livingstone in 1867."
+  },
+  {
+   "a": "barghash",
+   "b": "kirk",
+   "kind": "opposite sides",
+   "note": "Kirk delivered the ultimatum of 3 June 1873; Barghash protested at a treaty made by force and signed."
+  },
+  {
+   "a": "livingstone-lj",
+   "b": "barghash",
+   "kind": "influenced",
+   "note": "Livingstone's Nyangwe letter to Granville, printed in 1872, fed the campaign that sent Frere to Zanzibar and ended with the Sultan's treaty."
+  }
+ ],
+ "add_images": [],
+ "add_further": [
+  {
+   "title": "Verney Lovett Cameron, 1844–1894 (Princeton University Library)",
+   "url": "https://static-prod.lib.princeton.edu/visual_materials/maps/websites/africa/cameron/cameron.html"
+  },
+  {
+   "title": "Jacob Wainwright, diary extract Nov 1873 – Feb 1874 (Livingstone Online, liv:000075)",
+   "url": "https://livingstoneonline.org/livingstone/manuscript/liv:000075/view"
+  },
+  {
+   "title": "Treaty with the Sultan of Zanzibar, 1873 (Foreign Relations of the United States)",
+   "url": "https://history.state.gov/historicaldocuments/frus1873p1v1/d196"
+  }
+ ],
+ "add_claims": [],
+ "add_threads_out": [],
+ "updates": [
+  {
+   "where": "entry:34",
+   "fix": {
+    "date_display": "5 June 1873 (ratification; market closed that afternoon)",
+    "digest": "After Barghash refuses Frere's treaty, London instructs Kirk to force the issue. On 3 June he gives the Sultan an ultimatum backed by the threat of a naval blockade, and on 5 June Barghash ratifies the treaty ending the seaborne slave trade; the public slave market is shut that afternoon. Livingstone's Nyangwe letter, printed in 1872, had helped build the pressure. Livingstone, dead in Ilala a month earlier, never learned of it.",
+    "quote": "I had not come to discuss but to dictate",
+    "confidence": "verified",
+    "source_note": "Kirk to Granville, 5 June 1873, and Kirk's letter of 6 June (market closed 'yesterday afternoon'), via pdavis.nl/Zanzibar_2.htm; ratification dated 5 June 1873 in FRUS 1873 doc. 196."
+   },
+   "why": "Date confirmed by the Sultan's ratification (FRUS 1873, doc. 196) and Kirk's despatches; added the ultimatum context and Kirk's own phrase."
+  },
+  {
+   "where": "entry:36",
+   "fix": {
+    "date_iso": "1873-10-20",
+    "date_display": "from 20 October 1873 (Chuma reaches Unyanyembe; the body follows)",
+    "precision": "range",
+    "digest": "Chuma goes ahead and reaches Unyanyembe on 20 October, where he is questioned in front of Cameron, Dr Dillon and Lt Murphy. When the body arrives, Cameron doubts it can be carried safely through Ugogo and suggests Livingstone might have wished to lie beside his wife at Shupanga. The men hold to their decision and go on toward the coast with the body and papers. Here, comparing records, they also correct the date of death.",
+    "quote": "steadily adhered to their first conviction",
+    "confidence": "verified",
+    "source_note": "Last Journals vol. II, ch. XIII (Waller's narrative: Chuma at Unyanyembe 20 Oct 1873; Cameron's doubts; the men's refusal); Majwara's account (dates compared at Unyanyembe)."
+   },
+   "why": "Waller's narrative (Gutenberg #17024) dates Chuma's arrival 20 Oct 1873 and shows Cameron questioned the risk and suggested burial rather than ordering it; wording corrected accordingly."
+  }
+ ]
+}
