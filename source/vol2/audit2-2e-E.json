@@ -1,0 +1,203 @@
+[
+ {
+  "patch": "imjin-war",
+  "file": "patch-imjin-war-2e.json",
+  "where": "add_entries:7",
+  "severity": "error",
+  "problem": "Misreading of the Sillok text. The AKS wiki quotes the 26/1/11 article as crediting '남쪽의 군사들' (the Ming southern troops, i.e. the Zhejiang infantry) with the victory, not Korean troops. The article also says Joseon itself issued a rebuttal.",
+  "fix": {
+   "text_replace": {
+    "old": "The same annal also credits the Ming soldiers' heavy losses and the Korean troops' courage.",
+    "new": "The same entry credits the courage of the Ming southern troops, notes the Ming army's heavy casualties, and records that Joseon issued a rebuttal."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "imjin-war",
+  "file": "patch-imjin-war-2e.json",
+  "where": "add_entries:4",
+  "severity": "error",
+  "problem": "The digest goes beyond Wade's translation, which I fetched. In that entry the Guangdong/Guangxi commander Xiao Yan advised against Siam's offer because of the distance and the sea voyage. The Ministry of War praised Siam's loyalty, called the Kampaku a usurper who had invaded Korea and planned to attack China, and had the Siamese king told to ready his navy and await further imperial orders. It did not order Siam to send troops. The date (6 Feb 1593) and the juan/page reference are confirmed.",
+  "fix": {
+   "digest": "Two days before Pyongyang was stormed, the Shilu records a debate over Siam's offer to help against Japan. The supreme commander of Guangdong and Guangxi, Xiao Yan, advised against it, citing the distance and the dangers of the sea. The Ministry of War praised Siam's loyalty and called the Kampaku, Hideyoshi, a usurper who had invaded Korea and meant to attack China. It proposed that the Siamese king be told to ready his ships and await imperial orders, and the proposal was approved. No Siamese army ever came."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "imjin-war",
+  "file": "patch-imjin-war-2e.json",
+  "where": "add_entries:11",
+  "severity": "doubt",
+  "problem": "The juan number is wrong, and the investigation is overstated. The article prints both juan 277 and juan 297 for Wanli 22/9/bingzi; it is 277 (pp. 5119–5120), since 297 would fall in Wanli 24. The article marks the day as 丙子朔 (1st day), which gives 14 Oct 1594 (computed). The 7th-month xinsi ruling quoted there says rewards should go ahead and no further inquiry was needed (叙录升赏，不必再行查勘), so 'had been investigated' is more than the source supports.",
+  "fix": {
+   "text_replace": {
+    "old": "In the meantime, the question of how many of the Pyongyang heads were really Japanese, raised in the Korean annal, had been investigated. The rewards were granted without a final ruling on it.",
+    "new": "After a review of the claims by Zhou Weihan, the emperor had ruled in the 7th month that rewards should go ahead without further inquiry, which left unanswered the question, raised in the Korean annal, of how many Pyongyang heads were really Japanese."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "imjin-war",
+  "file": "patch-imjin-war-2e.json",
+  "where": "add_entries:11",
+  "severity": "style",
+  "problem": "Source note: drop the impossible juan 297.",
+  "fix": {
+   "text_replace": {
+    "old": "(juan given as 277 and 297 in the article)",
+    "new": "(juan 277, pp. 5119–5120; the article misprints 297 once)"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "imjin-war",
+  "file": "patch-imjin-war-2e.json",
+  "where": "add_entries:2",
+  "severity": "doubt",
+  "problem": "The decision on 7/guiwei is confirmed: juan 250, p. 4665, '上念朝鲜被陷'. The date 26th = 1 Sep 1592 is also correct (sexagenary check). But the digest implies this was the first Ming commitment. A small Liaodong force under Zu Chengxun had already been sent and beaten at Pyongyang in the 7th month (Wikipedia's timeline dates a Ming decision to dispatch troops to 8 Aug 1592). Add one clause so the reader is not misled.",
+  "fix": {
+   "text_replace": {
+    "old": "On this day the emperor decided to send help promptly.",
+    "new": "On this day the emperor, troubled at Korea's fall, ordered that help be sent promptly; a small Liaodong force had already been sent and beaten at Pyongyang that month."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "imjin-war",
+  "file": "patch-imjin-war-2e.json",
+  "where": "add_convergences:0",
+  "severity": "doubt",
+  "problem": "The note puts verdicts beyond the sources. (a) No source cited for Song's papers shows them claiming the victory as his own planning; the chapter's Song entry says only that he reported it. (b) The Sillok 26/1/11 item about the Ming investigation is a retrospective item filed under that day. It cannot have been written three days after the battle.",
+  "fix": {
+   "text_replace": {
+    "old": "Song's papers claim the victory as the result of his own planning.",
+    "new": "Song, as superintendent, reports the victory to Beijing."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "imjin-war",
+  "file": "patch-imjin-war-2e.json",
+  "where": "add_convergences:0",
+  "severity": "doubt",
+  "problem": "Same convergence. The 'three days after' wording treats a later, retrospective item as a contemporary reaction.",
+  "fix": {
+   "text_replace": {
+    "old": "Three days after the battle the Korean annal raises the question no victor wanted: how many of the heads were Korean.",
+    "new": "Under the entry for three days after the battle, the Korean annal files the question no victor wanted: how many of the heads were Korean."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "imjin-war",
+  "file": "patch-imjin-war-2e.json",
+  "where": "add_eyes:jeong",
+  "severity": "error",
+  "problem": "The life dates are misstated. The Gwangju AKS wiki gives Jeong Hui-deuk as 1573–1623. The haeje blog gives 1575–1640, and notes that the epitaph's age is inconsistent. Both the birth and the death year are disputed, so 'aged about 24' is not secure either.",
+  "fix": {
+   "life": "b. 1573 or 1575; d. 1623 or 1640 (sources differ)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "imjin-war",
+  "file": "patch-imjin-war-2e.json",
+  "where": "add_eyes:jeong",
+  "severity": "doubt",
+  "problem": "Age depends on a disputed birth year.",
+  "fix": {
+   "text_replace": {
+    "old": "aged about 24",
+    "new": "in his early twenties"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "imjin-war",
+  "file": "patch-imjin-war-2e.json",
+  "where": "add_entries:13",
+  "severity": "doubt",
+  "problem": "Neither cited source says the capturing ships were Hachisuka's. The haeje says Japanese ships took them at Chilsan; the Encyclopedia of Korean Culture says they 'met the Japanese navy' and were taken to the Japanese camp in Awa. The Awa link is an inference. The rest checks against the haeje: mother, wife, sister-in-law and sister; father and children released at Dagyeongpo on 9/29; shipped with 100-plus captives. The wording on the women's deaths is sober.",
+  "fix": {
+   "text_replace": {
+    "old": "Ships of the Awa (Hachisuka) navy caught the family's boat.",
+    "new": "Japanese warships caught the family's boat in the Chilsan sea."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "imjin-war",
+  "file": "patch-imjin-war-2e.json",
+  "where": "add_entries:13",
+  "severity": "doubt",
+  "problem": "The Gregorian date is a day off from the standard reckoning. Jeongyu 9/27 computes to 6 Nov 1597 by the astronomical lunisolar table (sxtwl), the same table that gives Myeongnyang (9/16) as 26 Oct, the date most references use. The chapter's own table gives 25 Oct for Myeongnyang and so 5 Nov here. Keep approx, but show the ambiguity.",
+  "fix": {
+   "date_display": "Jeongyu year, 9th month, 27th day (c. 5–6 November 1597; conversions differ by a day)"
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "imjin-war",
+  "file": "patch-imjin-war-2e.json",
+  "where": "add_convergences:2",
+  "severity": "error",
+  "problem": "The arithmetic and a claim are off. Lunar 9/16 to 9/27 is 11 days, not ten. The chapter's Kang entry says only that 'several of his relatives died'; it does not say that women of Kang's family drowned.",
+  "fix": {
+   "text_replace": {
+    "old": "Ten days after Myeongnyang",
+    "new": "Eleven days after Myeongnyang"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "imjin-war",
+  "file": "patch-imjin-war-2e.json",
+  "where": "add_convergences:2",
+  "severity": "doubt",
+  "problem": "Kang side overstated (see previous finding).",
+  "fix": {
+   "text_replace": {
+    "old": "Women in both families died in the water.",
+    "new": "Members of both families died in the water."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "imjin-war",
+  "file": "patch-imjin-war-2e.json",
+  "where": "add_entries:8",
+  "severity": "doubt",
+  "problem": "Marino p. 117 confirms Fróis's date ('El 9 de mayo de 1593 los japoneses entregaron la fortaleza de Seúl a los chinos'). The modern date of the Japanese abandonment of Hanseong is 18 May 1593 (Wikipedia timeline). The compiler's guess about the reason for the gap is speculation. In the visible Marino text I could not find that Fróis calls Shen Weijing's promises lies; Marino does call the peace narrative 'muy confusa' (p. 109).",
+  "fix": {
+   "text_replace": {
+    "old": "whose promises Fróis dismisses as lies. Most modern reckonings put the evacuation about ten days later, so his date may reflect the start of the agreement or a slip.",
+    "new": "Modern reckonings put the Japanese abandonment of Seoul about nine days later, on 18 May."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "imjin-war",
+  "file": "patch-imjin-war-2e.json",
+  "where": "add_entries:9",
+  "severity": "doubt",
+  "problem": "Marino p. 119 confirms the 7 Feb 1594 date as the last Céspedes letter and the last date of Fróis's account. But the 'more than 1,000 temples' report (p. 109, Kiyomasa) is not clearly tied to Céspedes's letters, and Céspedes stayed in Korea after this date, so 'goes silent' applies only to Fróis's text.",
+  "fix": {
+   "text_replace": {
+    "old": "Céspedes's letters from the coastal forts also report that Katō Kiyomasa had destroyed more than a thousand Buddhist temples. After this the only European voice inside the war goes silent.",
+    "new": "Fróis's history also reports that Katō Kiyomasa had destroyed more than a thousand Buddhist temples. After this date Fróis's history has nothing more from inside Korea."
+   }
+  },
+  "confidence": "verified"
+ }
+]
