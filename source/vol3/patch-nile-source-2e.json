@@ -1,0 +1,346 @@
+{
+ "chapter": "nile-source",
+ "add_eyes": [
+  {
+   "id": "petherick",
+   "name": "John Petherick",
+   "short": "Petherick",
+   "life": "1813–1882",
+   "role": "Welsh mining engineer turned ivory trader; British consul at Khartoum, pledged to meet Speke and Grant on the upper Nile with boats and supplies",
+   "side": "British consulate, Khartoum; White Nile trading world",
+   "where": "Delayed in the Bahr el Ghazal and the Nyam-Nyam country, 1862; at Gondokoro from 20 February 1863",
+   "lat": 4.91,
+   "lon": 31.67,
+   "waypoints": [
+    {
+     "lat": 15.6,
+     "lon": 32.53,
+     "label": "Khartoum, 1862"
+    },
+    {
+     "lat": 4.91,
+     "lon": 31.67,
+     "label": "Gondokoro, Feb 1863"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "the relief that came late; Speke's accused",
+   "form": "notebook and narrative (published 1869), with his wife's letters and journal",
+   "language": "English",
+   "authenticity": "Travels in Central Africa and Explorations of the Western Nile Tributaries (2 vols, Tinsley, 1869), by Mr and Mrs Petherick, was put together after the event to answer Speke's charge that the consul had failed him; it prints Petherick's notebook and Katherine's letters and is openly a case for the defence. Petherick family papers, including Katherine's travel journal, are at the Wellcome Collection (MSS.5787–5791).",
+   "bio": "Petherick had spent years trading ivory up the White Nile and accepted money raised in Britain to stock boats for Speke and Grant at Gondokoro. Flood, illness and the slave-raiding country west of the river held him up, and he reached Gondokoro five days after Speke had arrived. Speke publicly blamed him; the Foreign Office abolished his consulate in 1864. His side of the quarrel is the other half of the Gondokoro story.",
+   "sources": [
+    {
+     "title": "Travels in Central Africa, vol. 2 (1869), Internet Archive PDF",
+     "url": "https://archive.org/download/travelsincentral21869peth/travelsincentral21869peth.pdf"
+    },
+    {
+     "title": "John Petherick (biographical note, WEHD)",
+     "url": "https://wehd.com/bios/John_Petherick.html"
+    }
+   ]
+  },
+  {
+   "id": "kpetherick",
+   "name": "Katherine Harriet Petherick",
+   "short": "Mrs Petherick",
+   "life": "fl. 1860–1869",
+   "role": "Wife of the Khartoum consul, travelling with him up the Nile 1862–63; survived typhus on the way",
+   "side": "British consulate, Khartoum",
+   "where": "With her husband in the Bahr el Ghazal and at Gondokoro, February 1863",
+   "lat": 4.91,
+   "lon": 31.67,
+   "vantage": 1,
+   "vantage_label": "a woman at Gondokoro who kept a journal",
+   "form": "travel journal (manuscript, Jan 1862–Jul 1863); letters to her sister (published 1869)",
+   "language": "English",
+   "authenticity": "Her manuscript travel journal in the Sudan, January 1862 to July 1863, is at the Wellcome Collection (MS.5788); it could not be read online. The entries here come from her letters printed in Travels in Central Africa (1869), written up after the quarrel and partisan for her husband. Speke's words to her survive only in her report.",
+   "bio": "Katherine Petherick went with her husband into the swamps west of the Nile and nearly died of typhus there. At Gondokoro she met Speke and Grant, offered them the stores bought for them, and was snubbed. Hers is the one dated woman's record of the meeting: Florence Baker was there too but kept no diary that survives for 1863.",
+   "sources": [
+    {
+     "title": "Wellcome Collection: Katherine Harriet Petherick, Travel journal in the Sudan, 1862–1863 (MS.5788)",
+     "url": "https://content.www.wellcomecollection.org/works/x9uv9sxx"
+    },
+    {
+     "title": "Travels in Central Africa, vol. 2 (1869), Internet Archive PDF",
+     "url": "https://archive.org/download/travelsincentral21869peth/travelsincentral21869peth.pdf"
+    }
+   ]
+  },
+  {
+   "id": "livingstone",
+   "name": "David Livingstone",
+   "short": "Livingstone",
+   "life": "1813–1873",
+   "role": "Missionary-explorer, aged 51, home on leave after the recall of his Zambezi Expedition",
+   "side": "British (London Missionary Society alumnus; Royal Geographical Society)",
+   "where": "Bath, for the British Association meeting, 15–26 September 1864; at Speke's funeral, Dowlish Wake, 23 September",
+   "lat": 51.38,
+   "lon": -2.36,
+   "waypoints": [
+    {
+     "lat": 51.38,
+     "lon": -2.36,
+     "label": "Bath, Sep 1864"
+    },
+    {
+     "lat": 50.91,
+     "lon": -2.89,
+     "label": "Dowlish Wake, 23 Sep 64"
+    }
+   ],
+   "vantage": 2,
+   "vantage_label": "the next Nile-seeker, arriving the day Speke died",
+   "form": "journal (extracts printed by Blaikie, 1880)",
+   "language": "English",
+   "authenticity": "Livingstone's private journal for 1864 is quoted at length in W. G. Blaikie, The Personal Life of David Livingstone (1880), ch. XVII; the extracts were selected by his biographer, and the original journals are now in archives (National Library of Scotland and others). The dates here follow Blaikie.",
+   "bio": "Livingstone had corresponded with Speke and hoped to meet him at Bath. He arrived there the afternoon Speke died, gave a public address to some 2,500 people four days later, and stood at the grave beside Grant. Within months the RGS asked him to go back and settle the Nile question; he never came home again.",
+   "sources": [
+    {
+     "title": "W. G. Blaikie, The Personal Life of David Livingstone (1880), ch. XVII 'Second Visit Home' (SermonIndex text)",
+     "url": "https://sermonindex.net/books/blaikie-william-garden-the-personal-life-of-david-livingstone/18"
+    }
+   ]
+  }
+ ],
+ "add_entries": [
+  {
+   "date_iso": "1862-07-07",
+   "date_display": "Monday 7 July 1862",
+   "precision": "day",
+   "eye": "mutesa",
+   "place": "His palace, Buganda",
+   "headline": "The Kabaka walks his guests out of the palace",
+   "digest": "As Speke tells it, Mutesa does not simply dismiss the visitors after five months: he follows them out of the palace with his brothers and attendants, praises the strength of Speke's armed men and says they will have no trouble reaching the north. He copies Speke's farewell bow. Speke reads the gesture as mimicry; it may as easily be a king publicly sending guests on under his protection.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Speke, Journal (1863), ch. XIV, entry headed '7th' (Gutenberg 3284 plain text); date from DNB 'Speke'. FLAG: voice via Speke."
+  },
+  {
+   "date_iso": "1862-09-18",
+   "date_display": "Thursday 18 September 1862",
+   "precision": "day",
+   "eye": "speke",
+   "place": "Kamurasi's palace, Bunyoro",
+   "headline": "Admitted at last: Speke meets Kamurasi",
+   "digest": "After nine days of delays, Speke and Grant are taken before the king, who sits motionless on a stool on a double mat of skins, wrapped in bark cloth, taller than six feet. Kamurasi wants Speke's chronometer, which his officers took for a magic compass, and asks about speckled cows. He jokes that if the strangers really ate hills and people, as the Ganda said, his country would have been eaten already.",
+   "quote": "for all the world like a pope in state",
+   "confidence": "approx",
+   "source_note": "Speke, Journal (1863), ch. XVII 'Unyoro', entry headed '18th' (Gutenberg 3284 plain text); month from DNB (palace reached 9 Sept) and Grant's Unyoro chapter."
+  },
+  {
+   "date_iso": "1862-09-18",
+   "date_display": "18 September 1862",
+   "precision": "day",
+   "eye": "kamurasi",
+   "place": "His palace, Bunyoro",
+   "headline": "The Omukama questions the strangers about their queen",
+   "digest": "In Speke's account Kamurasi asks who rules England and whether she has children, haggles over cattle and claims the chronometer. He has already let it be known that Mutesa has turned bad and robs him. A king receiving armed men sent on by his rival is gathering intelligence and testing what they will give; Speke records the questions but not the purpose.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Speke, Journal (1863), ch. XVII, entries for the 10th and 18th. FLAG: voice via Speke."
+  },
+  {
+   "date_iso": "1862-09-18",
+   "date_display": "18 September 1862",
+   "precision": "day",
+   "eye": "bombay",
+   "place": "Kamurasi's palace, Bunyoro",
+   "headline": "Bombay answers the king: 'A woman' rules England",
+   "digest": "Bombay lays the presents before the throne and fields the king's questions. Asked who governs England he says a woman; asked whether she has children, he points to Speke and Grant and says these are two of them. It is one of the few places where his own quick wit, and not just his labour, reaches the page.",
+   "quote": "these are two of them",
+   "confidence": "approx",
+   "source_note": "Speke, Journal (1863), ch. XVII, entry headed '18th'. FLAG: Bombay's words as reported by Speke."
+  },
+  {
+   "date_iso": "1863-02-20",
+   "date_display": "Friday 20 February 1863",
+   "precision": "day",
+   "eye": "petherick",
+   "place": "Gondokoro",
+   "headline": "The consul arrives five days too late",
+   "digest": "Petherick reaches Gondokoro from the west to find that Baker has been there since early February and Speke and Grant came in five days before. He is received coldly, and Speke flatly refuses any more of the stores bought for him. Speke and Grant soon leave downriver in Baker's boats. Petherick's account was published six years later to clear his name.",
+   "quote": "we were met with coolness",
+   "confidence": "verified",
+   "source_note": "Petherick, Travels in Central Africa (1869), vol. 2, notebook section 'We meet Baker, and Captains Speke and Grant—A very cool reception' (c. p. 127; Internet Archive PDF)."
+  },
+  {
+   "date_iso": "1863-02-20",
+   "date_display": "20–26 February 1863",
+   "precision": "range",
+   "eye": "kpetherick",
+   "place": "Gondokoro",
+   "headline": "At dinner, Speke waves away 'the succour dodge'",
+   "digest": "Katherine Petherick, still weak from typhus, presses Speke at dinner with Baker to accept the help her husband brought. She writes that he answered in a drawl that he would not recognise the relief at all. She leaves the table soon after and does not dine with them again. Her letter is written to defend her husband, but it is the only dated woman's voice from Gondokoro.",
+   "quote": "I do not wish to recognize the succour dodge",
+   "confidence": "approx",
+   "source_note": "Travels in Central Africa (1869), vol. 2, Mrs Petherick's letters to her sister (Internet Archive PDF). Exact evening not fixed; between the Pethericks' arrival (20th) and Speke's departure (26th)."
+  },
+  {
+   "date_iso": "1863-02-20",
+   "date_display": "about 19–20 February 1863",
+   "precision": "range",
+   "eye": "grant",
+   "place": "Gondokoro",
+   "headline": "Grant on the consul who 'had never been there'",
+   "digest": "Grant writes that the man who ran to greet them on the 15th was not Petherick but Baker. Petherick, he says, had never been at Gondokoro and only arrived four days after them, having gone off to his trading depot in Moro. Grant, usually mild, here takes Speke's side of the quarrel without hedging.",
+   "quote": "rushed into the arms, not of Petherick, but of Baker",
+   "confidence": "approx",
+   "source_note": "Grant, A Walk Across Africa (1864), ch. XV, pp. 365–366 (Internet Archive djvu text). Grant's 'four days' against Petherick's own date of the 20th."
+  },
+  {
+   "date_iso": "1863-02-26",
+   "date_display": "Thursday 26 February 1863",
+   "precision": "day",
+   "eye": "grant",
+   "place": "Gondokoro, on the White Nile",
+   "headline": "Down the Nile in Baker's boats",
+   "digest": "After eleven days at Gondokoro, Grant and Speke say their goodbyes and push off at two in the afternoon, drifting downstream toward Khartoum, which they reach at the end of March. The walk across Africa is over; from here on the river carries them. Bombay and the surviving porters go with them as far as Egypt.",
+   "quote": "we shoved off, and floated down with the current",
+   "confidence": "verified",
+   "source_note": "Grant, A Walk Across Africa (1864), ch. XV, p. 374 ('halted at Gondokoro from the 15th till the morning of the 26th'); Khartoum ch. heading '30th March till 16th April 1863'."
+  },
+  {
+   "date_iso": "1864-09-15",
+   "date_display": "Thursday 15 September 1864",
+   "precision": "day",
+   "eye": "livingstone",
+   "place": "Bath",
+   "headline": "Livingstone arrives at Bath on the day Speke dies",
+   "digest": "Livingstone comes to Bath with his daughter Agnes for the British Association and lodges with Dr and Miss Watson. He had written to Speke and was looking forward to meeting him. Only afterwards does he learn that Speke was killed out shooting that same afternoon.",
+   "quote": "the day I arrived at Bath",
+   "confidence": "verified",
+   "source_note": "Blaikie, Personal Life of David Livingstone (1880), ch. XVII, journal for September 1864 (SermonIndex text)."
+  },
+  {
+   "date_iso": "1864-09-19",
+   "date_display": "Monday 19 September 1864",
+   "precision": "day",
+   "eye": "livingstone",
+   "place": "The theatre, Bath (British Association)",
+   "headline": "The address Speke's death left centre stage",
+   "digest": "With the Nile debate cancelled, Livingstone gives his long-dreaded public address on Africa to an audience he puts at about 2,500. Beforehand, in the green-room, Bishop Colenso is cheered and hissed and Livingstone frets about being seen to take sides. He writes with relief that the audience was kind and the hall easy to speak in.",
+   "quote": "Got over the address nicely",
+   "confidence": "verified",
+   "source_note": "Blaikie, Personal Life of David Livingstone (1880), ch. XVII, journal entries for 18–19 September 1864."
+  },
+  {
+   "date_iso": "1864-09-23",
+   "date_display": "Friday 23 September 1864",
+   "precision": "day",
+   "eye": "livingstone",
+   "place": "Dowlish Wake, Somerset",
+   "headline": "At Speke's funeral",
+   "digest": "Livingstone goes to Dowlish, where the Speke family vault is, for the funeral. He writes that the death was a sad shock to him, since he had been in correspondence with Speke. He notes Captain Grant laying flowers on the coffin in church. The man who will go out to finish Speke's argument stands at his grave.",
+   "quote": "It was a sad shock to me",
+   "confidence": "verified",
+   "source_note": "Blaikie, Personal Life of David Livingstone (1880), ch. XVII, journal entry for 23 September 1864."
+  },
+  {
+   "date_iso": "1864-09-23",
+   "date_display": "23 September 1864",
+   "precision": "day",
+   "eye": "grant",
+   "place": "Dowlish Wake church, Somerset",
+   "headline": "Grant lays a wreath on his companion's coffin",
+   "digest": "Livingstone records Grant placing a wreath of mignonette and wild violets on Speke's coffin in the church. Grant, who walked beside Speke from Zanzibar to Gondokoro and was sent away before the falls, stays loyal to the end. His own journal for these days is in Edinburgh and was not checked; this glimpse is Livingstone's.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Blaikie, Personal Life of David Livingstone (1880), ch. XVII, journal for 23 September 1864. FLAG: Grant seen through Livingstone."
+  }
+ ],
+ "add_convergences": [
+  {
+   "date": "1862-09-18",
+   "label": "First audience with Kamurasi",
+   "eyes": [
+    "speke",
+    "kamurasi",
+    "bombay"
+   ],
+   "note": "Speke sees a pope-like figure who covets his chronometer; Kamurasi, as Speke reports him, probes the strangers about their queen and cattle; Bombay's one-line answers are the best talk of the day. All three survive only in Speke's pages."
+  },
+  {
+   "date": "1863-02-20",
+   "label": "The Pethericks reach Gondokoro",
+   "eyes": [
+    "petherick",
+    "kpetherick",
+    "grant"
+   ],
+   "note": "Petherick finds coolness and refusal; his wife records Speke's sneer at 'the succour dodge'; Grant says the consul had never been there at all. Each account was published to win the quarrel. Alexine Tinne, sometimes placed here, had left Gondokoro by November 1862 and was setting out for the Bahr el Ghazal."
+  },
+  {
+   "date": "1864-09-23",
+   "label": "Speke's funeral at Dowlish Wake",
+   "eyes": [
+    "livingstone",
+    "grant"
+   ],
+   "note": "Grant buries his companion; Livingstone, the next man to chase the Nile's source, watches and records the flowers. Burton's book on the cancelled debate appears two months later."
+  }
+ ],
+ "add_ties": [
+  {
+   "a": "petherick",
+   "b": "speke",
+   "kind": "opposite sides",
+   "note": "Speke accused the consul of failing to bring the promised boats to Gondokoro; Petherick answered at length in his 1869 book, and lost his consulship in 1864."
+  },
+  {
+   "a": "kpetherick",
+   "b": "petherick",
+   "kind": "relative",
+   "note": "Husband and wife; her letters and journal form part of the 1869 Travels and of the family papers at the Wellcome Collection."
+  },
+  {
+   "a": "petherick",
+   "b": "baker",
+   "kind": "met",
+   "note": "Both at Gondokoro in February 1863; Speke and Grant left in Baker's boats, not Petherick's."
+  },
+  {
+   "a": "livingstone",
+   "b": "speke",
+   "kind": "read each other",
+   "note": "They corresponded and expected to meet at Bath; Livingstone arrived the day Speke died and attended his funeral."
+  },
+  {
+   "a": "livingstone",
+   "b": "grant",
+   "kind": "met",
+   "note": "Both mourners at Speke's funeral at Dowlish Wake on 23 September 1864, as Livingstone records."
+  }
+ ],
+ "add_images": [],
+ "add_further": [
+  {
+   "title": "Wellcome Collection: Katherine Harriet Petherick, Travel journal in the Sudan (MS.5788)",
+   "url": "https://content.www.wellcomecollection.org/works/x9uv9sxx"
+  },
+  {
+   "title": "Petherick, Travels in Central Africa, vol. 2 (1869), Internet Archive",
+   "url": "https://archive.org/download/travelsincentral21869peth/travelsincentral21869peth.pdf"
+  },
+  {
+   "title": "Blaikie, The Personal Life of David Livingstone (1880), ch. XVII",
+   "url": "https://sermonindex.net/books/blaikie-william-garden-the-personal-life-of-david-livingstone/18"
+  }
+ ],
+ "add_claims": [],
+ "add_threads_out": [],
+ "updates": [
+  {
+   "where": "convergence:7",
+   "fix": {
+    "eyes": [
+     "burton",
+     "speke",
+     "press",
+     "livingstone"
+    ]
+   },
+   "why": "Livingstone's journal (Blaikie 1880, ch. XVII) records that he arrived at Bath on 15 September 1864, the day Speke was killed; the new livingstone entry for that day belongs in this convergence."
+  }
+ ]
+}
