@@ -1,0 +1,258 @@
+{
+  "chapter": "double-helix",
+  "add_eyes": [
+    {
+      "id": "chargaff",
+      "name": "Erwin Chargaff",
+      "short": "Chargaff",
+      "life": "1905–2002",
+      "role": "Biochemist, aged 44–47; at Columbia University's College of Physicians and Surgeons, New York (made full professor in 1952)",
+      "side": "Columbia University, New York (USA); Austrian-born émigré",
+      "where": "His laboratory at Columbia, New York; visited Cambridge in 1952",
+      "lat": 40.8406,
+      "lon": -73.9420,
+      "waypoints": [
+        {"lat": 40.8406, "lon": -73.942, "label": "Columbia, New York, base ratios, 1949–50"},
+        {"lat": 52.203, "lon": 0.1192, "label": "Cambridge, meets Watson and Crick, 1952"}
+      ],
+      "vantage": 4,
+      "vantage_label": "the chemist abroad whose base ratios held the pairing clue, and later the story's sharpest critic",
+      "form": "published papers; memoir (written later, 1978); correspondence (papers at the American Philosophical Society)",
+      "language": "English (also German)",
+      "authenticity": "His base-ratio results are in his published papers of 1948–1952, including a 1950 review in Experientia. His only account of meeting Watson and Crick is later testimony, chiefly the autobiographical essays Heraclitean Fire (Rockefeller University Press, 1978), written about 25 years afterwards and openly hostile to them. His own dating puts the meeting in May 1952; the NLM catalogue of the Crick papers gives July 1952. His papers (c. 30,000 items, c. 1931–1971) are at the American Philosophical Society, Philadelphia.",
+      "bio": "Born in Czernowitz, trained in Vienna, Chargaff left Europe in the 1930s and spent his career at Columbia. After Avery's 1944 work suggested DNA carried heredity, he turned to measuring its bases and found that their proportions differed between species but that adenine matched thymine and guanine matched cytosine. He declined to guess what the regularity meant. He met Watson and Crick in Cambridge, disliked them, and for the rest of his life felt that his ratios had been used without proper thanks.",
+      "sources": [
+        {"title": "Cohen & Lehman, 'Erwin Chargaff 1905–2002', NAS Biographical Memoir (2010; repr. from Proc. Am. Phil. Soc. 2004)", "url": "https://www.nasonline.org/wp-content/uploads/2024/06/chargaff-erwin.pdf"},
+        {"title": "DNA Learning Center: 'First impression of Watson and Crick, Erwin Chargaff' (from Heraclitean Fire)", "url": "https://dnalc.cshl.edu/view/15252-First-impression-of-Watson-and-Crick-Erwin-Chargaff.html"},
+        {"title": "American Philosophical Society, guide entry on the Chargaff Papers (Lily Kay guide)", "url": "https://www.amphilsoc.org/guides/kay/Primary.htm"},
+        {"title": "NLM catalogue note, Francis Crick Papers (dates the Cambridge meeting July 1952)", "url": "https://profiles.nlm.nih.gov/101584582X116"}
+      ]
+    },
+    {
+      "id": "donohue",
+      "name": "Jerry Donohue",
+      "short": "Donohue",
+      "life": "1920–1985",
+      "role": "American physical chemist, aged 32; Pauling's former PhD student, at the Cavendish on a Guggenheim Fellowship, 1952–53",
+      "side": "Cavendish Laboratory, Cambridge (American visitor from Caltech)",
+      "where": "The office at the Cavendish he shared with Watson and Crick",
+      "lat": 52.203,
+      "lon": 0.1192,
+      "waypoints": [
+        {"lat": 34.1377, "lon": -118.1253, "label": "Caltech, Pasadena, to 1952"},
+        {"lat": 52.203, "lon": 0.1192, "label": "Cavendish, Cambridge, 1952–53"},
+        {"lat": 39.9522, "lon": -75.1932, "label": "University of Pennsylvania, from 1966"}
+      ],
+      "vantage": 1,
+      "vantage_label": "office-mate who corrected the textbook forms of the bases",
+      "form": "dated letters (to Pauling, 1952–1968); acknowledged in the published paper",
+      "language": "English",
+      "authenticity": "His letters to and from Pauling, 1951–1968, are in the Pauling Papers at Oregon State University and are digitised with transcripts. The Watson–Crick paper of 25 April 1953 thanks him for advice, especially on interatomic distances. The famous scene of his correction is known mainly from Watson's 1968 memoir; his own later remarks (letter to Pauling, 14 September 1968) are later testimony. His papers, including a 1980 review of The Double Helix, are at the University of Pennsylvania Archives.",
+      "bio": "A Wisconsin-born chemist trained by Pauling in hydrogen bonding and small-molecule structures, Donohue came to Cambridge in 1952 to work on protein helices and was put in the same office as Watson and Crick. He told Watson that the forms of guanine and thymine in the standard textbooks were probably wrong, and that the keto forms were more likely. With that correction the A–T and G–C pairs fell into place. He later felt his part had been overlooked.",
+      "sources": [
+        {"title": "University of Pennsylvania Archives: Jerry Donohue Papers, finding aid", "url": "https://archives.upenn.edu/collections/finding-aid/upt50d687/"},
+        {"title": "OSU, Linus Pauling to Jerry Donohue, 20 January 1953 (calendar)", "url": "https://scarc.library.oregonstate.edu/coll/pauling/calendar/1953/01/20-xl.html"},
+        {"title": "OSU, Jerry Donohue to Linus Pauling, 14 September 1968 (transcript)", "url": "https://scarc.library.oregonstate.edu/coll/pauling/dna/corr/corr96.10-donohue-lp-19680914-transcript.html"},
+        {"title": "IUCr Newsletter, letter to the editor by D. W. J. Cruickshank on Donohue's role", "url": "https://www.iucr.org/news/newsletter/volume-12/number-1/letter-to-the-editor"}
+      ]
+    }
+  ],
+  "add_entries": [
+    {
+      "date_iso": "1950-06-01",
+      "date_display": "1950 (review published in Experientia)",
+      "precision": "year",
+      "eye": "chargaff",
+      "place": "Columbia University, New York",
+      "headline": "A regularity in the bases that he will not explain",
+      "digest": "Chargaff set out the results of his laboratory's analyses of DNA from many species. The overall make-up of DNA differed from species to species, which undercut the old idea that it was a dull, repeating molecule. Yet in every sample the amount of adenine was close to that of thymine, and guanine close to cytosine. He reported the match as a striking fact but declined to speculate on what structure might cause it.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Chargaff, 'Chemical specificity of nucleic acids and mechanism of their enzymatic degradation', Experientia 6 (1950), doi 10.1007/BF02173653 (bibliographic record seen; text not read); Wikiwand 'Erwin Chargaff' (1950 paper and its conclusion); Cohen & Lehman NAS memoir."
+    },
+    {
+      "date_iso": "1952-05-25",
+      "date_display": "May 1952, as Chargaff later dated it (the NLM Crick-papers catalogue gives July 1952)",
+      "precision": "month",
+      "eye": "chargaff",
+      "place": "Cambridge (introduced by John Kendrew)",
+      "headline": "The ratios meet the model-builders, and nobody is impressed",
+      "digest": "Visiting Cambridge, Chargaff spent an evening with Watson and Crick and explained his base ratios. By his own account written a quarter-century later, they knew little chemistry and could not even recall the structures of the four bases; he described the pair with withering contempt. Crick, for his part, remembered the meeting as the point where the one-to-one ratios lodged in his mind. Neither side's account was written at the time, and they disagree on tone and on how much was learned.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Chargaff, Heraclitean Fire (1978, memoir written later), as excerpted by DNALC item 15252; Cohen & Lehman, NAS memoir (2010), p. 9 n. 8 (Chargaff's view that the model-builders lacked the base structures before May 1952); NLM catalogue of the Crick Papers, item 101584582X116 (meeting dated July 1952); Larry Moran, Sandwalk (2021), on Crick's recollection of a May 1952 meeting."
+    },
+    {
+      "date_iso": "1952-10-01",
+      "date_display": "Autumn 1952",
+      "precision": "month",
+      "eye": "donohue",
+      "place": "Cavendish Laboratory, Cambridge",
+      "headline": "Pauling's former student takes the desk next door",
+      "digest": "Donohue arrived from Caltech on a Guggenheim Fellowship to spend the year at Cambridge and was given space in the office shared by Watson and Crick. His letters to Pauling that winter are about protein helices and radial distribution curves, not nucleic acids. He was, in effect, a Pauling-trained chemist sitting inside the rival camp.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "University of Pennsylvania Archives, Donohue Papers finding aid (1952 Guggenheim, year at Cambridge, shared office); OSU, Donohue to Pauling, 16 Dec 1952, transcript (protein helix work)."
+    },
+    {
+      "date_iso": "1953-01-20",
+      "date_display": "Tuesday 20 January 1953",
+      "precision": "day",
+      "eye": "lpauling",
+      "place": "Pasadena",
+      "headline": "Pauling tells his man in Cambridge the paper is coming",
+      "digest": "Writing to Donohue about protein-helix calculations being checked at Caltech, Pauling added that he and Corey would have a paper on the structure of nucleic acids in the February Proceedings. The news went to a former student who was sitting in the same office as Watson and Crick.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "OSU Pauling calendar, Linus Pauling to Jerry Donohue, 20 January 1953 (summary)."
+    },
+    {
+      "date_iso": "1953-02-27",
+      "date_display": "About 27–28 February 1953 (day as reconstructed in Watson's memoir)",
+      "precision": "range",
+      "eye": "donohue",
+      "place": "Cavendish Laboratory, Cambridge",
+      "headline": "The textbook bases are wrong, Donohue tells Watson",
+      "digest": "Watson had been trying to pair like with like, using forms of guanine and thymine copied from a standard textbook. Donohue told him those enol forms were little more than a guess and that, on the evidence of recent crystal work and theory, the keto forms were far more likely. With the corrected shapes, adenine fitted thymine and guanine fitted cytosine. The Watson–Crick paper later thanked Donohue for constant advice and criticism.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "NLM Profiles in Science, 'The Discovery of the Double Helix, 1951–1953' (Donohue pointed out the incorrect textbook forms; Watson acted on 28 Feb 1953); Cruickshank, IUCr Newsletter (keto rather than enol); Watson, The Double Helix (memoir, written later); Watson & Crick, Nature 171 (1953), acknowledgments."
+    },
+    {
+      "date_iso": "1953-02-28",
+      "date_display": "Saturday 28 February 1953",
+      "precision": "day",
+      "eye": "ppauling",
+      "place": "Cambridge",
+      "headline": "A birthday letter: Father's structure is tight, but best going",
+      "digest": "Writing home for his father's birthday, Peter said the Pauling–Corey structure was a little tight, and would need sodium ions close to the phosphate oxygens to hold it together. He noted that the photographs were of DNA while the structure drawn was of RNA. He reported that the Cavendish group thought the structure fairly good and had nothing better to offer. On the day as Watson later reconstructed it, that was no longer true.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "OSU, Peter Pauling to Linus and Ava Helen Pauling, 28 Feb 1953, transcript and page 4."
+    },
+    {
+      "date_iso": "1953-03-14",
+      "date_display": "Saturday 14 March 1953",
+      "precision": "day",
+      "eye": "ppauling",
+      "place": "Cambridge",
+      "headline": "Peter hints at news he leaves others to tell",
+      "digest": "Planning his parents' arrival in England, Peter also sent DNA news. Watson and Crick had ideas and would write soon; it was up to them to explain. He said Wilkins was supposed to be doing this work, wrote of Franklin with open contempt, and described relations with King's as strained now that Cambridge had re-entered the field. He thought the pair were becoming too involved in their own efforts to judge them fairly.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "OSU, Peter Pauling to Linus and Ava Helen Pauling, 14 March 1953, transcript."
+    },
+    {
+      "date_iso": "1953-03-20",
+      "date_display": "Friday 20 March 1953",
+      "precision": "day",
+      "eye": "donohue",
+      "place": "Cambridge",
+      "headline": "Donohue reports the new structure to his old teacher",
+      "digest": "Donohue wrote to Pauling from Cambridge the day after Crick's letter to his son. According to secondary summaries, he described the Watson–Crick structure as very ingenious. He wrote a day before Watson and Crick sent Pauling their own typescript.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Letter listed in OSU 'Race for DNA' chronological list (Donohue to Pauling, 20 March 1953, item sci9.001.31); content only from a secondary summary (LSF Magazine, 'Double Helix: The Supporting Cast'); the letter itself was not read."
+    },
+    {
+      "date_iso": "1953-03-21",
+      "date_display": "Saturday 21 March 1953",
+      "precision": "day",
+      "eye": "watson",
+      "place": "Cambridge",
+      "headline": "A copy of the note goes to Pasadena",
+      "digest": "Watson and Crick sent Pauling a copy of their unpublished letter to Nature describing the structure. They told him it would appear alongside work from the King's College group. Pauling's reply of 27 March and his visit to Cambridge followed within weeks.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "OSU, James Watson and Francis Crick to Linus Pauling, 21 March 1953 (summary page); OSU chronological list (Pauling to Watson and Crick, 27 March 1953)."
+    },
+    {
+      "date_iso": "1953-04-07",
+      "date_display": "Tuesday 7 April 1953",
+      "precision": "day",
+      "eye": "lpauling",
+      "place": "Brussels (11 rue d'Egmont)",
+      "headline": "From Brussels: probably right",
+      "digest": "The day before the Solvay congress opened, Pauling wrote to Ava Helen that he had slept badly on the plane and in Cambridge, then spent the day sightseeing and got lost walking home. He had thought more about the Crick and Watson structure, he said, and believed it was probably right. The rival's verdict was given in a private letter home, before any of the three Nature papers was in print.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "OSU, Linus Pauling to Ava Helen Pauling, 7 April 1953, page 2 and transcript (congress begins 'tomorrow, at 9:30')."
+    },
+    {
+      "date_iso": "1953-04-14",
+      "date_display": "Tuesday 14 April 1953",
+      "precision": "day",
+      "eye": "crick",
+      "place": "Cambridge",
+      "headline": "Crick asks Pauling for his considered view",
+      "digest": "Crick wrote to Pauling mostly about who had first proposed coiled coils in proteins, a separate priority question between them. He added that he and Watson would welcome Pauling's opinion of their DNA structure once he had had time to weigh the model against the experimental data.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "OSU, Francis Crick to Linus Pauling, 14 April 1953, page 1 (summary)."
+    },
+    {
+      "date_iso": "1968-09-14",
+      "date_display": "Saturday 14 September 1968",
+      "precision": "day",
+      "eye": "donohue",
+      "place": "Philadelphia",
+      "headline": "After Watson's book, Donohue remembers who was in the room",
+      "digest": "Now at the University of Pennsylvania, Donohue thanked Pauling for comments on a manuscript about Fourier analysis and DNA. With the dust settling after Watson's book, he recalled a visit to Pauling's office for advice that, he now thought, had been a need for psychological rather than scientific counsel. He wrote that only three people had known how the discovery really happened, Watson, Crick and himself, and that now everyone knew; he suspected Crick had forgotten.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "OSU, Jerry Donohue to Linus Pauling, 14 September 1968, transcript (later testimony)."
+    },
+    {
+      "date_iso": "1978-06-01",
+      "date_display": "1978",
+      "precision": "year",
+      "eye": "chargaff",
+      "place": "New York",
+      "headline": "Heraclitean Fire: the chemist settles his account",
+      "digest": "Chargaff published a book of autobiographical essays that included his portrait of the two young men he had met in Cambridge, mocking their manners and their ignorance of chemistry. Reviewers read it as a broader attack on big, competitive science. His NAS memoirists note that he believed his rules had been used without public thanks, and that the 1962 prize deepened his bitterness.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Cohen & Lehman, NAS Biographical Memoir (2010), pp. 10–11; Wikiwand 'Erwin Chargaff' (Rockefeller University Press, 1978); DNALC item 15252."
+    }
+  ],
+  "add_convergences": [
+    {
+      "date": "1952-05-25",
+      "label": "May 1952: two clues made, neither yet used",
+      "eyes": ["gosling", "chargaff", "crick", "watson"],
+      "note": "In the same month, by the usual datings, Gosling exposed the B-form fibre that became Photograph 51 and Chargaff explained his one-to-one base ratios to Watson and Crick in Cambridge. The photograph went into a drawer at King's; the ratios went, by Chargaff's later account, into unreceptive ears. Both would be decisive nine months later."
+    },
+    {
+      "date": "1953-02-28",
+      "label": "The pairs fit, and Peter writes that Cambridge has nothing better",
+      "eyes": ["watson", "donohue", "ppauling", "franklin"],
+      "note": "Days after Franklin's notebook made both forms two-chain helices, Donohue's correction of the base shapes let Watson fit A to T and G to C. On the same Saturday Peter Pauling assured his father that the Cavendish group thought his triple helix fairly good and had nothing better. The letter shows how little of the breakthrough was visible even from inside the shared office."
+    },
+    {
+      "date": "1953-03-14",
+      "label": "A week of letters, 14–21 March 1953",
+      "eyes": ["ppauling", "franklin", "wilkins", "crick", "donohue", "watson"],
+      "note": "Peter hinted to Pasadena on the 14th that Watson and Crick had ideas; Franklin dated her draft on the 17th; Wilkins received the Cambridge manuscript on the 18th; Crick explained the structure to his son on the 19th; Donohue wrote to Pauling on the 20th; Watson and Crick sent Pauling their typescript on the 21st. The same news moved outward through family, rival and colleague letters within eight days."
+    }
+  ],
+  "add_ties": [
+    {"a": "chargaff", "b": "crick", "kind": "met", "note": "They met in Cambridge in 1952 (May by Chargaff's dating, July in the NLM catalogue). Crick recalled the ratios staying with him; Chargaff recalled contempt."},
+    {"a": "chargaff", "b": "watson", "kind": "opposite sides", "note": "Watson was at the 1952 meeting. Chargaff's 1978 portrait of him and Crick answered, in its own way, the portraits in Watson's 1968 memoir."},
+    {"a": "donohue", "b": "lpauling", "kind": "read each other", "note": "Pauling supervised Donohue's Caltech PhD and corresponded with him in Cambridge throughout 1952–53, and again after Watson's book in 1968."},
+    {"a": "donohue", "b": "watson", "kind": "met", "note": "Office-mates at the Cavendish in 1952–53; Donohue's correction of the base tautomers made Watson's pairing possible."},
+    {"a": "donohue", "b": "ppauling", "kind": "met", "note": "Two Americans from the Pauling circle at the Cavendish in the winter of 1952–53, both writing to Linus Pauling from inside the rival laboratory."}
+  ],
+  "add_images": [],
+  "add_further": [
+    {"title": "Cohen & Lehman, 'Erwin Chargaff 1905–2002', National Academy of Sciences Biographical Memoir (2010)", "url": "https://www.nasonline.org/wp-content/uploads/2024/06/chargaff-erwin.pdf"},
+    {"title": "University of Pennsylvania Archives: Jerry Donohue Papers", "url": "https://archives.upenn.edu/collections/finding-aid/upt50d687/"},
+    {"title": "King's College London news (Oct 2026): Franklin deliberately created Photo 51 after an earlier photograph", "url": "https://www.kcl.ac.uk/news/rosalind-franklin-deliberately-created-photo-51-after-earlier-photograph-revealed-dnas-structure"}
+  ],
+  "add_claims": [
+    {"date_iso": "1950-06-01", "date_display": "1950", "eye": "chargaff", "claim": "Base ratios: A ≈ T and G ≈ C in DNA of every species tested, though overall composition varies", "form": "paper published", "evidence": "Chargaff, Experientia 6 (1950); earlier J. Biol. Chem. papers 1948–50", "confidence": "approx"},
+    {"date_iso": "1953-02-27", "date_display": "c. 27–28 Feb 1953", "eye": "donohue", "claim": "Guanine and thymine should be drawn in keto, not enol, forms", "form": "other", "evidence": "Oral advice to Watson; NLM 'Discovery of the Double Helix'; acknowledged in Nature 171:737", "confidence": "approx"},
+    {"date_iso": "1953-04-07", "date_display": "7 Apr 1953", "eye": "lpauling", "claim": "Pauling privately judges the Watson–Crick structure probably right", "form": "letter", "evidence": "Pauling to Ava Helen Pauling, Brussels, 7 April 1953 (OSU)", "confidence": "verified"}
+  ],
+  "add_threads_out": [],
+  "updates": []
+}
