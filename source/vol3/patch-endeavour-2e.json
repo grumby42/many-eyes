@@ -1,0 +1,462 @@
+{
+ "chapter": "endeavour",
+ "add_eyes": [
+  {
+   "id": "molyneux",
+   "name": "Robert Molyneux (Molineux)",
+   "short": "Molyneux",
+   "life": "d. 1771",
+   "role": "Master of the Endeavour (appointed 17 June 1768), responsible for the ship's navigation, stores and upkeep; formerly master's mate in Wallis's Dolphin",
+   "side": "British (Royal Navy, warrant officer)",
+   "where": "Aboard ship and at Fort Venus, Point Venus, for the transit",
+   "lat": -17.49,
+   "lon": -149.5,
+   "waypoints": [
+    {
+     "lat": -17.49,
+     "lon": -149.5,
+     "label": "Fort Venus, Tahiti, 1769"
+    },
+    {
+     "lat": -6.12,
+     "lon": 106.81,
+     "label": "Batavia, Oct 1770"
+    },
+    {
+     "lat": -33.8,
+     "lon": 18.37,
+     "label": "Off the Cape, Apr 1771"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "ship's master at the fort; kept the working log",
+   "form": "log (master's log and journal, nautical days)",
+   "language": "English",
+   "authenticity": "His log survives in the UK National Archives (catalogued as 'ENDEAVOUR: Log kept by Robert Molineux, Master'). It was never published in full; Beaglehole printed extracts, and the Captain Cook Society quotes it day by day for Tahiti. Like Cook, he dated by the nautical day. No quotation is given here because the text was not published before 1929.",
+   "bio": "Molyneux had already been to Tahiti with Wallis in 1767, so he knew Purea by sight and the islanders knew him as 'Boba'. His log is the plainest record of the ship as a working machine: rigging stripped, sides caulked, boats hauled up, men flogged, provisions surveyed. He was at the fort on transit day and died of illness off the Cape of Good Hope on the way home.",
+   "sources": [
+    {
+     "title": "Captain Cook Society: April–June 1769 (quotes Molyneux's journal)",
+     "url": "https://www.captaincooksociety.com/home/detail/april-june-1769"
+    },
+    {
+     "title": "UK National Archives catalogue: Log kept by Robert Molineux, Master",
+     "url": "https://discovery.nationalarchives.gov.uk/details/r/C2976713"
+    },
+    {
+     "title": "Captain Cook Society: The will of Robert Molineux",
+     "url": "https://captaincooksociety.com/cooks-life/people/the-wills-of-captain-cooks-crew-and-associates/the-will-of-robert-molineux"
+    }
+   ]
+  },
+  {
+   "id": "pickersgill",
+   "name": "Richard Pickersgill",
+   "short": "Pickersgill",
+   "life": "1749–1779",
+   "role": "Master's mate, aged 19–22, from West Tanfield, Yorkshire; a veteran of Wallis's Dolphin voyage at seventeen",
+   "side": "British (Royal Navy, lower quarterdeck)",
+   "where": "With Hicks's eastern transit party on the islet of Taaupiri, Tahiti",
+   "lat": -17.6,
+   "lon": -149.3,
+   "waypoints": [
+    {
+     "lat": -17.6,
+     "lon": -149.3,
+     "label": "Taaupiri islet (approx.), June 1769"
+    },
+    {
+     "lat": -17.49,
+     "lon": -149.5,
+     "label": "Matavai Bay, Tahiti"
+    },
+    {
+     "lat": -33.8,
+     "lon": 18.37,
+     "label": "Made master, Apr 1771"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "junior officer at the eastern transit station",
+   "form": "journal",
+   "language": "English",
+   "authenticity": "His Endeavour journal survives and is quoted by the Captain Cook Society; the State Library of NSW notes that James Roberts's journal appears to copy Pickersgill's account from June 1768. It is unpublished except in extracts, so it is paraphrased here. His later Resolution journal (1772–1773) is at the National Maritime Museum (JOD/56).",
+   "bio": "Pickersgill was one of the young men who carried the Dolphin's knowledge of Tahiti into the Endeavour. On transit day he was not at the famous fort but at the third, least remembered station to the east, whose timings were never published. He became master when Molyneux died, sailed again with Cook as a lieutenant, and drowned in the Thames in 1779.",
+   "sources": [
+    {
+     "title": "Wikiwand: Richard Pickersgill",
+     "url": "https://wikiwand.com/en/Richard_Pickersgill"
+    },
+    {
+     "title": "Orchiston, 'James Cook's 1769 transit of Venus expedition to Tahiti' (IAU Colloquium 196, 2004)",
+     "url": "https://cambridge.org/core/services/aop-cambridge-core/content/view/391FFDBDD18E795F590B7A2974EA337F/S1743921305001262a.pdf/james_cooks_1769_transit_of_venus_expedition_to_tahiti.pdf"
+    },
+    {
+     "title": "Royal Museums Greenwich: Pickersgill's narrative of the Resolution voyage (JOD/56)",
+     "url": "https://rmg.co.uk/collections/archive/rmgc-object-505838"
+    }
+   ]
+  },
+  {
+   "id": "magra",
+   "name": "James Magra (later Matra)",
+   "short": "Magra",
+   "life": "c.1746–1806",
+   "role": "New York-born able seaman, rated midshipman, aged about 22–25; probable anonymous author of the first published account of the voyage",
+   "side": "British (Royal Navy; American loyalist family)",
+   "where": "Aboard the Endeavour; suspended from duty off the Queensland coast",
+   "lat": -24.15,
+   "lon": 151.87,
+   "waypoints": [
+    {
+     "lat": -17.49,
+     "lon": -149.5,
+     "label": "Matavai Bay, Tahiti"
+    },
+    {
+     "lat": -24.15,
+     "lon": 151.87,
+     "label": "Bustard Bay, May 1770"
+    },
+    {
+     "lat": 51.51,
+     "lon": -0.13,
+     "label": "London, 1771 and 1783"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "sceptical midshipman, out of the captain's favour",
+   "form": "journal (published anonymously, 1771) and dated letters",
+   "language": "English",
+   "authenticity": "A Journal of a Voyage round the World in His Majesty's Ship Endeavour appeared anonymously at the end of September 1771, against the Admiralty's ban on private accounts; Magra is the most likely author, though others (Orton, Parry, even Banks or Solander) have been proposed. It is a narrative compiled after the voyage, not day-by-day private writing, and is hostile to Cook. His 1783 letter to Banks proposing a settlement in New South Wales survives.",
+   "bio": "Magra was the son of a New York physician of Corsican family. Cook thought him a gentleman the ship could spare, and suspected him, without proof, of mutilating the clerk Richard Orton. His book beat the official account into print by two years, and in 1783 he turned the voyage's knowledge of Botany Bay into the first proposal for a British colony there.",
+   "sources": [
+    {
+     "title": "Australian National Maritime Museum: A Journal of a Voyage around the World in His Majesty's Ship Endeavour (1771)",
+     "url": "https://collections.sea.museum/objects/45284/a-journal-of-a-voyage-around-the-world-in-his-majestys-ship"
+    },
+    {
+     "title": "Common-place: James Mario Matra",
+     "url": "https://commonplace.online/article/james-mario-matra/?print=pdf"
+    },
+    {
+     "title": "Australian Dictionary of Biography: Matra, James Mario Maria",
+     "url": "https://adb.anu.edu.au/biography/matra-james-mario-maria-13084"
+    }
+   ]
+  },
+  {
+   "id": "roberts",
+   "name": "James Roberts",
+   "short": "Roberts",
+   "life": "c.1752–1826",
+   "role": "Servant to Joseph Banks, aged about 16 when the ship sailed",
+   "side": "British (Banks's household, lower deck)",
+   "where": "Aboard the Endeavour; at Stingray Bay (Kamay) in April–May 1770",
+   "lat": -34.0,
+   "lon": 151.2,
+   "vantage": 1,
+   "vantage_label": "teenage servant keeping a fair-copy log",
+   "form": "journal (log-style, partly copied)",
+   "language": "English",
+   "authenticity": "'Journal of His Majesty's Bark Endeavour Round the World', State Library of New South Wales, beginning 27 May 1768, with a crew list annotated with promotions and deaths to August 1771. The Library notes it appears to copy an anonymous log before 10 June 1768 and Pickersgill's account after that, so it is a servant's copy of an officer's log rather than independent observation.",
+   "bio": "Roberts went round the world as a boy in Banks's service and stayed with him for life, living in Banks's house in Soho Square. His journal is mostly wind, weather and position, in the working idiom of the lower deck. Its crew list, marked up with who was promoted and who died, is a plain ledger of the voyage's cost.",
+   "sources": [
+    {
+     "title": "State Library of NSW: James Roberts' journal",
+     "url": "https://www2.sl.nsw.gov.au/archive/discover_collections/history_nation/voyages/discovery/endeavour/roberts/index.html"
+    },
+    {
+     "title": "Captain Cook Society: The people in Endeavour during Cook's first voyage",
+     "url": "https://www.captaincooksociety.com/cooks-voyages/first-pacific-voyage/the-people-in-endeavour-during-cook-s-first-voyage"
+    }
+   ]
+  }
+ ],
+ "add_entries": [
+  {
+   "date_iso": "1769-04-04",
+   "date_display": "Tuesday 4 April 1769",
+   "precision": "day",
+   "eye": "pickersgill",
+   "place": "At sea, approaching the Tuamotu islands",
+   "headline": "A servant on watch sees the first Pacific island",
+   "digest": "At ten in the morning Peter Briscoe, one of Banks's servants, spots land the ship has almost sailed past: a low ring of reef the British call Lagoon Island. Pickersgill's journal notes that Briscoe belonged to the second watch, then on deck, a small detail that puts the first sighting in a servant's eyes rather than an officer's. Nine days later the ship is at Tahiti.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Captain Cook Society, April–June 1769 (quoting Pickersgill on Briscoe and the second watch); Banks's journal 4 April 1769 (South Seas transcript, Briscoe at 10 am, 'Lagoon Island')."
+  },
+  {
+   "date_iso": "1769-04-28",
+   "date_display": "Friday 28 April 1769",
+   "precision": "day",
+   "eye": "molyneux",
+   "place": "Matavai Bay, Tahiti",
+   "headline": "The master recognises Purea, and Tupaia beside her",
+   "digest": "Molyneux happens to be ashore when Purea, the woman Wallis's men had taken for Tahiti's queen in 1767, comes to the bay, and he knows her at once from the Dolphin's visit. He records that she came with Tupaia, whom Gore also recognised. It is the first appearance in the British record of the man who would navigate them to Aotearoa. The next day Molyneux has a seaman flogged for misbehaviour on shore.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Captain Cook Society, April–June 1769 (Cook on the master recognising Purea; Molyneux's journal on Tupaia and Gore; Henry Jeffs punished 29 April)."
+  },
+  {
+   "date_iso": "1769-05-25",
+   "date_display": "3–25 May 1769 (ship's dates)",
+   "precision": "range",
+   "eye": "molyneux",
+   "place": "Matavai Bay, Tahiti",
+   "headline": "Rigging stripped, sides caulked, a leaky boat hauled out",
+   "digest": "While the gentlemen botanise and the astronomers set up, Molyneux's log is the ship's own diary: foretopmast rigging stripped and overhauled, the fore rigging found sound, carpenters caulking the sides and then the quarterdeck. On the 25th the longboat, eaten by shipworm and very leaky, is hauled up on the beach. The Tahitians, who know him from the Dolphin, call him Boba.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Molyneux's journal 3, 6, 9, 11, 24 and 25 May 1769, as quoted by the Captain Cook Society, April–June 1769 (repairs; 'Boba' noted 10 May)."
+  },
+  {
+   "date_iso": "1769-06-03",
+   "date_display": "Saturday 3 June 1769 (nautical-day log)",
+   "precision": "day",
+   "eye": "molyneux",
+   "place": "Fort Venus, Point Venus, Tahiti",
+   "headline": "Inside the fort: the carpenter minds the clock",
+   "digest": "Molyneux is the fourth man in the fort with Cook, Green and Solander. His log gives the working detail the scientific papers leave out: John Satterley, the carpenter, tends the clock and the thermometer, and no Tahitians are allowed near so that nothing disturbs the observation. Whatever timings Molyneux himself took are not known.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Molyneux's journal as quoted by the Captain Cook Society, April–June 1769; Orchiston (2004) places him at Fort Venus and notes his contribution is unknown."
+  },
+  {
+   "date_iso": "1769-06-03",
+   "date_display": "Saturday 3 June 1769",
+   "precision": "day",
+   "eye": "pickersgill",
+   "place": "Taaupiri islet, eastern Tahiti",
+   "headline": "The forgotten third station watches the same planet",
+   "digest": "Pickersgill had gone east in the pinnace before dawn the day before with Lieutenant Hicks, Charles Clerke and Patrick Saunders, carrying instruments to set up on the islet of Taaupiri. All three Tahiti-area parties saw the transit, but the eastern timings were never published, and the originals sent to the Royal Society are lost. Cook's paper mentions only that the other observers saw the same blurring less distinctly.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Cook's journal 2 June 1769 (South Seas transcript, 'Petersgill' in the pinnace party); Orchiston, IAU Colloquium 196 (2004), on the Taaupiri station and the lost records. Pickersgill's own entry for the day not seen."
+  },
+  {
+   "date_iso": "1769-06-03",
+   "date_display": "3 June 1769",
+   "precision": "day",
+   "eye": "parkinson",
+   "place": "Matavai Bay, Tahiti",
+   "headline": "The artist notes fair weather and parties gone",
+   "digest": "Parkinson, who stayed on Tahiti, gives the transit only a line: the weather was fine enough for the astronomers to see it, while Banks's party watched from Moorea and another went east. His interest is elsewhere, in rain, thunder and the market. Among his papers his brother later found a calculation of the transit and a table of thermometer readings he had kept from 27 April to 9 July.",
+   "quote": "On the third of June, it being very fair",
+   "confidence": "verified",
+   "source_note": "Parkinson, Journal (1773), South Seas page 058."
+  },
+  {
+   "date_iso": "1769-06-04",
+   "date_display": "Sunday 4 June 1769",
+   "precision": "day",
+   "eye": "banks",
+   "place": "Fort Venus, Tahiti",
+   "headline": "Back from Moorea: the nails were stolen during the transit",
+   "digest": "Banks leaves Moorea and reaches the tents before dark, to hear that the observation went as well as Green and Cook had hoped. The bad news is that while most of the crew were ashore, someone in the ship's company broke into the stock of nails; one man, caught with only seven of a hundredweight, took his punishment without naming anyone. Banks fears loose iron will cheapen the British trade at Tahiti. The Captain Cook Society identifies the flogged man as Archibald Wolfe, twenty-four lashes.",
+   "quote": "our staple commodity",
+   "confidence": "verified",
+   "source_note": "Banks's journal 4 June 1769 (South Seas transcript); Captain Cook Society, April–June 1769 (Archibald Wolfe, 24 lashes)."
+  },
+  {
+   "date_iso": "1769-06-05",
+   "date_display": "Monday 5 June 1769",
+   "precision": "day",
+   "eye": "tupaia",
+   "place": "Fort Venus, Tahiti",
+   "headline": "Tupaia drinks to 'Kihiargo' at the King's birthday",
+   "digest": "The King's birthday, put off from the transit day, is kept at the fort, and several Tahitians dine with the British. Unable to say King George, the guests toast him as Kihiargo; Tupaia drinks so freely to show his loyalty that he gets very drunk. The same day Banks studies the funeral bier of an old woman near the fort. The record is Banks's, not Tupaia's.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Banks's journal 5 June 1769 (South Seas transcript). Seen only through Banks."
+  },
+  {
+   "date_iso": "1769-06-09",
+   "date_display": "7–10 June 1769 (ship's dates)",
+   "precision": "range",
+   "eye": "molyneux",
+   "place": "Matavai Bay, Tahiti",
+   "headline": "Heeling the ship and counting four months' food",
+   "digest": "With the transit over, the ship becomes the work again. Molyneux has her heeled first on the larboard side and then the starboard so her bottom can be cleaned and tarred, and on the 10th receives orders to survey the provisions and stow four months of everything. Two days later two seamen are flogged for taking things from Tahitians by force.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Molyneux's journal 7–10 June 1769, and Cook on Thurman and Nicholson 12 June, as quoted by the Captain Cook Society, April–June 1769."
+  },
+  {
+   "date_iso": "1770-05-05",
+   "date_display": "30 April – 5 May 1770 (ship's dates)",
+   "precision": "range",
+   "eye": "roberts",
+   "place": "Stingray Bay (Kamay / Botany Bay)",
+   "headline": "Light breezes at Stingray Bay, in a servant's hand",
+   "digest": "While Banks and Solander fill the cabin with new plants, his servant's journal for the week at anchor reads almost entirely as weather: little wind, light breezes, pleasant days. Roberts heads the anchorage Stingray Bay, the name first given to the place before it became Botany Bay. A week earlier he logs a ledge of breakers off the unknown coast.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "State Library of NSW, James Roberts' journal (selected pages for April–May 1770; entries 22 and 30 April, 5 May)."
+  },
+  {
+   "date_iso": "1770-05-23",
+   "date_display": "Night of 22–23 May 1770 (Cook's heading 23 May)",
+   "precision": "day",
+   "eye": "magra",
+   "place": "Bustard Bay (near today's Seventeen Seventy, Queensland)",
+   "headline": "The clerk's ears are cut, and Magra is blamed",
+   "digest": "Richard Orton, the captain's clerk, drinks heavily, has his clothes cut from him and, asleep, has parts of both ears cut off. Cook suspects Magra, who had threatened Orton, and though he can prove nothing he turns him off the quarterdeck and suspends him from duty. The ship's own discipline, not any encounter ashore, is the crisis in Magra's story here.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Cook's journal 23 May 1770 (South Seas transcript); Common-place, 'James Mario Matra'. Magra's side is not recorded."
+  },
+  {
+   "date_iso": "1770-06-14",
+   "date_display": "14 June 1770 (Cook's journal)",
+   "precision": "day",
+   "eye": "magra",
+   "place": "Off the reef coast, after striking Endeavour Reef",
+   "headline": "Restored to duty with the ship still leaking",
+   "digest": "Three days after the ship tore herself on the reef, with every hand needed at the pumps, Cook returns Magra to duty, writing that he had not found him guilty of what was charged. Magra's own 1771 book would later portray Cook as wavering at a dangerous moment, one of the very few accounts of the voyage hostile to him.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Common-place, 'James Mario Matra' (quoting Cook on 14 June and characterising the 1771 Journal)."
+  },
+  {
+   "date_iso": "1771-04-15",
+   "date_display": "15 April 1771, 4 p.m. (Cook's ship's date 16 April)",
+   "precision": "day",
+   "eye": "cook",
+   "place": "Off Robben Island, leaving the Cape of Good Hope",
+   "headline": "The master dies as the ship leaves the Cape",
+   "digest": "The day after unmooring from Table Bay and anchoring under Robben Island, Cook records Molyneux's death in the afternoon. He was not one of the Batavia dysentery victims; Wharton's edition says he died after the Cape and not of dysentery. The master's mate Pickersgill takes his place. Lieutenant Hicks follows on 25 May.",
+   "quote": "Departed this Life Mr Robt Molineux Master",
+   "confidence": "verified",
+   "source_note": "Cook's journal as quoted by the Captain Cook Society, 'Civil Time, Ship's Time and the Effects of Illness' (April–June 1771), using civil dates; will page gives 16 April (ship's date); Wharton (1893) introduction."
+  },
+  {
+   "date_iso": "1771-04-16",
+   "date_display": "16 April 1771",
+   "precision": "day",
+   "eye": "pickersgill",
+   "place": "Off the Cape of Good Hope",
+   "headline": "Twenty-one, and master of the Endeavour",
+   "digest": "With Molyneux dead, Pickersgill, who turns 22 within days, is appointed master in his place for the run home. The boy who had gone to Tahiti with Wallis and watched the transit from a reef islet now navigates the ship he joined as mate. Cook recommended him for a lieutenancy on their return.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Wikiwand, Richard Pickersgill (promoted master 16 April 1771; born 18 April 1749); Captain Cook Society (Pickersgill appointed in Molyneux's place)."
+  },
+  {
+   "date_iso": "1771-09-28",
+   "date_display": "End of September 1771",
+   "precision": "month",
+   "eye": "magra",
+   "place": "London",
+   "headline": "An anonymous journal beats the official account",
+   "digest": "About two months after the ship came home, a Journal of a Voyage round the World in the Endeavour appears without an author's name, in defiance of the Admiralty's ban. It describes Tahiti's fertility and its people, a quarrel among the officers there, and Botany Bay, and it adds a Tahitian vocabulary; its picture of Cook is unflattering. It sold well, reached a second edition and German and French translations, two years before Hawkesworth's official narrative.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Common-place, 'James Mario Matra' ('end of September 1771'); Australian National Maritime Museum object 45284. Attribution to Magra probable, not certain."
+  },
+  {
+   "date_iso": "1783-07-28",
+   "date_display": "28 July 1783",
+   "precision": "day",
+   "eye": "magra",
+   "place": "London",
+   "headline": "Magra writes to Banks: settle New South Wales",
+   "digest": "Twelve years on, Magra, a loyalist whose New York family had lost everything in the American war, writes to Banks proposing that displaced loyalists be settled in New South Wales. In 1785 both men gave evidence to a parliamentary committee on sending convicts there. The coast where Magra had served is turned into a plan for a colony, which would arrive at Kamay in January 1788.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Common-place, 'James Mario Matra' (letter to Banks dated 28 July 1783, reproduced as fig. 3; 1785 committee)."
+  }
+ ],
+ "add_convergences": [
+  {
+   "date": "1770-05-23",
+   "label": "Bustard Bay: the clerk's ears and a suspended midshipman",
+   "eyes": [
+    "cook",
+    "magra"
+   ],
+   "note": "Cook's journal records a crime he cannot solve and punishes Magra on suspicion; Magra's anonymous book of 1771, the only crew account hostile to Cook, is the other side of that grievance. Below the quarterdeck, the voyage had its own law and its own resentments."
+  },
+  {
+   "date": "1771-04-15",
+   "label": "Off the Cape: the master dies, his mate takes his place",
+   "eyes": [
+    "cook",
+    "pickersgill"
+   ],
+   "note": "Cook logs Molyneux's death in one line; the next day Pickersgill, two days short of his twenty-second birthday, becomes master. Two Dolphin veterans who had carried their knowledge of Tahiti into the Endeavour, one lost and one promoted within a day."
+  }
+ ],
+ "add_ties": [
+  {
+   "a": "molyneux",
+   "b": "pickersgill",
+   "kind": "met",
+   "note": "Both had sailed in Wallis's Dolphin; Pickersgill, his master's mate, succeeded Molyneux as master when he died off the Cape."
+  },
+  {
+   "a": "molyneux",
+   "b": "tupaia",
+   "kind": "mentioned",
+   "note": "Molyneux's journal records Tupaia arriving at Matavai Bay with Purea on 28 April 1769, the first British notice of him on this voyage."
+  },
+  {
+   "a": "cook",
+   "b": "magra",
+   "kind": "opposite sides",
+   "note": "Cook suspended Magra on suspicion of mutilating his clerk and called him a man the ship could spare; Magra's anonymous journal is the one crew account hostile to Cook."
+  },
+  {
+   "a": "roberts",
+   "b": "banks",
+   "kind": "met",
+   "note": "Roberts was Banks's servant on the voyage and lived in his Soho Square house for the rest of his life."
+  },
+  {
+   "a": "roberts",
+   "b": "pickersgill",
+   "kind": "read each other",
+   "note": "The State Library of NSW notes that Roberts's journal appears to copy Pickersgill's account from June 1768 onward."
+  }
+ ],
+ "add_images": [],
+ "add_further": [
+  {
+   "title": "Wayne Orchiston, 'James Cook's 1769 transit of Venus expedition to Tahiti' (IAU Colloquium 196, 2004)",
+   "url": "https://cambridge.org/core/services/aop-cambridge-core/content/view/391FFDBDD18E795F590B7A2974EA337F/S1743921305001262a.pdf/james_cooks_1769_transit_of_venus_expedition_to_tahiti.pdf"
+  },
+  {
+   "title": "Captain Cook Society: April–June 1769 at Tahiti (with Molyneux's and Pickersgill's journals)",
+   "url": "https://www.captaincooksociety.com/home/detail/april-june-1769"
+  },
+  {
+   "title": "State Library of NSW: James Roberts' journal",
+   "url": "https://www2.sl.nsw.gov.au/archive/discover_collections/history_nation/voyages/discovery/endeavour/roberts/index.html"
+  }
+ ],
+ "add_claims": [],
+ "add_threads_out": [
+  {
+   "to": "v4:transits-of-venus",
+   "note": "3 June 1769 was a worldwide day: while Cook, Green, Molyneux, Pickersgill and Banks's party watched from three stations around Tahiti, Wales watched at Hudson Bay, Hell and Sajnovics at Vardø, Rittenhouse in Pennsylvania and Chappe in Baja California, where he soon died. Their observers' pages are in Volume IV's transit chapter."
+  }
+ ],
+ "updates": [
+  {
+   "where": "convergence:0",
+   "fix": {
+    "label": "The transit of Venus, seen from Point Venus, Moorea and Taaupiri",
+    "eyes": [
+     "cook",
+     "green",
+     "banks",
+     "molyneux",
+     "pickersgill",
+     "parkinson"
+    ],
+    "note": "Cook and Green at the fort fight a blurred planet edge and disagreeing clocks, while the master Molyneux keeps Tahitians away and the carpenter minds the clock; on Moorea Banks trades with Tarroa and Nuna and shows them Venus on the sun; at the eastern islet Pickersgill's party sees the same thing, and its timings are lost. Parkinson, left at Matavai, gives the day one line. Science at one station, diplomacy at another, and the lower deck at all three. The same morning was watched from Hudson Bay to Baja California (Volume IV)."
+   },
+   "why": "Review asked to build out 3 June 1769; Molyneux at Fort Venus and Pickersgill at Taaupiri confirmed by Orchiston (2004) and the Captain Cook Society; Parkinson's 3 June line confirmed on South Seas page 058. New entries for all three are in this patch."
+  }
+ ]
+}
