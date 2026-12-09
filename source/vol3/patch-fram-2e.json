@@ -1,0 +1,396 @@
+{
+ "chapter": "fram",
+ "add_eyes": [
+  {
+   "id": "lachambre",
+   "name": "Henri Lachambre",
+   "short": "Lachambre",
+   "life": "c. 1846–1904",
+   "role": "Paris balloon maker who built Andrée's balloon Örnen and went with the 1896 attempt to Spitsbergen to tend it",
+   "side": "French (contractor to the Swedish Andrée expedition)",
+   "where": "Dansk-Gatt / Virgohamna, Danes Island (Danskøya), Spitsbergen, June–August 1896",
+   "lat": 79.72,
+   "lon": 10.9,
+   "waypoints": [
+    {
+     "lat": 57.7,
+     "lon": 11.97,
+     "label": "Gothenburg, 7 Jun 1896"
+    },
+    {
+     "lat": 79.72,
+     "lon": 10.9,
+     "label": "Danes Island, Jun–Aug 96"
+    },
+    {
+     "lat": 79.72,
+     "lon": 10.9,
+     "label": "Fram arrives, 14 Aug 96"
+    }
+   ],
+   "vantage": 2,
+   "vantage_label": "a stranger in the same sea, waiting for the wind",
+   "form": "journal (published as a dated narrative, 1898)",
+   "language": "French (English edition 1898)",
+   "authenticity": "Andrée and his Balloon (Archibald Constable, Westminster, 1898), by Henri Lachambre and Alexis Machuron, is written as a dated day-by-day journal of the 1896 season at Danes Island, with the authors' own photographs. No translator is named in the English edition. Lachambre signs the introduction; the 1896 narrative is his.",
+   "bio": "Lachambre had built the hydrogen balloon in which S. A. Andrée meant to drift to the Pole, and spent the summer of 1896 at Danes Island waiting with Andrée, Ekholm and Strindberg for a south wind that never came. On the day the attempt was given up, the Fram came out of the ice and anchored nearby. His record is the only outsider's eyewitness account of the ship's first meeting with other people after three years.",
+   "sources": [
+    {
+     "title": "Lachambre and Machuron, Andrée and his Balloon (1898), Project Gutenberg #63603",
+     "url": "https://gutenberg.org/cache/epub/63603/pg63603-images.html"
+    },
+    {
+     "title": "Store norske leksikon: Salomon August Andrée",
+     "url": "https://snl.no/Salomon_August_Andrée"
+    }
+   ]
+  },
+  {
+   "id": "toll",
+   "name": "Eduard von Toll",
+   "short": "Toll",
+   "life": "1858–1902",
+   "role": "Baltic German geologist of the Russian Academy of Sciences, aged 35, who laid supply depots for Nansen on the New Siberian Islands in spring 1893",
+   "side": "Russian Empire (Imperial Academy of Sciences)",
+   "where": "Kotelny and Lyakhovsky islands, New Siberian Islands, spring 1893",
+   "lat": 75.5,
+   "lon": 139.0,
+   "waypoints": [
+    {
+     "lat": 75.5,
+     "lon": 139.0,
+     "label": "Kotelny, May–Jun 1893"
+    },
+    {
+     "lat": 73.6,
+     "lon": 141.5,
+     "label": "Little Lyakhovsky depot"
+    }
+   ],
+   "vantage": 2,
+   "vantage_label": "the Russian who left food in Fram's path",
+   "form": "expedition report (published)",
+   "language": "Russian and German (English version 1898)",
+   "authenticity": "Toll's own short account of his 1893 dog-sledge excursion to Kotelny appears in his 'Proposal for an Expedition to Sannikoff Land', The Geographical Journal XII (1898), digitised by the Qatar Digital Library. The depots themselves are described in Nansen's Farthest North vol. I. His Russian-language reports for the Academy were not consulted.",
+   "bio": "Toll had explored the New Siberian Islands in 1885–86 and believed in a land, 'Sannikov Land', still farther north. In spring 1893 he crossed the sea ice by dog sledge and left three caches of food for Nansen in case Fram was wrecked near the islands; they were never needed. He disappeared in 1902 searching for the same land.",
+   "sources": [
+    {
+     "title": "Toll, 'Proposal for an Expedition to Sannikoff Land', Geographical Journal XII no. 2 (1898), Qatar Digital Library",
+     "url": "https://www.qdl.qa/archive/81055/vdc_100179984183.0x000046"
+    },
+    {
+     "title": "Farthest North vol. I, p. 76 (scan): Toll's depots",
+     "url": "https://www.geology.19thcenturyscience.org/books/1897-Nansen-FarthestNorth/Vol-1/PDFpages/076.pdf"
+    }
+   ]
+  },
+  {
+   "id": "manawatu-herald",
+   "name": "Manawatu Herald (Foxton, New Zealand)",
+   "short": "Manawatu Herald",
+   "life": "founded 1878",
+   "role": "Provincial New Zealand newspaper printing cabled world news",
+   "side": "New Zealand colonial press",
+   "where": "Foxton, North Island, New Zealand",
+   "lat": -40.47,
+   "lon": 175.28,
+   "vantage": 4,
+   "vantage_label": "the far side of the world, by cable",
+   "form": "press report",
+   "language": "English",
+   "authenticity": "Issue of 18 August 1896, p. 2, digitised by the National Library of New Zealand (Papers Past). The OCR headline reads 'Dr. Nansen'a Return'.",
+   "bio": "A small-town paper on the opposite side of the globe, it shows how fast the telegraph carried the story: Nansen landed at Vardø on 13 August, and Foxton readers had the news five days later, before Fram herself had reached Norway.",
+   "sources": [
+    {
+     "title": "Manawatu Herald, 18 August 1896, p. 2 (Papers Past)",
+     "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/MH18960818.2.12"
+    }
+   ]
+  }
+ ],
+ "add_entries": [
+  {
+   "date_iso": "1893-05-14",
+   "date_display": "2 May – 8 June 1893 (dates as Toll gives them, probably Old Style; about 14 May – 20 June New Style)",
+   "precision": "range",
+   "eye": "toll",
+   "place": "Sea ice and Kotelny island, New Siberian Islands",
+   "headline": "A Russian geologist lays food caches in Fram's path",
+   "digest": "Toll crossed the frozen sea from the mainland by dog sledge on a hurried spring trip to Kotelny, with no boat. Nansen's book records that he left three depots for the expedition: a week's food at Stan Durnova on Kotelny's west coast, a month's in Toll's own hut of 1886 at Urassalach, and two months' on Little Lyakhovsky. Fram never needed them, but they were the only help waiting for her in the Siberian Arctic.",
+   "quote": "a rapidly organized excursion, which lasted from May 2 to June 8",
+   "confidence": "approx",
+   "source_note": "Toll, Geographical Journal XII (1898), QDL page 0x000046 (dates as printed; calendar not stated); depots per Farthest North vol. I, p. 76 (scan), 'May 1893'."
+  },
+  {
+   "date_iso": "1893-07-29",
+   "date_display": "Saturday 29 July 1893, about 6:30 p.m.",
+   "precision": "day",
+   "eye": "johansen",
+   "place": "Off Khabarova, Yugor Strait",
+   "headline": "Anchored at Khabarova among Nenets and Russian traders",
+   "digest": "Johansen notes the anchoring off Khabarova in the evening; Nenets came aboard at once, some to show the ship's doctor, Blessing, festered hands and deafness. He counts ten Russians and thirty-five Nenets (he calls them Samoyedes) and two churches, old and new. He admires the Russian traders in their reindeer coats and writes the Nenets off as dirty and fond of spirits and tobacco: a sailor's prejudice, and the only record of them here, since no Nenets account of the visit survives.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "With Nansen in the North (1899), ch. II (electriccanadian PDF); Nansen gives seven in the evening for the anchoring (Farthest North vol. I, Gutenberg #30197)."
+  },
+  {
+   "date_iso": "1893-08-01",
+   "date_display": "Tuesday 1 August 1893 (St Elias's Day; 20 July Old Style)",
+   "precision": "day",
+   "eye": "johansen",
+   "place": "Khabarova, Yugor Strait",
+   "headline": "St Elias's Day: two churches, one hired priest",
+   "digest": "The settlement kept its great church festival. Johansen records that the older congregation had no priest of its own and paid the newer church's priest two roubles for a short service, after services in both churches. By evening, he says, many were drunk and some were fighting. He watched as an outsider and records only what he saw.",
+   "quote": "the old sect had no priest just then",
+   "confidence": "verified",
+   "source_note": "With Nansen in the North, ch. II ('On the 1st of August they celebrated a religious festival'); Nansen, Farthest North vol. I, names it the feast of St. Elias (Gutenberg #30197). Ilya's Day, 20 July Julian, fell on 1 August Gregorian in 1893."
+  },
+  {
+   "date_iso": "1895-09-07",
+   "date_display": "Saturday 7 September 1895",
+   "precision": "day",
+   "eye": "johansen",
+   "place": "Cape Norvegia, Jackson Island, Franz Josef Land",
+   "headline": "Johansen starts building the winter hut",
+   "digest": "With the season closing, the two men began in earnest on the stone hut where they would winter: digging into the slope, piling stones and moss for walls, and planning a walrus-hide roof. The work took three weeks with few tools. Johansen describes the labour; Nansen's book dates its finish to the 28th.",
+   "quote": "began in earnest to build our winter abode",
+   "confidence": "verified",
+   "source_note": "With Nansen in the North, hut chapter (OCR '7th' read as 'yth'); hut completed 28 Sept per existing Nansen entry."
+  },
+  {
+   "date_iso": "1895-09-24",
+   "date_display": "Tuesday 24 September 1895",
+   "precision": "day",
+   "eye": "johansen",
+   "place": "Shore by the hut, Jackson Island",
+   "headline": "A walrus herd's leader charges the ice",
+   "digest": "While the hut was still unfinished, the men went after walrus for meat and blubber. Johansen describes the herd's 'chief' surging up beside them with a roar. Walrus and bear were not adventures but the winter's whole larder and lamp fuel.",
+   "quote": "appeared close to us with a terrible roar",
+   "confidence": "verified",
+   "source_note": "With Nansen in the North, entry for 24 Sept 1895 (electriccanadian PDF)."
+  },
+  {
+   "date_iso": "1895-12-24",
+   "date_display": "Tuesday 24 December 1895",
+   "precision": "day",
+   "eye": "johansen",
+   "place": "The stone hut, Jackson Island",
+   "headline": "Christmas Eve in a hut of stones",
+   "digest": "Johansen's dated diary entry marks a second Christmas away from the ship, in the dark, in clothes soaked with blubber. The two men turned their shirts and ate what passed for a feast from their stores of meat. A week later Nansen would offer him 'du'.",
+   "quote": "Christmas has again come round",
+   "confidence": "verified",
+   "source_note": "With Nansen in the North, diary entry dated Tuesday 24 Dec 1895 (electriccanadian PDF)."
+  },
+  {
+   "date_iso": "1896-05-19",
+   "date_display": "Tuesday 19 May 1896",
+   "precision": "day",
+   "eye": "johansen",
+   "place": "The stone hut, Jackson Island",
+   "headline": "Johansen: ready at last to go south",
+   "digest": "After eight months in the hut the two men had sewn new clothes and repacked the sledges and kayaks. Johansen's entry is plain relief at moving at last, towards Spitsbergen and, they hoped, a sealing ship. Neither knew that Jackson's base lay only some days to the south.",
+   "quote": "we were at last ready to start for the south",
+   "confidence": "verified",
+   "source_note": "With Nansen in the North, ch. XXV–XXVI (OCR '19th' read as 'igth'); same day as Nansen's hut report."
+  },
+  {
+   "date_iso": "1896-06-15",
+   "date_display": "night of 14–15 June 1896",
+   "precision": "day",
+   "eye": "johansen",
+   "place": "Open water off Franz Josef Land",
+   "headline": "A walrus holes Nansen's kayak",
+   "digest": "Paddling along the coast, the men were attacked by walrus. One struck Nansen's kayak from below and tore it, and they had to land quickly before it filled. Johansen records the repair with melted stearine. Two days later the voices on the ice turned out to be English.",
+   "quote": "it has cut a hole in my kayak",
+   "confidence": "verified",
+   "source_note": "With Nansen in the North, final chapters ('the night before the 15th'); Nansen's words as given in the 1899 English translation."
+  },
+  {
+   "date_iso": "1896-07-05",
+   "date_display": "Sunday 5 July 1896",
+   "precision": "day",
+   "eye": "johansen",
+   "place": "Elmwood, Cape Flora",
+   "headline": "Guests at Elmwood: books, soap and an English lesson",
+   "digest": "Johansen records Nansen and Jackson's second-in-command Albert Armitage shooting a bear together that day. He describes the comforts of Elmwood: one large and four small houses, shelves of books, a music box, soap and water before every meal. The doctor, Reginald Koettlitz, who spoke German, taught him English from comic papers, and Armitage gave up his room to him.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "With Nansen in the North, Cape Flora chapter (electriccanadian PDF, final part)."
+  },
+  {
+   "date_iso": "1896-08-21",
+   "date_display": "Friday 21 August 1896",
+   "precision": "day",
+   "eye": "johansen",
+   "place": "Tromsø harbour",
+   "headline": "'Welcome, boys!' from the yacht's deck",
+   "digest": "From the Otaria Johansen saw Fram again for the first time since March 1895. He shouted his welcome to the men he had left on the ice, and heard Nansen tell them they had done well. The man who had been a stoker came home as the other half of the farthest north.",
+   "quote": "Welcome, boys!",
+   "confidence": "verified",
+   "source_note": "With Nansen in the North, last chapter ('the next day' after the 20 Aug telegram); date from Farthest North vol. II p. 590."
+  },
+  {
+   "date_iso": "1896-08-14",
+   "date_display": "Friday 14 August 1896, 9:30 a.m.",
+   "precision": "day",
+   "eye": "lachambre",
+   "place": "Dansk-Gatt, Danes Island, Spitsbergen",
+   "headline": "A three-master off Amsterdam Island: 'Nansen!'",
+   "digest": "On the morning the balloon party gave up hope of a south wind, the ice-pilot sighted a three-masted ship. The Virgo's crew, who knew Fram from photographs, cried that Nansen was back from the Pole. Andrée, Ekholm and Strindberg steamed out in snow to meet her, and found Nansen was not aboard: he had left the ship seventeen months before. Sverdrup, Scott Hansen, the doctor and five others came over to the Virgo, champagne was poured, and Andrée gave Sverdrup a letter for Nansen addressed 'The North Pole'.",
+   "quote": "Nansen! Nansen coming back from the Pole",
+   "confidence": "verified",
+   "source_note": "Andrée and his Balloon (1898), entries for 14 Aug 1896 and the Fram chapter, which refers back to meeting the Fram 'on the 14th of August' (Gutenberg #63603)."
+  },
+  {
+   "date_iso": "1896-08-14",
+   "date_display": "Friday 14 August 1896",
+   "precision": "day",
+   "eye": "scott-hansen",
+   "place": "Aboard the Virgo, Danes Island",
+   "headline": "The navigator asks what has happened in Europe",
+   "digest": "Lachambre, a stranger, describes Scott Hansen as about thirty, dark, bright-eyed and pleasant. After the toast to Nansen, the young lieutenant questioned him about events in Europe, three years of news at once. Lachambre visited Fram that afternoon and left at nine in the evening; she sailed south in the night. This entry rests on Lachambre's record, not on Hansen's own diary.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Andrée and his Balloon (1898), Fram chapter (Gutenberg #63603)."
+  },
+  {
+   "date_iso": "1896-08-17",
+   "date_display": "Monday 17 August 1896",
+   "precision": "day",
+   "eye": "lachambre",
+   "place": "Balloon shed, Danes Island",
+   "headline": "Andrée opens the valves: the 1896 attempt is over",
+   "digest": "After twenty-one days of waiting with the balloon inflated, Andrée gave up for the year and let the gas out. Lachambre, who had made the envelope, watched with regret. He had already decided on the 14th that the season was over; the Fram's visit fell on the same day.",
+   "quote": "the season is now too far advanced to attempt such a voyage",
+   "confidence": "verified",
+   "source_note": "Andrée and his Balloon (1898), entries 14 and 17 Aug 1896 (Gutenberg #63603)."
+  },
+  {
+   "date_iso": "1896-08-20",
+   "date_display": "Thursday 20 August 1896, 4 p.m.",
+   "precision": "day",
+   "eye": "lachambre",
+   "place": "Danes Island",
+   "headline": "The Virgo sails as Fram reaches Norway",
+   "digest": "With the balloon packed and the ship loaded, the Virgo weighed anchor after lunch. Lachambre closes the season flatly: the expedition was at an end. That same day Fram was entering Skjervøy, and Sverdrup's telegram was on its way to Nansen; Andrée would return in 1897 and not come back.",
+   "quote": "The expedition is at an end.",
+   "confidence": "verified",
+   "source_note": "Andrée and his Balloon (1898), entry for Thursday 20 Aug 1896 (Gutenberg #63603)."
+  },
+  {
+   "date_iso": "1896-08-18",
+   "date_display": "Tuesday 18 August 1896",
+   "precision": "day",
+   "eye": "manawatu-herald",
+   "place": "Foxton, New Zealand",
+   "headline": "Five days from Vardø to a New Zealand small town",
+   "digest": "The paper tells its readers that Nansen has returned to Vardø in the north of Norway. It summarises the abandoned ship, the dash for the Pole, survival on bear flesh and blubber, and the voyage home on Jackson's Windward. Of Fram itself, then two days from Norway, it can say nothing yet.",
+   "quote": "has returned to Vardo, in the north of Norway",
+   "confidence": "verified",
+   "source_note": "Manawatu Herald, 18 Aug 1896, p. 2 (Papers Past MH18960818.2.12)."
+  }
+ ],
+ "add_convergences": [
+  {
+   "date": "1893-08-01",
+   "label": "St Elias's Day at Khabarova",
+   "eyes": [
+    "nansen",
+    "johansen"
+   ],
+   "note": "Two Norwegians watch a Russian and Nenets holy day by the Julian calendar (20 July there, 1 August aboard). Nansen names the feast; Johansen notes the hired priest, the drink and the fights. Neither records what the Nenets themselves made of the ship, and two days later the dogs came aboard."
+  },
+  {
+   "date": "1896-05-19",
+   "label": "Leaving the stone hut",
+   "eyes": [
+    "nansen",
+    "johansen"
+   ],
+   "note": "Nansen leaves a written report of the whole voyage in the hut for whoever might find it; Johansen simply writes that they are ready at last. The leader thinks of the record, the companion of the road south."
+  },
+  {
+   "date": "1896-08-14",
+   "label": "Fram meets Andrée's balloon party at Danes Island",
+   "eyes": [
+    "lachambre",
+    "nordahl",
+    "scott-hansen"
+   ],
+   "note": "The first strangers Fram's crew had met in three years were the Swedes and a Frenchman, giving up their own polar attempt that same morning. Lachambre records the cry of 'Nansen!' and the disappointment; Nordahl remembers the toast in Swedish punch; Scott Hansen asks for the news of Europe. Each party hoped the other knew where Nansen was, and neither did; he had landed at Vardø the day before."
+  }
+ ],
+ "add_ties": [
+  {
+   "a": "lachambre",
+   "b": "sverdrup",
+   "kind": "met",
+   "note": "Sverdrup came aboard the Virgo at Danes Island on 14 August 1896 and took Andrée's letter for Nansen; Lachambre visited Fram that afternoon."
+  },
+  {
+   "a": "lachambre",
+   "b": "scott-hansen",
+   "kind": "met",
+   "note": "Lachambre describes the navigator's looks and manner, and his questions about Europe, on 14 August 1896."
+  },
+  {
+   "a": "toll",
+   "b": "nansen",
+   "kind": "influenced",
+   "note": "Toll laid depots for Fram in 1893 and Nansen named Toll Bay after him; Toll's 1898 Sannikov Land proposal cites Nansen's diary of Fram's passage."
+  },
+  {
+   "a": "johansen",
+   "b": "jackson",
+   "kind": "met",
+   "note": "Jackson's men fetched Johansen from the ice on 17 June 1896; at Elmwood Armitage gave him a room and Koettlitz taught him English."
+  },
+  {
+   "a": "manawatu-herald",
+   "b": "nansen",
+   "kind": "mentioned",
+   "note": "Reported Nansen's landing at Vardø to New Zealand readers on 18 August 1896."
+  }
+ ],
+ "add_images": [
+  {
+   "url": "https://gutenberg.org/cache/epub/63603/pg63603-images.html",
+   "title": "The balloon in the shed during its deflation, Danes Island, 1896",
+   "caption": "Plate from Lachambre and Machuron's Andrée and his Balloon (1898, p. 155): the 1896 balloon being emptied after the attempt was abandoned, in the same days that Fram called at Danes Island.",
+   "date": "August 1896 (published 1898)",
+   "credit": "Henri Lachambre and Alexis Machuron; Project Gutenberg"
+  }
+ ],
+ "add_further": [
+  {
+   "title": "Lachambre and Machuron, Andrée and his Balloon (1898), Project Gutenberg",
+   "url": "https://gutenberg.org/cache/epub/63603/pg63603-images.html"
+  },
+  {
+   "title": "Toll, 'Proposal for an Expedition to Sannikoff Land', Geographical Journal (1898), Qatar Digital Library",
+   "url": "https://www.qdl.qa/archive/81055/vdc_100179984183.0x000046"
+  }
+ ],
+ "add_claims": [],
+ "add_threads_out": [],
+ "updates": [
+  {
+   "where": "entry:1",
+   "fix": {
+    "date_display": "Saturday 29 July – Saturday 5 August 1893",
+    "confidence": "verified",
+    "source_note": "Farthest North vol. I (Gutenberg #30197): anchored at seven in the evening after the 29 July approach; St Elias festival 1 Aug; dogs aboard 3 Aug; sailed at midnight 4–5 Aug. Johansen, With Nansen in the North ch. II, gives the same anchoring (29 July) and dogs (3 Aug); Trontheim had bought forty dogs."
+   },
+   "why": "Arrival, dog-loading and departure dates confirmed in both Nansen vol. I and Johansen ch. II."
+  },
+  {
+   "where": "entry:41",
+   "fix": {
+    "date_display": "Friday 14 August 1896",
+    "confidence": "verified",
+    "source_note": "Framgutterne, ch. XIII contents; date confirmed by Lachambre, Andrée and his Balloon (1898): Fram sighted at Dansk-Gatt 9:30 a.m. on 14 Aug 1896, crew aboard the Virgo, and left that night (Gutenberg #63603)."
+   },
+   "why": "Lachambre's dated journal fixes the Fram's visit to Andrée's camp on 14 August 1896."
+  }
+ ]
+}
