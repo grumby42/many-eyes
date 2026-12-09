@@ -1,109 +1,374 @@
 [
- {"patch": "curies", "file": "patch-curies-2e.json", "where": "add_entries:12", "severity": "error",
+ {
+  "patch": "curies",
+  "file": "patch-curies-2e.json",
+  "where": "add_entries:12",
+  "severity": "error",
   "problem": "Pierre's 6 Aug 1903 letter (chapter entry) says nothing about sore fingers; and the letter asked that Marie be considered jointly, not 'about credit' in general. Unsupported detail.",
-  "fix": {"text_replace": {"old": "Three days later in Paris, Pierre Curie, his fingers sore from radium, wrote to Mittag-Leffler about credit.", "new": "Three days later in Paris, Pierre Curie wrote to Mittag-Leffler asking that Marie be considered for the prize with him."}},
-  "confidence": "verified"},
- {"patch": "curies", "file": "patch-curies-2e.json", "where": "add_entries:3", "severity": "style",
+  "fix": {
+   "text_replace": {
+    "old": "Three days later in Paris, Pierre Curie, his fingers sore from radium, wrote to Mittag-Leffler about credit.",
+    "new": "Three days later in Paris, Pierre Curie wrote to Mittag-Leffler asking that Marie be considered for the prize with him."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "curies",
+  "file": "patch-curies-2e.json",
+  "where": "add_entries:3",
+  "severity": "style",
   "problem": "Transcript of 14 March 1896 counted 'more than a hundred amateurs in Boston' experimenting, not a hundred tubes (MGH ScanTimes). Wording implies tubes.",
-  "fix": {"text_replace": {"old": "by mid-March the Transcript counted more than a hundred in Boston alone", "new": "by mid-March the Transcript reported more than a hundred amateurs experimenting with the rays in Boston alone"}},
-  "confidence": "verified"},
- {"patch": "curies", "file": "patch-curies-2e.json", "where": "add_entries:4", "severity": "style",
+  "fix": {
+   "text_replace": {
+    "old": "by mid-March the Transcript counted more than a hundred in Boston alone",
+    "new": "by mid-March the Transcript reported more than a hundred amateurs experimenting with the rays in Boston alone"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "curies",
+  "file": "patch-curies-2e.json",
+  "where": "add_entries:4",
+  "severity": "style",
   "problem": "Jahresbericht p. 38 says 'ein Portemonnaie mit Geld' (a purse with money); coins not specified.",
-  "fix": {"text_replace": {"old": "a purse with coins", "new": "a purse with money in it"}},
-  "confidence": "verified"},
- {"patch": "curies", "file": "patch-curies-2e.json", "where": "add_entries:4", "severity": "style",
+  "fix": {
+   "text_replace": {
+    "old": "a purse with coins",
+    "new": "a purse with money in it"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "curies",
+  "file": "patch-curies-2e.json",
+  "where": "add_entries:4",
+  "severity": "style",
   "problem": "The browning passage (poor OCR) refers to radioactive barium platinocyanide turning brown, not explicitly to a fluorescent screen.",
-  "fix": {"text_replace": {"old": "and its own rays slowly browned a fluorescent screen", "new": "and its own rays slowly browned barium platinocyanide, the material of fluorescent screens"}},
-  "confidence": "approx"},
- {"patch": "curies", "file": "patch-curies-2e.json", "where": "add_entries:7", "severity": "doubt",
+  "fix": {
+   "text_replace": {
+    "old": "and its own rays slowly browned a fluorescent screen",
+    "new": "and its own rays slowly browned barium platinocyanide, the material of fluorescent screens"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "curies",
+  "file": "patch-curies-2e.json",
+  "where": "add_entries:7",
+  "severity": "doubt",
   "problem": "Claim that Brooks in 1900 showed thorium emanation was a gas much lighter than thorium is not in the cited DCB (which says only that she studied the thorium emanation). Rest of entry and quote verified against the Gutenberg text ('read May 23, 1901'; 'a heavy radioactive vapour or gas'; MW 40-100; new specimen gave higher values).",
-  "fix": {"text_replace": {"old": "The year before, Brooks had shown that thorium's emanation was a gas much lighter than thorium, so not thorium vapour either.", "new": "The year before, Brooks had begun studying the emanation given off by thorium."}},
-  "confidence": "verified"},
- {"patch": "curies", "file": "patch-curies-2e.json", "where": "add_eyes:giesel", "severity": "doubt",
+  "fix": {
+   "text_replace": {
+    "old": "The year before, Brooks had shown that thorium's emanation was a gas much lighter than thorium, so not thorium vapour either.",
+    "new": "The year before, Brooks had begun studying the emanation given off by thorium."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "curies",
+  "file": "patch-curies-2e.json",
+  "where": "add_eyes:giesel",
+  "severity": "doubt",
   "problem": "TU Darmstadt poster says only that in 1900 Giesel received radium preparations from Curie to compare with his own; it does not say he sent her samples.",
-  "fix": {"text_replace": {"old": "exchanged samples with Marie Curie", "new": "received radium preparations from Marie Curie in 1900 to compare with his own"}},
-  "confidence": "verified"},
- {"patch": "curies", "file": "patch-curies-2e.json", "where": "add_ties:2", "severity": "style",
+  "fix": {
+   "text_replace": {
+    "old": "exchanged samples with Marie Curie",
+    "new": "received radium preparations from Marie Curie in 1900 to compare with his own"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "curies",
+  "file": "patch-curies-2e.json",
+  "where": "add_ties:2",
+  "severity": "style",
   "problem": "Same overstatement: source supports Curie sending material to Giesel, not a two-way exchange.",
-  "fix": {"text_replace": {"old": "Rival radium makers who exchanged material:", "new": "Rival radium makers in contact:"}},
-  "confidence": "verified"},
- {"patch": "darwin-wallace", "file": "patch-darwin-wallace-2e.json", "where": "add_entries:6", "severity": "error",
+  "fix": {
+   "text_replace": {
+    "old": "Rival radium makers who exchanged material:",
+    "new": "Rival radium makers in contact:"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "darwin-wallace",
+  "file": "patch-darwin-wallace-2e.json",
+  "where": "add_entries:6",
+  "severity": "error",
   "problem": "Matthew's letter (Darwin Online A1022) does not name Edinburgh: the book was voted unfit for 'the public library of the fair city itself' (city unnamed; 'Fair City' is the usual nickname of Perth). Quote 'came intuitively as a self-evident fact', date line 'Gourdie-Hill, Errol, May 2' and p. 433 verified.",
-  "fix": {"text_replace": {"old": "and that it had been kept out of an Edinburgh public library.", "new": "and that it had been voted unfit for the public library of what he called 'the fair city'."}},
-  "confidence": "verified"},
- {"patch": "darwin-wallace", "file": "patch-darwin-wallace-2e.json", "where": "add_entries:10", "severity": "error",
+  "fix": {
+   "text_replace": {
+    "old": "and that it had been kept out of an Edinburgh public library.",
+    "new": "and that it had been voted unfit for the public library of what he called 'the fair city'."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "darwin-wallace",
+  "file": "patch-darwin-wallace-2e.json",
+  "where": "add_entries:10",
+  "severity": "error",
   "problem": "Misstates the source: the Athenaeum report of 14 July made no mention of apes (Victorian Web); it did not say that Huxley did not mention them.",
-  "fix": {"text_replace": {"old": "while the Athenaeum of 14 July said he did not mention apes at all", "new": "while the Athenaeum of 14 July made no mention of apes"}},
-  "confidence": "verified"},
- {"patch": "darwin-wallace", "file": "patch-darwin-wallace-2e.json", "where": "add_entries:8", "severity": "style",
+  "fix": {
+   "text_replace": {
+    "old": "while the Athenaeum of 14 July said he did not mention apes at all",
+    "new": "while the Athenaeum of 14 July made no mention of apes"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "darwin-wallace",
+  "file": "patch-darwin-wallace-2e.json",
+  "where": "add_entries:8",
+  "severity": "style",
   "problem": "The Oxford chemist and botanist was Charles Daubeny (Victorian Web's 'Daubeney' is a misspelling).",
-  "fix": {"text_replace": {"old": "After a paper by Daubeney touching on Darwin", "new": "After a paper by Charles Daubeny touching on Darwin"}},
-  "confidence": "verified"},
- {"patch": "darwin-wallace", "file": "patch-darwin-wallace-2e.json", "where": "add_eyes:bronn", "severity": "doubt",
+  "fix": {
+   "text_replace": {
+    "old": "After a paper by Daubeney touching on Darwin",
+    "new": "After a paper by Charles Daubeny touching on Darwin"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "darwin-wallace",
+  "file": "patch-darwin-wallace-2e.json",
+  "where": "add_eyes:bronn",
+  "severity": "doubt",
   "problem": "'At Darwin's own suggestion' is not supported by the cited letters (DCP-LETT-2699, 2755, 2867). 2867 shows only that Darwin welcomed the 'generous & candid spirit' of the afterword.",
-  "fix": {"text_replace": {"old": "and, at Darwin's own suggestion, added a final chapter of criticism", "new": "and added a final chapter of criticism, which Darwin welcomed"}},
-  "confidence": "verified"},
- {"patch": "darwin-wallace", "file": "patch-darwin-wallace-2e.json", "where": "add_entries:7", "severity": "doubt",
+  "fix": {
+   "text_replace": {
+    "old": "and, at Darwin's own suggestion, added a final chapter of criticism",
+    "new": "and added a final chapter of criticism, which Darwin welcomed"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "darwin-wallace",
+  "file": "patch-darwin-wallace-2e.json",
+  "where": "add_entries:7",
+  "severity": "doubt",
   "problem": "Same unsupported 'invited'. Part dates (4 Apr, 2 May, 11 Jun 1860), chapter 15 'Schlusswort des Übersetzers', and 14 July thanks / 'Most of the Reviews have been bitterly opposed to me' verified in DCP-LETT-2867.",
-  "fix": {"text_replace": {"old": "a chapter of his own reservations that Darwin had invited", "new": "a chapter of his own reservations"}},
-  "confidence": "verified"},
- {"patch": "darwin-wallace", "file": "patch-darwin-wallace-2e.json", "where": "add_ties:2", "severity": "doubt",
+  "fix": {
+   "text_replace": {
+    "old": "a chapter of his own reservations that Darwin had invited",
+    "new": "a chapter of his own reservations"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "darwin-wallace",
+  "file": "patch-darwin-wallace-2e.json",
+  "where": "add_ties:2",
+  "severity": "doubt",
   "problem": "Same unsupported 'invited'.",
-  "fix": {"text_replace": {"old": "Darwin invited Bronn's critical afterword.", "new": "Darwin welcomed Bronn's critical afterword."}},
-  "confidence": "verified"},
- {"patch": "darwin-wallace", "file": "patch-darwin-wallace-2e.json", "where": "add_further:0", "severity": "style",
+  "fix": {
+   "text_replace": {
+    "old": "Darwin invited Bronn's critical afterword.",
+    "new": "Darwin welcomed Bronn's critical afterword."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "darwin-wallace",
+  "file": "patch-darwin-wallace-2e.json",
+  "where": "add_further:0",
+  "severity": "style",
   "problem": "The DCP 'British Association meeting 1860' page misdates the Wilberforce-Huxley Section D session as 'Saturday, 7 July' (the meeting ran 26 June - 3 July; Saturday was 30 June, as the patch correctly has). Readers following the link will meet a contradiction.",
-  "fix": {"title": "Darwin Correspondence Project: the British Association meeting at Oxford, 1860 (note: the page's 'Saturday, 7 July' should read 30 June)"},
-  "confidence": "verified"},
- {"patch": "transits-of-venus", "file": "patch-transits-of-venus-2e.json", "where": "add_entries:5", "severity": "error",
+  "fix": {
+   "title": "Darwin Correspondence Project: the British Association meeting at Oxford, 1860 (note: the page's 'Saturday, 7 July' should read 30 June)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "transits-of-venus",
+  "file": "patch-transits-of-venus-2e.json",
+  "where": "add_entries:5",
+  "severity": "error",
   "problem": "Moreno Corral (2010) table: Doz ingress 11h59m14s vs Chappe 11h59m17s (3 s), first egress 5h54m47.5s vs 5h54m50.3s (3 s), but last egress 6h12m41s vs 6h13m19.1s (about 38 s). 'Exit contacts fall within a few seconds too' is wrong for the second.",
-  "fix": {"text_replace": {"old": "and his exit contacts fall within a few seconds too", "new": "and his first exit contact is within three seconds too, though his last differs by about 38 seconds"}},
-  "confidence": "verified"},
- {"patch": "transits-of-venus", "file": "patch-transits-of-venus-2e.json", "where": "add_eyes:doz", "severity": "error",
+  "fix": {
+   "text_replace": {
+    "old": "and his exit contacts fall within a few seconds too",
+    "new": "and his first exit contact is within three seconds too, though his last differs by about 38 seconds"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "transits-of-venus",
+  "file": "patch-transits-of-venus-2e.json",
+  "where": "add_eyes:doz",
+  "severity": "error",
   "problem": "Waypoint date wrong: per Moreno Corral (2010) the party sailed from Cadiz on 21 December 1768 and reached Veracruz on 8 March 1769. (NB: the existing chapter entry dated 1768-03-08 'Chappe sails for New Spain' carries the same error — outside this patch.)",
-  "fix": {"text_replace": {"old": "Cadiz, 8 Mar 1768", "new": "Cadiz, 21 Dec 1768"}},
-  "confidence": "verified"},
- {"patch": "transits-of-venus", "file": "patch-transits-of-venus-2e.json", "where": "add_eyes:doz", "severity": "style",
+  "fix": {
+   "waypoints": [
+    {
+     "lat": 36.53,
+     "lon": -6.29,
+     "label": "Cadiz, 21 Dec 1768"
+    },
+    {
+     "lat": 23.06,
+     "lon": -109.7,
+     "label": "San José del Cabo, 1769"
+    },
+    {
+     "lat": 23.8,
+     "lon": -110.1,
+     "label": "Santa Ana, late 1769"
+    }
+   ]
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "transits-of-venus",
+  "file": "patch-transits-of-venus-2e.json",
+  "where": "add_eyes:doz",
+  "severity": "style",
   "problem": "Doz's own report exists in English: 'A Short Account of the Observations of the late Transit of Venus, made in California, by Order of his Catholic Majesty', Phil. Trans. 60 (1770) pp. 549-550 (IMCCE catalogue).",
-  "fix": {"text_replace": {"old": "his own report has not been examined for this chapter.", "new": "his own report, an English 'Short Account of the Observations of the late Transit of Venus, made in California' in Phil. Trans. 60 (1770), pp. 549-550, was not examined for this chapter."}},
-  "confidence": "verified"},
- {"patch": "transits-of-venus", "file": "patch-transits-of-venus-2e.json", "where": "add_entries:8", "severity": "error",
+  "fix": {
+   "text_replace": {
+    "old": "his own report has not been examined for this chapter.",
+    "new": "his own report, an English 'Short Account of the Observations of the late Transit of Venus, made in California' in Phil. Trans. 60 (1770), pp. 549-550, was not examined for this chapter."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "transits-of-venus",
+  "file": "patch-transits-of-venus-2e.json",
+  "where": "add_entries:8",
+  "severity": "error",
   "problem": "Phil. Trans. 59 p. 374: Lalande's letter is addressed to the Astronomer Royal (Maskelyne); Messier's (and Abbé Bourriot's) to Magalhaens. Not 'both to Magalhães'. Eclipse times from several Paris observers (e.g. Cassini de Thury, Maraldi) are given.",
-  "fix": {"digest": "Less than a day after the transit, the moon passes partly across the sun as seen from Europe. Paris astronomers time the eclipse; Lalande reports to Maskelyne and Charles Messier to João Jacinto de Magalhães in London, and the Royal Society prints both letters. The eclipse helps fix station longitudes, the hidden half of every transit result.",
-          "source_note": "Phil. Trans. 59 (1769) p. 374, 'Observations of the Transit of Venus, June 3, 1769, and the Eclipse of the Sun on the following Day, made at Paris and other Places' (Lalande to the Astronomer Royal; Messier to Magalhaens)."},
-  "confidence": "verified"},
- {"patch": "transits-of-venus", "file": "patch-transits-of-venus-2e.json", "where": "add_entries:1", "severity": "style",
+  "fix": {
+   "digest": "Less than a day after the transit, the moon passes partly across the sun as seen from Europe. Paris astronomers time the eclipse; Lalande reports to Maskelyne and Charles Messier to João Jacinto de Magalhães in London, and the Royal Society prints both letters. The eclipse helps fix station longitudes, the hidden half of every transit result.",
+   "source_note": "Phil. Trans. 59 (1769) p. 374, 'Observations of the Transit of Venus, June 3, 1769, and the Eclipse of the Sun on the following Day, made at Paris and other Places' (Lalande to the Astronomer Royal; Messier to Magalhaens)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "transits-of-venus",
+  "file": "patch-transits-of-venus-2e.json",
+  "where": "add_entries:1",
+  "severity": "style",
   "problem": "Relation (NHC excerpt) says 'the Gentlemen of the place' assembled on the hill, and 'infinite swarms of insects' that could not abate their satisfaction; 'townspeople' and 'biting ... day and night' go beyond the text. Times and quote 'VENUS ON THE SUN' verified.",
-  "fix": {"digest": "The morning is calm and the sun soon clears a cloud on the horizon, with Venus already on its face. Winthrop shows the sight to the gentlemen of St John's who have climbed the hill early, takes a series of timed measurements and then times both contacts as the planet leaves. Not even the infinite swarms of insects on the hill can spoil his satisfaction."},
-  "confidence": "verified"},
- {"patch": "transits-of-venus", "file": "patch-transits-of-venus-2e.json", "where": "add_entries:3", "severity": "style",
+  "fix": {
+   "digest": "The morning is calm and the sun soon clears a cloud on the horizon, with Venus already on its face. Winthrop shows the sight to the gentlemen of St John's who have climbed the hill early, takes a series of timed measurements and then times both contacts as the planet leaves. Not even the infinite swarms of insects on the hill can spoil his satisfaction."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "transits-of-venus",
+  "file": "patch-transits-of-venus-2e.json",
+  "where": "add_entries:3",
+  "severity": "style",
   "problem": "Moreno Corral (2013) quotes the cabildo minute: session of 8 May 1769 ('en ocho de mayo de mil setecientos sesenta y nueve'). Can be day precision.",
-  "fix": {"date_iso": "1769-05-08", "date_display": "Monday 8 May 1769 (cabildo session)", "precision": "day",
-          "source_note": "Moreno Corral (2013), p. 13, cabildo of 8 May 1769 commissioning Bartolache and Alzate, offering the azoteas of the casas de cabildo; Moreno Corral (2010)."},
-  "confidence": "verified"},
- {"patch": "edo-dissection", "file": "patch-edo-dissection-2e.json", "where": "add_eyes:shirando", "severity": "style",
+  "fix": {
+   "date_iso": "1769-05-08",
+   "date_display": "Monday 8 May 1769 (cabildo session)",
+   "precision": "day",
+   "source_note": "Moreno Corral (2013), p. 13, cabildo of 8 May 1769 commissioning Bartolache and Alzate, offering the azoteas of the casas de cabildo; Moreno Corral (2010)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "edo-dissection",
+  "file": "patch-edo-dissection-2e.json",
+  "where": "add_eyes:shirando",
+  "severity": "style",
   "problem": "Japan Times mentions wine glasses and what look like Western dishes; no knives.",
-  "fix": {"text_replace": {"old": "with glasses and knives", "new": "with wine glasses"}},
-  "confidence": "verified"},
- {"patch": "edo-dissection", "file": "patch-edo-dissection-2e.json", "where": "add_eyes:wangqingren", "severity": "error",
+  "fix": {
+   "text_replace": {
+    "old": "with glasses and knives",
+    "new": "with wine glasses"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "edo-dissection",
+  "file": "patch-edo-dissection-2e.json",
+  "where": "add_eyes:wangqingren",
+  "severity": "error",
   "problem": "稻地镇 is Daodi (Dàodì), not 'Daozhi'.",
-  "fix": {"text_replace": {"old": "Daozhi town, Luanzhou (Hebei)", "new": "Daodi town, Luanzhou (Hebei)"}},
-  "confidence": "verified"},
- {"patch": "edo-dissection", "file": "patch-edo-dissection-2e.json", "where": "add_eyes:wangqingren", "severity": "error",
+  "fix": {
+   "text_replace": {
+    "old": "Daozhi town, Luanzhou (Hebei)",
+    "new": "Daodi town, Luanzhou (Hebei)"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "edo-dissection",
+  "file": "patch-edo-dissection-2e.json",
+  "where": "add_eyes:wangqingren",
+  "severity": "error",
   "problem": "Same romanisation in the waypoint label.",
-  "fix": {"text_replace": {"old": "Daozhi town, Luanzhou: the paupers'", "new": "Daodi town, Luanzhou: the paupers'"}},
-  "confidence": "verified"},
- {"patch": "edo-dissection", "file": "patch-edo-dissection-2e.json", "where": "add_entries:6", "severity": "error",
+  "fix": {
+   "waypoints": [
+    {
+     "lat": 39.62,
+     "lon": 118.45,
+     "label": "Daodi town, Luanzhou: the paupers' burial ground (1797)"
+    },
+    {
+     "lat": 39.9,
+     "lon": 116.4,
+     "label": "Beijing, where Yilin gaicuo was printed (1830)"
+    }
+   ]
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "edo-dissection",
+  "file": "patch-edo-dissection-2e.json",
+  "where": "add_entries:6",
+  "severity": "error",
   "problem": "Same romanisation (稻地镇 = Daodi). Also source_note repeats it.",
-  "fix": {"place": "Daodi town, Luanzhou, Zhili (Hebei)",
-          "source_note": "Douban review of Yilin gaicuo (Jiaqing 2 = 1797, Luanzhou Daodi town, went every day); Britannica (children dead in a plague epidemic, bodies torn by dogs; gives 1798). Year per the book; Britannica's 1798 noted in eye authenticity."},
-  "confidence": "verified"},
- {"patch": "edo-dissection", "file": "patch-edo-dissection-2e.json", "where": "add_entries:9", "severity": "doubt",
+  "fix": {
+   "place": "Daodi town, Luanzhou, Zhili (Hebei)",
+   "source_note": "Douban review of Yilin gaicuo (Jiaqing 2 = 1797, Luanzhou Daodi town, went every day); Britannica (children dead in a plague epidemic, bodies torn by dogs; gives 1798). Year per the book; Britannica's 1798 noted in eye authenticity."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "edo-dissection",
+  "file": "patch-edo-dissection-2e.json",
+  "where": "add_entries:9",
+  "severity": "doubt",
   "problem": "The critics named by the Douban source (Lu Jiuzhi, b. 1818, and Chen Nianzu) wrote after publication, mostly a generation later; 'contemporaries' overstates.",
-  "fix": {"text_replace": {"old": "Some contemporaries condemn him for handling the dead.", "new": "Later critics condemned him for learning medicine among corpses and at execution grounds."}},
-  "confidence": "verified"},
- {"patch": "edo-dissection", "file": "patch-edo-dissection-2e.json", "where": "add_images:0", "severity": "doubt",
+  "fix": {
+   "text_replace": {
+    "old": "Some contemporaries condemn him for handling the dead.",
+    "new": "Later critics condemned him for learning medicine among corpses and at execution grounds."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "edo-dissection",
+  "file": "patch-edo-dissection-2e.json",
+  "where": "add_images:0",
+  "severity": "doubt",
   "problem": "URL is a Waseda Library news item (23 Sept 2016) about the Kotenseki database; it shows a thumbnail of the Shirandō Shingenkai-zu (文庫08 A0224, 重要文化財) and links to the database record, but is not the image page itself. The work (1795) is PD and caption is accurate. Waseda credits the painter as 市川邕; 'Ichikawa Gakuzan' is the Japan Times form. Replace with the database record URL (bunko08_a0224) once seen; meanwhile credit honestly.",
-  "fix": {"credit": "Ichikawa Gakuzan (Waseda lists 市川邕) painter; inscriptions by Ōtsuki Gentaku and others; Waseda University Library, bunko 08 A0224 (Important Cultural Property); shown on a library news page"},
-  "confidence": "verified"}
+  "fix": {
+   "credit": "Ichikawa Gakuzan (Waseda lists 市川邕) painter; inscriptions by Ōtsuki Gentaku and others; Waseda University Library, bunko 08 A0224 (Important Cultural Property); shown on a library news page"
+  },
+  "confidence": "verified"
+ }
 ]
