@@ -1,0 +1,327 @@
+[
+ {
+  "patch": "delhi-1857",
+  "file": "patch-delhi-1857-2e.json",
+  "where": "add_entries:8",
+  "severity": "error",
+  "problem": "Mughal Library catalogue (translate/1793): the King's pencilled order is undated; the 10 September 1857 date (year 21) is on the reverse-side order sending the 14th Infantry out. The catalogue 'Dated' field also gives 8 Sept 1857, 8:18 p.m., against the petition's own 9 Sept.",
+  "fix": {
+   "date_display": "9 September 1857 (catalogue field gives 8 Sept); order on the back dated 10 September",
+   "digest": "Writing from Muradnagar, a rebel officer reported a European force with guns moving to destroy the bridge over the Hindan and asked for infantry and artillery. The King's pencilled order passed it to Mirza Mughal, and an order on the back, dated the 10th, sent the 14th Infantry out. Four days later the British stormed the city, and the court's paperwork stops.",
+   "source_note": "NAI 'Mutiny' folder (archive no. MAC-23022023-901); petition dated 9 Sept from Muradnagar (catalogue 'Dated' field: 8 Sept 1857); King's pencilled order undated; reverse-side order dated 10 Sept 1857, year 21 of the reign; Mughal Library catalogue page (mughallibrary.com/archives/translate/1793/)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "delhi-1857",
+  "file": "patch-delhi-1857-2e.json",
+  "where": "add_entries:1",
+  "severity": "doubt",
+  "problem": "Wikipedia (Harriet Tytler) says the son was born 'in a donkey cart while escaping to safer areas', not in the camp on the Ridge; 'because there was no other shelter' is not in any source seen.",
+  "fix": {
+   "digest": "During the siege Harriet Tytler gave birth to a son in a cart, and the family named him Stanley Delhi-Force after the army he was born into. The sources seen differ on whether the cart stood in the camp or was on the move. She was the only British woman present through the siege, and her memoir records camp life from that unusual position."
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "delhi-1857",
+  "file": "patch-delhi-1857-2e.json",
+  "where": "add_entries:14",
+  "severity": "doubt",
+  "problem": "No source seen dates the Begum's reply to December 1858 (Wikipedia, Live History India and the NAI record give no day or month; NAI gives only 1858). 'Usually dated December 1858' is unsupported.",
+  "fix": {
+   "date_display": "late 1858, after the Queen's proclamation of 1 November (exact date not fixed)",
+   "precision": "range",
+   "source_note": "NAI, Foreign Dept. 1858, 'Translation of a proclamation issued by the Begum in the name of her son Birjis Kudr' (NVLI record, dated 1858 only); arguments as summarised by Live History India (Queen's proclamation 1 Nov 1858; Begum's 'scathing rebuttal', undated). Day and month not confirmed."
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "delhi-1857",
+  "file": "patch-delhi-1857-2e.json",
+  "where": "add_convergences:1",
+  "severity": "style",
+  "problem": "Campbell's final assault on Lucknow began in early March (2–6 March), before the verdict, and the Begum left on the 15th, the week after; 'In the same week ... began' overstates the overlap.",
+  "fix": {
+   "text_replace": {
+    "old": "In the same week, a British commission in the Red Fort found Bahadur Shah guilty using his own court's papers, and Campbell's army began the final assault on Lucknow.",
+    "new": "On 9 March a British commission in the Red Fort found Bahadur Shah guilty using his own court's papers, while Campbell's army was fighting its way into Lucknow."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "tambora-1816",
+  "file": "patch-tambora-1816-2e.json",
+  "where": "add_entries:0",
+  "severity": "error",
+  "problem": "The only English rendering cited (tamboraku blog) gives darkness, a war-cannon sound, stone grit and ash, and 'three days and two nights'; it does not mention God's decree or judgement, and the passage does not name the mountain. 'The court already knew this was the mountain' and the decree/judgement framing go beyond the source.",
+  "fix": {
+   "digest": "The Bima record describes a darkness deeper than night, then a roar like war cannon, then grit, stones and ash coming down as if poured from a vessel. It lasted, the scribes wrote, three days and two nights. Where the British on Java were still guessing at distant gunfire, the island's own court was setting down the darkness in its book of record."
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "tambora-1816",
+  "file": "patch-tambora-1816-2e.json",
+  "where": "add_eyes:bima-court",
+  "severity": "error",
+  "problem": "Bio's 'framed the darkness as God's decree' is not supported by the English rendering cited (no decree/judgement wording there). Also Bima town is c. 80 km east of Tambora's summit (−8.25, 118.0 to −8.46, 118.72), not 100 km.",
+  "fix": {
+   "bio": "This is the only record of the eruption written by the island's own rulers rather than by British officers. Where Raffles' residents measured ash and argued about cannon, the Bima scribes recorded the darkness, the cannon-like roar and the falling stone and ash, and they wrote it into the same book that held the kingdom's treaties.",
+   "where": "The sultan's court at Bima, roughly 80 km east of Tambora's summit"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "tambora-1816",
+  "file": "patch-tambora-1816-2e.json",
+  "where": "add_convergences:0",
+  "severity": "doubt",
+  "problem": "'as God's decree on the land' not supported by the cited English rendering.",
+  "fix": {
+   "text_replace": {
+    "old": "The Bima scribes record darkness and cannon-like roars as God's decree on the land;",
+    "new": "The Bima scribes record darkness and cannon-like roars;"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "tambora-1816",
+  "file": "patch-tambora-1816-2e.json",
+  "where": "add_eyes:jonschwil",
+  "severity": "doubt",
+  "problem": "'Eastern Switzerland had Europe's worst famine prices in 1817' is not in the Jonschwil article (no regional or European comparison) and no other source for it is cited.",
+  "fix": {
+   "text_replace": {
+    "old": "Eastern Switzerland had Europe's worst famine prices in 1817.",
+    "new": "Eastern Switzerland was hit hard by the famine of 1816–17, with steep price rises after two poor harvests."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "tambora-1816",
+  "file": "patch-tambora-1816-2e.json",
+  "where": "add_eyes:crampton",
+  "severity": "doubt",
+  "problem": "The Edward Worth Library page does not mention Barker and Cheyne; that Crampton's report was gathered into their 1821 survey is unconfirmed.",
+  "fix": {
+   "text_replace": {
+    "old": "and it was one of the many local reports gathered into Barker and Cheyne's two-volume survey of 1821.",
+    "new": "and it belongs to the same wave of local fever reports that Barker and Cheyne surveyed for all Ireland in 1821."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "tambora-1816",
+  "file": "patch-tambora-1816-2e.json",
+  "where": "add_threads_out:0",
+  "severity": "doubt",
+  "problem": "'Rehearsal' is a compiler verdict, and 'the same arguments' / 'the reference doctors reached for in 1847' is not documented in the sources cited.",
+  "fix": {
+   "note": "Ireland's typhus epidemic of 1816–19 followed the cold years' failed harvests and killed an estimated 65,000. It came a generation before the Great Hunger and its fever epidemics, and Barker and Cheyne's two-volume account of it (1821) is the main medical record of Ireland's earlier famine fever."
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "tambora-1816",
+  "file": "patch-tambora-1816-2e.json",
+  "where": "updates:0",
+  "severity": "style",
+  "problem": "Checked the UU OCR of The History of Java: the text says 'the narrative drawn up by Mr. Assey, and printed in the ninth volume of the Batavian Transactions'; the exact phrase 'Mr. Assey's narrative' is not used, so it should not be in quotation marks. Rest confirmed ('evening of the 5th of April', 'distant cannon', Lt. Owen's Dompo report; surname illegible in OCR).",
+  "fix": {
+   "fix": {
+    "authenticity": "Raffles' 'Narrative of the effects of the eruption from the Tomboro Mountain' was compiled in 1815 (completed September) from letters sent in by British residents and officers; it is a compilation, not a personal diary. In The History of Java, vol. I (1817), the eruption account is printed as an extract from 'the narrative drawn up by Mr. Assey, and printed in the ninth volume of the Batavian Transactions', followed by Lieutenant Owen Phillips' report from Dompu; so the narrative as printed is credited to Assey rather than to Raffles personally. Also reprinted in Sophia Raffles' Memoir (1830)."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "wall-1989",
+  "file": "patch-wall-1989-2e.json",
+  "where": "add_eyes:us-memcons",
+  "severity": "doubt",
+  "problem": "The Malta restricted-session memcons (2 and 3 Dec) list Anatoliy Chernyaev as notetaker, not Rice; Rice is notetaker only for the expanded session (FRUS 1989–92 vol. XXXI doc. 61). Also FRUS vol. XXXI is the START I volume and reproduces only the expanded-session memcon used here.",
+  "fix": {
+   "role": "Official US records of President George H. W. Bush's telephone calls and meetings: the 10 November call (notetaker Robert Gates) and the Malta sessions of 2–3 December (the restricted sessions list Gorbachev's aide Chernyaev as notetaker; Condoleezza Rice took notes in the expanded session)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "wall-1989",
+  "file": "patch-wall-1989-2e.json",
+  "where": "add_entries:13",
+  "severity": "style",
+  "problem": "Memcon header: participants the President, Scowcroft, Gorbachev, Chernyaev; notetaker Chernyaev. Scowcroft was present, not taking notes. Quote verified verbatim ('I will be timid -- that is how in a nutshell they describe my refusal to jump up and down at the Wall').",
+  "fix": {
+   "text_replace": {
+    "old": "with Scowcroft and Gorbachev's aide Chernyaev taking notes,",
+    "new": "with Scowcroft present and Gorbachev's aide Chernyaev listed as notetaker,"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "wall-1989",
+  "file": "patch-wall-1989-2e.json",
+  "where": "add_entries:1",
+  "severity": "style",
+  "problem": "UNESCO notes list the Pärnu communiqué as the earliest of the dated items they name, but say the list is partial ('among others'); 'the earliest' of the collection is not established.",
+  "fix": {
+   "text_replace": {
+    "old": "It is the earliest of the council's papers in the later UNESCO collection;",
+    "new": "It is among the earliest dated papers in the later UNESCO collection;"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "ming-qing",
+  "file": "patch-ming-qing-2e.json",
+  "where": "add_entries:5",
+  "severity": "doubt",
+  "problem": "Gives a modern death toll ('over 30,000') from a popular feature (ifeng) although the eye's authenticity note says death tolls 'are not given as fact'. Keep sober and consistent.",
+  "fix": {
+   "text_replace": {
+    "old": "A modern estimate puts the dead of the first days at over 30,000. ",
+    "new": "Death tolls given in later retellings vary widely. "
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "ming-qing",
+  "file": "patch-ming-qing-2e.json",
+  "where": "add_entries:6",
+  "severity": "style",
+  "problem": "Zhu's text was not checked (authenticity note), so 'Zhu's dated record is the source for this sequence' claims more than was seen.",
+  "fix": {
+   "text_replace": {
+    "old": "Zhu's dated record is the source for this sequence;",
+    "new": "Zhu's account is the traditional source for this sequence;"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "lisbon-1755",
+  "file": "patch-lisbon-1755-2e.json",
+  "where": "add_entries:5",
+  "severity": "error",
+  "problem": "The town chronicler's transcription cites the document as '18 de 1755' with the month missing, and does not say it was signed at Carmona (only that the questionnaire was centralised there). The 18 November date is therefore inferred, not confirmed.",
+  "fix": {
+   "date_display": "the 18th of a month in late 1755 (transcription gives '18 de 1755', month missing; probably November)",
+   "precision": "range",
+   "confidence": "approx",
+   "source_note": "Cantillana return, AHN document cited by the Cantillana town chronicler as '18 de 1755' (month missing), signed Rev. Navarro de Mendoza y Cabrera; questionnaire centralised at Carmona. Month inferred."
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "lisbon-1755",
+  "file": "patch-lisbon-1755-2e.json",
+  "where": "add_entries:1",
+  "severity": "style",
+  "problem": "Same issue: the report's date is '18 de 1755' (month missing) in the transcription.",
+  "fix": {
+   "date_display": "Saturday 1 November 1755, about 9:45 am (report dated '18 de 1755', month missing)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "lisbon-1755",
+  "file": "patch-lisbon-1755-2e.json",
+  "where": "add_eyes:cantillana",
+  "severity": "error",
+  "problem": "Bio says 'a man who broke his leg running out of church'; the transcription has a woman who broke a leg fleeing and a royal rent collector who also broke a leg. Authenticity gives the date as 18 November and signature 'at Carmona', neither confirmed by the transcription ('18 de 1755'; Carmona only as the place the returns were centralised).",
+  "fix": {
+   "bio": "Spain answered the earthquake with paperwork: one questionnaire, more than a thousand towns, the same questions in the same order. Cantillana's return reads like an insurance claim with a human edge, listing every cracked arch and its repair cost, and stopping for a frightened pregnant woman and two people who broke their legs fleeing. It stands here for the hundreds of Spanish towns that were shaken but not destroyed.",
+   "authenticity": "Fernando VI, who felt the shock at El Escorial, had the Council of Castile ask towns across Spain the same eight questions (felt? what hour? how long? what moved? what fell? who died? anything else? any warnings?). About 1,273 towns answered; most returns are in the Archivo Histórico Nacional. The Cantillana report is known through a document signed by the Reverend Navarro de Mendoza y Cabrera, cited by the Cantillana town chronicler as '18 de 1755' with the month missing; the returns for the district were gathered at Carmona. His first name is not given there, and I have not seen the AHN original. The date of the royal order itself was not confirmed."
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "lisbon-1755",
+  "file": "patch-lisbon-1755-2e.json",
+  "where": "add_convergences:1",
+  "severity": "doubt",
+  "problem": "Cantillana's return date is '18 de 1755' with the month missing; it cannot be put on 18 November as fact.",
+  "fix": {
+   "text_replace": {
+    "old": "On the same day a Spanish town filed its damage return,",
+    "new": "Around the same day (its return is dated the 18th, month missing in the transcription) a Spanish town filed its damage return,"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "lisbon-1755",
+  "file": "patch-lisbon-1755-2e.json",
+  "where": "add_entries:3",
+  "severity": "doubt",
+  "problem": "'That was false, since the garrison there held its walls' is the compiler's verdict; it is Blanc's judgement (he calls it fabrication or a unit error, perhaps 75 inches).",
+  "fix": {
+   "text_replace": {
+    "old": "that was false, since the garrison there held its walls.",
+    "new": "the historian P.-L. Blanc rejects it as fabrication or a garbled figure, since the Portuguese garrison held Mazagão for years afterwards."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "lisbon-1755",
+  "file": "patch-lisbon-1755-2e.json",
+  "where": "add_entries:0",
+  "severity": "style",
+  "problem": "'Which turned out to be right' is a compiler verdict; Blanc treats it as a key observation (Levret 1991 used it to lower Marrakech's intensity).",
+  "fix": {
+   "text_replace": {
+    "old": "which turned out to be right.",
+    "new": "an observation later seismologists relied on."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "lisbon-1755",
+  "file": "patch-lisbon-1755-2e.json",
+  "where": "add_convergences:2",
+  "severity": "doubt",
+  "problem": "Contradicts the patch's own Malagrida authenticity note: his execution was for heresy charges after the 1758 plot, not for the earthquake argument.",
+  "fix": {
+   "text_replace": {
+    "old": "Only in Portugal did the argument over meaning end in exile and, later, a death sentence.",
+    "new": "In Portugal the argument over meaning ended in the preacher's exile; his execution five years later came on other charges."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "lisbon-1755",
+  "file": "patch-lisbon-1755-2e.json",
+  "where": "add_ties:0",
+  "severity": "style",
+  "problem": "Execution was by Inquisition sentence after the 1758 plot trial (Wikipedia); 'had him ... executed' compresses this.",
+  "fix": {
+   "text_replace": {
+    "old": "Carvalho e Melo had him exiled in 1756 and executed in 1761.",
+    "new": "Carvalho e Melo had him exiled in 1756; after the 1758 plot he was tried and executed in 1761."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "lisbon-1755",
+  "file": "patch-lisbon-1755-2e.json",
+  "where": "add_entries:7",
+  "severity": "style",
+  "problem": "Headline puts a modern translation of Malagrida's Portuguese in quotation marks; quotes are allowed only from English originals/translations before 1929.",
+  "fix": {
+   "headline": "Juízo: only the city's sins caused the earthquake"
+  },
+  "confidence": "verified"
+ }
+]

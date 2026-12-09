@@ -1,0 +1,123 @@
+[
+ {
+  "patch": "partition-1947",
+  "file": "patch-partition-1947-2e.json",
+  "where": "add_entries:11",
+  "severity": "doubt",
+  "problem": "Kamla Patel's posting to Lahore is not dated in any source checked (Tribune gives only the 6 Dec 1947 Lahore conference; Asian Voice/Outlook give no month). 'December 1947' as a month is unconfirmed; recovery figures (Tribune: 9,362 India, 5,510 Pakistan, Dec 1947–Jul 1948) are consistent.",
+  "fix": {
+   "date_display": "December 1947 – early 1948",
+   "precision": "range"
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "partition-1947",
+  "file": "patch-partition-1947-2e.json",
+  "where": "add_eyes:kamla-patel",
+  "severity": "style",
+  "problem": "Waypoint label asserts a December 1947 start in Lahore that no source checked confirms.",
+  "fix": {
+   "text_replace": {
+    "old": "Lahore, from Dec 1947",
+    "new": "Lahore, from winter 1947–48"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "black-ships",
+  "file": "patch-black-ships-2e.json",
+  "where": "add_entries:7",
+  "severity": "doubt",
+  "problem": "The Univ. of the Ryukyus catalogue (HW501) says the record covers Perry's arrival 'bringing an official letter from the U.S. president'; it does not say the report contains the letter.",
+  "fix": {
+   "text_replace": {
+    "old": "It includes the official letter from the US President to Ryukyu",
+    "new": "The catalogue says it concerns the arrival of a ship bringing an official letter from the US President"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "spain-1936",
+  "file": "patch-spain-1936-2e.json",
+  "where": "add_eyes:abc-sevilla",
+  "severity": "doubt",
+  "problem": "Langa Nuño (the cited source) gives 16 August (not 14) for the return of the graphic front page and 9 September as the date the paper became a Seville-only edition; she does not give 9 August for the end of afternoon publication. Dates conflict between the cited sources.",
+  "fix": {
+   "text_replace": {
+    "old": "It came out in the afternoons until 9 August, and photographs returned on 14 August.",
+    "new": "For its first weeks it came out in the afternoons, and photographs returned to the front page in mid-August (Langa Nuño gives 16 August)."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "moscow-1937",
+  "file": "patch-moscow-1937-2e.json",
+  "where": "add_entries:2",
+  "severity": "error",
+  "problem": "German Kim's 'several hundred' estimate covers all deaths during transport, 'including victims of the tragic accident of the echelon N 505'; he does not estimate the deaths in the Verino accident itself.",
+  "fix": {
+   "text_replace": {
+    "old": "The historian who found it in the files thinks several hundred people may have died but says the true number cannot now be established.",
+    "new": "The historian who cites it counts its victims among the deaths in transit, which he puts at probably several hundred in all, while saying the exact number is hard to establish."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "moscow-1937",
+  "file": "patch-moscow-1937-2e.json",
+  "where": "add_entries:3",
+  "severity": "style",
+  "problem": "Compiler's own inference about what Vernadsky felt was new; not in the cited source.",
+  "fix": {
+   "text_replace": {
+    "old": " For a man of seventy-four who had known the Tsarist police, it was the scale that was new.",
+    "new": ""
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "moscow-1937",
+  "file": "patch-moscow-1937-2e.json",
+  "where": "add_ties:3",
+  "severity": "doubt",
+  "problem": "Tie between the deportation papers and Dimitrov is the compiler's inference (no documented link between the decree and Dimitrov's diary), and 'opposite sides' is the wrong kind for it.",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "moscow-1937",
+  "file": "patch-moscow-1937-2e.json",
+  "where": "add_convergences:2",
+  "severity": "style",
+  "problem": "Shaporina's searched-flat entry in the chapter is dated 21 March 1938, not April.",
+  "fix": {
+   "text_replace": {
+    "old": "in Leningrad Shaporina records writers' flats being searched.",
+    "new": "in Leningrad Shaporina had recorded a writer's flat searched in late March."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "first-contact",
+  "file": "patch-first-contact-2e.json",
+  "where": "add_eyes:caminha",
+  "severity": "style",
+  "problem": "Authenticity note quotes a phrase in a 1938 English translation (Greenlee), outside the quotation rule; paraphrase instead.",
+  "fix": {
+   "text_replace": {
+    "old": "closed 'today, Friday, the first day of May 1500' at Porto Seguro",
+    "new": "closed at Porto Seguro on Friday 1 May 1500"
+   }
+  },
+  "confidence": "verified"
+ }
+]
