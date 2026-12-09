@@ -1,0 +1,304 @@
+{
+  "chapter": "humboldt",
+  "add_eyes": [
+    {
+      "id": "montufar",
+      "short": "Montúfar",
+      "name": "Carlos de Montúfar y Larrea",
+      "life": "1780–1816",
+      "role": "Creole aristocrat from Quito, aged 22, son of the Marqués de Selva Alegre; Humboldt's travelling companion from Quito to Mexico, Washington and Paris",
+      "side": "Audiencia of Quito (creole nobility)",
+      "where": "Quito, Riobamba, Chimborazo, the road south through Cuenca and Loja to the Marañón",
+      "lat": -1.47,
+      "lon": -78.82,
+      "waypoints": [
+        {"lat": -0.22, "lon": -78.51, "label": "Quito, 9 June 1802"},
+        {"lat": -1.67, "lon": -78.65, "label": "Riobamba, June 1802"},
+        {"lat": -1.47, "lon": -78.82, "label": "Chimborazo, 23 June 1802"},
+        {"lat": -4.64, "lon": -79.71, "label": "Ayabaca, 2 Aug 1802"},
+        {"lat": -5.73, "lon": -78.42, "label": "Tomependa, late Aug 1802"}
+      ],
+      "vantage": 0,
+      "vantage_label": "fellow traveller, the creole who was chosen",
+      "form": "diary (travel notebook, 9 June – 10 September 1802)",
+      "language": "Spanish",
+      "authenticity": "His notebook 'Biaje de Quito à Lima' is in the Lilly Library, Indiana University (Latin American mss., Peru). A partial, normalised transcription was printed by Marcos Jiménez de la Espada in 1888. A facsimile and new transcription by Reinhard Andress and Silvia Navia appeared in HiN XIII, 24 (2012). The entries are short, loosely spelled and much corrected, and the text breaks off mid-sentence on 10 September 1802.",
+      "bio": "Montúfar was the young nobleman Humboldt chose over Caldas, and he stayed with the expedition all the way to Europe. His diary is the only other first-hand written account of the Chimborazo climb. Back in Quito he joined the independence movement and was shot by royalist forces in 1816, the same year as Caldas.",
+      "sources": [
+        {"title": "Andress & Navia, 'Das Tagebuch von Carlos Montúfar: Faksimile und neue Transkription', HiN XIII, 24 (2012)", "url": "https://hin-online.de/index.php/hin/article/download/163/298/2364"}
+      ]
+    },
+    {
+      "id": "arango",
+      "short": "Arango",
+      "name": "Francisco de Arango y Parreño",
+      "life": "1765–1837",
+      "role": "Havana lawyer, planter and reformer, aged 35–39; leading figure of the Real Sociedad Patriótica and owner of the sugar estate La Ninfa (Las Ninfas)",
+      "side": "Cuban creole planter elite / Spanish Crown",
+      "where": "Havana and the sugar district of Güines",
+      "lat": 23.13,
+      "lon": -82.38,
+      "waypoints": [
+        {"lat": 23.13, "lon": -82.38, "label": "Havana"},
+        {"lat": 22.84, "lon": -82.03, "label": "Güines sugar district, 1801"}
+      ],
+      "vantage": 1,
+      "vantage_label": "planter host",
+      "form": "institutional minutes of his society and later annotated commentary (no dated personal record of the visits verified)",
+      "language": "Spanish",
+      "authenticity": "His hosting of Humboldt on his ingenio and neighbouring estates is described in the University of Chicago Press 'Humboldt in Cuba' edition notes, which give no day dates. His written response, 'Observaciones' on Humboldt's essay, dates from 1827 (Obras, 1889, vol. 2), and his handwritten notes survive in a copy of the 1827 Spanish edition in Havana. These are later than the visit and are not diary entries.",
+      "bio": "Arango was the main architect of Cuba's sugar boom, which rested on the labour of enslaved Africans. He opened his estates and statistics to Humboldt and kept up a correspondence with him afterwards. When Humboldt's essay on Cuba condemned slavery, Arango answered it in his own commentary. He is the planter side of the story Humboldt told about the island.",
+      "sources": [
+        {"title": "University of Chicago Press, Humboldt in Cuba: 'Cuban Networks'", "url": "https://press.uchicago.edu/sites/humboldt/1_3_networks.html"},
+        {"title": "University of Chicago Press, Humboldt in Cuba (dates of the two stays)", "url": "https://press.uchicago.edu/sites/humboldt/1_2_incuba.html"}
+      ]
+    },
+    {
+      "id": "enslaved",
+      "short": "The enslaved",
+      "name": "Enslaved Africans at Cumaná and on the Cuban sugar estates (through Humboldt)",
+      "life": "",
+      "role": "Young men and women sold in the square at Cumaná; workers on the ingenios of the Havana and Güines districts",
+      "side": "Enslaved people of Spanish America",
+      "where": "The main square at Cumaná; sugar estates around Havana and Güines",
+      "lat": 10.46,
+      "lon": -64.18,
+      "waypoints": [
+        {"lat": 10.46, "lon": -64.18, "label": "Cumaná, 1799"},
+        {"lat": 22.84, "lon": -82.03, "label": "Güines estates, 1801"}
+      ],
+      "vantage": 0,
+      "vantage_label": "the people on sale (voice preserved only through the traveller)",
+      "form": "seen through Humboldt's published narrative (no record of their own verified)",
+      "language": "various West and Central African languages; recorded in French and Spanish",
+      "authenticity": "Flag: these entries are Humboldt's descriptions, published years later in the Relation historique and quoted here from Thomasina Ross's 1852 English translation. Spanish notarial or slave-sale registers for Cumaná in 1799–1800 would be a record of the people themselves; we did not find or verify any.",
+      "bio": "Humboldt saw slavery up close from his first weeks in America, and it turned into one of the strongest themes of his later work. The people he saw have no names in his account. This eye stands for them so that the chapter does not see the sugar economy only through the traveller and the planter.",
+      "sources": [
+        {"title": "Humboldt, Personal Narrative, tr. Thomasina Ross (1852), vol. 1, ch. 1.5 (Project Gutenberg)", "url": "https://www.gutenberg.org/files/6322/6322.txt"}
+      ]
+    },
+    {
+      "id": "gaceta",
+      "short": "Gaceta Madrid",
+      "name": "Gazeta de Madrid (foreign news columns)",
+      "life": "official gazette of the Spanish Crown",
+      "role": "Court newspaper reprinting news from European correspondents",
+      "side": "Spanish Crown / European press",
+      "where": "Madrid, printing a report datelined Hamburg",
+      "lat": 40.42,
+      "lon": -3.7,
+      "waypoints": [
+        {"lat": 53.55, "lon": 9.99, "label": "Hamburg report, 15 June 1804"},
+        {"lat": 40.42, "lon": -3.7, "label": "Madrid, printed 20 July 1804"}
+      ],
+      "vantage": 2,
+      "vantage_label": "Europe hearing about him at second hand",
+      "form": "newspaper (official gazette)",
+      "language": "Spanish",
+      "authenticity": "The issue of 20 July 1804 (no. 58) is digitised by the Boletín Oficial del Estado in its historical Gazeta collection. Read through an OCR summary; wording not checked against the page image.",
+      "bio": "The Gazeta was the Spanish government's newspaper and reprinted foreign reports. In mid-1804 Europe had heard almost nothing from Humboldt for months, and a rumour that he had died of yellow fever at Acapulco had spread through the German and English press. The Gazeta carried the rebuttal.",
+      "sources": [
+        {"title": "Gazeta de Madrid, no. 58, 20 July 1804 (BOE historical collection)", "url": "https://boe.es/gazeta/dias/1804/07/20/pdfs/GMD-1804-58.pdf"}
+      ]
+    }
+  ],
+  "add_entries": [
+    {
+      "date_iso": "1799-08-15",
+      "date_display": "Summer 1799 (between July and November)",
+      "precision": "range",
+      "eye": "enslaved",
+      "place": "The main square, Cumaná",
+      "headline": "Young people for sale across from the travellers' house",
+      "digest": "In the square at Cumaná, Humboldt watched enslaved Africans offered for sale, mostly young men of fifteen to twenty. Each morning they were given coconut oil to rub on their skin so they would look glossy and healthy. Buyers checked their teeth to judge age and health. None of the people are named, and nothing survives in their own words.",
+      "quote": "forcing open their mouths as we do those of horses",
+      "confidence": "approx",
+      "source_note": "Flag: through Humboldt. Personal Narrative, tr. Thomasina Ross (Bohn, 1852), vol. 1, ch. 1.5 (Project Gutenberg text 6322). The narrative places it during the stay at Cumaná (July–November 1799) without a day date."
+    },
+    {
+      "date_iso": "1800-06-10",
+      "date_display": "June 1800",
+      "precision": "month",
+      "eye": "orinoco",
+      "place": "Cave of Ataruipe, near the Atures rapids, and the missions downriver",
+      "headline": "Taking the bones of the Atures: 'their old relations'",
+      "digest": "On the way back down the Orinoco, Humboldt and Bonpland took several skulls, a child's skeleton and two adult skeletons from the burial cave of Ataruipe, where the vanished Atures people had laid their dead in painted baskets. They loaded them on a mule. Local Indigenous people smelled the resin and said the mule was carrying the dead. The travellers claimed the baskets held crocodile and manatee bones, but the people insisted the bones were their ancestors. The friars had to step in and the mules were changed. Humboldt admits they left the cave in silence.",
+      "quote": "that they were their old relations",
+      "confidence": "approx",
+      "source_note": "Flag: through Humboldt. Personal Narrative, tr. Thomasina Ross (Bohn, 1852), vol. 2, p. 485 (issuu scan, 'Cranial conformations'). Month inferred from the return passage of the Atures rapids in June 1800."
+    },
+    {
+      "date_iso": "1801-01-20",
+      "date_display": "January–February 1801",
+      "precision": "range",
+      "eye": "arango",
+      "place": "Ingenio La Ninfa and neighbouring estates, Güines district",
+      "headline": "The planter shows the traveller his model sugar estate",
+      "digest": "During Humboldt's first stay in Cuba, Arango took him to his modern sugar mill, La Ninfa, and to other estates in the district. For Arango this was a chance to show off the machinery, yields and statistics of an industry he had helped to build. Humboldt took the numbers and also counted the enslaved workforce behind them. The two kept writing to each other for years, and Arango later answered Humboldt's condemnation of slavery in his own commentary.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "University of Chicago Press, Humboldt in Cuba, 'Cuban Networks' (visit to Las Ninfas, no day date). Months inferred from Humboldt's inland excursion of January–February 1801 (Leitner's survey of the Cuba diary)."
+    },
+    {
+      "date_iso": "1801-01-21",
+      "date_display": "January–February 1801",
+      "precision": "range",
+      "eye": "enslaved",
+      "place": "Sugar estates of the Havana and Güines districts",
+      "headline": "The labour behind the island's numbers",
+      "digest": "On the inland estates Humboldt saw the work of the sugar harvest, done by enslaved Africans. Planters gave him their figures for output and for the number of people they held. He later used them to argue that Cuba's wealth rested on cruelty and that the trade should end. His Cuban essay was banned in Havana in 1827. The people on the estates appear only as numbers in his tables and as unnamed figures in his prose.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Flag: through Humboldt. Cuba diary 'Isle de Cube' (Leitner survey, 29.12.1800–15.3.1801); University of Chicago Press Humboldt in Cuba site (ban of the Spanish translation, 1827). No day date."
+    },
+    {
+      "date_iso": "1802-06-09",
+      "date_display": "Wednesday 9 June 1802",
+      "precision": "day",
+      "eye": "montufar",
+      "place": "Quito",
+      "headline": "Leaving home: the diary opens",
+      "digest": "Montúfar's notebook begins with the party leaving Quito for the south. The cover names Humboldt and Bonpland as his companions on a 'journey from Quito to Lima'. For the next three months he kept short entries on roads, heights and the towns where they stopped. Caldas, who had hoped to be in his place, was left behind in Quito.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "Andress & Navia, HiN XIII, 24 (2012), facsimile and transcription of the Lilly Library manuscript."
+    },
+    {
+      "date_iso": "1802-06-14",
+      "date_display": "Monday 14 June 1802",
+      "precision": "day",
+      "eye": "montufar",
+      "place": "Pelileo, then Riobamba",
+      "headline": "Through the ruins of the 1797 earthquake",
+      "digest": "Montúfar recorded a visit to the ruins of Pelileo, a town destroyed by the great earthquake of February 1797, before the party reached Riobamba. For a young man from Quito this was a disaster of his own childhood, not a curiosity. In the following days the party measured Chimborazo and Tungurahua from Riobamba and, between 18 and 20 June, tried and failed to climb Tungurahua from Penipe.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "Andress & Navia, HiN XIII, 24 (2012), diary entries of 14 and 18–21 June 1802."
+    },
+    {
+      "date_iso": "1802-06-23",
+      "date_display": "Wednesday 23 June 1802",
+      "precision": "day",
+      "eye": "montufar",
+      "place": "Chimborazo",
+      "headline": "The second witness on Chimborazo",
+      "digest": "Montúfar's entry tells the climb in a few plain lines. They left Calpi, rode part of the way and went on foot toward the snow. The local guides turned back in the cold. Humboldt, Bonpland, Montúfar and a servant carrying the barometer went on until a deep ravine stopped them, at a reading he gives as 3,036 toises. Wind-driven snow soaked them, and the descent took about two hours, during which they nearly lost the way. He noticed scorched-looking stones and almost no plants. It matches Humboldt's height and adds the cold and confusion of coming down.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "Andress & Navia, HiN XIII, 24 (2012), entry of 23 June 1802."
+    },
+    {
+      "date_iso": "1802-08-26",
+      "date_display": "Late August 1802",
+      "precision": "range",
+      "eye": "montufar",
+      "place": "Tomependa, on the Marañón (upper Amazon)",
+      "headline": "A week on the Amazon's headwaters",
+      "digest": "After crossing into what is now Peru at Ayabaca on 2 August, the party went down to Tomependa on the Marañón, where Humboldt took astronomical observations to fix the position of the upper Amazon. Montúfar's diary records the stay in the hot river valley. It was one of the few times the expedition touched the Amazon system after the Casiquiare two years earlier.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Andress & Navia, HiN XIII, 24 (2012), entries of 2 August and late August 1802 (stay at Tomependa). Exact days of arrival and departure not fixed here."
+    },
+    {
+      "date_iso": "1802-09-10",
+      "date_display": "Friday 10 September 1802",
+      "precision": "day",
+      "eye": "montufar",
+      "place": "On the road to Cajamarca",
+      "headline": "The diary stops mid-sentence",
+      "digest": "Montúfar's last dated entry comes just before Cajamarca, and it breaks off in the middle of a sentence. Thirteen blank pages follow. No reason is known. He went on with Humboldt to Lima, Mexico, Washington and Paris, but if he kept writing, that record has not been found.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "Andress & Navia, HiN XIII, 24 (2012), description of the manuscript's last entry."
+    },
+    {
+      "date_iso": "1803-09-15",
+      "date_display": "September 1803",
+      "precision": "month",
+      "eye": "humboldt",
+      "place": "Guanajuato, New Spain",
+      "headline": "In the silver mines, writing about who does the work",
+      "digest": "At Guanajuato, the richest silver district in the world, Humboldt went down the mines and wrote in his diary about the Indigenous and mixed-race miners who did the work. These notes went into the Political Essay on New Spain, where mine statistics sit beside remarks on the people who produced them.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Fuentes Humanísticas (UAM) article on Humboldt in Mexico (diary entry dated 'septiembre de 1803' on Indigenous labour in the Guanajuato mines)."
+    },
+    {
+      "date_iso": "1804-04-13",
+      "date_display": "April 1804 (minutes dated 'April 31')",
+      "precision": "range",
+      "eye": "arango",
+      "place": "Real Sociedad Patriótica, Havana",
+      "headline": "The planters' society hears Humboldt's report",
+      "digest": "During his second stay in Havana, Humboldt's mineralogical findings on Cuba were presented to the Patriotic Society that Arango had helped to found in 1793. The minutes carry the impossible date '31 April', so the exact day is uncertain. The report was printed in Havana in 1812, and the Society made Humboldt an honorary member in 1817. Within a few weeks he sailed for Philadelphia.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "University of Chicago Press, Humboldt in Cuba, 'Cuban Networks' (minutes dated 'April 31'; editors read 13 April). Second Cuban stay 19 March–29 April 1804 per the same site."
+    },
+    {
+      "date_iso": "1804-06-10",
+      "date_display": "On or after 9 June 1804",
+      "precision": "range",
+      "eye": "humboldt",
+      "place": "Washington",
+      "headline": "An answer for the President: almost empty land",
+      "digest": "Humboldt answered Jefferson's border question in a French memorandum. If the Rio Grande were the line, Spain would give up about 11,756 square leagues, taking in all of Texas, half of Nuevo Santander and much of Coahuila. He put the population at no more than 42,000, mostly ranchers of Spanish descent, and said the region had no worked mines and no known ports. The rich silver mines lay far to the south. He judged its political value almost nil. He left Washington on 13 June.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "'Memorandum from Alexander von Humboldt, [on or after 9 June 1804]', Papers of Thomas Jefferson 43 (Founders Online 01-43-02-0456); original in French, figures from the editors' translation. Departure from Washington per the editorial note."
+    },
+    {
+      "date_iso": "1804-06-15",
+      "date_display": "Hamburg, 15 June 1804 (printed in Madrid 20 July 1804)",
+      "precision": "day",
+      "eye": "gaceta",
+      "place": "Hamburg report, printed in Madrid",
+      "headline": "Is the baron dead? Europe argues while he dines in Washington",
+      "digest": "A report from Hamburg disputed the story that Humboldt had died of yellow fever at Acapulco. A friend pointed out that the death notice gave no date, no place and no companions. His last known letter was from Valladolid in Michoacán, and his family in Frankfurt said his latest letters spoke of sailing for the United States. The man who first spread the story admitted he had copied it from an English journal. Two days before the Hamburg report, Humboldt had left Washington alive and well.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Gazeta de Madrid no. 58, 20 July 1804, Hamburg item dated 15 June (BOE). Read via OCR summary; wording not checked against the page image."
+    },
+    {
+      "date_iso": "1804-06-27",
+      "date_display": "Wednesday 27 June 1804",
+      "precision": "day",
+      "eye": "gallatin",
+      "place": "Washington",
+      "headline": "Data for data: the Treasury's tables go to Humboldt",
+      "digest": "Gallatin reported to Jefferson that he had sent Humboldt copies of summaries of United States population, exports and navigation, along with printed papers on revenue and spending. He thought the export summary better arranged than the usual reports to Congress. Humboldt had brought tables on New Spain, and he left with the young Republic's own numbers. The exchange shows the visit ran both ways.",
+      "quote": "I enclose the copies of some resumés respecting the population, exports",
+      "confidence": "verified",
+      "source_note": "Albert Gallatin to Thomas Jefferson, 27 June 1804, Founders Online 01-43-02-0551."
+    }
+  ],
+  "add_convergences": [
+    {"date": "1801-01-20", "label": "Cuba, early 1801: the estate, the planter and the people who worked it", "eyes": ["humboldt", "arango", "enslaved"], "note": "Arango showed off a modern sugar estate and its statistics. Humboldt took the numbers and the measure of slavery behind them, and later turned both against the system. The enslaved workers left no record of their own that we could verify. They appear only in the traveller's counts and descriptions, as the people in the Cumaná market had eighteen months before."},
+    {"date": "1804-06-15", "label": "June 1804: numbers out, rumours in", "eyes": ["humboldt", "gallatin", "jefferson", "gaceta"], "note": "In Washington Humboldt traded his figures on the Louisiana borderlands for the Treasury's tables on the United States. At the same moment a Hamburg correspondent was still arguing about whether he had died at Acapulco. The Americans had the man himself, and Europe had only a rumour about him."}
+  ],
+  "add_ties": [
+    {"a": "montufar", "b": "humboldt", "kind": "met", "note": "Companion from Quito in 1802 to Paris in 1804. His diary is the second eyewitness account of Chimborazo."},
+    {"a": "montufar", "b": "caldas", "kind": "mentioned", "note": "Humboldt chose Montúfar instead of Caldas. Both men joined the independence movement and both were shot by royalists in 1816."},
+    {"a": "arango", "b": "humboldt", "kind": "met", "note": "Planter host in 1801 and 1804. He later answered Humboldt's attack on Cuban slavery in his own commentary."},
+    {"a": "enslaved", "b": "humboldt", "kind": "mentioned", "note": "Seen in the Cumaná market and on the Cuban estates. They are known only through his descriptions."},
+    {"a": "gallatin", "b": "jefferson", "kind": "read each other", "note": "Gallatin reported to the President on the papers he had given Humboldt."}
+  ],
+  "add_images": [],
+  "add_further": [
+    {"title": "Andress & Navia, 'Das Tagebuch von Carlos Montúfar' (HiN, 2012)", "url": "https://hin-online.de/index.php/hin/article/download/163/298/2364"},
+    {"title": "University of Chicago Press: Humboldt in Cuba, 'Cuban Networks'", "url": "https://press.uchicago.edu/sites/humboldt/1_3_networks.html"},
+    {"title": "Memorandum from Humboldt to Jefferson, June 1804 (Founders Online)", "url": "https://founders.archives.gov/documents/Jefferson/01-43-02-0456"}
+  ],
+  "add_claims": [],
+  "add_threads_out": [],
+  "updates": [
+    {
+      "where": "convergence:4",
+      "fix": {
+        "eyes": ["humboldt", "bonpland", "montufar", "orinoco"],
+        "note": "Four men went up from Calpi, and the local guides turned back in the cold at the snow line. Humboldt's diary gives the science and the symptoms. Montúfar's notebook, the only other first-hand account, gives the same height and adds the snow squall and the near-loss of the path coming down. Bonpland and the guides are known only through these pages and Weitsch's painting."
+      },
+      "why": "Review asks for Montúfar in the Chimborazo convergence; his diary entry of 23 June 1802 confirmed via Andress & Navia (HiN 2012)."
+    }
+  ]
+}

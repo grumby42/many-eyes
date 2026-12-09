@@ -1,0 +1,14 @@
+[
+ {
+  "chapter": "humboldt",
+  "where": "vantage_key",
+  "severity": "style",
+  "problem": "Second edition adds a distant press voice (the Gaceta de Madrid) at vantage 2",
+  "fix": {
+   "text_replace": {
+    "old": "2–4 are not used, because every voice here was present at its own encounter.",
+    "new": "2 = the press far away, reporting rumours of the travellers (the Gaceta de Madrid, 1804); 3–4 are not used."
+   }
+  }
+ }
+]
