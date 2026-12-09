@@ -1,0 +1,237 @@
+{
+  "chapter": "narrow-road",
+  "add_eyes": [
+    {
+      "id": "dagregister",
+      "name": "The Dejima Dagregister (VOC factory daybook), kept under the chiefs Cornelis van Outhoorn and Balthasar Sweers",
+      "short": "Dagregister",
+      "life": "kept 1633–1860 (volumes for 1688–92 here)",
+      "role": "Official daily journal of the Dutch East India Company's trading post at Dejima, kept under each year's chief (opperhoofd): Cornelis van Outhoorn (1688–89 and 1691–92), Balthasar Sweers (1689–90), Hendrik van Buijtenhem (1690–91)",
+      "side": "Dutch East India Company (VOC), foreign traders confined to Dejima",
+      "where": "Dejima, Nagasaki; and on the annual court journey to Edo, where the chief had his audience each spring",
+      "lat": 32.744,
+      "lon": 129.873,
+      "waypoints": [
+        {"lat": 32.744, "lon": 129.873, "label": "Dejima, Nagasaki"},
+        {"lat": 35.685, "lon": 139.753, "label": "Edo Castle, audience 3 Apr 1689"},
+        {"lat": 35.685, "lon": 139.753, "label": "Edo Castle, audience 7 Apr 1690"}
+      ],
+      "vantage": 3,
+      "vantage_label": "foreign clerks in the same Japan, same year — at Edo Castle a month before Bashō left Fukagawa",
+      "form": "log (institutional daybook, kept for the chief by the factory's clerks)",
+      "language": "Dutch",
+      "authenticity": "The manuscript daybooks are in the Nationaal Archief, The Hague, in the archive of the Dutch factory in Japan (inventory 1.04.21, the 'NFJ' series): NFJ 102 covers 1688–89, NFJ 103 1689–90, NFJ 104 1690–91, NFJ 105 1691–92. The audience dates used here are cited from those volumes by Wolfgang Michel (Kyushu University). The marginal summaries were published by the Japan-Netherlands Institute ('Deshima Diaries: Marginalia'); no full English translation of these years has been checked for this chapter, so the digests below report only the dated facts. Dates are Gregorian, as the Dutch kept them. No quotation.",
+      "bio": "Every day of the Dutch presence in Japan was written into a daybook at Dejima: ships, trade, interpreters, quarrels with the Nagasaki governors, and the yearly journey to Edo to thank the shogun for the right to trade. In 1689 it is the one foreign eye on the same country Bashō walked through. Its writers could not leave their artificial island except under escort, so where Bashō went looking for old poems on open roads, the daybook records a tightly fenced encounter.",
+      "sources": [
+        {"title": "Nationaal Archief, archive of the Dutch factory in Japan (Nederlandse Factorij Japan), inventory 1.04.21", "url": "https://nationaalarchief.nl/onderzoeken/archief/1.04.21"},
+        {"title": "W. Michel, paper on Kaempfer's Edo audiences, citing NFJ 102–105 audience dates (Kyushu University)", "url": "https://api.lib.kyushu-u.ac.jp/opac_download_md/2850/michel-paper61.pdf"},
+        {"title": "Chief officials at Hirado and Dejima (list of opperhoofden)", "url": "https://www.dejima-tokyo.com/articles/19/chief-officials-at-hirado-and-dejima"}
+      ]
+    },
+    {
+      "id": "josui",
+      "name": "Toda Josui",
+      "short": "Josui",
+      "life": "fl. 1689 (life dates not confirmed here)",
+      "role": "Senior retainer (karō) of the Ōgaki domain in Mino; diarist",
+      "side": "Ōgaki domain samurai administration (the governing class the poets moved among)",
+      "where": "Ōgaki, Mino, during Bashō's stay at the journey's end",
+      "lat": 35.362,
+      "lon": 136.613,
+      "vantage": 1,
+      "vantage_label": "domain official at the journey's end, looking at the travellers from outside the poets' circle",
+      "form": "diary (Josui nikki)",
+      "language": "Early modern Japanese (kanbun-style diary)",
+      "authenticity": "The Josui nikki is cited by Bashō scholars for its note on the travellers at Ōgaki in autumn 1689; it is quoted here from a modern study (Sugita Mitō, Tokyo Metropolitan College of Industrial Technology repository). The exact day of the entry was not confirmed in the sources seen for this edition, so its date is given as the range of Bashō's Ōgaki stay. No quotation in translation.",
+      "bio": "Josui was not a haikai host but a senior official of the castle town where the journey ended. His diary looks at Bashō's party the way a domain officer looked at wandering men of letters: noting who they were, how they dressed and how old they seemed. It is one of the very few records of the 1689 journey written by someone outside the poets' own world.",
+      "sources": [
+        {"title": "Sugita Mitō, 『おくのほそ道』「ところどころ」本文と日記と実地踏査一人旅 (study citing the Josui nikki and Sora's diary)", "url": "https://metro-cit.repo.nii.ac.jp/record/219/files/metrocit201703-16.pdf"}
+      ]
+    }
+  ],
+  "add_entries": [
+    {
+      "date_iso": "1689-03-05",
+      "date_display": "Genroku 2, intercalary 1st month (between c. 20 February and 20 March 1689)",
+      "precision": "range",
+      "eye": "basho",
+      "place": "Fukagawa, Edo",
+      "headline": "A letter home: Shiogama's cherries and the Matsushima moon",
+      "digest": "Shortly before setting out, Bashō wrote to his old Iga friend Ensui (Kubota Sōshichi). He was already picturing the journey's high points: the cherry blossom at Shiogama and the hazy spring moon over Matsushima. The letter shows the trip planned as a pilgrimage to famous poetic places well before any of them were seen.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Bashō's letter to Ensui, Genroku 2 intercalary 1st month, as cited in Sugita Mitō's study (metro-cit repository). Range converted from computed new moons (intercalary 1st month began c. 20 Feb, 2nd month c. 21 Mar 1689)."
+    },
+    {
+      "date_iso": "1689-04-03",
+      "date_display": "3 April 1689 (Gregorian; = Genroku 2, 2nd month, 14th day)",
+      "precision": "day",
+      "eye": "dagregister",
+      "place": "Edo Castle",
+      "headline": "The Dutch chief is received at the shogun's castle",
+      "digest": "The daybook for 1688–89 records the audience of the chief Cornelis van Outhoorn at Edo Castle on this day, the climax of the yearly court journey from Nagasaki. The Dutch party lodged in Edo under guard and returned to Dejima afterwards. Across the same city, in his Fukagawa hut, Bashō was within days of writing that his mind was set on the Matsushima moon.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "Nationaal Archief NFJ 102 (Dagregister 1688–89), audience of van Outhoorn on 3.4.1689, as cited by W. Michel (Kyushu University paper, footnote 14). Lunar equivalent computed from new moons (2nd month began 21 March)."
+    },
+    {
+      "date_iso": "1689-04-04",
+      "date_display": "Genroku 2, 2nd month, 15th day (4 April 1689)",
+      "precision": "day",
+      "eye": "basho",
+      "place": "Fukagawa, Edo",
+      "headline": "Resolved on the Matsushima moon",
+      "digest": "In a letter to the Atsuta poet Tōyō, Bashō announced that he had made up his mind to go and see the moon at Matsushima. He added that he hoped to catch the cherry blossom at Shirakawa and Shiogama on the way. The hoped-for blossoms were missed: he left only in late spring and reached the north in early summer.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "Letter to Tōyō dated 2nd month 15th, cited in Sugita Mitō's study. Gregorian date computed (2nd month began 21 March 1689)."
+    },
+    {
+      "date_iso": "1689-06-13",
+      "date_display": "Genroku 2, 4th month (Uzuki), 26th day (13 June 1689)",
+      "precision": "day",
+      "eye": "basho",
+      "place": "Sagara Tōkyū's house, Sukagawa",
+      "headline": "From Sukagawa: few verses, and news for home",
+      "digest": "Writing from Tōkyū's house to his patron Sanpū in Edo, Bashō admitted that he had not produced many verses on the road so far. He reported that his companion was keeping well, passed on news for the Fukagawa circle and said he had written to few others. It is the plainest surviving voice of the poet mid-journey, before the polishing of the published book.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "Letter dated 'Uzuki 26th, Tōsei, to Sanpū', written at Sukagawa, cited in Sugita Mitō's study. 4.22 = 9 June is a published anchor, so 4.26 = 13 June."
+    },
+    {
+      "date_iso": "1689-09-27",
+      "date_display": "Genroku 2, 8th month, 14th day (c. 27 September 1689)",
+      "precision": "day",
+      "eye": "sora",
+      "place": "Ōgaki, Mino",
+      "headline": "Sora reaches Ōgaki ahead of his master",
+      "digest": "Travelling on alone after leaving Bashō at Yamanaka, Sora's diary has him arrive at Ōgaki and pass on word that Bashō was coming. A week later the poet himself rode in. The log thus continues past the parting that the published book makes so final.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Sora's travel diary, 8th month 14th day, as cited in Sugita Mitō's study. Gregorian ±1 day (start of the 8th month falls near midnight, as in the chapter's calendar note)."
+    },
+    {
+      "date_iso": "1689-10-10",
+      "date_display": "Genroku 2, between 8th month 21st and 9th month 6th days (c. 4–18 October 1689)",
+      "precision": "range",
+      "eye": "josui",
+      "place": "Ōgaki",
+      "headline": "A domain elder sizes up the poet's companion",
+      "digest": "When Bashō came to Ōgaki with the young disciple Rotsū, the domain elder Toda Josui noted them in his diary. He wrote that Rotsū had joined Bashō on the northern road, had literary gifts, wore a white cotton robe and kept a rosary in his hand, and looked under thirty. It is an outsider's sketch of the wandering poets, written in an official's matter-of-fact register.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Josui nikki, as cited and summarised in Sugita Mitō's study; exact day of the entry not given in the source seen, so dated to the range of the Ōgaki stay."
+    },
+    {
+      "date_iso": "1690-04-07",
+      "date_display": "7 April 1690 (Gregorian; Genroku 3, 2nd month)",
+      "precision": "day",
+      "eye": "dagregister",
+      "place": "Edo Castle",
+      "headline": "A new chief, the same ritual a year later",
+      "digest": "The daybook for 1689–90 records the Edo audience of the chief Balthasar Sweers on this day. The yearly cycle went on unchanged: ships in summer, a new chief in autumn, the journey to court in spring. That spring Bashō was in the Ōmi and Iga country, a long way from the Dutch road.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "Nationaal Archief NFJ 103 (Dagregister 1689–90), audience of Sweers on 7.4.1690, cited by W. Michel (footnote 14). Bashō's whereabouts in spring 1690 are general biography, not checked day by day."
+    },
+    {
+      "date_iso": "1691-03-02",
+      "date_display": "2 March 1691 (as Kaempfer dated it; = Genroku 4, 2nd month, c. 3rd day)",
+      "precision": "day",
+      "eye": "kaempfer",
+      "place": "Miyako (Kyoto), setting out east",
+      "headline": "Leaving the old capital for the Tōkaidō",
+      "digest": "Kaempfer's journal marks this day as the start of the stage from Miyako east toward Hamamatsu, after reaching the old capital from Osaka at the end of February. Kyoto and the Ōmi lakeshore beyond it were the heartland of Bashō's circle, and Bashō would be living a few miles away in Saga ten weeks later. No meeting or mention links the two.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Chapter headings of Book 5 in B. M. Bodart-Bailey's translation, Kaempfer's Japan (University of Hawai'i Press, 1999): Osaka–Miyako begun 28 February; Miyako–Hamamatsu begun 2 March 1691. The headings also give a '29 February', a day 1691 did not have, so Kaempfer's day count here is not exact."
+    },
+    {
+      "date_iso": "1691-05-15",
+      "date_display": "Genroku 4, 4th month, 18th day (15 May 1691)",
+      "precision": "day",
+      "eye": "basho",
+      "place": "Rakushisha, Saga (west of Kyoto)",
+      "headline": "Two years on, a diary of his own: the Saga Diary",
+      "digest": "Bashō moved into Rakushisha, the 'hut of fallen persimmons' that his disciple Kyorai kept at Saga, and began the Saga nikki, a day-by-day diary of the stay. Unlike the reworked travel book, it is a true diary: visitors, rain, reading, verses as they came. It covers seventeen days.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "Saga nikki; stay dated Genroku 4, 4.18–5.4 (tabi-mag.jp guide to Rakushisha). Gregorian computed from new moons (4th month began 28 April 1691)."
+    },
+    {
+      "date_iso": "1691-05-31",
+      "date_display": "Genroku 4, 5th month, 4th day (31 May 1691)",
+      "precision": "day",
+      "eye": "basho",
+      "place": "Rakushisha, Saga",
+      "headline": "Leaving the hut: marks where poem-cards were peeled",
+      "digest": "On the last day of the Saga Diary Bashō, reluctant to leave, walked through the hut once more. His verse noticed the early-summer rain and the pale patches on the wall where decorated poem-papers had been torn away. The same eye for traces of the past that saw warriors' dreams at Hiraizumi now turned on a friend's small house.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "Saga nikki, final entry 5.4, verse 'samidare ya shikishi hegitaru kabe no ato' (tabi-mag.jp). Gregorian computed (5th month began 28 May 1691)."
+    },
+    {
+      "date_iso": "1692-04-21",
+      "date_display": "21 April 1692 (Gregorian)",
+      "precision": "day",
+      "eye": "dagregister",
+      "place": "Edo Castle",
+      "headline": "Van Outhoorn's second audience, with Kaempfer in tow",
+      "digest": "The daybook for 1691–92 records the audience of Cornelis van Outhoorn, back as chief, on this day. It was Kaempfer's second and last court journey. The official record gives the date; Kaempfer's book gives what the day felt like.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "Nationaal Archief NFJ 105 (Dagregister 1691–92), audience on 21.4.1692, cited by W. Michel (footnote 14)."
+    }
+  ],
+  "add_convergences": [
+    {
+      "date": "1689-04-03",
+      "label": "Edo, early April 1689: the Dutch at the castle, Bashō in Fukagawa",
+      "eyes": ["dagregister", "basho"],
+      "note": "On 3 April the Dutch chief was received at Edo Castle; the next day Bashō wrote from Fukagawa that he was resolved to see the Matsushima moon. The same city held a guarded foreign mission and a poet planning to walk off the map of the capital. Neither record knows the other exists."
+    },
+    {
+      "date": "1689-10-10",
+      "label": "Ōgaki, October 1689: the journey's end seen from inside and outside",
+      "eyes": ["josui", "basho", "sora", "bokuin"],
+      "note": "Bashō's book makes Ōgaki a homecoming of friends; Sora's log has him arriving early with the news; Bokuin's house fills with poets; and Toda Josui, a domain elder, notes the companion Rotsū's white robe and rosary like an officer recording a visitor."
+    },
+    {
+      "date": "1692-04-21",
+      "label": "The 1692 audience in two records",
+      "eyes": ["dagregister", "kaempfer"],
+      "note": "The factory daybook gives the bare date of van Outhoorn's audience; Kaempfer, in the same procession, turned the court journeys into Europe's picture of Japan."
+    }
+  ],
+  "add_ties": [
+    {"a": "dagregister", "b": "kaempfer", "kind": "met", "note": "Kaempfer served as the factory's physician and rode to Edo with the chiefs whose audiences the daybook records (van Buijtenhem in 1691, van Outhoorn in 1692)."},
+    {"a": "dagregister", "b": "basho", "kind": "same street", "note": "In early April 1689 the Dutch court mission and Bashō were both in Edo, a day apart in their records; no contact is recorded."},
+    {"a": "josui", "b": "basho", "kind": "mentioned", "note": "Josui's diary records the travellers' arrival at Ōgaki in autumn 1689, with a note on Bashō's companion Rotsū."},
+    {"a": "josui", "b": "bokuin", "kind": "same street", "note": "Both belonged to Ōgaki in 1689: the domain elder and the shipping agent who hosted the poets; no exchange between them is documented here."}
+  ],
+  "add_images": [],
+  "add_further": [
+    {"title": "Sugita Mitō, study of Oku no Hosomichi against Sora's diary, Bashō's letters and the Josui nikki (in Japanese)", "url": "https://metro-cit.repo.nii.ac.jp/record/219/files/metrocit201703-16.pdf"},
+    {"title": "Nationaal Archief: archive of the Dutch factory in Japan (Dejima daybooks)", "url": "https://nationaalarchief.nl/onderzoeken/archief/1.04.21"},
+    {"title": "B. M. Bodart-Bailey (trans.), Kaempfer's Japan: Tokugawa Culture Observed (1999)", "url": "https://muse.jhu.edu/book/7999"}
+  ],
+  "add_claims": [],
+  "add_threads_out": [],
+  "updates": [
+    {
+      "where": "entry:31",
+      "fix": {
+        "headline": "Sora leaves Bashō at Yamanaka, ill, and goes on ahead",
+        "digest": "With a stomach complaint, Sora left Bashō at the Yamanaka hot spring and went on ahead toward relatives at Nagashima in Ise province. Here his record of the shared northern journey ends, though his diary goes on as he travels alone (it has him reach Ōgaki on the 14th day of the month). His farewell verse imagined going on and on, and if he fell, lying down in a field of bush clover."
+      },
+      "why": "Sugita Mitō's study cites Sora's travel diary for Sora reaching Ōgaki on the 8th month 14th day, so the diary does not simply stop at the parting."
+    },
+    {
+      "where": "convergence:10",
+      "fix": {
+        "note": "Sora's log stops following his master and goes on alone; Bashō makes the parting into birds torn apart; Hokushi steps into the empty place on the road."
+      },
+      "why": "Same correction as entry 31: Sora's diary continues after Yamanaka (Ōgaki, 8th month 14th day)."
+    }
+  ]
+}
