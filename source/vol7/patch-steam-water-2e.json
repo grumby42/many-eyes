@@ -1,12 +1,483 @@
 {
  "chapter": "steam-water",
- "add_eyes": [],
- "add_entries": [],
- "add_convergences": [],
- "add_ties": [],
- "add_images": [],
- "add_further": [],
- "add_claims": [],
+ "add_eyes": [
+  {
+   "id": "lroosevelt",
+   "short": "L. Roosevelt",
+   "name": "Lydia Latrobe Roosevelt (as told by her brother J. H. B. Latrobe)",
+   "life": "dates not confirmed here (alive 1809–1812)",
+   "role": "Wife of Nicholas Roosevelt, Fulton and Livingston's partner for the western rivers; aged about 20, pregnant, travelling with a young daughter aboard the New Orleans",
+   "side": "United States; the Fulton–Livingston–Roosevelt western steamboat venture",
+   "where": "Aboard the steamboat New Orleans, Pittsburgh to New Orleans, October 1811 – January 1812",
+   "lat": 36.59,
+   "lon": -89.53,
+   "waypoints": [
+    {
+     "lat": 40.44,
+     "lon": -80.0,
+     "label": "Pittsburgh, 20 Oct 1811"
+    },
+    {
+     "lat": 38.25,
+     "lon": -85.76,
+     "label": "Louisville, 28 Oct 1811"
+    },
+    {
+     "lat": 36.59,
+     "lon": -89.53,
+     "label": "New Madrid, December 1811"
+    },
+    {
+     "lat": 31.56,
+     "lon": -91.4,
+     "label": "Natchez, late Dec 1811"
+    },
+    {
+     "lat": 29.95,
+     "lon": -90.07,
+     "label": "New Orleans, 10 Jan 1812"
+    }
+   ],
+   "vantage": 0,
+   "vantage_label": "the owner's wife aboard the first western steamboat",
+   "form": "memoir (written later): her brother's 1871 retelling of her account",
+   "language": "English",
+   "authenticity": "No diary by Lydia Roosevelt is known. The voyage is told in John H. B. Latrobe, 'The First Steamboat Voyage on the Western Waters' (Maryland Historical Society Fund Publication, 1871), written sixty years later from family recollection, chiefly hers. Latrobe's own dates are loose (he puts the start in late September); the day dates here come from the 1811–12 Pittsburgh, Cincinnati and Louisiana newspapers collected by Hanover College. Treat incidents as family memory, not log.",
+   "bio": "The daughter of the architect Benjamin Henry Latrobe, she had already floated down the Ohio and Mississippi by flatboat with her husband in 1809 when he surveyed the rivers for Fulton. In 1811 she went again by steam, against the advice of friends, gave birth to a son near Louisville and rode out the New Madrid earthquakes on board. Hers is the only family-side view of the voyage that opened the western rivers to steam.",
+   "sources": [
+    {
+     "title": "J. H. B. Latrobe, The First Steamboat Voyage on the Western Waters (1871), full text (Louisiana Anthology)",
+     "url": "https://www2.latech.edu/~bmagee/louisiana_anthology/texts/latrobe/latrobe--first_steamboat.html"
+    },
+    {
+     "title": "Hanover College, 'Steamboat Adventure': 1811–12 newspaper items and Latrobe extracts",
+     "url": "https://history.hanover.edu/texts/1811/Web/Topic-Roosevelt.html"
+    },
+    {
+     "title": "Latrobe (1871), section on the Chickasaw canoe and the fire (Hanover College)",
+     "url": "https://history.hanover.edu/texts/1811/Web/Articles/1871-23chickasaw.html"
+    }
+   ]
+  },
+  {
+   "id": "bradbury",
+   "short": "Bradbury",
+   "name": "John Bradbury",
+   "life": "1768–1823",
+   "role": "Scottish-born naturalist collecting plants for the Liverpool Botanic Garden, aged 43; travelling down the Mississippi in a hired boat with a French-speaking patron (Morin) and four boatmen",
+   "side": "Britain; the old river world of keelboats, flatboats and French boatmen",
+   "where": "On the Mississippi below New Madrid, December 1811; Natchez, January 1812",
+   "lat": 36.2,
+   "lon": -89.65,
+   "waypoints": [
+    {
+     "lat": 36.59,
+     "lon": -89.53,
+     "label": "New Madrid, 14 Dec 1811"
+    },
+    {
+     "lat": 36.2,
+     "lon": -89.65,
+     "label": "Devil's Channel, night of 15–16 Dec"
+    },
+    {
+     "lat": 31.56,
+     "lon": -91.4,
+     "label": "Natchez, 5–6 Jan 1812"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "a passenger in a hand-worked river boat",
+   "form": "journal (published 1817)",
+   "language": "English",
+   "authenticity": "Printed in his Travels in the Interior of America, in the Years 1809, 1810, and 1811 (Liverpool and London, 1817), in dated day-by-day form. The earthquake pages are among the most cited eyewitness accounts and are collected by the University of Memphis CERI New Madrid compendium. The month and year are given in the surrounding text rather than in every entry.",
+   "bio": "Bradbury had gone up the Missouri with the Astorians and was heading home by way of New Orleans in a boat rowed and poled by French Creole boatmen, the workforce the steamboat would soon displace. His journal records the crew's terror on the night of the great shock and, three weeks later, his boarding of the steamboat that had overtaken them. He is the hinge between the river's old labour and its new machine.",
+   "sources": [
+    {
+     "title": "Bradbury's earthquake account, Travels (1817), extract",
+     "url": "https://journeyingwest.blogspot.com/2004/11/john-bradburys-account-of-new-madrid.html"
+    },
+    {
+     "title": "Bradbury at Natchez, 5–6 January 1812 (Hanover College)",
+     "url": "https://history.hanover.edu/texts/1811/Web/Articles/1817-bradbury.html"
+    },
+    {
+     "title": "University of Memphis CERI, New Madrid eyewitness accounts",
+     "url": "https://memphis.edu/ceri/compendium/eyewitness.php"
+    }
+   ]
+  },
+  {
+   "id": "hoppo",
+   "short": "Canton Hoppo",
+   "name": "The Hoppo of Canton (Superintendent of Maritime Customs, Guangdong), in his edicts",
+   "life": "office; edicts of January and October 1836 (the second issued by the Hoppo romanised as 'Wan')",
+   "role": "The Qing official who controlled foreign shipping and trade at Canton, acting with the Viceroy of Liangguang",
+   "side": "Qing China; the Canton system",
+   "where": "Canton (Guangzhou), with the steamer at Lintin and off Macau",
+   "lat": 23.12,
+   "lon": 113.26,
+   "waypoints": [
+    {
+     "lat": 22.41,
+     "lon": 113.8,
+     "label": "Lintin anchorage, Sept 1835"
+    },
+    {
+     "lat": 22.19,
+     "lon": 113.54,
+     "label": "South Bay, Macau, Jan 1836"
+    },
+    {
+     "lat": 23.12,
+     "lon": 113.26,
+     "label": "Canton, the Hoppo's office"
+    }
+   ],
+   "vantage": 2,
+   "vantage_label": "the state that said no",
+   "form": "official edicts (dated; English translations printed in the Canton Register, 1836)",
+   "language": "Chinese (read here in contemporary English translation)",
+   "authenticity": "The edicts were translated and printed by the Canton Register, the foreign merchants' weekly (vol. 9, no. 2, 12 January 1836, edict dated 7 January; vol. 9, no. 43, 25 October 1836, edict dated 18 October). They are read here through a modern transcription and summary of the Register; the Chinese originals were not seen, and the wording reaches us through the foreign merchants' translators.",
+   "bio": "The Jardine, a small steamer sent out by Jardine, Matheson & Co., reached the Canton estuary in 1835 and was meant to run between Lintin, Whampoa and Canton. To the Qing authorities a fast foreign vessel able to go upriver against wind and tide was a breach of the rules that kept foreigners at arm's length. These edicts are the clearest non-Western official record in this period of a government refusing steam on its waters.",
+   "sources": [
+    {
+     "title": "Canton Register 1836–37, transcribed and summarised (houghton.hk)",
+     "url": "https://houghton.hk/?p=119"
+    },
+    {
+     "title": "'Early Steamships in China' (Hong Kong historical texts)",
+     "url": "https://hkintexts.histsyn.com/page/206778"
+    }
+   ]
+  },
+  {
+   "id": "parkes",
+   "short": "Fanny Parkes",
+   "name": "Fanny Parkes (Parlby)",
+   "life": "1794–1875",
+   "role": "Welsh-born wife of an East India Company customs official, aged about 42 in 1837; travelling alone up the Ganges by government steamer",
+   "side": "Britain in India; an Englishwoman among Indian households",
+   "where": "Calcutta to Allahabad by steamer and flat, March 1837; on the Ganges–Jumna afterwards",
+   "lat": 25.43,
+   "lon": 81.88,
+   "waypoints": [
+    {
+     "lat": 22.57,
+     "lon": 88.36,
+     "label": "Calcutta, 6 Mar 1837"
+    },
+    {
+     "lat": 22.0,
+     "lon": 89.0,
+     "label": "The Sunderbunds, 7–10 Mar"
+    },
+    {
+     "lat": 25.32,
+     "lon": 83.01,
+     "label": "Benares, 25 Mar"
+    },
+    {
+     "lat": 25.43,
+     "lon": 81.88,
+     "label": "Allahabad, 29 Mar 1837"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "a woman passenger on an Indian river steamer",
+   "form": "journal (published 1850)",
+   "language": "English",
+   "authenticity": "Published as Wanderings of a Pilgrim in Search of the Picturesque (London, 1850), built from her dated journals and letters of 1822–45; dated entry headings are kept. Some editing for publication is likely, but the dated structure is original.",
+   "bio": "Parkes lived in India for over twenty years, learned Hindustani, and befriended the exiled Maratha queen Baiza Bai, widow of Daulat Rao Scindia of Gwalior. In 1837 she rode the East India Company's new Ganges steam service, a steamer towing a 'flat' of passenger cabins. Her journal gives the steamer seen from the deck by a woman and, through Baiza Bai, as a curiosity for an Indian court.",
+   "sources": [
+    {
+     "title": "Wanderings of a Pilgrim, vol. 2 (Project Gutenberg)",
+     "url": "https://gutenberg.org/cache/epub/74043/pg74043-images.html"
+    },
+    {
+     "title": "Wanderings of a Pilgrim, vol. 1 (Project Gutenberg)",
+     "url": "https://gutenberg.org/cache/epub/74042/pg74042-images.html"
+    }
+   ]
+  }
+ ],
+ "add_entries": [
+  {
+   "date_iso": "1811-10-20",
+   "date_display": "Sunday 20 October 1811",
+   "precision": "day",
+   "eye": "lroosevelt",
+   "place": "Pittsburgh",
+   "headline": "Down the Ohio in a steamboat, against advice",
+   "digest": "After a trial run on the 15th, the New Orleans left Pittsburgh for the Gulf with Nicholas and Lydia Roosevelt, their small daughter, a dog, an engineer, a pilot, six hands, two women servants, a waiter and a cook. Lydia was pregnant, and the boat was untried on these rivers.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Date from the Pittsburgh Gazette of 25 Oct 1811 and later press (Hanover College 'Steamboat Adventure'); crew list from Latrobe (1871), whose own text misdates the start to September."
+  },
+  {
+   "date_iso": "1811-10-28",
+   "date_display": "28 October 1811 (after midnight)",
+   "precision": "day",
+   "eye": "lroosevelt",
+   "place": "Louisville, Kentucky",
+   "headline": "Arriving in the night; a son is born",
+   "digest": "The boat ran from Pittsburgh to Louisville in about a week, passing Cincinnati without stopping, and came in after midnight. The river was too low to cross the Falls of the Ohio, so she waited about a month. In that wait Lydia gave birth to a son, Henry Latrobe Roosevelt.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Liberty Hall (21 Nov 1811) and Western Spy (23 Nov 1811) on the arrival, via Hanover College; birth and wait from Latrobe (1871)."
+  },
+  {
+   "date_iso": "1811-12",
+   "date_display": "December 1811",
+   "precision": "month",
+   "eye": "lroosevelt",
+   "place": "The Mississippi below the mouth of the Ohio",
+   "headline": "A Chickasaw canoe races the boat; fire in the cabin",
+   "digest": "In her brother's retelling, a large canoe of Chickasaw men paddled after the steamboat and kept pace for a while before giving up. One night a servant stacked green wood by the stove and fell asleep; the forward cabin caught fire and its woodwork was ruined before the crew put it out. Latrobe adds that local Indians called the boat 'Penelore', fire canoe, and linked it with the comet and the shaking ground.",
+   "quote": "Steam had the advantage of endurance",
+   "confidence": "approx",
+   "source_note": "Latrobe (1871), Chickasaw and fire section (Hanover College); no day dates given."
+  },
+  {
+   "date_iso": "1811-12-16",
+   "date_display": "Monday 16 December 1811 and the days after",
+   "precision": "range",
+   "eye": "lroosevelt",
+   "place": "The Mississippi near New Madrid",
+   "headline": "The earth shakes under a moving boat",
+   "digest": "The New Madrid earthquakes struck while the New Orleans was on the river. Her brother's account says the first shocks were felt after the boat had passed the Falls. At New Madrid, part of the town had sunk and frightened people begged to be taken aboard; the crew would not take them.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Latrobe (1871), full text (Louisiana Anthology); exact position of the boat on the 16th is not fixed in the sources seen."
+  },
+  {
+   "date_iso": "1811-12-16",
+   "date_display": "Night of 15–16 December 1811",
+   "precision": "day",
+   "eye": "bradbury",
+   "place": "Moored to an islet at the Devil's Channel, below the Chickasaw Bluffs",
+   "headline": "Twenty-seven shocks before daylight",
+   "digest": "Having bought venison from Indians that afternoon, the party tied up at a small island for the night. A first shock came about ten at night and another about two in the morning; the boatmen burst into the cabin crying to God, and Bradbury found the patron Morin even more frightened than his men. Two men climbed the bank with a candle to look for cracks, the bank fell, and they counted 27 shocks before dawn.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Bradbury, Travels (1817), entries for the 15th–16th, as extracted on journeyingwest and listed in the CERI compendium."
+  },
+  {
+   "date_iso": "1811-12-17",
+   "date_display": "17–18 December 1811",
+   "precision": "range",
+   "eye": "bradbury",
+   "place": "A log-house settlement on the Mississippi",
+   "headline": "Settlers tell of chasms and water thrown up",
+   "digest": "Going on downstream, they passed wrecked boats and stopped at a small settlement of log houses. The settlers said the ground had opened and water had shot up very high; one man put the whole thing down to the comet. Bradbury, a scientist, recorded the explanations without endorsing them.",
+   "quote": "to the height of a tall tree",
+   "confidence": "verified",
+   "source_note": "Bradbury, Travels (1817), entries for the 17th–18th (journeyingwest extract)."
+  },
+  {
+   "date_iso": "1812-01-06",
+   "date_display": "6 January 1812",
+   "precision": "day",
+   "eye": "bradbury",
+   "place": "Natchez",
+   "headline": "Going aboard the boat that passed him",
+   "digest": "Reaching Natchez on the 5th, Bradbury went aboard the steamboat from Pittsburgh next morning. She had overtaken his rowed boat near the mouth of the Arkansas, 341 miles upriver. He noted her size and engine with a naturalist's care: the old way of descending the river had just been outrun in front of him.",
+   "quote": "impelled by a very powerful steam engine",
+   "confidence": "verified",
+   "source_note": "Bradbury, Travels (1817), p. 211 (Hanover College extract). He gives 410 tons, more than most later figures."
+  },
+  {
+   "date_iso": "1812-01-10",
+   "date_display": "Friday 10 January 1812",
+   "precision": "day",
+   "eye": "lroosevelt",
+   "place": "New Orleans",
+   "headline": "The first steamboat down the western rivers arrives",
+   "digest": "The New Orleans reached the city she was named for, roughly eleven weeks out of Pittsburgh and through the worst earthquakes in the country's recorded history. The local Gazette reported her arrival a few days later. She went into the Natchez trade and ran it until she hit a snag and sank near Baton Rouge in July 1814.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Louisiana Gazette, 13 Jan 1812, and Pittsburgh Gazette, 14 Feb 1812 (Hanover College); loss in 1814 per the Wikipedia summary of the ship."
+  },
+  {
+   "date_iso": "1819-09-09",
+   "date_display": "5–9 September 1819",
+   "precision": "range",
+   "eye": "mrogers",
+   "place": "Stockholm to Kronstadt",
+   "headline": "A Swedish prince aboard, then on to Russia",
+   "digest": "After calling at Copenhagen and Stockholm, where the log records that Prince Oscar of Sweden and Norway came on board, the Savannah left Stockholm on 5 September and reached Kronstadt on the 9th. Later family letters say the Russian naval minister rode in her to Kronstadt and the Emperor sent a gift. Rogers was trying to sell the ship; no Baltic government bought her.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Log extracts and Rogers family letter printed in The Connecticut Magazine (1905), todayinsci transcription."
+  },
+  {
+   "date_iso": "1819-11-30",
+   "date_display": "30 November 1819",
+   "precision": "day",
+   "eye": "mrogers",
+   "place": "Savannah, Georgia",
+   "headline": "Home unsold",
+   "digest": "The Savannah left St Petersburg on 10 October and came back to her home port on 30 November. She had shown her paddles in Liverpool, Stockholm and Russia and found no buyer. Her engine was later removed and she ended as a sailing packet.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Log extracts (1905 printing), todayinsci transcription."
+  },
+  {
+   "date_iso": "1835-09",
+   "date_display": "8th moon of the 15th year of Daoguang (September 1835)",
+   "precision": "month",
+   "eye": "hoppo",
+   "place": "Kumsingmun and Lintin anchorages, Pearl River estuary",
+   "headline": "A foreign fire-ship arrives and is ordered away",
+   "digest": "The steamer Jardine reached the Lintin anchorage on 20 September 1835, sent out by Jardine, Matheson & Co. to run passengers and tow ships up to Whampoa and Canton. As the Hoppo's office later recalled it, she anchored at Kumsingmun in the 8th moon and the Hoppo of the day ordered her away. Foreign merchants asked through the senior Hong merchant Howqua for leave to run her unarmed; no answer came.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Arrival date from 'Early Steamships in China' (histsyn); the Hoppo's retrospect in his edict of 18 Oct 1836 (Canton Register vol. 9 no. 43, via houghton.hk)."
+  },
+  {
+   "date_iso": "1836-01-07",
+   "date_display": "7 January 1836 (printed 12 January)",
+   "precision": "day",
+   "eye": "hoppo",
+   "place": "Canton",
+   "headline": "Forts ordered to fire if she enters",
+   "digest": "The Hoppo noted the foreigners' claim that they needed the steamer to tow cargo ships to Whampoa, and that the Macau customs house reported her lying in South Bay off Macau. He and the Viceroy had told the river forts to fire on her if she tried to come in, and officers who let her pass would be severely punished. When the merchants tried a run up from Lintin (the date is not given in the source seen), the forts on both sides of the Bogue fired on her.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Edict dated 7 Jan 1836, Canton Register vol. 9 no. 2 (12 Jan 1836), via houghton.hk; the firing at the Bogue from 'Early Steamships in China' (day not given)."
+  },
+  {
+   "date_iso": "1836-10-18",
+   "date_display": "18 October 1836 (printed 25 October)",
+   "precision": "day",
+   "eye": "hoppo",
+   "place": "Canton",
+   "headline": "The steamer returns without her engine",
+   "digest": "A new Hoppo recounted the ship's history: ordered away in 1835, off to Singapore early in 1836, back on 12 October. The pilot sent to examine her reported that her funnel, paddle wheels and engine had all been taken out. Even so, the Hong merchants were told to have the British chief send her away from Lintin. Canton had turned a steamer back into a sailing ship.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Edict of Hoppo Wan, 18 Oct 1836, Canton Register vol. 9 no. 43 (25 Oct 1836), via houghton.hk."
+  },
+  {
+   "date_iso": "1837-03-06",
+   "date_display": "6 March 1837",
+   "precision": "day",
+   "eye": "parkes",
+   "place": "Calcutta",
+   "headline": "Her first time in a steamer",
+   "digest": "Parkes went aboard the Jellinghy flat for Allahabad, her first voyage by steam. The Company's river service worked as a pair: a steamer with the engines towed a flat that held the passengers' cabins. Next night in the Sunderbunds the two vessels crashed together and the steamer drove in one of her cabin windows.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Wanderings of a Pilgrim (1850), vol. 2, entries for 6–7 March 1837 (Project Gutenberg)."
+  },
+  {
+   "date_iso": "1837-03-29",
+   "date_display": "29 March 1837",
+   "precision": "day",
+   "eye": "parkes",
+   "place": "The ghat on the Jumna near the Masjid, Allahabad",
+   "headline": "Twenty-three days up the Ganges by steam",
+   "digest": "By way of Monghir, Benares, Chunar and Mirzapore, with a servant knocked overboard and several groundings on the way, the steamer reached Allahabad. Her husband was waiting at the ghat. The trip upriver, slow work for boatmen under sail and tow-rope, had taken just over three weeks.",
+   "quote": "My husband came down to receive and welcome me",
+   "confidence": "verified",
+   "source_note": "Wanderings of a Pilgrim (1850), vol. 2, entries 12–29 March 1837 (Project Gutenberg)."
+  },
+  {
+   "date_iso": "1837-11-23",
+   "date_display": "23 November 1837",
+   "precision": "day",
+   "eye": "parkes",
+   "place": "A river ghat; place not named in the entry",
+   "headline": "The Maratha queen inspects a steamer",
+   "digest": "Baiza Bai, the exiled queen of Gwalior, came down to the ghat to go aboard a steamer. The vessel was drawn up to the bank and screened with cloth walls so that she could board in purdah, with English ladies attending her and English gentlemen going aboard with her kinsman Appa Sahib. Parkes thought her greatly pleased.",
+   "quote": "which she was anxious to see",
+   "confidence": "verified",
+   "source_note": "Wanderings of a Pilgrim (1850), vol. 2, ch. XLVIII, entry for 23 Nov 1837 (Project Gutenberg)."
+  }
+ ],
+ "add_convergences": [
+  {
+   "date": "1811-12-16",
+   "label": "The New Madrid earthquake, seen from a steamboat and a rowed boat",
+   "eyes": [
+    "lroosevelt",
+    "bradbury"
+   ],
+   "note": "Bradbury's journal, written on the spot, gives the hour, the count of shocks and the boatmen's terror; the Roosevelt story, told sixty years later, gives the steamboat crowded by people begging to be taken off a sinking town. Indians, settlers and boatmen blamed the comet or the fire canoe; Bradbury blamed neither."
+  },
+  {
+   "date": "1812-01-10",
+   "label": "The New Orleans finishes the first steam descent of the western rivers",
+   "eyes": [
+    "lroosevelt",
+    "bradbury"
+   ],
+   "note": "Four days before she reached New Orleans, Bradbury, whose oared boat she had overtaken upstream, went aboard her at Natchez. The two records meet in one boat: the passenger from the old river trade admiring the machine that would replace it."
+  }
+ ],
+ "add_ties": [
+  {
+   "a": "bradbury",
+   "b": "lroosevelt",
+   "kind": "met",
+   "note": "The New Orleans passed Bradbury's boat near the mouth of the Arkansas, and he went aboard her at Natchez on 6 January 1812."
+  },
+  {
+   "a": "lroosevelt",
+   "b": "fulton",
+   "kind": "influenced",
+   "note": "Lydia's husband Nicholas Roosevelt built the New Orleans as Fulton and Livingston's partner for the western rivers, on the model of Fulton's Hudson boat."
+  },
+  {
+   "a": "hoppo",
+   "b": "mrogers",
+   "kind": "opposite sides",
+   "note": "Two governments' first look at a steamer: in 1819 a Swedish prince and the Russian navy came aboard the Savannah as guests; in 1836 Canton ordered its forts to fire on the Jardine."
+  }
+ ],
+ "add_images": [
+  {
+   "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-110813",
+   "title": "The Enterprize coming to moorings",
+   "caption": "Etching printed at the Government Gazette Press in Calcutta showing the Enterprize, the first steamer to reach India from England (Falmouth, 16 August, to Calcutta, 7 December 1825), coming in to Calcutta. Made in India five years after the voyage.",
+   "date": "1830",
+   "credit": "G. H. Huttman and W. P., Government Gazette Press, Calcutta; National Maritime Museum, Greenwich (PAD6662)"
+  }
+ ],
+ "add_further": [
+  {
+   "title": "Hanover College, 'Steamboat Adventure': the New Orleans in the 1811–12 press",
+   "url": "https://history.hanover.edu/texts/1811/Web/Topic-Roosevelt.html"
+  },
+  {
+   "title": "J. H. B. Latrobe, The First Steamboat Voyage on the Western Waters (1871)",
+   "url": "https://www2.latech.edu/~bmagee/louisiana_anthology/texts/latrobe/latrobe--first_steamboat.html"
+  },
+  {
+   "title": "'Steam Power and Scientific Knowledge in Early British Bengal' (Daily Star)",
+   "url": "https://www.thedailystar.net/opinion/focus/news/steam-power-and-scientific-knowledge-early-british-bengal-3614111"
+  }
+ ],
+ "add_claims": [
+  {
+   "date_iso": "1812-01-10",
+   "date_display": "20 October 1811 – 10 January 1812",
+   "eye": "lroosevelt",
+   "claim": "The New Orleans makes the first steamboat passage from Pittsburgh to New Orleans, through the New Madrid earthquakes",
+   "form": "first",
+   "evidence": "Pittsburgh, Cincinnati and Louisiana newspapers 1811–12 (Hanover College); Latrobe (1871)",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1836-10-18",
+   "date_display": "September 1835 – October 1836",
+   "eye": "hoppo",
+   "claim": "Canton refuses the steamer Jardine: forts ordered to fire, the vessel fired on at the Bogue, and she returns stripped of her engine",
+   "form": "failed",
+   "evidence": "Hoppo's edicts of 7 Jan and 18 Oct 1836 (Canton Register); 'Early Steamships in China'",
+   "confidence": "verified"
+  }
+ ],
  "add_threads_out": [],
  "updates": []
 }
