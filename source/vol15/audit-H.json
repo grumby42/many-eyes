@@ -1,0 +1,311 @@
+[
+ {
+  "chapter": "dagen-h-1967",
+  "where": "image:0",
+  "severity": "error",
+  "problem": "The image points to an OsmAnd mirror. The Commons file page 'File:Kungsgatan 1967.jpg' exists: Commons search returns it, and it is the lead image of Wikipedia's Dagen H article. The mirror copies its description: Jan Collsiöö, public domain in Sweden, with a note that the photograph was staged in March for the information campaign.",
+  "fix": {
+   "url": "https://commons.wikimedia.org/wiki/File:Kungsgatan_1967.jpg"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "dagen-h-1967",
+  "where": "image:0",
+  "severity": "error",
+  "problem": "The caption mentions the mirror. The note on the file page is firmer than 'may have been staged earlier in the year': it calls the picture a staged photograph from March for the public information campaign.",
+  "fix": {
+   "caption": "The most reproduced image of Dagen H, usually captioned as Kungsgatan at 04:50 on 3 September 1967, with traffic crossing over and crowds watching. A note on its Wikimedia Commons file page says it is a staged photograph taken in March 1967 for the public information campaign, not during the switch itself. It is presented as the famous picture, not as proof of the moment."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "dagen-h-1967",
+  "where": "claim:6",
+  "severity": "doubt",
+  "problem": "The evidence should cite the Commons file page, not the mirror. The note there says the photograph was staged in March, not merely that it 'may have been staged'.",
+  "fix": {
+   "evidence": "Wikimedia Commons, 'File:Kungsgatan 1967.jpg' (Jan Collsiöö)",
+   "text_replace": {
+    "old": "a Wikimedia Commons uploader notes the photograph may have been staged in advance for the information campaign",
+    "new": "a note on the Wikimedia Commons file page says the photograph was staged in March 1967 for the information campaign"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "dagen-h-1967",
+  "where": "entry:7",
+  "severity": "style",
+  "problem": "Checked against the protocols. First Chamber: Ja 119, Nej 16, 4 abstaining. Second Chamber: mom. A Ja 175, Nej 34, 6 abstaining; motion II:742 for a new referendum (autumn 1964) rejected 183–9, with 24 abstaining. The Second Chamber adjourned at 22.51. All figures in the chapter are correct.",
+  "fix": {
+   "source_note": "Första kammarens protokoll 1963 nr 21 (EO9C21: Ja 119, Nej 16, 4 abstaining); Andra kammarens protokoll 1963 nr 21 (EO9O21: mom. A Ja 175, Nej 34, 6 abstaining; motion II:742 for a new referendum rejected 183–9, 24 abstaining; adjourned kl. 22.51)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "dagen-h-1967",
+  "where": "entry:29",
+  "severity": "error",
+  "problem": "Wikipedia's Dagen H article cites the Montreal Gazette, not The Herald, for the count of 157 minor accidents (32 with injuries). It cites The Herald (Glasgow) only for the times of the traffic ban.",
+  "fix": {
+   "digest": "British readers were told how long the traffic bans would run in the big cities and towns. Later summaries cite The Herald of this date for those ban times. They cite the Montreal Gazette, not The Herald, for the count of 157 minor accidents on the day of the change, 32 of them with injuries.",
+   "source_note": "The Herald (Glasgow), 4 September 1967, as cited in Wikipedia 'Dagen H' (ban times); the 157/32 figures are cited there to the Montreal Gazette. Neither paper was read."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "dagen-h-1967",
+  "where": "entry:30",
+  "severity": "doubt",
+  "problem": "In Wikipedia's Dagen H article the Monday figures (125 accidents against 130–198 on earlier Mondays) carry no citation. The Montreal Gazette is cited only for the day-of count of 157 accidents (32 with injuries). The source note links the Monday figures to the Gazette too firmly.",
+  "fix": {
+   "source_note": "Monday figures as given, uncited, in Wikipedia 'Dagen H' and in Timeline/Medium (2017); Wikipedia cites the Montreal Gazette, 5 September 1967, for the day-of count (157 minor accidents, 32 with injuries). The 'bride and groom' remark is quoted from an unnamed paper in Popular Science (2026) and is paraphrased here."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "dagen-h-1967",
+  "where": "claim:9",
+  "severity": "doubt",
+  "problem": "No paper is named as the source of the Monday figures in the summary they come from. The Gazette is cited there for a different figure (157 accidents on the day itself).",
+  "fix": {
+   "evidence": "Wikipedia 'Dagen H' (uncited) and Timeline/Medium (2017); attributed to wire reports, paper not confirmed",
+   "written": "September 1967, wire reports (paper not confirmed); repeated in later summaries"
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "dagen-h-1967",
+  "where": "entry:15",
+  "severity": "style",
+  "problem": "The digest repeats itself. The source (Washington Examiner, 2017) confirms he was 22, studying at Uppsala, and sometimes drove his father's Volvo Amazon.",
+  "fix": {
+   "digest": "Kjellander, a 22-year-old student at Uppsala who sometimes drove his father's Volvo Amazon, passed his driving test shortly before Dagen H. He therefore had experience of driving on both sides almost at once."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "dagen-h-1967",
+  "where": "entry:25",
+  "severity": "style",
+  "problem": "SVT reports that Granfeldt supported the switch so that Sweden would match the other Nordic countries, and that he lived near the Norwegian border and often drove there.",
+  "fix": {
+   "text_replace": {
+    "old": "He had favoured the change, having often driven in Norway, where the Swedish rule felt wrong to him.",
+    "new": "He had favoured the change so that Sweden would match its Nordic neighbours; living near the Norwegian border, he often drove in Norway."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "dagen-h-1967",
+  "where": "entry:34",
+  "severity": "style",
+  "problem": "Baldwin gives 'over 600 million Swedish kronor' and says slightly more than half went on buses, streetcars and other vehicles. The bus and sign figures are confirmed.",
+  "fix": {
+   "text_replace": {
+    "old": "Baldwin put the total cost at about 600 million kronor, roughly half of it for converting",
+    "new": "Baldwin put the total cost at over 600 million kronor, slightly more than half of it for converting"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "dagen-h-1967",
+  "where": "entry:19",
+  "severity": "style",
+  "problem": "Baldwin does say 28 hours. The ban times given in the same digest (10:00 Saturday to 15:00 Sunday) come to 29 hours, so the difference should be acknowledged.",
+  "fix": {
+   "text_replace": {
+    "old": "Baldwin later put Stockholm's stoppage at 28 hours, the longest in the country.",
+    "new": "Baldwin later put Stockholm's stoppage at 28 hours, the longest in the country; the published ban times imply about 29."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "dagen-h-1967",
+  "where": "threads_out:2",
+  "severity": "doubt",
+  "problem": "'Descends from' claims a causal line that no source shows. Driscoll was struck in the grounds of the Crystal Palace; the inquest was at Croydon. The link should be put as a parallel.",
+  "fix": {
+   "note": "The road-safety argument in the Riksdag in 1963 belongs to a line of reckoning with motor deaths that the earlier volume traces from the inquest on Bridget Driscoll, struck by a demonstration car at the Crystal Palace in August 1896 and the subject of a Croydon inquest."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "whose-law-1938",
+  "where": "image:3",
+  "severity": "error",
+  "problem": "The NMA page linked as this image carries photographs of people (Silas Roberts and Galarrwuy Yunupingu holding bark panels, 1976; Gordon Bryant, 1963). That breaks the chapter's rule of document images only. The Founding Documents transcript is a document with no persons.",
+  "fix": {
+   "url": "https://www.foundingdocs.gov.au/resources/transcripts/cth15_doc_1963.pdf",
+   "title": "Yirrkala bark petitions (1963), transcript",
+   "caption": "Transcript of the petitions typed in Yolŋu Matha and English and tabled in the House of Representatives in August 1963 (House record 3023). The originals are fixed to painted bark; the painted designs are not shown or interpreted here.",
+   "credit": "Yolŋu of Yirrkala; Parliament House, Canberra; Founding Documents (foundingdocs.gov.au)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "whose-law-1938",
+  "where": "entry:24",
+  "severity": "error",
+  "problem": "'The ochre hill' names a particular site of cultural significance from the report. The chapter promises no description of sacred sites, so only the general recommendation should stay.",
+  "fix": {
+   "text_replace": {
+    "old": "It recommended protecting sacred sites and the ochre hill, consulting",
+    "new": "It recommended protecting sacred sites, consulting"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "whose-law-1938",
+  "where": "entry:2",
+  "severity": "doubt",
+  "problem": "AIATSIS records that Cooper called a meeting on 12 November 1937 and that The Argus reported his call for a Day of Mourning the next day. No checked source shows the exact words 'Day of Mourning and Protest' in a resolution of that meeting; that full name was the Sydney organisers'. The record is a press report.",
+  "fix": {
+   "quote": "",
+   "source_kind": "secondhand",
+   "form": "meeting (reported in The Argus, 13 November 1937)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "whose-law-1938",
+  "where": "intro:1",
+  "severity": "doubt",
+  "problem": "Neither the NAA resource nor the AIATSIS exhibition states that Cooper was never told. AIATSIS says only that the government acknowledged receipt and gave no sign the petition would reach the King.",
+  "fix": {
+   "text_replace": {
+    "old": "Cooper was never told.",
+    "new": "No record has been found that Cooper was told."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "whose-law-1938",
+  "where": "entry:10",
+  "severity": "doubt",
+  "problem": "The NAA paper confirms 1/2/1938 and Lyons's note of 8.2.38 ('Approved that the petition be not presented'). It does not say that Cooper was not told.",
+  "fix": {
+   "text_replace": {
+    "old": "and Cooper was not told of the decision.",
+    "new": "and no record has been found that Cooper was told of the decision."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "whose-law-1938",
+  "where": "claim:3",
+  "severity": "doubt",
+  "problem": "The cited sources do not state that Cooper was not told.",
+  "fix": {
+   "text_replace": {
+    "old": "Cooper is not told",
+    "new": "no record that Cooper was told"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "whose-law-1938",
+  "where": "tie:4",
+  "severity": "doubt",
+  "problem": "The cited sources do not state that Cooper was not told.",
+  "fix": {
+   "text_replace": {
+    "old": "and Cooper was not told.",
+    "new": "and no record shows that Cooper was told."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "whose-law-1938",
+  "where": "entry:41",
+  "severity": "doubt",
+  "problem": "The NMA page dates the re-erection by more than 2,000 people to 31 July 1972 in its text but to 30 July 1972 in its photo captions. 30 July was a Sunday.",
+  "fix": {
+   "text_replace": {
+    "old": "On 31 July more than 2,000 people came",
+    "new": "On 30 or 31 July (the NMA gives both dates) more than 2,000 people came"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "whose-law-1938",
+  "where": "entry:39",
+  "severity": "doubt",
+  "problem": "The NMA summary of the five points differs from the digest. The first point was state rights for the Northern Territory under Aboriginal ownership, with mining rights, not 'Northern Territory claims'. Compensation began at $6 billion with an annual share of national income.",
+  "fix": {
+   "text_replace": {
+    "old": "It called for Aboriginal ownership of reserve land and the Northern Territory claims, with mineral rights, protection of sacred sites, title to some land in the cities, and compensation for land that could not be returned.",
+    "new": "As the National Museum summarises it, the list called for state rights for the Northern Territory under Aboriginal ownership, with mining rights; ownership of other reserve lands; preservation of sacred sites; ownership of areas in the major cities; and compensation, beginning at $6 billion with an annual share of national income."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "whose-law-1938",
+  "where": "entry:45",
+  "severity": "doubt",
+  "problem": "NAA A8598, AK21/4/80/9 is a photograph. Lingiari's words are reported in the NAA's description of it ('live happily together as mates', 'not fight over anything'), not in a transcript. The phrase is confirmed, but the record is secondhand.",
+  "fix": {
+   "source_kind": "secondhand",
+   "form": "speech (as reported in an archive description)",
+   "source_note": "NAA learning resource 'Vincent Lingiari speaking at Wave Hill handover', describing photograph A8598, AK21/4/80/9 (16 August 1975)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "whose-law-1938",
+  "where": "eye:lingiari",
+  "severity": "doubt",
+  "problem": "The NAA item is a photograph; his words are reported in the archive's description of it.",
+  "fix": {
+   "text_replace": {
+    "old": "His handback words of 16 August 1975 are recorded by the National Archives (A8598, AK21/4/80/9).",
+    "new": "His handback words of 16 August 1975 are reported in the National Archives' description of a photograph of the ceremony (A8598, AK21/4/80/9)."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "whose-law-1938",
+  "where": "entry:17",
+  "severity": "style",
+  "problem": "ADB says that by April 1963 the land had been removed and mining leases signed. It does not say they were signed in April.",
+  "fix": {
+   "text_replace": {
+    "old": "and mining leases were signed in April.",
+    "new": "and mining leases had been signed by April."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "whose-law-1938",
+  "where": "entry:38",
+  "severity": "style",
+  "problem": "Anderson's words ('The land was taken from us by force') are confirmed on the Indigenous Rights page, which cites the Canberra Times of 26 January 1972. The sign and the four names are also confirmed.",
+  "fix": {
+   "source_note": "Indigenous Rights, 'Australia Day under a beach umbrella' (names, sign, Anderson's words to the press, citing the Canberra Times, 26 January 1972); NMA 'Aboriginal Tent Embassy'."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "whose-law-1938",
+  "where": "threads_out:1",
+  "severity": "doubt",
+  "problem": "The darwin-1837 chapter has nothing on Australia, so the link rests on Darwin's Beagle diary, outside that chapter. January 1836 is about eighteen months before the July 1837 notebook, not 'months'. The thread should say where the link lies.",
+  "fix": {
+   "note": "Darwin, whose 1837 notebooks open that chapter, had been in New South Wales with the Beagle in January 1836, about eighteen months earlier. His Beagle diary records his impressions of Aboriginal people there, a century before the Day of Mourning; those diary pages are not part of that chapter."
+  },
+  "confidence": "approx"
+ }
+]

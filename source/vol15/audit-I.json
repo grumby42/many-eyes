@@ -1,0 +1,321 @@
+[
+ {
+  "chapter": "nicosia-1974",
+  "where": "eye:victoria",
+  "severity": "style",
+  "problem": "Privacy check passed. The Cyprus Mail (23 July 2014) names her as the author, now a performance artist, actress and writer in Los Angeles, who staged the 'Cyprus Summer 1974' exhibition of her own diary at the Apotheke Gallery and was interviewed for the feature. As an adult she made the diary public herself under her own name, so the eye can stay. The authenticity note should say that she published it herself.",
+  "fix": {
+   "text_replace": {
+    "old": "exhibited as 'Cyprus Summer 1974' at the Apotheke Gallery, Nicosia, in July 2014",
+    "new": "exhibited by the author herself, as an adult artist and under her own name, as 'Cyprus Summer 1974' at the Apotheke Gallery, Nicosia, in July 2014"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "eye:victoria",
+  "severity": "doubt",
+  "problem": "The family business name adds identifying detail about private relatives that the chapter does not need. The source also spells it 'Akavian', not 'Avakian'.",
+  "fix": {
+   "text_replace": {
+    "old": "; her family ran the Avakian shirt business",
+    "new": ""
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "eye:victoria",
+  "severity": "doubt",
+  "problem": "The cited article does not mention Armenians losing homes in 1963–64; it says only that the family came to Cyprus in 1936, escaping the genocide. The bio adds a fact the source does not support.",
+  "fix": {
+   "text_replace": {
+    "old": " Armenians had also lost homes in Nicosia in 1963–64, a third community on the city's map.",
+    "new": ""
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "eye:emmanuelle",
+  "severity": "doubt",
+  "problem": "Privacy check passed. The Neos Kosmos feature (20 July 2025) is a first-person account; it has no formal byline, but the photo caption names 'the author Constantinos Emmanuelle', so it is published by him under his name. He also calls his memories of the invasion days 'rather murky', so it is not clear that every entry after 19 July comes from the surviving diary.",
+  "fix": {
+   "text_replace": {
+    "old": "Entries after 19 July are from the diary as he describes it.",
+    "new": "The article is his own first-person account (no formal byline; the photo caption names him as its author). He calls his memories of the invasion days murky, and for the days after 19 July it is not always clear which details come from the surviving diary and which from memory."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "intro:1",
+  "severity": "style",
+  "problem": "The diary was the teenager's own, not a family diary.",
+  "fix": {
+   "text_replace": {
+    "old": "a Melbourne teenager whose family diary of a Cypriot summer was partly torn out",
+    "new": "a Melbourne teenager whose diary of a Cypriot summer was partly torn out"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "intro:3",
+  "severity": "doubt",
+  "problem": "The 364/174 figures are Pierre Oberling's, citing official sources (1982, p. 120), and should be credited to him. For balance, the Republic of Cyprus's own figures (as cited from Soulioti 1996) can stand beside them.",
+  "fix": {
+   "text_replace": {
+    "old": "One account citing official records counts 364 Turkish Cypriot and 174 Greek Cypriot dead in 1963–64,",
+    "new": "The historian Pierre Oberling, citing official sources, counts 364 Turkish Cypriot and 174 Greek Cypriot dead in 1963–64; Republic of Cyprus figures for 21 December 1963 to 10 August 1964, as cited by Soulioti, give 191 Turkish Cypriots killed and 173 missing, and 133 Greek Cypriots killed and 41 missing;"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "intro:3",
+  "severity": "doubt",
+  "problem": "No Cyprus Mail source was found for the 165,000 / 45,000 figures, and the article is not named. They should be marked as unchecked or tied to a named source.",
+  "fix": {
+   "text_replace": {
+    "old": "a later Cyprus Mail account gives about 165,000",
+    "new": "a later press account (not checked here) gives about 165,000"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "entry:0",
+  "severity": "error",
+  "problem": "The death toll of 21 December 1963 is disputed. Politis gives two Turkish Cypriots killed; Wikipedia's 'Bloody Christmas' article (citing Richter and Ker-Lindsay) gives two Turkish Cypriots (Zeki Halil and Cemaliye Emirali) killed and eight people of both communities wounded by dawn. Only the secondary article cited counts a Greek Cypriot dead. The digest presents that article's three deaths as fact.",
+  "fix": {
+   "text_replace": {
+    "old": "three people were killed, two Turkish Cypriots and one Greek Cypriot.",
+    "new": "accounts of the toll differ: most give two Turkish Cypriots killed and several people of both communities wounded, while the secondary article cited here also counts one Greek Cypriot dead."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "entry:2",
+  "severity": "style",
+  "problem": "The PIO account (25 Dec 2020) identifies Feride Hasan Gudum as the landlord's wife and attributes the attack to 'EOKA members ... at the command of a Greek officer'. The digest should report the record's claim in full, still attributed.",
+  "fix": {
+   "text_replace": {
+    "old": "a neighbour, Feride Hasan Gudum, was also killed",
+    "new": "Feride Hasan Gudum, the landlord's wife, was also killed"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "entry:2",
+  "severity": "style",
+  "problem": "The PIO account (25 Dec 2020) identifies Feride Hasan Gudum as the landlord's wife and attributes the attack to 'EOKA members ... at the command of a Greek officer'. The digest should report the record's claim in full, still attributed.",
+  "fix": {
+   "text_replace": {
+    "old": "The Turkish Cypriot record attributes the attack to EOKA members",
+    "new": "The Turkish Cypriot record attributes the attack to EOKA members acting on the command of a Greek officer"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "entry:2",
+  "severity": "style",
+  "problem": "The PIO record gives the time as about 7 p.m., which is evening rather than night.",
+  "fix": {
+   "date_display": "Evening of Tuesday 24 December 1963 (about 7 p.m., per the Turkish Cypriot record)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "entry:3",
+  "severity": "style",
+  "problem": "The UNFICYP history says the Turkish contingent of 650 left its camp on 24 December, two days before the joint force was formed.",
+  "fix": {
+   "text_replace": {
+    "old": "The same week the Turkish national contingent of about 650 men moved to the northern outskirts of Nicosia.",
+    "new": "Two days earlier, on 24 December, the Turkish national contingent of 650 officers and men had left its camp and taken up positions on the northern outskirts of Nicosia."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "entry:8",
+  "severity": "style",
+  "problem": "Resolution 186 date (4 March 1964) confirmed. The entry leaves out that the force became operational on 27 March 1964.",
+  "fix": {
+   "text_replace": {
+    "old": "Its mandate became the formula UNFICYP still repeats.",
+    "new": "The force became operational on 27 March 1964. Its mandate became the formula UNFICYP still repeats."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "entry:12",
+  "severity": "doubt",
+  "problem": "FRUS doc. 78 says the Greek Embassy recommended accepting Makarios's demand. It says the Greek military men favoured either direct confrontation or abandoning responsibility for the island's defence, with the second reportedly having more support, so 'wanted confrontation' oversimplifies. The quote is verified verbatim.",
+  "fix": {
+   "text_replace": {
+    "old": "the Greek Embassy favoured compromise, but the military men in Athens wanted confrontation.",
+    "new": "the Greek Embassy recommended that Athens accept the demand, but its military colleagues favoured either direct confrontation or abandoning Greek responsibility for the island's defence, the second reportedly with more support."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "entry:20",
+  "severity": "error",
+  "problem": "Smith's 2006 article has Denktaş saying 'the Greeks believe Turkey will not come and in the past they have been right', the opposite of 'Greeks were wrong'. It also has 'the whole world would be behind them'; the checked text does not support 'legal right'.",
+  "fix": {
+   "text_replace": {
+    "old": "In Smith's account he said there could be no better time for Turkey to come, that it had the legal right and the world would back it, and that Greeks were wrong to think Turkey would not act.",
+    "new": "In Smith's account he said there could not be a better time for Turkey to come and that the whole world would be behind it, adding that the Greeks believed Turkey would not come and in the past had been right."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "entry:22",
+  "severity": "style",
+  "problem": "In S/PV.1780 Panayotacos is quoting a statement by Greek Foreign Minister Kypraios; these are not his own words.",
+  "fix": {
+   "text_replace": {
+    "old": "He cited Greece's stated policy of respecting Cypriot independence.",
+    "new": "He cited Greece's stated policy of respecting Cypriot independence; the quoted line is from a statement by Foreign Minister Kypraios that he read to the Council."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "entry:29",
+  "severity": "error",
+  "problem": "In the Neos Kosmos article the taxi journey is told from memory ('rather murky'), not from the diary. It cannot be labelled firsthand diary.",
+  "fix": {
+   "source_kind": "later firsthand",
+   "form": "recollection",
+   "source_note": "Neos Kosmos, 20 July 2025; told from memory (he calls his recollections of the invasion 'rather murky')."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "entry:31",
+  "severity": "doubt",
+  "problem": "The article tells the hazelnut picking as narrative and says only that his diary had noted five days since his last shower. It is not clear that the whole entry comes from the surviving diary.",
+  "fix": {
+   "text_replace": {
+    "old": "the diary records picking hazelnuts and notes that it has been five days since his last shower.",
+    "new": "he recalls picking hazelnuts with his uncle, and says his diary noted that it had been five days since his last shower."
+   },
+   "source_kind": "later firsthand",
+   "confidence": "approx"
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "entry:36",
+  "severity": "doubt",
+  "problem": "Secondary accounts (Wikipedia articles on both massacres) date the Maratha/Santalaris/Aloa and Tochni killings to 14 August 1974. At Tochni about 84 men and boys (minors among them) from Tochni and nearby Zygi were taken and shot; 'the village's men' is imprecise. The entry is filed under the Turkish Cypriot official-record eye, but its source is a secondary article.",
+  "fix": {
+   "date_display": "14 August 1974 (date as given in secondary accounts)",
+   "text_replace": {
+    "old": "at Tochni EOKA-B gunmen killed the village's men.",
+    "new": "at Tochni, by the same secondary accounts, EOKA-B gunmen took and shot some 84 men and boys from Tochni and neighbouring Zygi."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "entry:36",
+  "severity": "doubt",
+  "problem": "The source note should name the sources for the date and the Tochni figure.",
+  "fix": {
+   "source_note": "'Civilian casualties and displacements during the Cyprus conflict' (secondary article: 126 dead in the Maratha, Santalaris and Aloa graves); Wikipedia articles 'Maratha, Santalaris and Aloda massacre' and 'Tochni massacre' (both date the killings to 14 August 1974; Tochni about 84 dead, figures vary slightly). Not a Turkish Cypriot official record."
+  },
+  "confidence": "approx"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "entry:38",
+  "severity": "style",
+  "problem": "S/11568 para. 21 gives the 130/36 observation posts as of the December report ('There are now'), not as of 16 August.",
+  "fix": {
+   "text_replace": {
+    "old": "UNFICYP manned 130 observation posts",
+    "new": "by December UNFICYP manned 130 observation posts"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "entry:39",
+  "severity": "error",
+  "problem": "Per the Cyprus Mail (18 Aug 2024), two men (G. Ktimatias, the alleged gunman, and N. Leftis) were tried. The homicide charges were replaced by illegal carrying of firearms; they were convicted on that charge, sentenced to seven and five years (later reduced) and released after 18 months. 'None was convicted' is wrong: no one was convicted of the killings.",
+  "fix": {
+   "text_replace": {
+    "old": "six members were later ordered arrested, but none was convicted.",
+    "new": "two men were later tried, but the homicide charges were dropped and they were convicted only of illegally carrying firearms; no one was convicted of the killings."
+   },
+   "source_note": "Date: FRUS 1969–76, vol. XXX, doc. 139, footnote. Circumstances and Varnava: '1974 anti-American riots in Cyprus' (secondary). Trial outcome: Cyprus Mail, 18 August 2024."
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "image:0",
+  "severity": "doubt",
+  "problem": "The CVAR record names Torben Haglund as donor and photographer, with a Danish inscription. It does not say he was a UN soldier. The image is real; rights are held by the Severis Foundation (link only, not for reproduction without permission).",
+  "fix": {
+   "text_replace": {
+    "old": "photographed by a Danish UN soldier two or three years after the 1974 ceasefire",
+    "new": "photographed by Torben Haglund (the inscription is in Danish) two or three years after the 1974 ceasefire"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "image:1",
+  "severity": "doubt",
+  "problem": "The Cambridge record exists (Sorensen, Marie Louise; images of the Ledra Palace when it served UNFICYP), but its rights field is blank and it has no date. The rights are not confirmed clear.",
+  "fix": {
+   "text_replace": {
+    "old": "Photographs of unknown date.",
+    "new": "Photographs of unknown date; the repository record states no licence."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "chapter": "nicosia-1974",
+  "where": "image:2",
+  "severity": "error",
+  "problem": "The Cambridge 'Buffer Zone, Nicosia' record exists but lists no author or date, and its rights statement is 'All Rights Reserved'. It is not rights-clear.",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "verified"
+ }
+]
