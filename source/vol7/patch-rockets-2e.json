@@ -1,0 +1,433 @@
+{
+ "chapter": "rockets",
+ "add_eyes": [
+  {
+   "id": "michel",
+   "short": "Jean Michel",
+   "name": "Jean Michel",
+   "life": "fl. 1943–1975",
+   "role": "French Resistance member, deported to Buchenwald and put to forced labour in the Dora tunnels; survivor and later author of Dora (1975)",
+   "side": "France; the prisoners of Mittelbau-Dora",
+   "where": "Dora camp and the Mittelwerk tunnels in the Kohnstein hill, near Nordhausen",
+   "lat": 51.535,
+   "lon": 10.745,
+   "waypoints": [
+    {
+     "lat": 50.99,
+     "lon": 11.25,
+     "label": "Buchenwald"
+    },
+    {
+     "lat": 51.535,
+     "lon": 10.745,
+     "label": "Dora / Mittelwerk tunnels"
+    }
+   ],
+   "vantage": 0,
+   "vantage_label": "a prisoner forced to build the rocket",
+   "form": "memoir (written later)",
+   "language": "French",
+   "authenticity": "Dora was published in Paris in 1975 (with Louis Nucera) and in English by Holt, Rinehart and Winston under the title Dora: The Nazi Concentration Camp Where Space Technology Was Born and 30,000 Prisoners Died. It is a first-hand account written three decades after the events, with a survivor's figures and arguments; flag: late. Michel's personal arrival date at Dora was not confirmed here, so his entries are dated by the camp's documented phases.",
+   "bio": "Michel was one of thousands of French deportees among the prisoners who dug and worked the Mittelwerk. His book was among the first to put the prisoners' story beside the celebrated history of the V-2 and to ask what the engineers knew. He gives the chapter what its death toll alone cannot: a voice from inside the tunnels.",
+   "sources": [
+    {
+     "title": "Dora: The Nazi Concentration Camp Where Space Technology Was Born and 30,000 Prisoners Died (Brock University Library exhibit record)",
+     "url": "https://exhibits.library.brocku.ca/s/httpsmammcfdhcaen/item/18095"
+    },
+    {
+     "title": "Dora (1975), edition record (Open Library)",
+     "url": "https://tomeki-books.pages.dev/books/OL4886351W"
+    }
+   ]
+  },
+  {
+   "id": "doracourt",
+   "short": "Dora trial",
+   "name": "US Army war-crimes investigators and the Dora trial court (United States v. Kurt Andrae et al.)",
+   "life": "1945–1948",
+   "role": "War Crimes Branch of the Judge Advocate General and the General Military Government Court at Dachau, which tried 19 Mittelbau-Dora staff and kapos in 1947 (five related cases tried alongside)",
+   "side": "United States Army; the prosecution of Mittelbau-Dora",
+   "where": "Nordhausen in April 1945; the former Dachau camp, Bavaria, in 1947",
+   "lat": 48.27,
+   "lon": 11.47,
+   "waypoints": [
+    {
+     "lat": 51.505,
+     "lon": 10.79,
+     "label": "Nordhausen, April 1945"
+    },
+    {
+     "lat": 48.27,
+     "lon": 11.47,
+     "label": "Dachau court, 1947"
+    }
+   ],
+   "vantage": 3,
+   "vantage_label": "the court that heard the survivors",
+   "form": "trial and investigation records (US government)",
+   "language": "English (testimony also given in other languages through interpreters)",
+   "authenticity": "The investigation and trial records (27 April 1945 to 11 June 1958) are held by the US National Archives in Record Groups 153 and 338 and were issued on microfilm; the archive's introduction to that publication summarises the charges, prosecution briefs and sentences. As US-government records they may be quoted briefly. More than 70 camp survivors testified for the prosecution.",
+   "bio": "The Dora trial was the one court case to examine the rocket factory itself. Its record joins the liberators' discovery at Nordhausen to the survivors' testimony at Dachau, and also shows its limits: senior engineers already in the United States were not charged.",
+   "sources": [
+    {
+     "title": "United States Army Investigation and Trial Records of War Crimes: United States v. Kurt Andrae et al. (microfilm introduction, via Jewish Virtual Library)",
+     "url": "https://www.jewishvirtuallibrary.org/jsource/Holocaust/dachautrial/nordtrialsum.pdf"
+    },
+    {
+     "title": "Dora trial (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Dora_trial"
+    },
+    {
+     "title": "Liberation of Dora-Mittelbau, 11 April 1945 (USHMM Holocaust Encyclopedia)",
+     "url": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1942-1945/liberation-of-dora-mittelbau"
+    }
+   ]
+  },
+  {
+   "id": "v2targets",
+   "short": "London/Antwerp",
+   "name": "The people of London and Antwerp under the V-2",
+   "life": "1944–1945",
+   "role": "Civilians and soldiers in the two cities most heavily hit by the V-2: shoppers, cinema-goers, residents of flats and streets",
+   "side": "Britain and Belgium; the targeted cities",
+   "where": "Chiswick, New Cross and Stepney in London; the Rex cinema, Antwerp",
+   "lat": 51.476,
+   "lon": -0.035,
+   "waypoints": [
+    {
+     "lat": 51.48,
+     "lon": -0.27,
+     "label": "Staveley Road, Chiswick"
+    },
+    {
+     "lat": 51.476,
+     "lon": -0.035,
+     "label": "Woolworths, New Cross"
+    },
+    {
+     "lat": 51.217,
+     "lon": 4.42,
+     "label": "Cinema Rex, Antwerp"
+    },
+    {
+     "lat": 51.52,
+     "lon": -0.05,
+     "label": "Hughes Mansions, Stepney"
+    }
+   ],
+   "vantage": 1,
+   "vantage_label": "the people the rocket fell on",
+   "form": "casualty records, memorials and local-history accounts; later survivor testimony",
+   "language": "English and Dutch",
+   "authenticity": "A collective eye. Dates and death tolls follow memorial inscriptions, Historic England, Imperial War Museums and local-history records. The V-2 arrived without warning, so few strikes produced same-day diaries; Mass Observation diarists (University of Sussex) wrote about the rockets, but none are drawn on here. Survivor recollections were mostly recorded decades later.",
+   "bio": "The V-2 was aimed at cities rather than at military targets in any precise sense, and its victims were whoever stood under it: three people in a Chiswick street, shoppers queueing at a Woolworths, a Saturday cinema audience in Antwerp. This eye sets the weapon's end point beside the tunnels where it was made.",
+   "sources": [
+    {
+     "title": "Devastating V2 rocket attack on Woolworths, New Cross (Historic England, Heritage Calling)",
+     "url": "https://heritagecalling.com/2019/11/25/devastating-v2-rocket-attack-on-woolworths-new-cross-london/"
+    },
+    {
+     "title": "The Chiswick V2 (Brentford & Chiswick Local History Society)",
+     "url": "https://brentfordandchiswicklhs.org.uk/?p=7811"
+    },
+    {
+     "title": "Remembering the V2 attack on Cinema Rex (The Low Countries)",
+     "url": "https://the-low-countries.com/article/remembering-the-v2-attack-on-cinema-rex"
+    },
+    {
+     "title": "80 years on: the V-weapon attacks on Britain (Imperial War Museums)",
+     "url": "https://www.iwm.org.uk/blog/research/2024/10/80-years-on-the-v-weapon-attacks-on-britain"
+    }
+   ]
+  },
+  {
+   "id": "itokawa",
+   "short": "Itokawa",
+   "name": "Hideo Itokawa",
+   "life": "1912–1999",
+   "role": "Former aircraft designer, from 1954 leading a rocket group at the University of Tokyo's Institute of Industrial Science; father of Japanese rocketry",
+   "side": "Japan; University of Tokyo",
+   "where": "Kokubunji, western Tokyo",
+   "lat": 35.7,
+   "lon": 139.48,
+   "vantage": 0,
+   "vantage_label": "starting again from a pencil",
+   "form": "institutional records (ISAS) and later recollections",
+   "language": "Japanese",
+   "authenticity": "The 1955 tests are recorded in the institute's own history, now kept by JAXA's Institute of Space and Astronautical Science; Itokawa's own reflections come from later books and interviews.",
+   "bio": "Japan had been barred from aeronautical work during the Occupation. Itokawa restarted with almost nothing: a solid-fuel rocket 23 cm long, fired sideways in a disused shooting range. It is a non-Western beginning that owed nothing to the V-2.",
+   "sources": [
+    {
+     "title": "Brief History (ISAS, JAXA)",
+     "url": "https://www.isas.jaxa.jp/e/japan_s_history/"
+    },
+    {
+     "title": "Pencil rocket background (ISAS, JAXA)",
+     "url": "https://www.isas.jaxa.jp/e/japan_s_history/profito/backgr.shtml"
+    }
+   ]
+  }
+ ],
+ "add_entries": [
+  {
+   "date_iso": "1939",
+   "date_display": "1939–1940",
+   "precision": "range",
+   "eye": "korolev",
+   "place": "Kolyma, Soviet Far East; then Moscow",
+   "headline": "From the Kolyma gold mines to a prison design bureau",
+   "digest": "After a 1938 sentence of ten years, Korolev was shipped to a gold-mining camp in Kolyma, where hunger and cold killed many prisoners and he lost teeth to scurvy. A review of his case brought him back west, and in 1940 he was put to work in a prison design bureau under Andrei Tupolev, himself a prisoner. His later letters to his family from these years were published by his daughter long after his death.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "RussianSpaceWeb, Sergei Korolev; HistoryNet, 'The scientist who survived the Gulag to launch Sputnik'. Exact transfer dates not confirmed here."
+  },
+  {
+   "date_iso": "1943-10",
+   "date_display": "Autumn 1943 – spring 1944",
+   "precision": "range",
+   "eye": "michel",
+   "place": "Dora tunnels, Kohnstein hill, near Nordhausen",
+   "headline": "Prisoners live underground while digging the rocket factory",
+   "digest": "In the first months, prisoners blasting and clearing the tunnels for the V-2 assembly lines lived inside them, without daylight, in dust and the noise of drilling, with barrels for latrines and little water. Michel describes men worked to exhaustion in 12-hour shifts and dying in large numbers before barracks were built outside in the spring of 1944. Survivors called this period the hell of Dora.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Jean Michel, Dora (1975), as described by Brock University Library; conditions corroborated by the US Army trial record (prosecution briefs: sleeping in the tunnels, 12-hour shifts seven days a week)."
+  },
+  {
+   "date_iso": "1944-09-08",
+   "date_display": "Friday 8 September 1944, early evening",
+   "precision": "day",
+   "eye": "v2targets",
+   "place": "Staveley Road, Chiswick, west London",
+   "headline": "The first V-2 on London falls on a residential street",
+   "digest": "Launched from a suburb of The Hague, the rocket arrived faster than sound and without warning; residents heard a sharp crack and then the blast. Three people were killed, among them a small child, and houses were wrecked. The government kept silent for two months, and rumour put it down to exploding gas mains.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Brentford & Chiswick Local History Society, 'The Chiswick V2'; IWM War Memorials Register (memorial 63244); This Day in Aviation, 8 September 1944. Launch from Wassenaar per Migflug summary."
+  },
+  {
+   "date_iso": "1944-11-25",
+   "date_display": "Saturday 25 November 1944, lunchtime",
+   "precision": "day",
+   "eye": "v2targets",
+   "place": "Woolworths, New Cross Road, Deptford, south-east London",
+   "headline": "A Saturday crowd at Woolworths: 168 killed",
+   "digest": "Just after midday a V-2 struck the crowded Woolworths store and the Co-op beside it, where shoppers, many of them women with children, had come for a rumoured delivery of saucepans. The building collapsed into its basement. 168 people were killed and many more injured, the worst single V-2 death toll in Britain. Rescuers dug through the rubble for days.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Historic England, Heritage Calling (25 Nov 2019); London Remembers, New Cross V2 attack (25/11/1944); Pen & Sword anniversary note (168 killed)."
+  },
+  {
+   "date_iso": "1944-12-16",
+   "date_display": "Saturday 16 December 1944, afternoon",
+   "precision": "day",
+   "eye": "v2targets",
+   "place": "Cinema Rex, De Keyserlei, Antwerp",
+   "headline": "A V-2 hits a full cinema in Antwerp: 567 dead",
+   "digest": "Antwerp's port was the Allies' main supply harbour, and more V-weapons fell on the city than on London. On the afternoon the Ardennes offensive began, a rocket struck the Rex cinema during a crowded screening, killing 567 people, Allied soldiers on leave and Belgian civilians in roughly equal numbers. It was the deadliest single V-2 strike of the war; recovering the dead took about a week.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Cinema Rex bombing (Wikipedia); The Low Countries, 'Remembering the V2 attack on Cinema Rex'; Traces of War memorial record (567 lives, 16 December 1944). Soldier/civilian split commonly given as 296/271, not checked against a primary list."
+  },
+  {
+   "date_iso": "1945-03-27",
+   "date_display": "Tuesday 27 March 1945",
+   "precision": "day",
+   "eye": "v2targets",
+   "place": "Hughes Mansions, Vallance Road, Stepney, east London",
+   "headline": "One of the last V-2s destroys a block of flats",
+   "digest": "Early that morning a rocket brought down part of Hughes Mansions, a block of flats whose residents were mostly Jewish families; 134 people were killed. Later the same day the last V-2 to reach England fell at Orpington, Kent, killing one woman. The launch crews in the Netherlands were then withdrawn ahead of the Allied advance.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "London Remembers, Hughes Mansions; Traces of War, V-2 inslag Hughes Mansions; Buchenwald Memorial 'The last V2 rocket' (27 March 1945). Death toll and the Orpington detail from standard histories, not checked against a primary record."
+  },
+  {
+   "date_iso": "1945-04-11",
+   "date_display": "Wednesday 11 April 1945",
+   "precision": "day",
+   "eye": "doracourt",
+   "place": "Nordhausen and the Dora camp, Harz",
+   "headline": "American troops find the dying at Nordhausen",
+   "digest": "Units of the US 3rd Armored and 104th Infantry Divisions reached Nordhausen and found the Boelcke barracks, used by the SS as a dumping ground for sick and dying prisoners, full of corpses and starving survivors. The main Dora camp had largely been emptied by the SS days before, its prisoners sent on evacuation transports and marches. Army photographers recorded the scene, and the pictures became evidence.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "USHMM Holocaust Encyclopedia, 'Liberation of Dora-Mittelbau' (11 April 1945) and articles on the 3rd Armored and 104th Infantry Divisions."
+  },
+  {
+   "date_iso": "1945-04-27",
+   "date_display": "Friday 27 April 1945",
+   "precision": "day",
+   "eye": "doracourt",
+   "place": "Nordhausen",
+   "headline": "The war-crimes file on Dora is opened",
+   "digest": "The US Army's investigation records for the Nordhausen camps begin on this date. Investigators took statements from survivors and collected camp documents while, in the same weeks, other American teams were shipping V-2 parts and papers out of the Mittelwerk.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "National Archives microfilm publication introduction, US v. Kurt Andrae et al. (records span 27 April 1945 – 11 June 1958)."
+  },
+  {
+   "date_iso": "1945-09",
+   "date_display": "September 1945",
+   "precision": "month",
+   "eye": "korolev",
+   "place": "Bleicherode and Nordhausen, Soviet zone of Germany",
+   "headline": "Korolev comes to the V-2's birthplace",
+   "digest": "Released but still formally a convict, Korolev was sent in army uniform to Thuringia, now in the Soviet zone, to study what the Americans had left of the V-2. Soviet teams set up an institute at Bleicherode, a few miles from the Mittelwerk, and hired German engineers who had stayed behind. In October 1946 many of those Germans were deported to the Soviet Union overnight.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "RussianSpaceWeb, 'Soviet rocket research in Germany after World War II'; Boris Chertok, Rockets and People vol. 1 (NASA). Month of Korolev's arrival not confirmed against a primary source."
+  },
+  {
+   "date_iso": "1947-08-07",
+   "date_display": "Thursday 7 August 1947",
+   "precision": "day",
+   "eye": "doracourt",
+   "place": "General Military Government Court, Dachau",
+   "headline": "The Dora trial opens with nineteen accused",
+   "digest": "Nineteen men went on trial: SS camp staff, kapos and Georg Rickhey, general manager of the Mittelwerk company. Prosecution briefs described poor food, filth, 12-hour shifts seven days a week and deaths estimated at 15,000 to 20,000, and more than 70 survivors testified. Von Braun and Arthur Rudolph, by then in the United States, were not charged and did not appear; only records of their interrogations reached the court.",
+   "quote": "the inmates were forced to sleep in the underground tunnels",
+   "confidence": "verified",
+   "source_note": "National Archives microfilm introduction, US v. Kurt Andrae et al. (quoted phrase from its summary of the prosecution case; trial opened 7 August 1947); Wikipedia, Dora trial (witness numbers, von Braun and Rudolph)."
+  },
+  {
+   "date_iso": "1947-12-30",
+   "date_display": "Tuesday 30 December 1947",
+   "precision": "day",
+   "eye": "doracourt",
+   "place": "Dachau",
+   "headline": "Sentences: one death penalty, seven life terms, four acquittals",
+   "digest": "After verdicts on Christmas Eve, the court sentenced SS officer Hans Moeser to hang and seven others to life imprisonment; the rest received terms of five to twenty-five years. Four were acquitted, among them Rickhey, the Mittelwerk's manager. Moeser was hanged in November 1948; most of the prison sentences were later reduced.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "National Archives microfilm introduction (sentences; Moeser executed 26 Nov 1948); Wikipedia, Dora trial (verdicts 24 Dec, confirmation 25 June 1948). Later reductions from Wikipedia, not separately checked."
+  },
+  {
+   "date_iso": "1955-04-12",
+   "date_display": "Tuesday 12 April 1955",
+   "precision": "day",
+   "eye": "itokawa",
+   "place": "Disused rifle range, Kokubunji, Tokyo",
+   "headline": "Japan's pencil rocket flies sideways into a sandbank",
+   "digest": "Itokawa's team fired a solid-fuel rocket about 23 cm long, the 'Pencil', horizontally through a row of paper screens to measure its speed and path. With no range and little money, it was the cheapest way to learn. Within months the group moved to firing larger rockets upward from a beach in Akita, the start of the programme that put Japan's first satellite in orbit in 1970.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "ISAS/JAXA, 'On April 12, 1955, at Kokubunji, Tokyo, a tiny rocket called Pencil...' (Japan's history pages); Akita follow-on and 1970 satellite from ISAS Brief History."
+  },
+  {
+   "date_iso": "1975",
+   "date_display": "1975",
+   "precision": "year",
+   "eye": "michel",
+   "place": "Paris",
+   "headline": "A survivor publishes 'Dora'",
+   "digest": "Thirty years after liberation, Michel's book set the prisoners' story against the triumphant histories of the space age, which had often begun at Peenemünde and skipped the tunnels. It argued that the engineers could not have been ignorant of the camp, a question historians later pursued in the German records.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Open Library edition record, Dora (1975); Brock University Library exhibit record of the English edition."
+  }
+ ],
+ "add_convergences": [
+  {
+   "date": "1944-11-25",
+   "label": "One weapon, two ends: the tunnels and the targets",
+   "eyes": [
+    "michel",
+    "v2targets",
+    "vonbraun",
+    "doracourt"
+   ],
+   "note": "Through the winter of 1944–45 the same rockets were assembled by prisoners in the Harz and fell on shoppers in New Cross and a cinema audience in Antwerp. The engineers' record treats the V-2 as a technical milestone; the survivor's book and the trial record count its makers' dead; the cities count theirs. By the historians' estimates more people died building the weapon than were killed by it."
+  },
+  {
+   "date": "1945-04",
+   "label": "Nordhausen, spring and summer 1945",
+   "eyes": [
+    "doracourt",
+    "vonbraun",
+    "korolev",
+    "michel"
+   ],
+   "note": "Within weeks American soldiers photographed the dying at the Boelcke barracks, war-crimes investigators opened a file, and other American teams shipped V-2 parts west while von Braun's team surrendered. By September Korolev was in the same valley for the Soviet side. The hardware and engineers were divided between the victors; the prisoners' testimony went to a court."
+  }
+ ],
+ "add_ties": [
+  {
+   "a": "doracourt",
+   "b": "vonbraun",
+   "kind": "mentioned",
+   "note": "Von Braun was not indicted at the 1947 Dora trial and did not testify; only his interrogation record, which supported the Mittelwerk manager Rickhey, reached the court."
+  },
+  {
+   "a": "michel",
+   "b": "vonbraun",
+   "kind": "opposite sides",
+   "note": "Prisoner and technical director of the same weapon. Michel's 1975 book was among the first to challenge the engineers' later claims of ignorance."
+  },
+  {
+   "a": "v2targets",
+   "b": "vonbraun",
+   "kind": "opposite sides",
+   "note": "The A4 that von Braun's team developed at Peenemünde was the weapon that fell on Chiswick, New Cross, Stepney and Antwerp."
+  },
+  {
+   "a": "korolev",
+   "b": "michel",
+   "kind": "same street",
+   "note": "In 1945–46 Korolev worked from Soviet institutes at Bleicherode and Nordhausen, a few miles from the tunnels where Dora's prisoners had built the V-2."
+  }
+ ],
+ "add_claims": [
+  {
+   "date_iso": "1944-12-16",
+   "date_display": "16 December 1944",
+   "eye": "v2targets",
+   "claim": "Deadliest single V-2 strike: Cinema Rex, Antwerp, 567 killed",
+   "form": "other",
+   "evidence": "Antwerp memorial; Cinema Rex histories",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1955-04-12",
+   "date_display": "12 April 1955",
+   "eye": "itokawa",
+   "claim": "Japan's first rocket test: the Pencil, fired horizontally at Kokubunji",
+   "form": "tested",
+   "evidence": "ISAS/JAXA history",
+   "confidence": "verified"
+  }
+ ],
+ "add_threads_out": [
+  {
+   "to": "v1:ww2-europe",
+   "note": "Mittelbau-Dora began as a subcamp of Buchenwald, and the V-2 campaign against London and Antwerp ran from September 1944 to March 1945, alongside the last months of the war in Europe."
+  },
+  {
+   "to": "v2:apollo-11",
+   "note": "Korolev, arrested in 1938 and sent to Kolyma, survived to lead the Soviet side of the Moon race that Apollo 11 ended. He died in January 1966, and his N1 Moon rocket never flew successfully."
+  }
+ ],
+ "add_images": [
+  {
+   "url": "https://encyclopedia.ushmm.org/index.php/content/en/gallery/dora-mittelbau-overview-photographs",
+   "title": "Dora-Mittelbau: overview photographs",
+   "caption": "A gallery of photographs of the Dora-Mittelbau camp and tunnels, many taken by US Army photographers after the camps at Nordhausen were reached in April 1945. These images were later used as evidence.",
+   "date": "April 1945 (most images)",
+   "credit": "United States Holocaust Memorial Museum (US Army Signal Corps photographs, public domain)"
+  }
+ ],
+ "add_further": [
+  {
+   "title": "United States v. Kurt Andrae et al.: introduction to the US Army trial records (National Archives microfilm)",
+   "url": "https://www.jewishvirtuallibrary.org/jsource/Holocaust/dachautrial/nordtrialsum.pdf"
+  },
+  {
+   "title": "Liberation of Dora-Mittelbau (USHMM Holocaust Encyclopedia)",
+   "url": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1942-1945/liberation-of-dora-mittelbau"
+  },
+  {
+   "title": "Brief History of Japanese space science (ISAS, JAXA)",
+   "url": "https://www.isas.jaxa.jp/e/japan_s_history/"
+  }
+ ],
+ "updates": []
+}

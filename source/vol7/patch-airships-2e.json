@@ -1,0 +1,348 @@
+{
+  "chapter": "airships",
+  "add_eyes": [
+    {
+      "id": "rosendahl",
+      "short": "Rosendahl",
+      "name": "Charles E. Rosendahl",
+      "life": "1892–1977",
+      "role": "US Navy airship officer: navigator of USS Shenandoah (1925), commander of USS Los Angeles, US Navy observer on the Graf Zeppelin world flight (1929); commanding officer of Naval Air Station Lakehurst at the Hindenburg landing (1937)",
+      "side": "USA (US Navy)",
+      "where": "Aboard the Graf Zeppelin, Lakehurst to Lakehurst, 1929; the landing field at Lakehurst, 6 May 1937",
+      "lat": 40.03,
+      "lon": -74.35,
+      "waypoints": [
+        {"lat": 39.83, "lon": -81.57, "label": "Near Ava, Ohio: Shenandoah breaks up, 3 September 1925"},
+        {"lat": 36.03, "lon": 140.2, "label": "Kasumigaura, 19–23 August 1929"},
+        {"lat": 40.03, "lon": -74.35, "label": "Lakehurst, 6 May 1937"}
+      ],
+      "vantage": 1,
+      "vantage_label": "navy observer aboard; commanding officer on the field",
+      "form": "official testimony and published books (written later)",
+      "language": "English",
+      "authenticity": "His own narratives are the books Up Ship! (New York: Dodd, Mead, 1931), which covers the world flight, and What About the Airship? (1938), written after the Hindenburg fire. Both post-date 1928, so they are paraphrased only. His 1937 testimony is in the US Department of Commerce hearing record, a US-government record. Neither book nor the hearing transcript was read directly for this edition; the events are dated from other sources named in each entry.",
+      "bio": "The US Navy's leading airship officer between the wars. He survived the Shenandoah's break-up in 1925, flew around the world with Eckener in 1929 as the Navy's observer, and was in charge of the Lakehurst field the evening the Hindenburg burned. He links the American Navy's own airships, the German commercial ships and the inquiry that followed.",
+      "sources": [
+        {"title": "SFO Museum Aviation Library: Up Ship! (Rosendahl, 1931), catalogue record", "url": "https://www.sfomuseum.org/aviation-museum-library/collection/9869"},
+        {"title": "Open Library: Up ship! (Rosendahl)", "url": "https://openlibrary.org/works/OL5900037W/Up_ship%21?mode=all"},
+        {"title": "Naval Marine Archive: Charles Emery Rosendahl (1892–1977), bibliography", "url": "https://www.navalmarinearchive.com/bibliography/rosendahl.html"},
+        {"title": "Airships.net: Passengers and crew of the 1929 world flight", "url": "https://www.airships.net/blog/lz127-graf-zeppelin/graf-zeppelin-weltfahrt"}
+      ]
+    },
+    {
+      "id": "asahi",
+      "short": "Asahi (Tokyo)",
+      "name": "Tokyo Asahi Shimbun and its correspondent Kitano",
+      "life": "fl. 1929",
+      "role": "Tokyo daily newspaper; it placed its own reporter, named in the passenger lists only as Kitano, aboard the Friedrichshafen–Tokyo leg",
+      "side": "Japan (press)",
+      "where": "Tokyo and Kasumigaura; its reporter aboard over Siberia",
+      "lat": 35.67,
+      "lon": 139.77,
+      "waypoints": [
+        {"lat": 47.65, "lon": 9.48, "label": "Friedrichshafen: Kitano boards, 15 August 1929"},
+        {"lat": 36.03, "lon": 140.2, "label": "Kasumigaura, 19 August 1929"},
+        {"lat": 35.67, "lon": 139.77, "label": "Tokyo newsroom"}
+      ],
+      "vantage": 1,
+      "vantage_label": "host-country press, aboard and on the ground",
+      "form": "newspaper reports",
+      "language": "Japanese",
+      "authenticity": "The Asahi's August 1929 issues exist in the paper's own digitised archive but were not consulted for this edition. Its reporter's presence on the Tokyo leg comes from the passenger list compiled from Max Geisenheyner's 1929 book (Airships.net), which gives only his surname. The paper's framing of the visit is known here through Ricky W. Law, Transnational Nazism (2019), as excerpted on oldtokyo.com. Treat these entries as summaries of secondary reports of the coverage, not readings of the paper itself.",
+      "bio": "Japan's largest daily treated the Graf Zeppelin's arrival as a national event, and its rival the Mainichi and the news agency Nippon Denpo also had men aboard. Through the Asahi the visit reads as the hosts saw it: a German ship coming back into the world, a test of Japanese naval ground handling, and a crowd story on a scale the foreign reporters could only describe from above.",
+      "sources": [
+        {"title": "Airships.net: Passengers and crew of the 1929 world flight (Kitano, Asahi; Enti, Mainichi; Shirai, Nippon Denpo)", "url": "https://www.airships.net/blog/lz127-graf-zeppelin/graf-zeppelin-weltfahrt"},
+        {"title": "Old Tokyo: Graf Zeppelin visits Tokyo, 1929 (with excerpts from Law, Transnational Nazism)", "url": "https://www.oldtokyo.com/graf-zeppelin-visits-tokyo-1929/"},
+        {"title": "Gendai Media: 19 August 1929, the Zeppelin calls at Kasumigaura (Japanese)", "url": "https://gendai.media/articles/-/56621"}
+      ]
+    },
+    {
+      "id": "nobile",
+      "short": "Nobile",
+      "name": "Umberto Nobile",
+      "life": "1885–1978",
+      "role": "Italian airship designer and general; designer and pilot of the Norge (1926), designer and commander of the Italia (1928)",
+      "side": "Italy",
+      "where": "Aboard the Norge over the Pole, 1926; on the pack ice north-east of Svalbard after the Italia crash, 1928",
+      "lat": 80.6,
+      "lon": 26.5,
+      "waypoints": [
+        {"lat": 78.92, "lon": 11.93, "label": "Kings Bay (Ny-Ålesund), Spitsbergen"},
+        {"lat": 90.0, "lon": 0.0, "label": "North Pole: Norge 12 May 1926; Italia 24 May 1928"},
+        {"lat": 81.1, "lon": 25.0, "label": "Pack ice: Italia crash, 25 May 1928"},
+        {"lat": 65.15, "lon": -166.36, "label": "Teller, Alaska: Norge lands, 14 May 1926"}
+      ],
+      "vantage": 0,
+      "vantage_label": "designer-commander and survivor",
+      "form": "memoir (written later)",
+      "language": "Italian",
+      "authenticity": "His accounts were published after the events: L'Italia al Polo Nord (1930; English as With the Italia to the North Pole, 1930) and later, more defensive books after an Italian commission blamed him in 1929. Post-1928 and translated, so paraphrased only. His version of the rescue order of 23 June 1928 is disputed.",
+      "bio": "An aeronautical engineer who built semi-rigid airships in Rome and flew Amundsen and Ellsworth across the Pole in the Norge. Two years later his own Italia expedition ended in a crash on the ice, a seven-week survival story and an international rescue. He was rescued first, which made him a target of blame at home, and he spent years in the Soviet Union and the United States.",
+      "sources": [
+        {"title": "History Today: Umberto Nobile, the fall of a Fascist explorer", "url": "https://www.historytoday.com/archive/feature/umberto-nobile-fall-fascist-explorer"},
+        {"title": "Wikipedia: Italia (airship)", "url": "https://www.wikipedia.com/wiki/Airship_Italia"},
+        {"title": "IEEE Spectrum: solar storms and the SOS from the Red Tent", "url": "https://spectrum.ieee.org/tech-talk/tech-history/dawn-of-electronics/solar-storms-sos-red-tent-expedition"}
+      ]
+    },
+    {
+      "id": "samoilovich",
+      "short": "Samoilovich",
+      "name": "Rudolf Samoilovich",
+      "life": "1881–1939",
+      "role": "Soviet geologist and Arctic scientist, head of the Institute for the Study of the North; leader of the icebreaker Krasin's relief expedition, 1928",
+      "side": "USSR",
+      "where": "Aboard the icebreaker Krasin in the ice north-east of Spitsbergen",
+      "lat": 80.5,
+      "lon": 24.0,
+      "waypoints": [
+        {"lat": 59.93, "lon": 30.3, "label": "Leningrad: Krasin sails, mid-June 1928"},
+        {"lat": 80.5, "lon": 24.0, "label": "Ice north-east of Spitsbergen, July 1928"}
+      ],
+      "vantage": 1,
+      "vantage_label": "rescuer",
+      "form": "expedition account (published 1929–30)",
+      "language": "Russian",
+      "authenticity": "His expedition book, S.O.S. v Arktike: ekspeditsiia 'Krasina', was published in Moscow soon after the voyage (Biodiversity Heritage Library holds a scan; Open Library lists a 1930 edition). It draws on the ship's log and radio traffic. Post-1928 and in Russian, so paraphrased only. He was arrested in 1938 and shot in 1939 in the purges, and was later rehabilitated.",
+      "bio": "The scientist in charge of the Soviet rescue, with Captain Karl Eggi commanding the ship and the pilot Boris Chukhnovsky flying from the ice. His record is the Soviet view of the Italia affair: a radio amateur's catch in a provincial village, an old icebreaker pushed through heavy pack, and a rescue the Soviet press presented as a gift to the world.",
+      "sources": [
+        {"title": "Biodiversity Heritage Library: S.O.S. v Arktike: ekspeditsiia 'Krasina'", "url": "https://www.biodiversitylibrary.org/bibliography/34890"},
+        {"title": "Polar Record: The Soviet contribution to the Italia search and rescue, 1928", "url": "https://resolve.cambridge.org/core/journals/polar-record/article/soviet-contribution-to-the-italia-search-and-rescue-1928/A64FCF7CFB51B1B4F8A6CA7CF270610F"},
+        {"title": "Wikipedia: Rudolf Samoylovich", "url": "https://en.wikipedia.com/wiki/Rudolf_Samoylovich"}
+      ]
+    }
+  ],
+  "add_entries": [
+    {
+      "date_iso": "1925-09-03",
+      "date_display": "Thursday 3 September 1925, dawn",
+      "precision": "day",
+      "eye": "rosendahl",
+      "place": "Over Noble County, near Ava, Ohio",
+      "headline": "The Shenandoah breaks apart; the bow drifts down as a balloon",
+      "digest": "The Navy's first rigid airship, USS Shenandoah, was caught in a violent squall line over Ohio on a publicity tour and torn into pieces. Fourteen men died, among them the commander, Zachary Lansdowne. Rosendahl, the navigator, was in the bow section with six other men. It floated free like a balloon, and by valving gas they brought it down safely miles away. He became the Navy's chief public defender of the airship.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Standard Shenandoah histories; Rosendahl's own account appears in his Up Ship! (1931), not read directly. Death toll of 14 is the usual figure."
+    },
+    {
+      "date_iso": "1926-05-12",
+      "date_display": "Wednesday 12 May 1926, about 1:30 a.m. GMT",
+      "precision": "day",
+      "eye": "nobile",
+      "place": "Over the North Pole, aboard the Norge",
+      "headline": "Norge crosses the Pole on the way to Alaska",
+      "digest": "The Norge left Kings Bay, Spitsbergen, on 11 May with Amundsen, Ellsworth and Nobile at the helm, and reached the Pole after about sixteen hours. The Norwegian, American and Italian flags were dropped onto the ice, and Nobile later complained that the Italian one was much larger. The ship went on across the unknown Arctic Ocean and came down at Teller, Alaska, on 14 May. The quarrel between Nobile and Amundsen over who deserved the credit soon became public.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Norge histories; Nobile's later accounts (paraphrased). Byrd's claim to have flown over the Pole by aeroplane on 9 May 1926 is disputed; the Norge's crossing is the first undisputed one."
+    },
+    {
+      "date_iso": "1928-05-25",
+      "date_display": "Friday 25 May 1928, about 10:30 a.m. GMT",
+      "precision": "day",
+      "eye": "nobile",
+      "place": "Pack ice north-east of Nordaustlandet, Svalbard",
+      "headline": "The Italia strikes the ice on the way home",
+      "digest": "A day after circling the Pole, the Italia was fighting headwinds and ice on the way back when it grew heavy and could not be held up. The control car smashed into the pack. Ten men were thrown onto the ice, one of them dead, and Nobile had a broken leg and arm. The lightened envelope rose away with six men still aboard, and they were never found. The survivors had a tent, which they reddened with dye to be seen, some food and a small radio.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "Italia histories (Wikipedia, Italia airship; History Today; Polar Record article on the Soviet contribution). Time of impact usually given as about 10:33."
+    },
+    {
+      "date_iso": "1928-06-16",
+      "date_display": "June 1928 (Krasin sails mid-month)",
+      "precision": "range",
+      "eye": "samoilovich",
+      "place": "Leningrad",
+      "headline": "A village radio amateur's catch sends an icebreaker north",
+      "digest": "On 3 June a young radio amateur, Nikolai Schmidt, in a village in the north of Russia, heard fragments of the camp's SOS that the Italian base ship had failed to pick up. Word reached Moscow, and a Soviet relief committee put two icebreakers into the search. Samoilovich was given the Krasin, an old icebreaker, with aircraft carried on deck. It sailed from Leningrad in mid-June.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "IEEE Spectrum (Schmidt's reception, 3 June); Polar Record, 'The Soviet contribution to the Italia search and rescue'. The exact sailing day (usually given as 16 June) was not confirmed."
+    },
+    {
+      "date_iso": "1928-06-23",
+      "date_display": "Saturday 23 June 1928",
+      "precision": "day",
+      "eye": "nobile",
+      "place": "The Red Tent, pack ice",
+      "headline": "Flown out first, and blamed for it",
+      "digest": "The Swedish pilot Einar Lundborg landed a small plane near the tent with orders, as he later said, to take Nobile out first. Nobile, injured, went, intending to direct the rescue from the base ship. When Lundborg came back the next day he crashed and was stuck on the ice himself. Nobile's departure before his men became the central charge against him in Italy, and his later books return to it again and again.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Italia histories (History Today; Wikipedia). Who decided the order of evacuation is disputed between Nobile's and Lundborg's accounts."
+    },
+    {
+      "date_iso": "1928-07-10",
+      "date_display": "Tuesday 10 July 1928",
+      "precision": "day",
+      "eye": "samoilovich",
+      "place": "Aboard the Krasin, in the ice",
+      "headline": "The pilot spots two men, then crash-lands",
+      "digest": "The Krasin's pilot, Boris Chukhnovsky, flew his Junkers from the ice and found a party of men out on the pack, the group that had set out on foot from the tent in May. He could not get back to the ship and came down damaged on the ice. By radio he asked that the men he had seen be rescued before his own crew. Samoilovich pushed the ship on toward them.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Polar Record, 'The Soviet contribution to the Italia search and rescue'; Samoilovich, S.O.S. v Arktike (paraphrased, not read directly)."
+    },
+    {
+      "date_iso": "1928-07-12",
+      "date_display": "Thursday 12 July 1928",
+      "precision": "day",
+      "eye": "samoilovich",
+      "place": "Aboard the Krasin",
+      "headline": "Two Italians off the ice by day, five more by night",
+      "digest": "The Krasin reached the walking party and took aboard the Italian officers Mariano and Zappi. The Swedish meteorologist Finn Malmgren, who had gone with them, was dead, and the Soviet account raised hard questions about how he had died. The ship went on to the Red Tent and took off the five men still there. The Soviet press presented the rescue as the triumph of the whole affair.",
+      "quote": "",
+      "confidence": "verified",
+      "source_note": "Paperspast cable reports of 12–16 July 1928 ('The Arctic castaways', 'Italia's survivors'); Polar Record article. Malmgren's death and Zappi's conduct remain disputed."
+    },
+    {
+      "date_iso": "1928-07-12",
+      "date_display": "12 July 1928",
+      "precision": "day",
+      "eye": "nobile",
+      "place": "Aboard the base ship Città di Milano, Kings Bay",
+      "headline": "News by radio that his men are safe",
+      "digest": "Nobile, still laid up with his injuries on the Italian base ship, followed the Krasin's progress by radio and learned that the last of his men had been taken off the ice. The Italia had cost the lives of eight of its sixteen men, and of Amundsen and his French crew, lost on 18 June while flying to join the search. A commission in Rome later put the blame mainly on Nobile.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Italia histories (Wikipedia; History Today). Nobile's feelings from his later accounts, paraphrased."
+    },
+    {
+      "date_iso": "1929-08-15",
+      "date_display": "Thursday 15 August 1929, early morning",
+      "precision": "day",
+      "eye": "asahi",
+      "place": "Friedrichshafen",
+      "headline": "Japanese reporters and a naval officer board for Tokyo",
+      "digest": "For the long leg across Asia the Graf Zeppelin took on the Asahi's reporter Kitano, the Mainichi's correspondent, the Navy's aviation representative Lieutenant-Commander Fujiyoshi and the Soviet government's representative Karklin. The Japanese newsmen had to send their copy by the ship's radio across Siberia. One foreign account remembers a Japanese reporter dancing the Charleston aboard on the way out.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Airships.net passenger list from Geisenheyner (1929); HistoryNet, 'Zeppelin world cruise' (Niderost, 1993). Departure day from standard accounts of the world flight; the Asahi's own dispatches not read."
+    },
+    {
+      "date_iso": "1929-08-19",
+      "date_display": "Monday 19 August 1929",
+      "precision": "day",
+      "eye": "asahi",
+      "place": "Tokyo and Kasumigaura",
+      "headline": "Tokyo on its rooftops, the press in full cry",
+      "digest": "Special trains carried spectators to Kasumigaura, and in Tokyo people crowded rooftops to watch the ship pass over the city. Japanese coverage was saturation-level. The Asahi and the Kokumin presented the flight as a sign that Germany had returned to the community of nations, and the mayor of Tokyo greeted the ship as an envoy of Japanese-German goodwill. A department store ran an advertisement in German congratulating Eckener and his crew.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Gendai Media (special train; rooftop crowds); Law, Transnational Nazism (2019), excerpted on oldtokyo.com (Asahi and Kokumin framing; mayor's words; Matsuzakaya advertisement). The newspaper issues themselves not consulted."
+    },
+    {
+      "date_iso": "1929-08-19",
+      "date_display": "19 August 1929",
+      "precision": "day",
+      "eye": "rosendahl",
+      "place": "Kasumigaura Naval Air Station",
+      "headline": "A navy man watches another navy land the ship",
+      "digest": "Rosendahl had flown from Lakehurst as the US Navy's observer, with Lieutenant Jack Richardson. At Kasumigaura he saw a ground crew of about 500 Japanese sailors take the ropes and walk the ship into a hangar that had come from Germany as war reparations. On the way in the ship had passed over the Imperial Palace, a breach of strict custom that the hosts chose to forgive. The next days were filled with receptions, teas and parades.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Airships.net passenger list (Rosendahl and Richardson as US Navy observers); WorldHistory.org (Rosendahl representing the Navy); HistoryNet (500-man Japanese ground crew; Imperial Palace overflight). His own account in Up Ship! (1931) not read."
+    },
+    {
+      "date_iso": "1929-08-23",
+      "date_display": "Friday 23 August 1929",
+      "precision": "day",
+      "eye": "rosendahl",
+      "place": "Kasumigaura",
+      "headline": "A damaged car, a repair, and off across the Pacific",
+      "digest": "As the ship was readied to leave, the Japanese handling crew damaged one of its cars, and it was repaired on the spot. One later account reports that eighteen of the ground crew were so ashamed that they pledged to take their own lives if the ship failed to finish its journey. The Graf Zeppelin left for California with new passengers, among them Lieutenant-Commander Kusaka Ryūnosuke of the Imperial Navy and Major Shibata of the Army, and Rosendahl aboard for the first airship crossing of the Pacific.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "HistoryNet (Niderost, 1993) for the damage and the ground crew's pledge; Airships.net passenger list for the Tokyo–Los Angeles leg. Departure date from standard accounts; the hour is not given here."
+    },
+    {
+      "date_iso": "1937-05-06",
+      "date_display": "Thursday 6 May 1937, evening",
+      "precision": "day",
+      "eye": "rosendahl",
+      "place": "Landing field, Naval Air Station Lakehurst",
+      "headline": "The station commander's landing ends in fire",
+      "digest": "As commanding officer at Lakehurst, Rosendahl was in charge of the landing. He watched the storms pass and had the station advise the ship when conditions allowed it to come in. A ground crew of 92 Navy men and 139 civilians stood ready on the lines. When the fire broke out, sailors and civilians ran toward the falling ship to pull people out. One civilian linesman, Allen Hagaman, was killed.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Ground crew figures from the Bureau of Air Commerce Comparative Digest (1938), as already cited in this chapter; advice to land at 18:08 from the German commission report. Hagaman's name from standard Hindenburg accounts. Rosendahl's own words not read."
+    },
+    {
+      "date_iso": "1937-05-10",
+      "date_display": "From about 10 May 1937; book 1938",
+      "precision": "range",
+      "eye": "rosendahl",
+      "place": "Lakehurst hearings; later writing",
+      "headline": "Testifying, and then suspecting sabotage",
+      "digest": "Rosendahl was among the early witnesses before the Commerce Department board at Lakehurst, describing the approach and landing as he had seen them from the field. He could not account for the fire from the ship's handling. In his book What About the Airship? (1938) he went further than either official report and argued that sabotage was the likeliest explanation, a view neither inquiry accepted.",
+      "quote": "",
+      "confidence": "approx",
+      "source_note": "Hearings dates as in this chapter's existing American board entry; New Zealand cable headlines 'Inquiry opens' (Evening Post, 12 May 1937). His sabotage view from standard Hindenburg histories; testimony transcript and book not read directly."
+    }
+  ],
+  "add_convergences": [
+    {
+      "date": "1928-07-12",
+      "label": "The Krasin reaches the Italia survivors",
+      "eyes": ["samoilovich", "nobile"],
+      "note": "Samoilovich had the ship, the ice and the men coming aboard. Nobile had a radio room on the Italian base ship and a reputation already under attack. One account made the day a Soviet triumph, the other a vindication that came too late to help its author."
+    },
+    {
+      "date": "1929-08-19",
+      "label": "Kasumigaura seen by the hosts and by a navy guest",
+      "eyes": ["asahi", "rosendahl", "eckener", "drummond-hay"],
+      "note": "The Japanese press wrote about crowds, special trains and what the visit meant for Germany and Japan. Rosendahl, an airship officer himself, watched the Japanese Navy's ground handling. Eckener counted hours and hangar space, and Drummond-Hay wrote the receptions for American readers."
+    },
+    {
+      "date": "1937-05-10",
+      "label": "The American hearings at Lakehurst",
+      "eyes": ["rosendahl", "trimble"],
+      "note": "The board wanted the sequence of events and found a probable cause in the physics. The station commander gave evidence on the handling and later argued for sabotage. The same testimony led them to different conclusions."
+    }
+  ],
+  "add_ties": [
+    {"a": "rosendahl", "b": "eckener", "kind": "met", "note": "Rosendahl flew around the world in 1929 aboard Eckener's Graf Zeppelin as the US Navy's observer. In 1937 Eckener came to Lakehurst with the German commission to investigate the fire at Rosendahl's station."},
+    {"a": "rosendahl", "b": "drummond-hay", "kind": "met", "note": "Shipmates for the whole Lakehurst-to-Lakehurst world flight of 1929."},
+    {"a": "rosendahl", "b": "trimble", "kind": "mentioned", "note": "The station commander was a witness before the Commerce Department board, and its finding cleared his landing crew of inexperience."},
+    {"a": "asahi", "b": "eckener", "kind": "mentioned", "note": "The Japanese press made Eckener the face of the visit; a Tokyo department store advertised its congratulations to him in German."},
+    {"a": "nobile", "b": "samoilovich", "kind": "mentioned", "note": "The Krasin under Samoilovich rescued the last seven survivors of Nobile's Italia expedition, and each man's book judges the other side's conduct."}
+  ],
+  "add_images": [],
+  "add_further": [
+    {"title": "Biodiversity Heritage Library: R. L. Samoilovich, S.O.S. v Arktike: ekspeditsiia 'Krasina'", "url": "https://www.biodiversitylibrary.org/bibliography/34890"},
+    {"title": "Polar Record: The Soviet contribution to the Italia search and rescue, 1928", "url": "https://resolve.cambridge.org/core/journals/polar-record/article/soviet-contribution-to-the-italia-search-and-rescue-1928/A64FCF7CFB51B1B4F8A6CA7CF270610F"},
+    {"title": "Old Tokyo: Graf Zeppelin visits Tokyo, 1929", "url": "https://www.oldtokyo.com/graf-zeppelin-visits-tokyo-1929/"}
+  ],
+  "add_claims": [
+    {
+      "date_iso": "1926-05-12",
+      "date_display": "11–14 May 1926",
+      "eye": "nobile",
+      "claim": "Norge flies Kings Bay – North Pole – Teller, Alaska, the first undisputed crossing over the Pole and of the Arctic Ocean by air; Byrd's aeroplane claim of 9 May 1926 is disputed",
+      "form": "first",
+      "evidence": "Norge histories; Nobile's later accounts",
+      "confidence": "approx"
+    },
+    {
+      "date_iso": "1928-05-25",
+      "date_display": "25 May 1928",
+      "eye": "nobile",
+      "claim": "Italia crashes on the pack ice returning from the Pole; ten men thrown onto the ice (one dead), six carried away with the envelope and never found",
+      "form": "failed",
+      "evidence": "Italia histories; Polar Record",
+      "confidence": "verified"
+    },
+    {
+      "date_iso": "1928-07-12",
+      "date_display": "12 July 1928",
+      "eye": "samoilovich",
+      "claim": "Soviet icebreaker Krasin rescues the last seven Italia survivors after a radio amateur picked up the camp's SOS on 3 June",
+      "form": "other",
+      "evidence": "Polar Record; IEEE Spectrum; contemporary cable reports",
+      "confidence": "verified"
+    }
+  ],
+  "add_threads_out": [],
+  "updates": []
+}
