@@ -1,0 +1,577 @@
+[
+ {
+  "patch": "kitty-hawk",
+  "file": "patch-kitty-hawk-2e.json",
+  "where": "add_entries:2",
+  "severity": "doubt",
+  "problem": "Says ECU's transcription shows the 17 Dec 1903 Kill Devil Hills journal remarks refer to the flights. This could not be confirmed: the ECU exhibit pages refuse automated access, and Price's USCG study 'The Indispensable Men' names the surfmen present (Etheridge, Daniels, Dough; Wescott on duty at the station) but says nothing of the journal. The rest of the digest matches Price.",
+  "fix": {
+   "text_replace": {
+    "old": "The station journal for that day survives among the federal logbooks, and ECU's transcription shows its general remarks refer to the day's events. Its exact wording was not seen for this edition.",
+    "new": "Whether the station journal mentions the flights that day was not confirmed for this edition."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "kitty-hawk",
+  "file": "patch-kitty-hawk-2e.json",
+  "where": "add_convergences:1",
+  "severity": "doubt",
+  "problem": "Says Ward's journal records the day. This was not confirmed (see add_entries:2).",
+  "fix": {
+   "text_replace": {
+    "old": "Keeper Ward's surfmen stand at the rail and his journal notes the day;",
+    "new": "Keeper Ward's surfmen stand at the rail;"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "kitty-hawk",
+  "file": "patch-kitty-hawk-2e.json",
+  "where": "add_convergences:1",
+  "severity": "doubt",
+  "problem": "Claims two of the records were kept by federal employees, but neither the station journal for 17 Dec nor the Weather Bureau register was seen. The federal services carried the news; their records of it are not in evidence.",
+  "fix": {
+   "text_replace": {
+    "old": "Two of these records were kept by federal employees with no stake in the result.",
+    "new": "Two of the channels were federal services with no stake in the result."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "kitty-hawk",
+  "file": "patch-kitty-hawk-2e.json",
+  "where": "add_entries:5",
+  "severity": "doubt",
+  "problem": "The detailed 14 May 1908 journal contents (wind, surf, barometer, six schooners, 'about eight miles' and wreck) rest only on the ECU page 19080514, which refused automated access (ITCS block) during the audit. The date and the event (Wilbur's long flight ending in a crash) are well documented, but the transcription could not be re-checked. Weekday correct.",
+  "fix": {
+   "confidence": "approx"
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "kitty-hawk",
+  "file": "patch-kitty-hawk-2e.json",
+  "where": "add_entries:6",
+  "severity": "doubt",
+  "problem": "Same as add_entries:5: the Kitty Hawk journal details for 14 May 1908 (and Tillett's name) come from the ECU page that could not be re-checked.",
+  "fix": {
+   "confidence": "approx"
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "kitty-hawk",
+  "file": "patch-kitty-hawk-2e.json",
+  "where": "add_entries:4",
+  "severity": "style",
+  "problem": "The date is confirmed: the Wikipedia article 'Flying Machines Which Do Not Fly' gives 9 October 1903, two days after Langley's 7 October failure. It also confirms 'one million to ten million years' and the line 'effort might be employed more profitably'. The 69-day count to 17 December is correct. The quote is the 1903 English headline, which is allowed.",
+  "fix": {
+   "date_display": "Friday 9 October 1903",
+   "confidence": "verified",
+   "source_note": "New York Times editorial, 9 Oct 1903, as summarised and quoted in Wikipedia, 'Flying Machines Which Do Not Fly' (date, 1–10 million years, 'effort might be employed more profitably')."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "kitty-hawk",
+  "file": "patch-kitty-hawk-2e.json",
+  "where": "add_eyes:nyt",
+  "severity": "style",
+  "problem": "The date is now confirmed (see add_entries:4).",
+  "fix": {
+   "text_replace": {
+    "old": "it is usually dated 9 October 1903 (the review's 10 October was not confirmed)",
+    "new": "it appeared on 9 October 1903"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "balloons-1783",
+  "file": "patch-balloons-1783-2e.json",
+  "where": "add_entries:1",
+  "severity": "error",
+  "problem": "Founders Online (03-01-02-0005-0010) shows that the pencil sketch pasted into the diary is 'a winged horse and rider' traced from a printed original, not a picture of the balloon. The edition says only that a 40-line poem by Cubières 'follows' the 20 Sept entry and omits it; its subject is not given. No entry for 19 Sept exists, and the 20 Sept text confirmed is about the enthusiasm of Paris for the 'flying Globes'. The launch 'before the court' was not seen. The 22 Sept 'still much in Vogue' is confirmed.",
+  "fix": {
+   "digest": "The day after the animal flight at Versailles, Adams noted the great enthusiasm of the people of Paris for the 'flying globes'. His editors record that a forty-line poem by Michel de Cubières followed the entry in the manuscript, and that a small pencil drawing of a winged horse and rider, traced from a print, is pasted into the same volume. Two days later he wrote that the globes were still very much in fashion."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "balloons-1783",
+  "file": "patch-balloons-1783-2e.json",
+  "where": "add_eyes:jqa",
+  "severity": "error",
+  "problem": "The authenticity note says the editors describe a sketch of the Versailles balloon. They describe a winged horse and rider (Founders Online note to the Sept 1783 diary).",
+  "fix": {
+   "text_replace": {
+    "old": "the editors note a pencil sketch of the Versailles balloon pasted into the volume",
+    "new": "the editors note a pasted-in pencil sketch of a winged horse and rider and an omitted poem by Cubières after the 20 September 1783 entry"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "balloons-1783",
+  "file": "patch-balloons-1783-2e.json",
+  "where": "add_entries:6",
+  "severity": "doubt",
+  "problem": "The Franklin–Jeffries sentence is not in the cited MHS post. The post says JQA heard the story that day at dinner at Thomas Jefferson's house in Paris, and quotes the diary that they were 'obliged to throw over their cloathes'. The place should reflect this.",
+  "fix": {
+   "place": "Paris (dinner at Jefferson's) and Auteuil",
+   "digest": "Two weeks after the event, Adams recorded Blanchard's crossing from Dover to Calais on the 7th with Dr Jeffries, noting that they had been obliged to throw their clothes overboard to lighten the balloon. He had heard the story that day at dinner at Thomas Jefferson's house in Paris."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "balloons-1783",
+  "file": "patch-balloons-1783-2e.json",
+  "where": "add_entries:2",
+  "severity": "doubt",
+  "problem": "Near-duplicate. The same patch's updates[0] turns chapter entry 26 (joseph-montgolfier, Jan 1784) into a day-level Le Flesselles entry with the same passengers, the same torn envelope and the same hard landing. Two paraphrases of one event, credited to two eyes, both resting on prints and the BBML summary and not on either man's writing, count as a duplicate entry.",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "balloons-1783",
+  "file": "patch-balloons-1783-2e.json",
+  "where": "add_convergences:1",
+  "severity": "error",
+  "problem": "Le Flesselles (19 Jan 1784) was Pilâtre's second free flight, not his third. The first was La Muette on 21 Nov 1783, and the third was La Marie-Antoinette on 23 June 1784, both in the chapter. If add_entries:2 is deleted, this convergence rests on a single entry and should be deleted too; if it is kept, apply this fix.",
+  "fix": {
+   "text_replace": {
+    "old": "his third free flight",
+    "new": "his second free flight"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "balloons-1783",
+  "file": "patch-balloons-1783-2e.json",
+  "where": "add_eyes:thible",
+  "severity": "error",
+  "problem": "Her age is wrong. Wikipedia (citing Buron 2006) gives her birth as 8 March 1757, so she was 27 on 4 June 1784, not 'about 26'.",
+  "fix": {
+   "text_replace": {
+    "old": "aged about 26",
+    "new": "aged 27"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "balloons-1783",
+  "file": "patch-balloons-1783-2e.json",
+  "where": "add_ties:3",
+  "severity": "doubt",
+  "problem": "Neither Thible nor Joseph Montgolfier mentions the other. The only link is that the comte de Laurencin was on both flights. That is not a documented tie between these two eyes, and the 'mentioned' kind is wrong.",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "balloons-1783",
+  "file": "patch-balloons-1783-2e.json",
+  "where": "add_entries:4",
+  "severity": "doubt",
+  "problem": "The Selborne page confirms White's note (a quarter before three; Chelsea about noon; Sunbury to set down Sheldon; Romsey a little before four) and the clipping dated 21 Oct. The clipping describes twenty or thirty neighbours watching from the orchard and a green bank for 'a dark blue speck'. 'Labourers' and the telescope were not confirmed.",
+  "fix": {
+   "text_replace": {
+    "old": "who had gathered his neighbours and labourers in his orchard to watch the speck through a telescope",
+    "new": "who had gathered twenty or thirty neighbours in his orchard and on a green bank to watch for a dark blue speck at a prodigious height"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "balloons-1783",
+  "file": "patch-balloons-1783-2e.json",
+  "where": "add_images:0",
+  "severity": "style",
+  "problem": "The record was checked. Science Museum Group co523168 is a 1784 engraving by Charles Boily, published at Lyon and dedicated to Gustav III by the city, commemorating Mme Thible and M. Fleurant on 4 June 1784. The print itself is period and public domain; the museum's photograph is CC BY-NC-SA 4.0. The caption's hedge can be removed.",
+  "fix": {
+   "caption": "Engraving by Charles Boily, published at Lyon in 1784 and dedicated by the city to Gustav III of Sweden, commemorating the flight of Mme Thible and M. Fleurant in La Gustave on 4 June 1784, the first flight by a woman.",
+   "credit": "Charles Boily (engraver), 1784; Science Museum Group (image CC BY-NC-SA 4.0)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "the-road",
+  "file": "patch-the-road-2e.json",
+  "where": "add_eyes:jackson",
+  "severity": "error",
+  "problem": "The bet was made on 18 May 1903 and the departure was on 23 May (Wikipedia; New England Historical Society): five days, as add_entries:2 says, not four.",
+  "fix": {
+   "text_replace": {
+    "old": "left four days after the bet",
+    "new": "left five days after the bet"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "the-road",
+  "file": "patch-the-road-2e.json",
+  "where": "add_eyes:jarrott",
+  "severity": "error",
+  "problem": "Jarrott was born on 26 March 1877 (Wikipedia), so he was 26 at Paris–Madrid on 24 May 1903.",
+  "fix": {
+   "text_replace": {
+    "old": "aged 25",
+    "new": "aged 26"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "the-road",
+  "file": "patch-the-road-2e.json",
+  "where": "add_entries:11",
+  "severity": "error",
+  "problem": "The day can be fixed. Wilson spoke ('The Young Man's Burden') at the North Carolina Society of New York dinner on 27 February 1906, reported in the New York Times on 28 Feb 1906 as 'Wilson Blames Speeders' (FHWA/DOT publication on ROSA P, citing the NYT). The 'several years of a working man's wages' clause is beyond any cited source. The quote is the widely reported 1906 English wording and is kept.",
+  "fix": {
+   "date_iso": "1906-02-27",
+   "date_display": "Tuesday 27 February 1906 (reported New York Times, 28 February)",
+   "precision": "day",
+   "confidence": "verified",
+   "digest": "Speaking at the North Carolina Society's dinner in New York, Wilson said nothing had spread socialistic feeling in the country more than the automobile. To the countryman, he argued, the motorist was an image of careless, independent wealth. The remark was reported the next morning and reprinted abroad within weeks.",
+   "source_note": "New York Times, 28 Feb 1906, 'Wilson Blames Speeders', as cited in a US DOT/FHWA history on ROSA P (dot_68583); reprinted in The Press (Christchurch), 17 April 1906."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "the-road",
+  "file": "patch-the-road-2e.json",
+  "where": "add_eyes:wilson",
+  "severity": "style",
+  "problem": "The dinner date is now established (see add_entries:11).",
+  "fix": {
+   "text_replace": {
+    "old": "The exact day of the dinner was not confirmed for this edition.",
+    "new": "The dinner was on 27 February 1906; the New York Times reported it the next day."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "the-road",
+  "file": "patch-the-road-2e.json",
+  "where": "add_convergences:1",
+  "severity": "doubt",
+  "problem": "The note gives the compiler's verdict: that Jackson and Borghese were 'exactly the motorists Wilson had in mind' and the people 'Wilson said saw the car as arrogance'. Wilson named neither man. The 1906 date also stands for events of 1903–1907.",
+  "fix": {
+   "date": "1906-02-27",
+   "note": "Wilson spoke of motorists in general in February 1906. Jackson's crossing of 1903 cost him about $8,000, and Borghese's of 1907 was financed by a prince; both accounts record farmers, herders and labourers who fed, towed and carried the cars. The reader can set Wilson's words beside them."
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "the-road",
+  "file": "patch-the-road-2e.json",
+  "where": "add_ties:2",
+  "severity": "doubt",
+  "problem": "Workman and Londonderry never met or mentioned each other and were not on opposing sides; the tie is a thematic comparison only.",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "the-road",
+  "file": "patch-the-road-2e.json",
+  "where": "add_ties:3",
+  "severity": "doubt",
+  "problem": "Wilson did not mention Jackson. 'Opposite sides' is the compiler's inference, not a documented tie.",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "the-road",
+  "file": "patch-the-road-2e.json",
+  "where": "add_entries:4",
+  "severity": "doubt",
+  "problem": "Attributes a view to Jarrott's book, which the source_note admits was not re-read. That is a claim beyond the cited sources.",
+  "fix": {
+   "text_replace": {
+    "old": "Jarrott later wrote of the day as the end of an era of racing on open roads, and city-to-city races were never run again in that form.",
+    "new": "City-to-city races were never run again in that form."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "the-road",
+  "file": "patch-the-road-2e.json",
+  "where": "add_entries:5",
+  "severity": "doubt",
+  "problem": "Two places are conflated. NEHS gives the 6 June breakdown on 'entering Oregon' with no town; the route entered Oregon from northern California, far from Vale. Wikipedia puts the oil shortage outside Vale on 9 June and the 'nearly twenty dollars' for 4 gallons. 'Ranchers, blacksmiths, a passing teamster' is not in either source.",
+  "fix": {
+   "place": "Oregon, from the California line to Vale",
+   "digest": "Entering Oregon on 6 June the Winton broke down and Crocker had to make repairs. On 9 June it ran out of oil outside Vale, and they limped into Ontario the next day. Fuel had to be brought out to them, and Jackson reckoned four gallons had cost him nearly twenty dollars.",
+   "source_note": "New England Historical Society (6 June breakdown on entering Oregon); Wikipedia: Horatio Nelson Jackson (9 June near Vale; fuel cost)."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "the-road",
+  "file": "patch-the-road-2e.json",
+  "where": "add_entries:6",
+  "severity": "doubt",
+  "problem": "The 'turning back to Caldwell for a forgotten coat' story is not in Wikipedia or NEHS. Wikipedia says only that Bud was acquired near Caldwell for $15 according to Jackson's letter to his wife, and that newspapers claimed the dog was stolen.",
+  "fix": {
+   "digest": "Near Caldwell the pair acquired a young bulldog; Jackson told Bertha in a letter that he had paid $15 for him, though newspapers later claimed the dog had been stolen. Dust hurt Bud's eyes, so Jackson fitted him with goggles, and the dog in goggles became the face of the trip in the newspapers that were by now following it."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "the-road",
+  "file": "patch-the-road-2e.json",
+  "where": "add_entries:13",
+  "severity": "doubt",
+  "problem": "'Almost daily' and 'built and staffed by the Qing state' are not supported by the cited sources (station names and days unchecked).",
+  "fix": {
+   "text_replace": {
+    "old": "The race was reported to Europe almost daily through a line built and staffed by the Qing state.",
+    "new": "Much of what Europe read of the race passed over this Chinese line."
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "the-road",
+  "file": "patch-the-road-2e.json",
+  "where": "add_images:0",
+  "severity": "style",
+  "problem": "The page was checked. It shows the photograph, captioned 'Dr. H. Nelson Jackson at the wheel with mechanic Sewall Crocker and Bud the dog in their automobile Vermont', but gives no photographer or rights statement and does not mention the UVM album. The image is a 1903 photograph and probably PD; the credit should say only what the page supports.",
+  "fix": {
+   "credit": "Photographer not named; shown in the Vermont Historical Society's 'Freedom and Unity' exhibit page"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "airships",
+  "file": "patch-airships-2e.json",
+  "where": "add_entries:1",
+  "severity": "error",
+  "problem": "The complaint is reversed. It was Amundsen who complained that Nobile's Italian flag was larger than the Norwegian and American ones (Wikipedia, Norge). The Pole was reached at 01:25 GMT on 12 May (Amundsen's notebook gives 02:20), so 'about 1:30' is fine.",
+  "fix": {
+   "text_replace": {
+    "old": "and Nobile later complained that the Italian one was much larger",
+    "new": "and Amundsen later complained that Nobile's Italian flag was much larger than the other two"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "airships",
+  "file": "patch-airships-2e.json",
+  "where": "add_convergences:1",
+  "severity": "doubt",
+  "problem": "Duplicates the chapter's existing convergence for 1929-08-19 ('Arrival at Kasumigaura after 101 hours nonstop', eyes eckener and drummond-hay). Rather than a second convergence on the same day, add 'asahi' and 'rosendahl' to the existing one through an updates item, and carry over the note's sentences on the Japanese press and Rosendahl.",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "airships",
+  "file": "patch-airships-2e.json",
+  "where": "add_entries:7",
+  "severity": "style",
+  "problem": "Amundsen's Latham 47 carried four French airmen and the Norwegian Leif Dietrichson, so it was not 'his French crew'.",
+  "fix": {
+   "text_replace": {
+    "old": "and of Amundsen and his French crew, lost on 18 June",
+    "new": "and of Amundsen, Leif Dietrichson and the four French airmen of the Latham 47, lost on 18 June"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "airships",
+  "file": "patch-airships-2e.json",
+  "where": "add_eyes:nobile",
+  "severity": "style",
+  "problem": "The Wikipedia source uses the non-canonical domain www.wikipedia.com.",
+  "fix": {
+   "sources": [
+    {
+     "title": "History Today: Umberto Nobile, the fall of a Fascist explorer",
+     "url": "https://www.historytoday.com/archive/feature/umberto-nobile-fall-fascist-explorer"
+    },
+    {
+     "title": "Wikipedia: Italia (airship)",
+     "url": "https://en.wikipedia.org/wiki/Airship_Italia"
+    },
+    {
+     "title": "IEEE Spectrum: solar storms and the SOS from the Red Tent",
+     "url": "https://spectrum.ieee.org/tech-talk/tech-history/dawn-of-electronics/solar-storms-sos-red-tent-expedition"
+    }
+   ]
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "airships",
+  "file": "patch-airships-2e.json",
+  "where": "add_eyes:samoilovich",
+  "severity": "style",
+  "problem": "The Wikipedia source uses the non-canonical domain en.wikipedia.com.",
+  "fix": {
+   "sources": [
+    {
+     "title": "Biodiversity Heritage Library: S.O.S. v Arktike: ekspeditsiia 'Krasina'",
+     "url": "https://www.biodiversitylibrary.org/bibliography/34890"
+    },
+    {
+     "title": "Polar Record: The Soviet contribution to the Italia search and rescue, 1928",
+     "url": "https://resolve.cambridge.org/core/journals/polar-record/article/soviet-contribution-to-the-italia-search-and-rescue-1928/A64FCF7CFB51B1B4F8A6CA7CF270610F"
+    },
+    {
+     "title": "Wikipedia: Rudolf Samoylovich",
+     "url": "https://en.wikipedia.org/wiki/Rudolf_Samoylovich"
+    }
+   ]
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "airships",
+  "file": "patch-airships-2e.json",
+  "where": "add_eyes:asahi",
+  "severity": "style",
+  "problem": "'Japan's largest daily' is an unsourced superlative (Osaka Mainichi and Asahi circulations were comparable). Airships.net confirms Kitano (Asahi) and Enti (Mainichi) on the Friedrichshafen–Tokyo leg, and Shirai (Nippon Denpo) on the Tokyo–Los Angeles leg.",
+  "fix": {
+   "text_replace": {
+    "old": "Japan's largest daily treated",
+    "new": "The Asahi treated"
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "rockets",
+  "file": "patch-rockets-2e.json",
+  "where": "add_eyes:michel",
+  "severity": "error",
+  "problem": "The second source is labelled 'Open Library' but its URL is tomeki-books.pages.dev, a third-party mirror. Remove it. The Brock record was checked: Holt, Rinehart & Winston, 308 pp., Resistance survivor, no dates.",
+  "fix": {
+   "sources": [
+    {
+     "title": "Dora: The Nazi Concentration Camp Where Space Technology Was Born and 30,000 Prisoners Died (Brock University Library exhibit record)",
+     "url": "https://exhibits.library.brocku.ca/s/httpsmammcfdhcaen/item/18095"
+    }
+   ]
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "rockets",
+  "file": "patch-rockets-2e.json",
+  "where": "add_entries:12",
+  "severity": "style",
+  "problem": "The source_note cites an 'Open Library edition record' that is actually the tomeki mirror.",
+  "fix": {
+   "source_note": "Brock University Library exhibit record of the English edition (Holt, Rinehart and Winston); French edition Paris, 1975, with Louis Nucera."
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "rockets",
+  "file": "patch-rockets-2e.json",
+  "where": "add_entries:1",
+  "severity": "doubt",
+  "problem": "Attributes the 12-hour shifts to Michel's book, but the cited Brock record says nothing of shifts. The 12-hour shifts, seven days a week, and the sleeping in the tunnels come from the NARA trial-record introduction. 'Survivors called this period the hell of Dora' is unsourced.",
+  "fix": {
+   "digest": "In the first months, prisoners blasting and clearing the tunnels for the V-2 assembly lines also lived inside them, without daylight, in dust and the noise of drilling, until barracks were built outside in the spring of 1944. The US Army's later trial record describes 12-hour shifts seven days a week and prisoners forced to sleep in the tunnels. Michel's book tells this period from inside, as one of the men digging."
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "rockets",
+  "file": "patch-rockets-2e.json",
+  "where": "add_entries:10",
+  "severity": "doubt",
+  "problem": "'Most of the prison sentences were later reduced' is not supported. Wikipedia records only Helbig's term cut from 20 to 10 years in the main case, with all other judgments confirmed by Clay on 25 June 1948. The rest was checked: verdicts 24 Dec, sentences 30 Dec 1947, one death, seven life, four acquitted including Rickhey, Moeser hanged at Landsberg 26 Nov 1948 (NARA intro; Wikipedia).",
+  "fix": {
+   "text_replace": {
+    "old": "most of the prison sentences were later reduced.",
+    "new": "on review Helbig's term was cut from twenty years to ten, and General Clay confirmed the judgments on 25 June 1948."
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "rockets",
+  "file": "patch-rockets-2e.json",
+  "where": "add_entries:4",
+  "severity": "doubt",
+  "problem": "'More V-weapons fell on the city than on London' is ambiguous and likely wrong once London's V-1s are counted. The standard comparison is for V-2s: about 1,600 aimed at Antwerp against about 1,350 at London.",
+  "fix": {
+   "text_replace": {
+    "old": "more V-weapons fell on the city than on London",
+    "new": "more V-2s were fired at the city than at London"
+   }
+  },
+  "confidence": "approx"
+ },
+ {
+  "patch": "rockets",
+  "file": "patch-rockets-2e.json",
+  "where": "add_images:0",
+  "severity": "doubt",
+  "problem": "The gallery page lists 19 photographs from April–June 1945 and from the 1947 Dachau trial, several of them of mass graves and corpses, and gives no photographer or credit lines. 'US Army Signal Corps, public domain' and 'later used as evidence' are not stated there. Either fix the caption and credit or link a single photo record with a stated credit.",
+  "fix": {
+   "caption": "USHMM Holocaust Encyclopedia gallery of 19 photographs of the Mittelwerk tunnels, the Nordhausen camps after liberation (April–June 1945) and the 1947 Dora trial at Dachau. Some images show the dead; individual credits are on each photo record.",
+   "date": "April 1945 – September 1947",
+   "credit": "United States Holocaust Memorial Museum (credits per photograph)"
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "rockets",
+  "file": "patch-rockets-2e.json",
+  "where": "add_ties:3",
+  "severity": "doubt",
+  "problem": "Korolev and Michel had no documented contact. Korolev came to Thuringia after the prisoners were gone, so 'same street' is only a geographic coincidence across different years.",
+  "fix": {
+   "delete": true
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "rockets",
+  "file": "patch-rockets-2e.json",
+  "where": "add_entries:0",
+  "severity": "style",
+  "problem": "The last sentence repeats the chapter's existing 1938-06 Korolev entry ('His letters to his family from these years were published only long after his death').",
+  "fix": {
+   "text_replace": {
+    "old": " His later letters to his family from these years were published by his daughter long after his death.",
+    "new": ""
+   }
+  },
+  "confidence": "verified"
+ },
+ {
+  "patch": "rockets",
+  "file": "patch-rockets-2e.json",
+  "where": "add_convergences:0",
+  "severity": "style",
+  "problem": "Dated 1944-11-25, but michel and doracourt have no entries on or near that date, so the convergence spans the whole winter. Consider dating it '1944-11' or listing only v2targets and vonbraun. The death comparison matches the chapter's Neufeld-sourced entry.",
+  "fix": {
+   "date": "1944-11"
+  },
+  "confidence": "approx"
+ }
+]
