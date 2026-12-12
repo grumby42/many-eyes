@@ -20,13 +20,13 @@ Each volume is one self-contained offline HTML file. Read online via GitHub Page
 | XII | [The Treaty Ground](many-eyes-volume-12.html) | 10 | 135 | 452 | `EYES12-20261116-0428Z` |
 | XIII | [Signals](many-eyes-volume-13.html) | 9 | 119 | 408 | `EYES13-20261115-0631Z` |
 | XIV | [The Assay](many-eyes-volume-14.html) | 10 | 138 | 435 | `EYES14-20261115-1938Z` |
-| XV | [Hidden Worlds](many-eyes-volume-15.html) | 14 | 184 | 603 | `EYES15-20261115-1512Z` |
+| XV | [Hidden Worlds](many-eyes-volume-15.html) | 17 | 226 | 735 | `EYES15-20261212-0804Z` |
 | XVI | [Voices and Visions](many-eyes-volume-16.html) | 13 | 172 | 570 | `EYES16-20261206-0313Z` |
 | XVII | [Below and Beyond](many-eyes-volume-17.html) | 12 | 159 | 535 | `EYES17-20261206-0313Z` |
 | XVIII | [Already Ancient](many-eyes-volume-18.html) | 14 | 189 | 669 | `EYES18-20261206-0313Z` |
 
 **Sourcing rules.** All sources are real. Entries are digests; quotations are short and limited to English texts published before 1929, world-famous phrases and official US records. Memoirs written later, forgeries and legends are flagged. Contested questions are given as positions with evidence. Each volume was checked by independent fact-check passes before publication.
 
-Compiled by Ted Gransbury with Claude. Generated 2026-12-12T07:42:46Z.
+Compiled by Ted Gransbury with Claude. Generated 2026-12-12T08:04:59Z.
 
 **Licence.** Book text: CC BY 4.0 (see `LICENSE-CONTENT.md`). Build scripts: MIT (see `LICENSE`). Quotations and images are public domain or short quotations for commentary, and keep their own status.
