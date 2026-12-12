@@ -1,0 +1,362 @@
+{
+ "chapter": "rainhill-1830",
+ "add_eyes": [
+  {
+   "id": "commons",
+   "short": "Commons foes",
+   "name": "The bill's opponents in the House of Commons (Hansard)",
+   "life": "debates of 2 March 1825 and 6 April 1826",
+   "role": "MPs speaking for canal shareholders and landowners along the route: Mr Green and Mr Philips in 1825; Mr Stanley, Admiral Sir Isaac Coffin, Mr George Philips and Captain Bradshaw in 1826",
+   "side": "England; the canal and landed interest",
+   "where": "House of Commons, Westminster",
+   "lat": 51.4995,
+   "lon": -0.1248,
+   "vantage": 3,
+   "vantage_label": "the opposition in Parliament",
+   "form": "parliamentary debate reports (third person)",
+   "language": "English",
+   "authenticity": "Hansard's Parliamentary Debates report speeches in the third person, compressed by the reporters; they are contemporary and printed, but not verbatim. The fuller committee evidence of 1825 (Alderson's cross-examination of Stephenson) is a separate printed record not used here.",
+   "bio": "The railway's first bill failed in 1825 and its second passed in 1826 against a determined minority. The opponents argued that the canals already kept rates down by competing with each other, that the line would cut through estates and widows' property, and that a railway company would become a monopoly of its own. This is the canal and landed side's case in its own Parliament, years before Rainhill.",
+   "sources": [
+    {
+     "title": "HC Deb 2 March 1825, Liverpool and Manchester Rail-way Bill (Historic Hansard)",
+     "url": "https://api.parliament.uk/historic-hansard/commons/1825/mar/02/liverpool-and-manchester-rail-way-bill"
+    },
+    {
+     "title": "HC Deb 6 April 1826, Liverpool and Manchester Railway Bill (Historic Hansard)",
+     "url": "https://api.parliament.uk/historic-hansard/commons/1826/apr/06/liverpool-and-manchester-railway-bill"
+    }
+   ]
+  },
+  {
+   "id": "spectator",
+   "short": "Spectator",
+   "name": "The Spectator (London weekly)",
+   "life": "founded 1828",
+   "role": "London weekly news-review, published on Saturdays; reprinted and summarised the Liverpool and Manchester papers",
+   "side": "London press",
+   "where": "London",
+   "lat": 51.512,
+   "lon": -0.118,
+   "vantage": 3,
+   "vantage_label": "the London weekly, at a distance",
+   "form": "weekly journal reports",
+   "language": "English",
+   "authenticity": "Issues are digitised in the Spectator Archive (OCR text, with some garbling). Its railway items are mostly condensed from the Lancashire papers; issue dates are Saturdays, a few days after the events.",
+   "bio": "The Spectator was two years old in 1830 and carried the line's news to London readers in short paragraphs. Read in sequence, its notices show what the Liverpool papers' civic pride tended to bury: the men drowned and crushed in the building, the sabotage on the eve of opening, and the careful insistence afterwards that Huskisson's death was nobody's fault.",
+   "sources": [
+    {
+     "title": "Spectator, 1 May 1830, p. 6 (drowning of railway workmen)",
+     "url": "https://archive.spectator.co.uk/article/1st-may-1830/6/twelve-persons-drownedab011t-eight-oclock-on-satur"
+    },
+    {
+     "title": "Spectator, 4 Sept 1830, p. 7: Accident at the Liverpool and Manchester Railway",
+     "url": "https://archive.spectator.co.uk/article/4th-september-1830/7/accident-at-the-liverpool-and-manchester-railway-"
+    },
+    {
+     "title": "Spectator, 20 Sept 1930: 'A Hundred Years Ago' (reprints the issue of 18 Sept 1830)",
+     "url": "https://archive.spectator.co.uk/article/20th-september-1930/20/a-hundred-years-ago"
+    }
+   ]
+  },
+  {
+   "id": "scoresby",
+   "short": "Scoresby",
+   "name": "William Scoresby",
+   "life": "1789–1857",
+   "role": "Clergyman in Liverpool, aged 40; formerly an Arctic whaling captain and scientific navigator from Whitby",
+   "side": "England; Liverpool clergy",
+   "where": "In the train of carriages behind Rocket at Parkside",
+   "lat": 53.466,
+   "lon": -2.597,
+   "vantage": 1,
+   "vantage_label": "in the train that struck Huskisson",
+   "form": "dated letter (manuscript)",
+   "language": "English",
+   "authenticity": "A four-page letter signed William Scoresby, dated Liverpool, 21 September 1830, to 'My Dear Sister' (Mrs J. Clark), held by the Science Museum Group / National Railway Museum (ref. HUSK) with a catalogue transcription. Most of it is family and estate business (Ewe Cote, near Whitby); the opening is in the postscript. The catalogue does not itself identify the writer with the Arctic navigator; the Whitby estate business and his Liverpool chaplaincy make that identification very probable. The letter is unpublished, so it is paraphrased without quotation.",
+   "bio": "Scoresby had commanded whalers in the Greenland seas and written the standard account of the Arctic before taking orders; by 1830 he was a clergyman in Liverpool. He was in the train that ran Huskisson down, saw the injured man within minutes, and carried the first word of how badly he was hurt to the Duke. A week later he wrote it to his sister as a sermon on the vanity of the merchants' trust in one man.",
+   "sources": [
+    {
+     "title": "Letter describing the opening of the L&MR and the death of Huskisson, W. Scoresby, 21 Sept 1830 (Science Museum Group)",
+     "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110002997/letter-describing-the-opening-of-the-liverpool-manchester-railway-and-the-death-of-sir-william-huskisson-mp-after-being-run-down-by-the-rocket"
+    }
+   ],
+   "waypoints": [
+    {
+     "lat": 53.466,
+     "lon": -2.597,
+     "label": "Parkside, 15 Sept"
+    },
+    {
+     "lat": 53.402,
+     "lon": -2.963,
+     "label": "Liverpool, 21 Sept"
+    }
+   ]
+  },
+  {
+   "id": "ews",
+   "short": "E. W. S.",
+   "name": "'E. W. S.', correspondent of The Village Magazine",
+   "life": "unidentified",
+   "role": "Anonymous Yorkshire contributor to The Village Magazine of Wath-upon-Dearne, West Riding; an early fare-paying first-class passenger",
+   "side": "England; provincial readers",
+   "where": "In a first-class carriage, Manchester to Liverpool",
+   "lat": 53.44,
+   "lon": -2.6,
+   "vantage": 1,
+   "vantage_label": "an ordinary paying passenger",
+   "form": "magazine account (signed and dated)",
+   "language": "English",
+   "authenticity": "The account is signed with initials only and dated 28 January 1831; The National Archives' blog places the ride about two weeks after the opening. The writer is otherwise unknown. The quotations here are as given by The National Archives.",
+   "bio": "Not a guest of the company and not a famous name: a reader of a small Yorkshire village magazine who bought a seat and wrote up the novelty for his neighbours. He gives what the opening-day accounts do not: the ordinary run, the passengers calling orders at the water stop as if at a coaching inn, and the humbling end of the trip behind animals in the tunnel.",
+   "sources": [
+    {
+     "title": "The National Archives blog: What was rail travel like in 1830?",
+     "url": "https://blog.nationalarchives.gov.uk/rail-travel-like-1830/"
+    }
+   ]
+  }
+ ],
+ "add_entries": [
+  {
+   "date_iso": "1825-03-02",
+   "date_display": "Wednesday 2 March 1825",
+   "precision": "day",
+   "eye": "commons",
+   "place": "House of Commons",
+   "headline": "Canal men's friends oppose the first railway bill",
+   "digest": "At the second reading of the first Liverpool and Manchester bill, Mr Green argued that the rival canals already kept carriage rates down by competing with each other, and that the line would cut through a gentleman's estate. Mr Philips spoke for landowners along the route who dreaded the nuisance, and disputed the promoters' figures on distance, time and speed. Huskisson and others carried the bill to committee, where it later failed.",
+   "quote": "interfere very seriously with private property",
+   "confidence": "verified",
+   "source_note": "HC Deb 2 March 1825, vol. 12, cc. 845–54 (Historic Hansard); speeches reported in the third person."
+  },
+  {
+   "date_iso": "1826-04-06",
+   "date_display": "Thursday 6 April 1826",
+   "precision": "day",
+   "eye": "commons",
+   "place": "House of Commons",
+   "headline": "A railway 'under his parlour window'",
+   "digest": "On the third reading of the second bill, Mr Stanley moved to reject it, arguing that rail would be neither cheaper nor faster than the canals. Admiral Sir Isaac Coffin, seconding, protested at widows' property being invaded and asked how members would like a railway beneath their windows. Captain Bradshaw warned that the company would itself become a monopoly. Supporters said the canal shareholders were the real opposition, and the bill passed by 88 votes to 41.",
+   "quote": "under his parlour window",
+   "confidence": "verified",
+   "source_note": "HC Deb 6 April 1826, vol. 15, cc. 89–94 (Historic Hansard)."
+  },
+  {
+   "date_iso": "1829-03-20",
+   "date_display": "Friday 20 March 1829",
+   "precision": "day",
+   "eye": "mercury",
+   "place": "Liverpool (report from the works)",
+   "headline": "A labourer killed under a falling bank",
+   "digest": "The Mercury reported that an earth bank on the works had collapsed, killing one labourer and two horses. It blamed a habit of the gangs: rather than dig from the top down, men cut in under the face of the earth to save labour, until it fell on them. The dead man is not named in the extract.",
+   "quote": "the labourers, to save trouble, prefer cutting underneath the mass",
+   "confidence": "approx",
+   "source_note": "Liverpool Mercury, 20 March 1829, as transcribed on old-merseytimes.co.uk ('Beginnings of the Liverpool and Manchester Railway'); the site's date labels are sometimes misplaced."
+  },
+  {
+   "date_iso": "1829-09-11",
+   "date_display": "Friday 11 September 1829",
+   "precision": "day",
+   "eye": "mercury",
+   "place": "Liverpool (reports from the Manchester end)",
+   "headline": "Two more deaths on the works",
+   "digest": "A month before Rainhill, the Mercury recorded two more deaths at the Manchester end of the line: one man struck by a locomotive in Salford, another buried by a fall of clay near Cross Lane. Such paragraphs ran alongside the paper's proud reports of cuttings finished and tunnels lit by gas.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Liverpool Mercury, 11 September 1829, as summarised on old-merseytimes.co.uk."
+  },
+  {
+   "date_iso": "1830-05-01",
+   "date_display": "Saturday 1 May 1830 (issue date)",
+   "precision": "day",
+   "eye": "spectator",
+   "place": "Manchester, at the railway bridge over the Irwell",
+   "headline": "Twelve bridge workmen drowned crossing to breakfast",
+   "digest": "The Spectator reported that at about eight on a Saturday morning nineteen workmen building the bridge to carry the railway over the river at Manchester crowded into a small boat to cross to breakfast. Too packed for the boatman to row, it was swept against the bridge piles and overturned. Five swam ashore and two clung to the piles; twelve drowned. The Liverpool Mercury reported that the company paid for the funerals and the inquest found accidental death.",
+   "quote": "the whole of the remainder perished",
+   "confidence": "approx",
+   "source_note": "Spectator, 1 May 1830, p. 6 (OCR); Liverpool Mercury extract on old-merseytimes.co.uk. The accident fell on the Saturday before the issue, probably 24 April; not confirmed."
+  },
+  {
+   "date_iso": "1830-09-04",
+   "date_display": "Saturday 4 September 1830 (issue date)",
+   "precision": "day",
+   "eye": "spectator",
+   "place": "Broad Green embankment, east of Liverpool",
+   "headline": "Sabotage on the line kills a contractor",
+   "digest": "Eleven days before the opening, the Spectator reported that an engine had been thrown off the rails on the embankment east of Broad Green, where someone had deliberately fastened a temporary crossing switch the wrong way. A contractor named Stephenson, riding on the engine, jumped and was run over by the loaded wagons behind; first reports had wrongly said it was the engineer. The directors offered 200 guineas for the culprit and set up a police force to guard the line.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Spectator, 4 September 1830, p. 7; the accident happened on 'Wednesday', probably 1 September."
+  },
+  {
+   "date_iso": "1830-09-18",
+   "date_display": "Saturday 18 September 1830",
+   "precision": "day",
+   "eye": "spectator",
+   "place": "London",
+   "headline": "'Purely accidental': London reads of Parkside",
+   "digest": "Three days after the opening, the Spectator told London readers how the directors had used both lines for the procession, how the Duke of Wellington had travelled, and how Huskisson had been struck by Rocket. It was emphatic that no one was to blame.",
+   "quote": "The fatal injury was purely accidental.",
+   "confidence": "verified",
+   "source_note": "Spectator, 18 September 1830, as reprinted in 'A Hundred Years Ago', Spectator, 20 September 1930."
+  },
+  {
+   "date_iso": "1830-09-15",
+   "date_display": "Wednesday 15 September 1830",
+   "precision": "day",
+   "eye": "scoresby",
+   "place": "Parkside",
+   "headline": "Scoresby brings the Duke the first word",
+   "digest": "Scoresby was riding in the train of carriages that went over Huskisson. He saw the injured man two or three minutes later and went to the Duke of Wellington, who heard from him the first account of how serious the wound was. He felt the day's grand spectacle turn into a funeral procession.",
+   "quote": "",
+   "confidence": "approx",
+   "source_note": "Postscript to Scoresby's letter of 21 September 1830 (Science Museum Group, HUSK; catalogue transcription); written six days after the event."
+  },
+  {
+   "date_iso": "1830-09-21",
+   "date_display": "Tuesday 21 September 1830",
+   "precision": "day",
+   "eye": "scoresby",
+   "place": "Liverpool",
+   "headline": "A sermon in a postscript",
+   "digest": "After pages on rents, bonds and a jet order for his sister, Scoresby turned to Liverpool's grief. Huskisson, he wrote, had been the idol of the town's merchants, trusted more than God, and God had picked him out from near half a million people to take him away. The clergyman read the accident as a lesson on how fleeting human happiness is.",
+   "quote": "",
+   "confidence": "verified",
+   "source_note": "Letter to Mrs J. Clark, Liverpool, 21 September 1830, Science Museum Group (HUSK); unpublished, so paraphrased."
+  },
+  {
+   "date_iso": "1830-10",
+   "date_display": "late September or early October 1830",
+   "precision": "month",
+   "eye": "ews",
+   "place": "Manchester to Liverpool",
+   "headline": "Fences dancing, the earth a ribbon",
+   "digest": "About a fortnight after the opening, E. W. S. took a snug first-class seat at Manchester. The train crept for a quarter mile, then ran at twenty-five miles an hour and more, so that posts, rails and gates seemed to jump out to greet it and the land unrolled like a ribbon. A train passing the other way was gone before he could see what it carried. At the water stop passengers shouted orders as if changing horses at an inn.",
+   "quote": "a vast ribband unrolling itself",
+   "confidence": "approx",
+   "source_note": "The Village Magazine (Wath-upon-Dearne), account signed E. W. S., as quoted by The National Archives blog; the date of the ride is the blog's ('about two weeks after the opening')."
+  },
+  {
+   "date_iso": "1831-01-28",
+   "date_display": "Friday 28 January 1831",
+   "precision": "day",
+   "eye": "ews",
+   "place": "Wath-upon-Dearne (date of the account)",
+   "headline": "Into Liverpool behind animals, in the dark",
+   "digest": "Signing off his account, E. W. S. described the end of the run: the engine uncoupled before the tunnel down to the Crown Street terminus, and the carriages drawn through the dark by animals (four donkeys, by his account) for three or four minutes, which he found a humbling end to such speed. He collected his luggage, took a coach to the King's Arms in Castle Street, and was there little more than an hour and a half after leaving Manchester.",
+   "quote": "starting from their holds and dancing to greet our arrival",
+   "confidence": "approx",
+   "source_note": "The Village Magazine, account dated 'Jan. 28th 1831', as summarised and quoted by The National Archives blog. The quoted phrase describes the fence posts and gates on the run."
+  }
+ ],
+ "add_convergences": [
+  {
+   "date": "1830-09-04",
+   "label": "The eve of opening: thrill, sabotage, a canal man's fear",
+   "eyes": [
+    "kemble",
+    "spectator",
+    "greville"
+   ],
+   "note": "In a fortnight before the opening, an actress writes of riding faster than a bird, a London weekly reports a deliberately set switch that killed a man on the engine, and a diarist notes that the Bridgewater canal's heir expects ruin. Delight, hostility and commercial dread sit side by side."
+  },
+  {
+   "date": "1830-09-21",
+   "label": "After Parkside: the witnesses write it down",
+   "eyes": [
+    "scoresby",
+    "spectator",
+    "creevey",
+    "kemble",
+    "greville"
+   ],
+   "note": "Within the week, a clergyman who was in the train that struck Huskisson turns it into a lesson on false idols; the London weekly insists it was purely accidental; Creevey passes on a Whig's scorn; Kemble relays Lady Wilton's account; Greville records the tourniquet. One accident, five different morals."
+  },
+  {
+   "date": "1830-10",
+   "label": "The first ordinary passengers",
+   "eyes": [
+    "ews",
+    "booth"
+   ],
+   "note": "The company counted some 800 passengers a day; one of them, from a Yorkshire village, wrote up what it felt like. Booth's figures and E. W. S.'s dancing fence posts describe the same autumn from the ledger and from the seat."
+  }
+ ],
+ "add_ties": [
+  {
+   "a": "scoresby",
+   "b": "wellington",
+   "kind": "met",
+   "note": "At Parkside Scoresby gave the Duke the first report of how badly Huskisson was hurt."
+  },
+  {
+   "a": "commons",
+   "b": "g-stephenson",
+   "kind": "opposite sides",
+   "note": "The canal and landed opposition defeated the 1825 bill, whose survey was Stephenson's, and fought the 1826 bill to a division."
+  },
+  {
+   "a": "spectator",
+   "b": "mercury",
+   "kind": "read each other",
+   "note": "The London weekly condensed and reprinted the Liverpool papers' reports of the trials, the works and the opening."
+  },
+  {
+   "a": "commons",
+   "b": "greville",
+   "kind": "mentioned",
+   "note": "The canal shareholders' case heard in the Commons in 1825–26 is the fear Greville found in Lord Francis Egerton, heir to the Bridgewater interest, in September 1830."
+  }
+ ],
+ "add_images": [],
+ "add_further": [
+  {
+   "title": "Historic Hansard: Liverpool and Manchester Railway Bill, 6 April 1826",
+   "url": "https://api.parliament.uk/historic-hansard/commons/1826/apr/06/liverpool-and-manchester-railway-bill"
+  },
+  {
+   "title": "The National Archives blog: What was rail travel like in 1830?",
+   "url": "https://blog.nationalarchives.gov.uk/rail-travel-like-1830/"
+  },
+  {
+   "title": "Grace's Guide: Foster, Rastrick and Co., the Stourbridge Lion (Rastrick's engine in America, 1829)",
+   "url": "https://www.gracesguide.co.uk/Foster,_Rastrick_and_Co:_Stourbridge_Lion"
+  }
+ ],
+ "add_claims": [
+  {
+   "date_iso": "1826-04-06",
+   "date_display": "6 April 1826",
+   "eye": "commons",
+   "claim": "Second Liverpool & Manchester bill passes its Commons third reading, 88 to 41, over canal and landowner opposition",
+   "form": "other",
+   "evidence": "HC Deb 6 April 1826 (Hansard)",
+   "confidence": "verified"
+  },
+  {
+   "date_iso": "1830-09-04",
+   "date_display": "4 September 1830",
+   "eye": "spectator",
+   "claim": "Switch maliciously set near Broad Green derails an engine; contractor killed; 200-guinea reward and a company police force",
+   "form": "failed",
+   "evidence": "Spectator, 4 Sept 1830, p. 7",
+   "confidence": "verified"
+  }
+ ],
+ "add_threads_out": [],
+ "updates": [
+  {
+   "where": "entry:31",
+   "fix": {
+    "headline": "Hisses and a starved weaver at Manchester",
+    "digest": "Kemble rode in the procession with her mother, who was frightened to death, while she herself found the run delightful. Coming into Manchester she saw the mood change: groans and hisses for the carriage that held the Duke, and among the crowd a ragged, hungry-looking weaver who seemed, she thought, to have been set there on purpose as a representative of the district's poor. Like most passengers, she learned of Parkside only in pieces.",
+    "quote": "a tattered, starved-looking weaver",
+    "source_note": "Record of a Girlhood (1878), extracts on Spartacus Educational (RAliverpool); whether this passage is in her letter of 20 Sept 1830 or in the connecting narrative written c. 1878 is not confirmed. Which train she rode in is not confirmed."
+   },
+   "why": "Adds the Manchester crowd and the weaver (the review's named gap) from Kemble's own printed account; the quoted words appear in the Spartacus extract of Record of a Girlhood. Confidence left at approx because the passage's place (1830 letter or 1878 narrative) was not checked."
+  }
+ ]
+}
